@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.run.xml
+*.synctex.gz
+
+# Compiled output (the original PDF is the source material and is tracked)
+frechet48.pdf
+
+# Editor / OS
+*.swp
+*~
+.DS_Store

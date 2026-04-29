@@ -1,0 +1,27 @@
+%-------------------------------------------------------------------------------
+% paperstyle.sty
+%-------------------------------------------------------------------------------
+% 2025-03-16
+% curtis
+%-------------------------------------------------------------------------------
+% sty file for LaTeX paper project frechet48
+%-------------------------------------------------------------------------------
+
+\ProvidesPackage{paperstyle}
+
+\usepackage[backend=biber,style=authoryear]{biblatex}
+\usepackage[margin=0.5in,bottom=1in]{geometry}
+\usepackage{ebgaramond}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{probmath}
+\usepackage{enumitem}
+
+\addbibresource{./references.bib}
+% \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
+\newcommand{\icode}[1]{\texttt{#1}}
+
+\newtheorem*{remark*}{Remark}
+
