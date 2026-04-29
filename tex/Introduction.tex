@@ -105,8 +105,8 @@ we will now examine.
 
 Regarding the probability law, while there may be practical difficulties, there
 are no difficulties in principle. Let \( X \) be a random element chosen from a
-set \( \mathscr{E} \) of elements. Now, let \( e \) be any subset of elements
-from \( \mathscr{E} \). We will say that \( e \) is ``probabilizable'' relative
+set \( \frfont{E} \) of elements. Now, let \( e \) be any subset of elements
+from \( \frfont{E} \). We will say that \( e \) is ``probabilizable'' relative
 to \( X \) if there is a determined probability that \( X \) belongs to \( e \).
 This probability, determined by \( e \), is a function of \( e \), which we can
 represent as \( p(e) \) and call the distribution function of \( X \). To know
@@ -122,8 +122,8 @@ distribution function \( p(e) \) is the number, called the measure of \( e \),
 which reduces to the length of the segment when \( e \) is an interval.  
 
 It is clear that the function \( p(e) \) cannot be arbitrary. First, we have \(
-0 \leq p(e) \leq 1 \), and naturally \( p(\mathscr{E}) = 1 \). Moreover, if \( e_1,
-e_2, \dots, e_n \) are probabilizable subsets of \( \mathscr{E} \) that are
+0 \leq p(e) \leq 1 \), and naturally \( p(\frfont{E}) = 1 \). Moreover, if \( e_1,
+e_2, \dots, e_n \) are probabilizable subsets of \( \frfont{E} \) that are
 disjoint, that is, without common elements, we have, by virtue of the principle
 of total probabilities,
 \begin{align}
@@ -146,7 +146,7 @@ distribution function is additive in the restricted sense, meaning it satisfies
 \eqref{eqn:disjointprob}.
 
 In fact, to avoid other theoretical difficulties and without resulting in any
-practical restrictions, we will further assume that the family \( \mathscr{L} \) of
+practical restrictions, we will further assume that the family \( \frfont{L} \) of
 probabilizable sets and the distribution function of \( X \) are additive not
 only in the restricted sense described above but also in the complete sense,
 meaning that the validity of the previous definitions is extended to the case
@@ -304,7 +304,7 @@ statistics, and it remained to extend our definition to the case of an abstract
 element \( X \) so that it would still cover, when \( X \) is a number, the case
 where the classical integral  
 \[
-    \mathscr{M}X = \int_{-\infty}^{+\infty} x \, dF(x)
+    \E{X} = \int_{-\infty}^{+\infty} x \, dF(x)
 \]  
 is absolutely convergent (whether the dispersion of \( X \) is finite or not).
 This is what we will do later, on pages 233, 236, and 237, after recalling on
@@ -347,15 +347,15 @@ A much less natural definition, leading to less simple numerical calculations
 \]
 
 In correspondence with these statistical definitions, when moving to probability
-calculations, any certain value \( \overline{X} \) such that the mean deviation \(
-\mathscr{M}|X - a| \) of a random number \( X \) with a certain number \( a \)
-reaches its minimum, as \( a \) varies, for \( a = \overline{X} \), is an
-equiprobable value of \( X \). Similarly, any certain value \( \overline{X} \) such
-that the mean square deviation \( \sqrt{\mathscr{M}(X - a)^2} \) of the random
+calculations, any certain value \( \typpos{X} \) such that the mean deviation \(
+\E{|X - a|} \) of a random number \( X \) with a certain number \( a \)
+reaches its minimum, as \( a \) varies, for \( a = \typpos{X} \), is an
+equiprobable value of \( X \). Similarly, any certain value \( \typpos{X} \) such
+that the mean square deviation \( \sqrt{\E{(X - a)^2}} \) of the random
 number \( X \) with the certain number \( a \) reaches its minimum, as \( a \)
-varies, for \( a = \overline{X} \), is a mean value of \( X \).
+varies, for \( a = \typpos{X} \), is a mean value of \( X \).
 
-It is observed that \( \mathscr{M}|X - a| \) is the average of the random
+It is observed that \( \E{|X - a|} \) is the average of the random
 deviation of \( X \) from \( a \). One is therefore naturally led, \emph{when
 accustomed} to the idea of an abstract space \emph{where a deviation is
 defined}, to generalize the definition of the equiprobable value in the
@@ -365,20 +365,17 @@ following manner.
 \label{sub:definitiondeviationabstractspace}
 
 Suppose that \( X \) and \( a \) are elements (one random, the other certain)
-taken from a set \( \mathscr{E} \) of elements \emph{of arbitrary nature} where
+taken from a set \( \frfont{E} \) of elements \emph{of arbitrary nature} where
 a deviation is defined. That is, suppose that to every pair of elements \( a, b
-\) of \( \mathscr{E} \) is associated a number \( (a, b) = (b, a) \geq 0 \), called
-the deviation between \( a \) and \( b \), such that \( (a, b) \) is zero only
-if \( a \) and \( b \) are not distinct, and conversely. Then \( \mathscr{M}(X,
-a) \) is a kind of mean deviation of \( X \) and \( a \). If \( \mathscr{M}(X,
-a) \) is finite for at least one certain element \( a \), then \( \mathscr{M}(X,
-a) \) has a finite lower bound \( m \ge 0 \) as \( a \) varies over \(
-\mathscr{E} \). If, moreover, there exists an element \( c \) of \( \mathscr{E}
-\) for which the mean deviation \( \mathscr{M}(X, a) \) reaches its minimum,
+\) of \( \frfont{E} \) is associated a number \( \dist{a}{b} = \dist{b}{a} \geq 0 \), called
+the deviation between \( a \) and \( b \), such that \( \dist{a}{b} \) is zero only
+if \( a \) and \( b \) are not distinct, and conversely. Then \( \E{\dist{X}{a}} \) is a kind of mean deviation of \( X \) and \( a \). If \( \E{\dist{X}{a}} \) is finite for at least one certain element \( a \), then \( \E{\dist{X}{a}} \) has a finite lower bound \( m \ge 0 \) as \( a \) varies over \(
+\frfont{E} \). If, moreover, there exists an element \( c \) of \( \frfont{E}
+\) for which the mean deviation \( \E{\dist{X}{a}} \) reaches its minimum,
 this element \( c \) can be considered a typical position of \( X \).
 
 By analogy with the case where \( X \) is a number, one could also substitute,
-in the above, the mean square deviation \(\sigma_a = \sqrt{\mathscr{M}(X, a)^2}
+in the above, the mean square deviation \(\sigma_a = \sqrt{\E{\dist{X}{a}^2}}
 \) for the mean deviation of \( X \) and \( a \), as it also constitutes a kind
 of index of dissimilarity between \( a \) and \( X \).
 
@@ -386,13 +383,12 @@ If the minimum of \( \sigma_a \) as \( a \) varies is attained for a
 position \( d \) of \( a \), then \( d \) can also be considered a
 typical position of \( X \).
 
-But observe that if \( (a, b) \) is a deviation, \( (a, b)^2 \) is also one,
+But observe that if \( \dist{a}{b} \) is a deviation, \( \dist{a}{b}^2 \) is also one,
 being symmetric, \( \geq 0 \), and zero only if \( b = a \). If we apply the
-first definition by replacing \( (a, b) \) with \( (a, b)^2 \) and \( (X, a) \)
-with \( (X, a)^2 \), we will have to seek the minimum of \( \mathscr{M}(X, a)^2
+first definition by replacing \( \dist{a}{b} \) with \( \dist{a}{b}^2 \) and \( \dist{X}{a} \)
+with \( \dist{X}{a}^2 \), we will have to seek the minimum of \( \E{\dist{X}{a}^2}
 \) under the first definition. However, it does not differ from the minimum of
-\( \mathscr{M}(X, a)^2 \) that appears in the second definition. Since \( (X,
-a)^2 \), like \( (X, a) \), plays the role of \( |X - a| \), it is not clear why
+\( \E{\dist{X}{a}^2} \) that appears in the second definition. Since \( \dist{X}{a}^2 \), like \( \dist{X}{a} \), plays the role of \( |X - a| \), it is not clear why
 the first definition would lead, as one might initially think, to a
 generalization of the equiprobable value, and the second to an extension of the
 notion of mean value.
@@ -400,45 +396,45 @@ notion of mean value.
 \subsection{Metric spaces}%
 \label{sub:metric_spaces}
 
-This is no longer the case if the notation \( (a, b) \) denotes not only a
+This is no longer the case if the notation \( \dist{a}{b} \) denotes not only a
 deviation but a distance, that is, if this deviation satisfies, for any \( a, b,
-c \) in \( \mathscr{E} \), the ``triangular inequality''
+c \) in \( \frfont{E} \), the ``triangular inequality''
 \begin{align}
     \label{eqn:metricinequality}
-\quad (a, b) \leq (a, c) + (c, b).
+\quad \dist{a}{b} \leq \dist{a}{c} + \dist{c}{b}.
 .\end{align}
 Then, there is no reason why we would necessarily also have  
 \[
-    (a, b)^2 \leq (a, c)^2 + (c, b)^2 \text{ for any } a, b, c \text{ in }
-    \mathscr{E},
+    \dist{a}{b}^2 \leq \dist{a}{c}^2 + \dist{c}{b}^2 \text{ for any } a, b, c \text{ in }
+    \frfont{E},
 \]  
 so that the square of a distance generally cannot itself be considered a
 distance.
 
 When a distance, understood in the preceding sense, can be associated with every
-pair of elements \( a, b \) of a set \( \mathscr{E} \), we will say that these
-elements belong to a \emph{metric space} \( \mathscr{D} \).
+pair of elements \( a, b \) of a set \( \frfont{E} \), we will say that these
+elements belong to a \emph{metric space} \( \frfont{D} \).
 
 In what follows, we will always assume that the random elements \( X, Y, \dots
 \), determined simultaneously by the same trial, are defined on the same
 category of trials and that these elements can be considered as abstract points
-belonging to the same metric space \( \mathscr{D} \).
+belonging to the same metric space \( \frfont{D} \).
 
-Henceforth, if we can continue to say, when \( (a, b) \) is a deviation, that if
-\( \mathscr{M}(X, a) \) reaches its minimum at a certain element \( a = c \) of
-\( \mathscr{E} \), then \( c \) is a typical position of \( X \), it is only
-when the notation \( (a, b) \) represents a distance in a metric space
-\(\mathscr{D}\) that we will say:  
+Henceforth, if we can continue to say, when \( \dist{a}{b} \) is a deviation, that if
+\( \E{\dist{X}{a}} \) reaches its minimum at a certain element \( a = c \) of
+\( \frfont{E} \), then \( c \) is a typical position of \( X \), it is only
+when the notation \( \dist{a}{b} \) represents a distance in a metric space
+\(\frfont{D}\) that we will say:  
 
 \begin{enumerate}[label=\textnormal{\Roman*.}]
-\item If there exists a certain element \( \overline{X} \) of \( \mathscr{D} \)
-    such that \( \mathscr{M}(X, a) \) reaches a finite minimum for \( a =
-    \overline{X} \), then \( \overline{X} \) is an equiprobable position of \( X
+\item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \)
+    such that \( \E{\dist{X}{a}} \) reaches a finite minimum for \( a =
+    \typpos{X} \), then \( \typpos{X} \) is an equiprobable position of \( X
     \).  
 
-\item If there exists a certain element \( \overline{X} \) of \( \mathscr{D} \)
-    such that \( \mathscr{M}(X, a)^2 \) reaches a finite minimum for \( a =
-    \overline{X} \), then \( \overline{X} \) is a mean position of \( X \).
+\item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \)
+    such that \( \E{\dist{X}{a}^2} \) reaches a finite minimum for \( a =
+    \typpos{X} \), then \( \typpos{X} \) is a mean position of \( X \).
 \end{enumerate}
 
 Nothing in these definitions indicates that if a mean position exists, there is
@@ -447,20 +443,20 @@ not surprise us since, even in this simple case, the analogous definition of an
 equiprobable value can, as is known, give us an infinite number of equiprobable
 values taken arbitrarily within a probable interval.
 
-On the other hand, if \( \mathscr{M}(X, a) \) and \( \mathscr{M}(X, a)^2 \)
+On the other hand, if \( \E{\dist{X}{a}} \) and \( \E{\dist{X}{a}^2} \)
 are finite, each for at least one position of the certain element \( a \) in \(
-\mathscr{D} \), their lower bounds are finite but are not necessarily attained.
+\frfont{D} \), their lower bounds are finite but are not necessarily attained.
 This can be seen by taking, for example, \( X \) as an element belonging to the
-metric space \( \mathscr{D} \) consisting of the real numbers between \(-1\) and
-\(+1\), excluding zero, taking \( |a - b| \) as the distance \( (a, b) \), and
+metric space \( \frfont{D} \) consisting of the real numbers between \(-1\) and
+\(+1\), excluding zero, taking \( |a - b| \) as the distance \( \dist{a}{b} \), and
 assuming a uniform probability law. Then
 \[
-    \mathscr{M}(X, a)^2=\frac{1}{2}\int_{-1}^{1} (x-a)^2 dx = a^2 +
+    \E{\dist{X}{a}^2}=\frac{1}{2}\int_{-1}^{1} (x-a)^2 dx = a^2 +
     \frac{1}{2}\int_{-1}^{1} x^2 dx ,
 \]
 has a
 finite lower bound \( \frac{1}{2}\int_{-1}^{1} x^2 dx   \), but this bound is not attained
-since \( a \) does not reach the value zero in \( \mathscr{D} \).
+since \( a \) does not reach the value zero in \( \frfont{D} \).
 
 \subsection{Dispersion}%
 \label{sub:dispersion}
@@ -468,12 +464,11 @@ since \( a \) does not reach the value zero in \( \mathscr{D} \).
 However, we can always characterize the \emph{dispersion} of \( X \) by means of
 these lower bounds.
 
-We will call the mean deviation of \( X \) the lower bound of \( \mathscr{M}(X,
-a) \) as \( a \) varies over \( \mathscr{D} \), and the mean square deviation of
-\( X \) the lower bound \( \sigma \) of \( \sqrt{\mathscr{M}(X, a)^2} \) as \( a \)
-varies over \( \mathscr{D} \). From Schwarz's inequality, we have  
+We will call the mean deviation of \( X \) the lower bound of \( \E{\dist{X}{a}} \) as \( a \) varies over \( \frfont{D} \), and the mean square deviation of
+\( X \) the lower bound \( \sigma \) of \( \sqrt{\E{\dist{X}{a}^2}} \) as \( a \)
+varies over \( \frfont{D} \). From Schwarz's inequality, we have  
 \[
-    \mu^2\le [\mathscr{M}(X, a)]^2 \leq \mathscr{M}(X, a)^2,
+    \mu^2\le [\E{\dist{X}{a}}]^2 \leq \E{\dist{X}{a}^2},
 \]  
 and consequently,  
 \[
@@ -489,24 +484,24 @@ especially to the case of infinite dispersion, are original.
     Observe that we have  
 \begin{align}
     \label{eqn:triineq}
-    \quad (X, a) \leq (X, b) + (b, a),
+    \quad \dist{X}{a} \leq \dist{X}{b} + \dist{b}{a},
 \end{align}
-so if there exists an element \( b \) of \( \mathscr{D} \) such that \(
-\mathscr{M}(X, b) \) is finite, then \( \mathscr{M}(X, a) \) is also finite for
+so if there exists an element \( b \) of \( \frfont{D} \) such that \(
+\E{\dist{X}{b}} \) is finite, then \( \E{\dist{X}{a}} \) is also finite for
 any \( a \) (though it is not necessarily bounded as \( a \) varies).
 
-Thus, \( \mathscr{M}(X, a) \) is finite for all \( a \), or infinite for all \(
+Thus, \( \E{\dist{X}{a}} \) is finite for all \( a \), or infinite for all \(
 a \).
 
 The inequality  
 \begin{align}
     \label{eqn:squareerrorbounds}
-\quad (X, a)^2 \leq 2(X, b)^2 + 2(a, b)^2,
+\quad \dist{X}{a}^2 \leq 2\dist{X}{b}^2 + 2\dist{a}{b}^2,
 \end{align}
-deduced from \eqref{eqn:triineq}, similarly shows that \( \mathscr{M}(X, a)^2 \)
+deduced from \eqref{eqn:triineq}, similarly shows that \( \E{\dist{X}{a}^2} \)
 is finite for all \( a \) or infinite for all \( a \). Moreover, Schwarz's
-inequality shows that if \( \mathscr{M}(X, a)^2 \) is finite, the same holds for
-\( \mathscr{M}(X, a) \), though the converse is not true.
+inequality shows that if \( \E{\dist{X}{a}^2} \) is finite, the same holds for
+\( \E{\dist{X}{a}} \), though the converse is not true.
 
 \end{remark*}
 
@@ -516,74 +511,74 @@ inequality shows that if \( \mathscr{M}(X, a)^2 \) is finite, the same holds for
 More generally, the inequality  
 \begin{align}
     \label{eqn:kerrorbounds}
-\quad (X, a)^k \leq 2^{k-1} \left( (X, b)^k + (b, a)^k \right) \quad \text{for } k \geq 1,
+\quad \dist{X}{a}^k \leq 2^{k-1} \left( \dist{X}{b}^k + \dist{b}{a}^k \right) \quad \text{for } k \geq 1,
 \end{align}
 easily established from the inequality  
 \[
     \left( 1+\lambda \right) ^{k}\le 2^{k-1}\left( 1+\lambda^{k} \right) \quad
     \left( \lambda\ge 0 \right) 
 \]  
-allows us to conclude that if \( \mathscr{M}(X, a)^k \) is (for $k\ge 1$) finite for at least
-one position \( b \) of \( a \) in \( \mathscr{D} \), this quantity is finite for
-every certain element \( a \) of \( \mathscr{D} \).
+allows us to conclude that if \( \E{\dist{X}{a}^k} \) is (for $k\ge 1$) finite for at least
+one position \( b \) of \( a \) in \( \frfont{D} \), this quantity is finite for
+every certain element \( a \) of \( \frfont{D} \).
 
 We will then say that \( X \) is \emph{bounded in mean of order} \( k \).
 
 In the case where \( X \) is a random number, we call the mean deviation of \( X
-\) from \( a \) the quantity \( \mathscr{M}|X - a| \), and the mean square
-deviation of \( X \) from \( a \) the quantity \( \sqrt{\mathscr{M}[X - a]^2}
+\) from \( a \) the quantity \( \E{|X - a|} \), and the mean square
+deviation of \( X \) from \( a \) the quantity \( \sqrt{\E{[X - a]^2}}
 \). We can now more generally call the \emph{mean deviation of order} \( k \) of a
-random element \( X \) chosen from a metric space \( \mathscr{D} \) with a certain
-element \( a \) of \( \mathscr{D} \), the quantity \( \sqrt[k]{\mathscr{M}(X, a)^k}
+random element \( X \) chosen from a metric space \( \frfont{D} \) with a certain
+element \( a \) of \( \frfont{D} \), the quantity \( \sqrt[k]{\E{\dist{X}{a}^k}}
 \).
 
 We can call the dispersion of order \( k \) or \emph{mean deviation of order \(
 k \)} of a random element \( X \) bounded in mean of order \( k \), the lower
 bound (necessarily finite and $\ge 0$) of the mean deviation of order \( k \) of \( X \)
-with a certain element \( a \), as \( a \) varies over \( \mathscr{D} \).
+with a certain element \( a \), as \( a \) varies over \( \frfont{D} \).
 
 \subsection{A useful inequality}%
 \label{sub:a_useful_inequality}
 
-We have, in \( \mathscr{D} \),  
+We have, in \( \frfont{D} \),  
 \begin{align}
     \label{eqn:triineqrv}
-    \quad (X, Y) \leq (X, Z) + (Z, Y),
+    \quad \dist{X}{Y} \leq \dist{X}{Z} + \dist{Z}{Y},
 \end{align}
 hence
 \begin{align}
     \label{eqn:momenttriineq}
-    \mathscr{M}(X, Y) \leq\mathscr{M} (X, Z) +\mathscr{M} (Z, Y)
+    \E{\dist{X}{Y}} \leq\E{\dist{X}{Z}} +\E{\dist{Z}{Y}}
 .\end{align}
 
 Let us extend this property of mean deviations to mean square deviations. From
 \eqref{eqn:triineqrv}, we have  
 \[
-(X, Y)^2 \leq (X, Z)^2 + (Y, Z)^2 + 2(X, Z)(Y, Z),
+\dist{X}{Y}^2 \leq \dist{X}{Z}^2 + \dist{Y}{Z}^2 + 2\dist{X}{Z}\dist{Y}{Z},
 \]  
 hence  
 \[
-\mathscr{M}(X, Y)^2 \leq \mathscr{M}(X, Z)^2 + \mathscr{M}(Y, Z)^2 + 2 \mathscr{M}(X, Z) \mathscr{M}(Y, Z).
+\E{\dist{X}{Y}^2} \leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} + 2 \E{\dist{X}{Z}} \E{\dist{Y}{Z}}.
 \]  
 By virtue of Schwarz's inequality,  
 \begin{align*}
     %\label{eqn:rvrootsquaremeandistineqreriv}
-        \mathscr{M}(X, Y)^2 &\le \mathscr{M}(X,Z)^2+\mathscr{M}(Y,Z) +
-        2\mathscr{M}(X,Z)(Y,Z) \\
-        &\le \mathscr{M}(X, Z)^2+\mathscr{M}(Y,Z)^2 +
-        2\sqrt{\mathscr{M}(X,Z)^2\mathscr{M}(Y,Z)^2} 
+        \E{\dist{X}{Y}^2} &\le \E{\dist{X}{Z}^2}+\E{\dist{Y}{Z}} +
+        2\E{\dist{X}{Z}}\dist{Y}{Z} \\
+        &\le \E{\dist{X}{Z}^2}+\E{\dist{Y}{Z}^2} +
+        2\sqrt{\E{\dist{X}{Z}^2}\E{\dist{Y}{Z}^2}} 
 .\end{align*}
 Consequently,  
 \begin{align}
     \label{eqn:rvrootsquaremeandistineq}
-    \sqrt {\mathscr{M}(X, Y)^2} \leq \sqrt{\mathscr{M}(X, Z)^2} + \sqrt{\mathscr{M}(Y, Z)^2}.
+    \sqrt {\E{\dist{X}{Y}^2}} \leq \sqrt{\E{\dist{X}{Z}^2}} + \sqrt{\E{\dist{Y}{Z}^2}}.
 \end{align}
 
 Thus, we have established the relation  
 \begin{align}
     \label{eqn:rvrootsquaremeandistineqgeneralk}
-    \sqrt[k]{\mathscr{M}(X, Y)^k} \leq \sqrt[k]{\mathscr{M}(X, Z)^k} +
-    \sqrt[k]{\mathscr{M}(Y, Z)^k}.
+    \sqrt[k]{\E{\dist{X}{Y}^k}} \leq \sqrt[k]{\E{\dist{X}{Z}^k}} +
+    \sqrt[k]{\E{\dist{Y}{Z}^k}}.
 \end{align}
 for \( k = 1, 2 \). However, \emph{this inequality holds} for other values of \(
 k \geq 1 \), as we will now see.
@@ -591,7 +586,7 @@ k \geq 1 \), as we will now see.
 We can first demonstrate, in an elementary way, when \( k \) is an even integer,
 \( k = 2r \), a slightly weaker inequality. Let  
 \[
-U = (X, Y), \quad T = (Z, Y), \quad \text{and} \quad W = (Z, Y).
+U = \dist{X}{Y}, \quad T = \dist{Z}{Y}, \quad \text{and} \quad W = \dist{Z}{Y}.
 \]  
 We have  
 \[
@@ -600,31 +595,31 @@ U \leq T + W,
 hence
 \begin{align*}
     %\label{eqn:mu2rboundderiv}
-    \mathscr{M}U^{2r}&\le \mathscr{M}(T+W)^{2r}=\sum_{s}
-    C_{2r}^{s}\mathscr{M}T^{s}W^{2r-s} \\
-                     & \le \sum_{s} C_{2r}^{s}\sqrt{\mathscr{M}T^{2s}\mathscr{M}W^{4r-2s}} 
+    \E{U^{2r}}&\le \E{(T+W)^{2r}}=\sum_{s}
+    \binomf{2r}{s}\E{T^{s}W^{2r-s}} \\
+                     & \le \sum_{s} \binomf{2r}{s}\sqrt{\E{T^{2s}}\E{W^{4r-2s}}} 
 .\end{align*}
 However, it is known that
 \[
-    \sqrt[2s]{\mathscr{M}T^{2s}} \le \sqrt[4r]{\mathscr{M}T^{4r}} =\alpha,\quad
-    \sqrt[4r-2s]{\mathscr{M}W^{4r-2s}} \le \sqrt[4r]{\mathscr{M}W^{4r}} =\beta
+    \sqrt[2s]{\E{T^{2s}}} \le \sqrt[4r]{\E{T^{4r}}} =\alpha,\quad
+    \sqrt[4r-2s]{\E{W^{4r-2s}}} \le \sqrt[4r]{\E{W^{4r}}} =\beta
 \] 
 hence
 \[
-\mathscr{M}U^{2r}\le \sum_{s} C_{2r}^{s}\sqrt{\alpha ^{2s}\beta ^{4r-2s}} =\sum_{s}
-C_{2r}^{s}\alpha ^{s}\beta ^{2r-s}=(\alpha + \beta)^{2r}
+\E{U^{2r}}\le \sum_{s} \binomf{2r}{s}\sqrt{\alpha ^{2s}\beta ^{4r-2s}} =\sum_{s}
+\binomf{2r}{s}\alpha ^{s}\beta ^{2r-s}=(\alpha + \beta)^{2r}
 .\] 
 Hence, finally,
 \begin{align*}
     %\label{eqn:muerboundfinal}
-    \sqrt[2r]{\mathscr{M}U^{2r}} &\le \sqrt[4r]{\mathscr{M}T^{4r}}
-    +\sqrt[4r]{\mathscr{M}W^{4r}} \\
-    & \le \sqrt[2r]{\sqrt{\mathscr{M}T^{4r}} } +\sqrt[2r]{\sqrt{\mathscr{M}W^{4r}} } 
+    \sqrt[2r]{\E{U^{2r}}} &\le \sqrt[4r]{\E{T^{4r}}}
+    +\sqrt[4r]{\E{W^{4r}}} \\
+    & \le \sqrt[2r]{\sqrt{\E{T^{4r}}} } +\sqrt[2r]{\sqrt{\E{W^{4r}}} } 
 \end{align*}
 
 But this inequality is weaker than \eqref{eqn:rvrootsquaremeandistineqgeneralk} since  
 \[
-\mathscr{M}T^{2r} \leq \sqrt{\mathscr{M}T^{4r}}, \quad \mathscr{M}W^{2r} \leq \sqrt{\mathscr{M}W^{2r}}.
+\E{T^{2r}} \leq \sqrt{\E{T^{4r}}}, \quad \E{W^{2r}} \leq \sqrt{\E{W^{2r}}}.
 \]
 
 To prove inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk}, it is
@@ -632,8 +627,8 @@ evidently sufficient to prove that for any two random numbers \( V \) and \( W
 \), defined simultaneously in each trial, we have  
 \begin{align}
     \label{eqn:krootsumineqmean}
-    \sqrt[k]{\mathscr{M} \left| V+W \right| ^{k}} \le \sqrt[k]{\mathscr{M} \left| V \right| ^{k}}
-    +\sqrt[k]{\mathscr{M} \left| W \right| ^{k}} \quad \text{for }k\ge 1
+    \sqrt[k]{\E{\left| V+W \right| ^{k}}} \le \sqrt[k]{\E{\left| V \right| ^{k}}}
+    +\sqrt[k]{\E{\left| W \right| ^{k}}} \quad \text{for }k\ge 1
 .\end{align}
 
 This inequality can be deduced from an inequality known as Hölder's inequality

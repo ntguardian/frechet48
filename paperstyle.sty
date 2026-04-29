@@ -19,6 +19,19 @@
 \usepackage{probmath}
 \usepackage{enumitem}
 
+% --- Fréchet-style notation for this translation ---------------------
+% Change \frfont to \mathfrak to revert to Fréchet's original Fraktur.
+\newcommand{\frfont}[1]{\mathscr{#1}}
+
+% Override probmath's \E: Fréchet's mean operator is \mathscr{M},
+% applied as a prefix without auto-brackets. Caller writes the
+% argument's delimiters: \E{(X, a)}, \E{|X-a|}, \E{X^2}, etc.
+\renewcommand{\E}[1]{\frfont{M}#1}
+
+\newcommand{\dist}[2]{(#1, #2)}            % distance / deviation
+\newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
+\newcommand{\typpos}[1]{\overline{#1}}     % typical / equiprobable position
+
 \addbibresource{./references.bib}
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
 \newcommand{\icode}[1]{\texttt{#1}}
