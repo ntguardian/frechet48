@@ -653,6 +653,97 @@ into \eqref{eqn:holderstart}, $x$ by $\frac{A}{B}$, ($A\ge 0$, $B>0$), we have
 ,\end{align}
 which remains valid for \( B = 0 \).
 
+Let \( Y \) and \( Z \) be two non-negative random numbers such that
+\[
+    \mu = \sqrt[k]{\E{Y^k}} \quad \text{and} \quad
+    \nu = \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}
+\]
+are finite. Substituting in \eqref{eqn:holderstep} \( A \) by
+\( \left(\frac{Y}{\mu}\right)^k \), \( B \) by
+\( \left(\frac{Z}{\nu}\right)^{\frac{k}{k-1}} \), and \( \alpha \) by
+\( \frac{1}{k} \), we obtain
+\[
+    \frac{YZ}{\mu\nu} \leq
+    \frac{1}{k}\cdot\frac{Y^k}{\mu^k}
+    + \left(1-\frac{1}{k}\right)\frac{Z^{\frac{k}{k-1}}}{\nu^{\frac{k}{k-1}}}.
+\]
+
+The mean value of the right-hand side is, by hypothesis, finite and equals
+\[
+    \frac{1}{k}\cdot\frac{\E{Y^k}}{\mu^k}
+    + \left(1-\frac{1}{k}\right)\frac{\E{Z^{\frac{k}{k-1}}}}{\nu^{\frac{k}{k-1}}}
+    = \frac{1}{k} + 1 - \frac{1}{k} = 1.
+\]
+
+Hence the mean value of the left-hand side is also finite: \( \E{YZ} \) exists, and
+we have \( \frac{\E{YZ}}{\mu\nu} \leq 1 \), that is, a first interesting inequality
+generalizing Schwarz's inequality (obtained for \( k = 2 \)):
+\begin{align}
+    \label{eqn:generalschwarz}
+    \E{YZ} \leq \sqrt[k]{\E{Y^k}} \cdot
+    \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}},
+\end{align}
+whence
+\begin{align}
+    \label{eqn:holderrv}
+    \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
+    \sqrt[\frac{k}{k-1}]{\E{\left|W\right|^{\frac{k}{k-1}}}}
+    \quad \text{for } k > 1.
+\end{align}
+
+We immediately deduce inequality \eqref{eqn:krootsumineqmean} by applying
+\eqref{eqn:holderrv} to both terms on the right-hand side of the obvious
+inequality
+\[
+    \E{\left|V+W\right|^k} \leq \E{\left|V\right|\left|V+W\right|^{k-1}}
+    + \E{\left|W\right|\left|V+W\right|^{k-1}},
+\]
+which gives
+\[
+    \E{\left|V+W\right|^k} \leq
+    \sqrt[k]{\E{\left|V\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}}
+    + \sqrt[k]{\E{\left|W\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}},
+\]
+whence, dividing by the common factor of the right-hand
+side,\footnote{If this common factor were zero, inequality~\eqref{eqn:krootsumineqmean} would follow without proof.}
+inequality~\eqref{eqn:krootsumineqmean} is established for \( k > 1 \). It is
+moreover obvious for \( k = 1 \).
+
+\begin{remark*}
+I. Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
+\[
+    \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
+    \sqrt[h]{\E{\left|W\right|^h}},
+\]
+by setting \( \frac{1}{k} + \frac{1}{h} = 1 \), with \( k > 1 \).
+
+When \( V \) and \( W \) are random numbers taking, with equal probabilities, the
+values \( a_1, \dots, a_n \) and \( b_1, \dots, b_n \) respectively, this
+inequality reduces to Hölder's inequality:
+\[
+    \left|\sum_{r=1}^{n} a_r b_r\right| \leq
+    \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \cdot
+    \sqrt[h]{\sum_{r=1}^{n} \left|b_r\right|^h}.
+\]
+
+II. In what follows, we have established a number of properties concerning order
+\( k \), implicitly assuming \( k \geq 1 \) and making use of
+\eqref{eqn:krootsumineqmean}. Many of these properties could be extended to the
+case \( 0 < k < 1 \) using a formula we thought of only after sending our
+manuscript, namely:
+\begin{align}
+    \label{eqn:momentineqsmallk}
+    \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k}
+    \quad \text{for } 0 < k \leq 1.
+\end{align}
+This relation follows immediately from the easily proved inequality
+\[
+    \left|a + b\right|^k \leq \left|a\right|^k + \left|b\right|^k
+    \quad \text{for } 0 < k \leq 1,
+\]
+for any numbers \( a \) and \( b \).
+\end{remark*}
+
 \printbibliography[heading=subbibliography]
 
 \end{refsection}
