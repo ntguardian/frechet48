@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A French→English translation of Maurice Fréchet's 1948 paper *Les éléments aléatoires de nature quelconque dans un espace distancié* (the founding paper of metric statistics / Fréchet means), rendered as a LaTeX article. The source material is `frechet48_original.pdf` (97 pages, NUMDAM scan, original journal pagination ≈ pp. 233–329). The output is `frechet48.pdf`.
+A French→English translation of Maurice Fréchet's 1948 paper *Les éléments aléatoires de nature quelconque dans un espace distancié* (the founding paper of metric statistics / Fréchet means), rendered as a LaTeX article. The source material is `frechet48_original.pdf` (97 pages, NUMDAM scan, original journal pagination ≈ pp. 215–329). The output is `frechet48.pdf`.
 
 This is a translation project, not just a LaTeX document — the workflow is as important as the build.
 
@@ -19,26 +19,82 @@ The `frechet48.pdf` output is gitignored; `frechet48_original.pdf` (the input) i
 
 ## File layout
 
-- `frechet48.tex` — main file; includes section files via `\subfile{}`.
-- `tex/<Section>.tex` — one file per section of Fréchet's paper. New sections go here, named after the section. Use `tex/copyme.tex` as the template (it sets up the `subfiles` boilerplate and `refsection`).
-- `paperstyle.sty` — project style: geometry, fonts (ebgaramond), biblatex (biber, authoryear), pulls in `probmath`.
-- `references.bib` — bibliography.
-- `figures/` — figures extracted from the original (currently empty).
+```
+frechet48.tex               — main file; \subfile{} includes each section wrapper
+tex/<Section>.tex           — wrapper only: bilingual switch, \ifcsname ifmainfile logic
+tex/en/<Section>.tex        — English translation content (no preamble, \input-only)
+tex/fr/<Section>.tex        — French digitization content (no preamble, \input-only)
+paperstyle.sty              — style: geometry, fonts, biblatex, all project macros
+references.bib              — bibliography
+progress.md                 — per-section completion tracking (update as you work)
+notation.md                 — notation delta map (Fréchet original vs. translation)
+figures/                    — figures extracted from the original (currently empty)
+```
+
+Section files are named by content, not number (e.g., `TypicalPositions.tex`, not `Chapter1.tex`). Exception: `Introduction.tex` and `Preface.tex` are fine as-is.
 
 ## Non-obvious dependency
 
-`probmath.sty` lives **outside** this repo at `~/texmf/tex/latex/local/probmath.sty` and is loaded via `\usepackage{probmath}` in `paperstyle.sty`. It defines the project's standard probability/math macros (`\R`, `\PP`, `\E{}`, `\Var{}`, `\Prob{}`, `\indic{}`, `\asto`, `\pto`, `\dto`, `\defeq`, etc.). Read it before reaching for raw `\mathbb{}` or `\operatorname{}` — the macro is probably already there.
+`probmath.sty` lives **outside** this repo at `~/texmf/tex/latex/local/probmath.sty` and is loaded via `\usepackage{probmath}` in `paperstyle.sty`. It defines standard probability/math macros (`\R`, `\PP`, `\E{}`, `\Var{}`, `\Prob{}`, `\indic{}`, `\asto`, `\pto`, `\dto`, `\defeq`, etc.). `paperstyle.sty` overrides several of these to match Fréchet's notation — check `paperstyle.sty` before reaching for raw `\mathbb{}` or `\operatorname{}`.
 
 ## Translation workflow
 
-Per-section end-to-end loop, repeated for each section of the original:
-1. **Digitize** — transcribe the section (French prose + math) into LaTeX in its own `tex/<Section>.tex` file. Read pages of `frechet48_original.pdf` directly; the OCR text layer is unreliable for math and worth verifying for prose. Don't crop equations and feed them to a separate im2latex tool — context disambiguates Fréchet's archaic notation better than isolated crops.
-2. **Modernize math notation** — match the conventions already established in the existing translated `.tex` files. Some of Fréchet's notation is preserved (e.g., binomial coefficients $C_{2r}^{s}$); some is replaced (e.g., $\mathscr{M}$ for the mean/expectation operator). The full set of "preserved vs. modernized" choices lives implicitly in the existing tex files — extract a notation map by side-by-side reading rather than guessing.
-3. **Translate French → English paragraph by paragraph.** Whole-section bulk passes degrade quality on this paper. Small units, slow feed.
-4. **QC the section.**
+**Strict sequencing — do not skip steps or reorder.**
 
-After all sections are done, do a **final whole-paper synthesis pass** that mimics the per-section pipeline at paper scale: cross-section notation consistency, internal references resolve, terminology stable, narrative flow intact. This step is not optional.
+Per-section loop, repeated for every section of the original:
+
+1. **Digitize → `tex/fr/<Section>.tex`** (Sonnet)
+   Transcribe the French prose and math from `frechet48_original.pdf` into LaTeX. The OCR layer is unreliable for math; read the PDF pages directly. Preserve Fréchet's original notation exactly — no modernization here. One sentence per line.
+
+2. **Translate → `tex/en/<Section>.tex`** (Sonnet)
+   Translate paragraph by paragraph from the French file. Do not do bulk passes. Apply the notation conventions from `notation.md` and `paperstyle.sty`. One sentence per line.
+   **Do not write `tex/en/<Section>.tex` until `tex/fr/<Section>.tex` contains real content.**
+
+3. **Cross-reference pass** (Haiku)
+   Replace any raw original-paper page numbers that refer to already-translated sections with `\pageref{label}`. Verify all `\eqref{}` labels resolve. This is mechanical once the label map is known — delegate to Haiku.
+
+4. **QC** (Opus)
+   Verify transcribed equations match the original PDF. Check math notation decisions are consistent with `notation.md`. Flag anything that requires a convention decision.
+
+5. **Add wrapper** — create or update `tex/<Section>.tex` and `frechet48.tex`.
+
+6. **Build and commit.**
+
+After all sections are done, do a **final whole-paper synthesis pass** (Opus) that checks cross-section notation consistency, all internal references resolve, terminology is stable, and narrative flow is intact. This step is not optional.
+
+## Model routing
+
+Choose the model that matches the task. Burning Opus on mechanical work depletes quota before high-leverage moments arrive.
+
+| Task | Model |
+|---|---|
+| French digitization (PDF → `tex/fr/`) | Sonnet |
+| French → English translation, paragraph by paragraph | Sonnet |
+| LaTeX equation transcription from PDF | Sonnet |
+| Build / grep / git plumbing | Sonnet or Haiku |
+| Mechanical macro refactors (pattern → macro sweeps) | Haiku |
+| Cross-reference pass (page numbers, `\eqref`, `\pageref`) | Haiku |
+| Pure sed/awk/regex substitutions | Haiku |
+| Notation/convention decisions ("should we do X?") | Opus |
+| Math QC (does transcribed equation match original?) | Opus |
+| Final whole-paper synthesis pass | Opus |
+
+**Session-level switching (primary):** start digitization/translation sessions with `/model sonnet`. Reserve Opus sessions for QC and design decisions.
+
+**Within-session delegation (secondary):** if already in Sonnet/Opus and a Haiku-level task surfaces, spawn an `Agent` with `model: "haiku"` rather than doing it yourself.
+
+**Escalation heuristic:** if the answer is "follow the established pattern," stay in the current model or go lower. If the answer is "establish a new pattern," escalate to Opus.
 
 ## What "convention" means here
 
-The project's notation conventions are not fully captured by `paperstyle.sty` and `probmath.sty` (those only list available macros). They are the choices already baked into the existing English `.tex` files — i.e., the deltas between Fréchet's symbols and the symbols now appearing in the translation. When unsure on a new symbol, check whether the existing translation has handled it before; follow that. If not, ask before inventing.
+The project's notation conventions are not fully captured by `paperstyle.sty` and `probmath.sty`. They are the choices baked into the existing `tex/en/` files — the deltas between Fréchet's symbols and the symbols in the translation. When unsure on a new symbol, check `notation.md` and the existing translated files. If not covered, escalate to Opus before inventing.
+
+## Style rules (apply in all tex content files)
+
+- **One sentence per line.** Each sentence in `tex/en/` and `tex/fr/` files occupies its own line, however long. No hard line wraps within a sentence.
+- **LaTeX quotation marks.** Use `` ``...'' `` not `"..."`.
+- **Probability macro.** Use `\Prob{...}` (defined in `paperstyle.sty`), never `\text{Prob}`.
+- **Footnote-only citations.** If a footnote contains only a `\parencite{}`, move it inline; remove the footnote.
+- **Page references.** Use `\pageref{label}` for cross-references to already-translated sections. Use raw page numbers only for content not yet translated or references to other works.
+- **`\liminf` vs `\lim`.** In Fréchet's original, an underlined `lim` is `\liminf`. Check carefully in definitions — the distinction is mathematically meaningful.
+- **Introduction structure.** The Introduction is `\section*{Introduction}` (unnumbered) with `\subsection*{}` headings. Chapter I is the first numbered section.
