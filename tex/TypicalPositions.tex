@@ -8,7 +8,6 @@
 \documentclass[../frechet48.tex]{subfiles}
 
 \begin{document}
-\begin{refsection}
 
 \ifbilingual
   \begin{paracol}{2}
@@ -20,6 +19,6 @@
   \input{tex/en/TypicalPositions}
 \fi
 
-%\printbibliography[heading=subbibliography]
-\end{refsection}
+\ifcsname ifmainfile\endcsname\else\printbibliography\fi
+
 \end{document}
