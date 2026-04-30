@@ -1,4 +1,4 @@
-\section{Introduction}%
+\section*{Introduction}%
 \label{sec:introduction}
 
 \subsection{New random elements}%
@@ -73,10 +73,10 @@ In fact, to avoid other theoretical difficulties and without resulting in any pr
 
 When attempting to compute \( p(e) \), one encounters difficulties, even in the simple case where \( X \) is a number.
 Therefore, to determine the probability law, it is generally sufficient in this case to provide the values of \( p(e) \) for specific sets of numbers, namely those that are less than a given arbitrary number \( x \).
-This introduces the ``distribution function of \( X \)'':  \( F(x) = \text{Prob}\left\{X \leq x\right\}, \)  which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X \leq x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
+This introduces the ``distribution function of \( X \)'':  \( F(x) = \Prob{X \leq x}, \)  which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X \leq x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
 This avoids many confusions that arise in works neglecting this typographical distinction.}.
 
-Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions  \[ F_{n}\left(x_1, \dots, x_n \middle| t_1, \dots, t_n\right) = \text{Prob}\left[X(t_1) < x_1, \dots, X(t_n) < x_n\right], \]  where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
+Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions  \[ F_{n}\left(x_1, \dots, x_n \middle| t_1, \dots, t_n\right) = \Prob{X(t_1) < x_1, \dots, X(t_n) < x_n}, \]  where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
 
 However, these are practical restrictions, and the probability law of a random element cannot be considered completely determined unless \( p(e) \) is known for every probabilizable set \( e \).
 Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its distribution function \( F(x) \) implies the knowledge of its probability function \( p(e) \).
@@ -121,7 +121,7 @@ It will likely be possible to soon begin the statistical study of random surface
 \subsection{Return to theory: Averages}%
 \label{sub:theoryaverages}
 
-In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a "metric abstract vector space" \parencite{frechet44}.
+In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a ``metric abstract vector space'' \parencite{frechet44}.
 This latter space was simultaneously obtained in 1920 by Wiener and Banach by combining the notion of an abstract vector space, defined earlier by Grassmann, and the notion of a metric abstract space, which we introduced much later in 1904 and whose definition will be recalled on page \pageref{sub:metric_spaces}.
 
 By imposing a few simple intuitive conditions on the notion of average, we have shown \parencite{frechet44} that if \( X \) remains, in every trial, within the same Wiener-Banach space, the average of \( X \) can be expressed using a suitable generalization of the notion of an integral.
@@ -136,7 +136,7 @@ However, there are cases where, even if such an analogy with vectors can be esta
 This is why, in the same memoir (on page 512), we briefly indicated another extension of the notion of average, this time applicable to a metric space that is not assumed to be vectorial.
 However, when applying our definition to the specific case where the random element \( X \) is a number, our definition only covered the case where the dispersion of \( X \) is finite.
 Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element \( X \) so that it would still cover, when \( X \) is a number, the case where the classical integral  \[ \E{X} = \int_{-\infty}^{+\infty} x \, dF(x) \]  is absolutely convergent (whether the dispersion of \( X \) is finite or not).
-This is what we will do later, on pages 233, 236, and 237, after recalling on page 233 the definition suitable for the case of finite dispersion.
+This is what we will do later, on pages~\pageref{sub:first_definition}, \pageref{sub:another_form_second_def}, and~\pageref{sub:auxiliary_definition}, after recalling on page~\pageref{sub:first_definition} the definition suitable for the case of finite dispersion.
 
 Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler formulations, and then extend the obtained definitions to more general typical values.
 Let us first outline the idea underlying these extensions.
@@ -146,7 +146,7 @@ Let us first outline the idea underlying these extensions.
 
 Statistics constantly needs to provide an idea of what the elements of a complex collection, difficult to grasp as a whole, are roughly like, by assimilating them to a single element chosen to resemble as closely as possible all the elements of the collection and which, for this reason, is called a typical element of the collection.
 If this collection consists of numbers in a table, a typical element, to resemble them, must first also be a number; it must, moreover, differ from them as little as possible.
-Suppose that by some means, one can define a "deviation" between an arbitrary number \( a \) and the set \( y_1, \dots, y_n \) of the table, that is, a number that satisfactorily measures the order of magnitude of the set of absolute differences between \( a \) and the \( y \).
+Suppose that by some means, one can define a ``deviation'' between an arbitrary number \( a \) and the set \( y_1, \dots, y_n \) of the table, that is, a number that satisfactorily measures the order of magnitude of the set of absolute differences between \( a \) and the \( y \).
 Then any value of \( a \) for which this deviation is minimized can naturally be considered a typical number of the table.
 
 The most natural (and at the same time the simplest from the point of view of numerical calculations) is to take for this deviation between \( a \) and the \( y \), the arithmetic mean of the deviations of \( a \) from the \( y \), that is,

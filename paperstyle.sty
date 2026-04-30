@@ -41,6 +41,9 @@
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
 \newcommand{\typpos}[1]{\overline{#1}}     % typical / equiprobable position
 
+% Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
+\renewcommand{\Prob}[1]{\text{Prob.}\left\{#1\right\}}
+
 \addbibresource{./references.bib}
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
 \newcommand{\icode}[1]{\texttt{#1}}
