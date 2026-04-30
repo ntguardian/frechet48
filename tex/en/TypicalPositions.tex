@@ -1,0 +1,231 @@
+\section{Typical Positions}%
+\label{sec:typical_positions}
+
+\subsection{First definition of a typical position of order \( k \)}%
+\label{sub:first_definition}
+
+From the perspective set out on page~227, we may call a \emph{typical position of order \( k \)} of a random element \( X \) bounded in mean of order \( k \) any certain element \( c \) of \( \frfont{D} \), if one exists, such that the mean deviation of order \( k \),
+\[
+    \sqrt[k]{\E{\dist{X}{a}^k}},
+\]
+of \( X \) with a certain element \( a \) attains for \( a = c \) its minimum\footnote{
+    It is clear that in this statement one could replace the mean deviation by \( \E{\dist{X}{a}^k} \).
+    The substitution will be made in one of
+    the later generalizations (e.g., p.~240).} as \( a \) varies over \( \frfont{D} \).\footnote{Since the writing of this Memoir, Shafik Doss has presented a third definition of the mean position based on a different idea [\textit{Sur la moyenne d'un \'{e}l\'{e}ment al\'{e}atoire abstrait}, C.~R.~Acad.~Sci., t.~226, 1948, p.~1418--1419].
+    Other typical positions can be defined starting from an analogous idea (\textit{Sur une nouvelle d\'{e}finition des positions typiques}, by Maurice Fr\'{e}chet, same C.~R.~Acad.~Sci., t.~226, 1948, p.~1419--1420).
+    This Note is developed in two memoirs in press.}
+
+An equiprobable position and a mean position are nothing other than typical positions of respective orders \( 1 \) and \( 2 \).
+
+It is now a matter of defining typical positions of order \( k \) of \( X \) in such a way that the definition makes sense even when \( X \) is not bounded in mean of order \( k \).
+Moreover, it must reduce to the previous definition when \( X \) is bounded in mean of order \( k \) and, in the case where \( X \) is a number, it must agree with the classical definitions whenever those apply.
+
+\subsection{Generalized typical position}%
+\label{sub:generalized_typical_position}
+
+To arrive at this definition, a classical approach presents itself: approximately replace \( X \) by a random element \( X_n \) bounded in mean of order \( k \), and constrain the typical position of order \( k \) of \( X \) to approximately play the role of a typical position of order \( k \) of \( X_n \).
+This idea can be applied in various ways.
+We will adopt the following.
+To state it, we introduce an arbitrary element \( b \) of \( \frfont{D} \) whose presence appears to complicate matters, but is due to the fact that in an arbitrary metric space no privileged element plays the role of zero.
+
+Let \( a \), \( b \) be two certain elements of \( \frfont{D} \), one, \( a \), to vary, the other, \( b \), fixed.
+Let \( X_n^b \) be an element identical to \( X \) when \( \dist{b}{X} \leq n \) and equal to \( b \) in the contrary case.  We have
+\begin{align}
+    \label{eqn:truncateddist}
+    \dist{X_n^b}{a} = \begin{cases}
+        \dist{X}{a} & \text{in the first case,} \\
+        \dist{a}{b} & \text{in the second case.}
+    \end{cases}
+\end{align}
+Moreover, in the first case,
+\[
+    \dist{X}{a} \leq \dist{X}{b} + \dist{a}{b} \leq n + \dist{a}{b}.
+\]
+Hence in every trial,
+\[
+    \dist{X_n^b}{a} \leq n + \dist{a}{b},
+\]
+whence
+\begin{align}
+    \label{eqn:truncatedmeanbound}
+    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + \dist{a}{b}.
+\end{align}
+
+Thus the mean deviation of order \( k \) of \( X_n^b \) with \( a \),
+\[
+    \varphi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
+\]
+is a finite function of \( a \) for any \( a \) and \( b \); it therefore has a finite lower bound \( m_{n,b,k} \geq 0 \) as \( a \) varies over \( \frfont{D} \).
+
+\subsection{Second definition}%
+\label{sub:second_definition}
+
+We will call a \emph{typical position of order \( k \)} of \( X \) any certain element \( \delta \) of \( \frfont{D} \), independent of \( b \) and \( n \), such that
+\[
+    \lim_{n \to \infty} \bigl[\E{\dist{X_n^b}{\delta}^k} - (m_{n,b,k})^k\bigr] = 0.
+\]
+
+One may ask about the relationship between this second definition and the first.  We will show that the first is a special case of the second.
+The comparison can only be made when the first definition has meaning, i.e., when \( X \) is bounded in mean of order \( k \).
+Note first that in this case \( \varphi_{n,b}(a) \) converges uniformly to \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
+Indeed, we have
+\begin{align}
+    \label{eqn:truncatedmeanapprox}
+    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr|
+    = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr|
+    \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}},
+\end{align}
+by virtue of \eqref{eqn:rvrootsquaremeandistineqgeneralk}.
+
+Now if \( g(x) \) is the distribution function of the random variable
+\( \dist{X}{b}^k \), since \( \dist{X}{X_n^b} = 0 \) if \( \dist{X}{b}^k < n^k
+\) and \( \dist{X}{X_n^b}^k = \dist{X}{b}^k \) in the contrary case, we have
+\[
+    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, dg(x),
+\]
+and the right-hand side tends to zero with \( \frac{1}{n} \), since in the present case we assume \( \int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k} \) is finite.
+
+Since moreover the right-hand side of \eqref{eqn:truncatedmeanapprox} is independent of \( a \), we see that the convergence of \( \varphi_{n,b}(a) \) to \( \varphi(a) \) is uniform.
+It follows that \( m_{n,b,k} \) tends to the lower bound \( m_k \) of \( \varphi(a) \).
+This is a well-known consequence of uniform convergence.
+Recall its proof: we have just shown that
+\[
+    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr| \leq \varepsilon_{n,b},
+\]
+where \( \varepsilon_{n,b} \), independent of \( a \), tends to zero with \( \frac{1}{n} \).
+We therefore have
+\[
+    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \varepsilon_{n,b},
+\]
+whence \( m_k \leq m_{n,b,k} + \varepsilon_{n,b} \); likewise
+\( m_{n,b,k} \leq m_k + \varepsilon_{n,b} \), whence
+\( m_k = \lim_{n \to \infty} m_{n,b,k} \).
+
+From the foregoing, for any certain element \( \gamma \) of \( \frfont{D} \),
+\[
+    \lim_{n \to \infty}
+    \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr|
+    = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+\]
+Therefore, if \( \gamma \) is a typical position of order \( k \) of \( X \): (1°) in the sense of the first definition, the left-hand limit is zero, so the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the second; (2°) in the sense of the second definition, the left-hand limit is zero, the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the first.
+
+In summary, when \( X \) is bounded in mean of order \( k \), the two sets of its typical positions of order \( k \) in the respective senses of the first and second definitions are identical.
+In particular, they are empty at the same time.
+ The first definition is exactly equivalent, when applicable, to the second, of which it is a special case.
+
+\subsection{Another form of the second definition}%
+\label{sub:another_form_second_def}
+
+The best way to extend the first definition to the case where \( X \) is not bounded in mean of order \( k \) would no doubt be to define a new mean deviation of two random elements \( X \), \( Y \) such that it remains finite not only when the mean deviation of order \( k \) is finite, but also in certain more general cases, and to apply the first definition to this deviation.
+If one takes for \( Y \) a certain element \( a \) of \( \frfont{D} \), the new deviation of \( X \) and \( a \) would be a function \( h(a) \), and a typical position of \( X \) would be a certain element \( \gamma \) such that \( h(\gamma) \) is the minimum of \( h(a) \).
+For \( h(a) \) to properly have the character of a deviation, it would need to reduce to \( \dist{c}{a} \) in the special case where \( X \) reduces to a certain element \( c \) of \( \frfont{D} \).
+To generalize the first definition, one would need to choose this deviation such that when \( X \) is bounded in mean of order \( k \), the two definitions coincide.
+It would be interesting to find such a deviation, or simply to determine whether one exists.
+
+As a first attempt in this direction, one can define such a function — neglecting the condition stated above for the case \( X = c \) — by giving another form to the second definition.
+
+Consider the difference
+\[
+    h_{nb}(a) = \E{\dist{X_n^b}{a}^k} - (m_{n,k,b})^k.
+\]
+This function is obviously \( \geq 0 \).
+We will call \( h_b(a) \) the smallest limit of \( h_{nb}(a) \) as \( n \to \infty \).
+For every \( a \) in \( \frfont{D} \), \( h_b(a) \) will be finite or infinite but \( \geq 0 \).
+
+If there exists a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), independent of \( b \), such that \( h_b(\gamma^{(k)}) = 0 \), we will call it a typical position of order \( k \) of \( X \).
+It is clear that this element realizes the minimum of a function \( h_b(a) \) which, without being exactly the nature of a deviation between \( X \) and \( a \), reflects quite well — if not in its absolute value, at least in its variations with \( a \) — the intuitive idea one can form of such a deviation.
+Moreover, it is clear that this definition is entirely equivalent to the second definition (given on p.~234).
+
+\begin{remark*}
+One might have thought it more natural to use, in both forms of the second definition, the mean deviation of order \( k \), \( \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \), rather than \( \E{\dist{X_n^b}{a}^k} \).
+We will see on page~240 that such a substitution cannot be accepted.
+\end{remark*}
+
+\subsection{Auxiliary definition}%
+\label{sub:auxiliary_definition}
+
+An interpretation of our intuitive exposition on page~233 that might have appeared more natural than the one leading to the second definition is the one leading to what we will call an \emph{auxiliary definition} of a typical position of order \( k \) of \( X \): it is a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), independent of \( b \), that is the limit\footnote{Of course, we say \( \gamma_n^{(k)} \to \gamma^{(k)} \) if the distance \( \dist{\gamma_n^{(k)}}{\gamma^{(k)}} \to 0 \) with \( \frac{1}{n} \).} as \( n \to \infty \) of a typical position of order \( k \), \( \gamma_n^{(k)} \), of \( X_n^b \).
+
+This definition is in fact the one we adopted as preferable in a memoir\footnote{\parencite{frechet46}.} devoted to translating the current results to the case where \( X \) is a number.
+For in that case, \( X_n^b \), which is bounded across all trials, always has at least one typical value of order \( k \).
+ But when \( X \) moves in a space \( \frfont{D} \) known only to be metric, the existence of the \( \gamma_n^{(k)} \) is not guaranteed, as we saw on page~227.
+ Therefore, not only can one not say that the auxiliary definition is equivalent to the second definition, but one cannot even say that it is strictly a generalization of the first definition.
+
+However, if \( X \) is bounded in mean of order \( k \) and there exists a typical position of order \( k \), \( \gamma^{(k)} \), of \( X \) in the sense of the auxiliary definition, then there will also exist at least one in the sense of the first definition, namely \( \gamma^{(k)} \) itself.
+
+Indeed, from \eqref{eqn:rvrootsquaremeandistineqgeneralk},
+\begin{align*}
+    &\left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - m_{n,k,b}\right| \\
+    &= \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}}
+      - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right|
+    \leq \sqrt[k]{\E{\dist{\gamma^{(k)}}{\gamma_n^{(k)}}^k}} \to 0.
+\end{align*}
+The limit of the left-hand side is therefore zero; and from page~235, this is also
+\[
+    \sqrt[k]{\E{\dist{X}{\gamma^{(k)}}^k}} - m_k.
+\]
+Hence \( \gamma^{(k)} \) does indeed realize the minimum \( (m_k)^k \) of \( \E{\dist{X}{a}^k} \) as \( a \) varies over \( \frfont{D} \).
+
+The converse is not true: first, because we do not know whether the \( \gamma_n^{(k)} \) exist, and then, when they do, whether they converge.
+Even if \( X \) has at least one typical position in the sense of the auxiliary definition and is bounded in mean of order \( k \), one can only say that the set of typical positions of order \( k \) of \( X \) in the auxiliary sense is \emph{contained in} the set of those in the sense of the first definition.
+
+\subsection{Typical positions of random elements of specific natures}%
+\label{sub:specific_natures}
+
+\subsubsection{Case where \( X \) is a number}%
+\label{ssub:x_a_number}
+
+For the preceding considerations to have a solid foundation, they must connect satisfactorily to the classical theory of random numbers in the case where \( X \) is a random number — taking of course \( \dist{X}{Y} = |X - Y| \) in this case.
+
+\topic{Equiprobable values} We have shown elsewhere\footnote{\parencite{frechet46}.} that if \( X \) is a random number, its equiprobable value or equiprobable segment, in the sense of both forms of the second definition for typical values of order~\( 1 \), is also such in the classical sense, and vice versa — that is, the two definitions are equivalent in this case. They are equivalent to the auxiliary definition, by contrast, only when there is a unique equiprobable value. In the case where, moreover, the mean deviation of \( X \) is finite (\( X \) bounded in mean), the classical definition of an equiprobable value has long been known to be equivalent to the first definition on page~233. In this last case, therefore, the four definitions are equivalent.
+
+\topic{Mean value} In the same case where \( X \) is a random number, we have shown\footnote{\parencite{frechet46}.} that if there exists a mean position \( \E{X} \), in the classical sense — that is, if setting \( F(x) = \text{Prob.}\{X < x\} \), the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) is absolutely convergent — then there exists a mean position in the sense of our second definition, as in the sense of the auxiliary definition; it is unique and equals \( \E{X} \).
+
+When it is not known whether there exists a mean position \( \typpos{X} \) in the classical sense, for one to exist in the sense of the second definition (or of the auxiliary definition, which is here equivalent), it is necessary and sufficient that the Cauchy principal value of \( \int_{-\infty}^{+\infty} x \, dF(x) \) exist — that is, that \( \lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x) \) exist and be unique — in which case \( \typpos{X} \) equals this principal value, so there is only one such \( \typpos{X} \).
+But the existence of the principal value does not suffice for the mean position in the sense of the second definition to exist.
+
+Indeed, one has
+\begin{align*}
+    \varphi_{n,b}(a) &= \E{\bigl(X_n^b - a\bigr)^2}
+    = \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x)
+    + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    &= (a - R_n)^2 + m_{n,b}^2,
+\end{align*}
+with
+\[
+    R_n = \int_{b-n}^{b+n} x \, dF(x)
+    + \int_{-\infty}^{b-n} b \, dF(x)
+    + \int_{b+n}^{+\infty} b \, dF(x),
+\]
+and for there to exist \( \typpos{X} \) such that
+\[
+    0 = \lim_{n \to \infty}\bigl[\varphi_{n,b}(\typpos{X}) - m_{n,b}^2\bigr]
+    = \lim_{n \to \infty}(\typpos{X} - R_n)^2,
+\]
+it is necessary that \( R_n \) tend to a limit independent of \( b \) as \( n \to \infty \) — and this limit will then be \( \typpos{X} \).
+
+Thus, for the definition of the mean in our new sense to coincide with the definition of the mean via the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \), it is necessary and sufficient that this integral be defined, as above, as the limit (independent of \( b \)) of \( R_n \), or more simply (since the last two terms of \( R_n \) tend to zero) as the limit of the integral
+\[
+    J_n = \int_{b-n}^{b+n} x \, dF(x).
+\]
+
+In the memoir cited above, we gave two examples showing that this new definition of the mean is strictly broader than the definition of the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) by its principal value, and stricter than the classical definition which requires absolute convergence.
+One can say that the mean value of \( X \) in our new sense is the \emph{superprincipal value} of \( \int_{-\infty}^{+\infty} x \, dF(x) \), meaning the limit (assumed unique and independent of \( b \)) of \( \int_{b-n}^{b+n} x \, dF(x) \).
+
+One might consider modifying the second definition by requiring that it be infinitely small with \( \frac{1}{n} \), not
+\[
+    \E{\bigl(X_n^b - a\bigr)^2} - (m_{nb})^2,
+    \quad\text{but}\quad
+    \sqrt{\E{\bigl(X_n^b - a\bigr)^2}} - m_{nb}.
+\]
+In the same memoir we showed that if \( X \) is not bounded in mean of order~\( 2 \) but has a mean in the classical sense or even in the sense of our first definition, this modification of the second definition would lead one to consider every certain number \( a \) as a mean value in this new sense.
+This modification cannot therefore be adopted.
+
+Note finally that the function \( h_{n,b}(a) = \E{\dist{X_n^b}{a}^k} - (m_{n,k,b})^k \), considered on page~236, has here for \( k = 2 \) the value \( (a - R_n)^2 \).
+So when \( X \) has a mean value \( \typpos{X} \) in the sense of our second definition, with \( R_n \to \typpos{X} \), \( h_{n,b}(a) \) has the limit
+\[
+    h(a) = (a - \typpos{X})^2.
+\]
+Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty \) — one can say that \( \typpos{X} \) realizes the minimum of a certain function of \( a \), \( h(a) \), playing almost the role of the square of a deviation between \( X \) and \( a \), or at the very least the role of the ``finite part'' of the integral \( \int_{-\infty}^{+\infty} (x - a)^2 \, dF(x) \) in the sense of M.~Hadamard.
+

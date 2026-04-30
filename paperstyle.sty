@@ -18,6 +18,15 @@
 \usepackage{amsthm}
 \usepackage{probmath}
 \usepackage{enumitem}
+\usepackage{paracol}
+
+% --- Subsubsection numbering: Roman numerals (I, II, III, ...) ---------------
+\renewcommand{\thesubsubsection}{\Roman{subsubsection}}
+
+% --- Named topic heading (Fréchet's bold in-section style) -------------------
+% Usage: \topic{Equiprobable values} Text continues here...
+% Renders: bold "Equiprobable values." followed by an em dash.
+\newcommand{\topic}[1]{\medskip\noindent\textbf{#1.} ---}
 
 % --- Fréchet-style notation for this translation ---------------------
 % Change \frfont to \mathfrak to revert to Fréchet's original Fraktur.
