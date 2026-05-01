@@ -1,1 +1,856 @@
-% tex/fr/TypicalPositions.tex — French source (not yet digitized)
+\section{Les positions typiques}
+
+\subsection*{Première définition d'une position typique d'ordre $k$}
+
+En nous plaçant au point de vue exposé page~\pageref{sub:dispersion}, on pourra appeler \textit{position typique d'ordre $k$} d'un élément aléatoire X borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\mathfrak{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$, $\sqrt[k]{\mathfrak{M}(X, a)^k}$, de X avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\mathfrak{M}(X, a)^k$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\mathfrak{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente [\textit{Sur la moyenne d'un élément aléatoire abstrait} (C. R. Acad. Sci., t.~226, 1948, p.~1418-1419)]. On peut définir d'autres positions typiques en partant d'une idée analogue (\textit{Sur une nouvelle définition des positions typiques}, par Maurice Fréchet, mêmes C. R. Acad. Sci., 226, 1948, p.~1419-1420. Cette Note est développée dans deux mémoires en cours d'impression.)}.
+
+Une position équiprobable et une position moyenne ne seront autres alors que des positions typiques d'ordres respectifs 1 et 2.
+
+Il s'agit maintenant de définir les positions typiques d'ordre $k$ de X, de sorte que la définition ait un sens même quand X n'est pas borné en moyenne d'ordre $k$.
+Il faut, de plus, qu'elle se réduise à la précédente quand X est borné en moyenne d'ordre $k$ et que, dans le cas où X est un nombre, elle concorde avec les définitions classiques quand celles-ci sont applicables.
+
+\subsection*{Position typique généralisée}
+
+Pour arriver à cette définition, un moyen classique se présente~: remplacer approximativement X par un élément aléatoire $X_n$ borné en moyenne d'ordre $k$ et assujettir la position typique d'ordre $k$ de X à jouer approximativement le rôle d'une position typique d'ordre $k$ de $X_n$.
+On peut appliquer cette idée de diverses manières.
+Nous adopterons la suivante.
+Pour l'énoncer nous ferons intervenir un élément arbitraire $b$ de $\mathfrak{D}$ dont l'introduction paraît compliquer les choses, mais est due à ce qu'il n'y a, pour un espace distancié quelconque, aucun élément privilégié ne jouant le rôle du zéro.
+
+Soient $a$, $b$ deux éléments certains de $\mathfrak{D}$ l'un, $a$, qu'on fera varier, l'autre, $b$, fixe.
+Désignons par $X_n^b$ un élément identique à X quand $(b, X) \leq n$ et à $b$ dans le cas contraire.
+On a
+\begin{equation*}
+    (X_n^b, a) = \begin{cases} (X, a) & \text{dans le premier cas,} \\ (a, b) & \text{dans le second cas.} \end{cases} \tag{20}
+\end{equation*}
+D'ailleurs dans le premier cas
+\[
+    (X, a) \leq (X, b) + (a, b) \leq n + (a, b).
+\]
+Donc, dans toute épreuve, on a
+\[
+    (X_n^b, a) \leq n + (a, b),
+\]
+d'où
+\begin{equation*}
+    \sqrt[k]{\mathfrak{M}(X_n^b, a)^k} \leq n + (a, b). \tag{21}
+\end{equation*}
+Ainsi l'écart moyen d'ordre $k$ de $X_n^b$ avec $a$
+\[
+    \varphi_{n,b}(a) = \sqrt[k]{\mathfrak{M}(X_n^b, a)^k},
+\]
+est une fonction de $a$ finie quels que soient $a$ et $b$, il a donc une borne inférieure finie $m_{n,b,k} \geq 0$ quand $a$ varie sur $\mathfrak{D}$.
+
+\subsection*{Deuxième définition}
+
+Nous appellerons position typique d'ordre $k$ de X tout élément certain $\bar{\delta}$ de $\mathfrak{D}$, indépendant de $b$ et de $n$, tel que
+\[
+    \lim_{n \to \infty} \bigl[\mathfrak{M}(X_n^b, \bar{\delta})^k - (m_{n,b,k})^k\bigr] = 0.
+\]
+
+On peut se demander quelles sont les relations de cette deuxième définition avec la première.
+Nous allons démontrer que la première est un cas particulier de la seconde.
+La comparaison ne peut se faire que quand la première définition a un sens, c'est-à-dire quand X est borné en moyenne d'ordre $k$.
+Notons d'abord que dans ce cas $\varphi_{n,b}(a)$ converge uniformément vers $\varphi(a) = \sqrt[k]{\mathfrak{M}(X, a)^k}$ lorsque $a$ varie sur $\mathfrak{D}$.
+Car, on a
+\begin{equation*}
+    |\varphi(a) - \varphi_{n,b}(a)| = \left|\sqrt[k]{\mathfrak{M}(X, a)^k} - \sqrt[k]{\mathfrak{M}(X_n^b, a)^k}\right| \leq \sqrt[k]{\mathfrak{M}(X, X_n^b)^k}, \tag{22}
+\end{equation*}
+en vertu de~(9).
+
+Or si $g(x)$ est la fonction de répartition de la variable aléatoire $(X, b)^k$, puisque $(X, X_n^b) = 0$ si $(X, b)^k < n^k$ et $(X, X_n^b)^k = (X, b)^k$ dans le cas contraire, on a
+\[
+    \mathfrak{M}(X, X_n^b)^k = \int_{n^k}^{+\infty} x \, dg(x),
+\]
+et le second membre tend vers zéro avec $\frac{1}{n}$, puisque dans le cas actuel nous supposons fini $\int_0^{+\infty} x \, dg(x) = \mathfrak{M}(X, b)^k$.
+
+Comme d'ailleurs le second membre de~(22) est indépendant de $a$, on voit bien que la convergence de $\varphi_{n,b}(a)$ vers $\varphi(a)$ est uniforme.
+Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\varphi(a)$.
+C'est une conséquence connue de la convergence uniforme.
+Rappelons sa démonstration~: on vient de prouver que
+\[
+    |\varphi(a) - \varphi_{n,b}(a)| \leq \varepsilon_{n,b},
+\]
+où $\varepsilon_{n,b}$ indépendant de $a$, tend vers zéro avec $\frac{1}{n}$.
+On a donc
+\[
+    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \varepsilon_{n,b},
+\]
+d'où
+\[
+    m_k \leq m_{n,b,k} + \varepsilon_{n,b};
+\]
+de même
+\[
+    m_{n,b,k} \leq m_k + \varepsilon_{n,b},
+\]
+d'où
+\[
+    m_k = \lim_{n \to \infty} m_{n,b,k}.
+\]
+
+D'après ce qui précède, on a, quel que soit l'élément certain $\gamma$ de $\mathfrak{D}$,
+\[
+    \lim_{n \to \infty} \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr| = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+\]
+Donc si $\gamma$ est une position typique d'ordre $k$ de X, 1° au sens de la première définition, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la deuxième~; 2° au sens de la deuxième, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la première définition.
+
+En résumé, dans le cas où X est borné en moyenne d'ordre $k$, les deux ensembles de ses positions typiques d'ordre $k$ aux sens respectifs de la première et de la deuxième définition, sont identiques.
+En particulier ils sont vides en même temps.
+La première définition est bien exactement équivalente, lorsqu'elle est applicable, à la deuxième dont elle est un cas particulier.
+
+\subsection*{Autre forme de la seconde définition}
+
+La meilleure manière d'étendre la première définition au cas où X n'est pas borné en moyenne d'ordre $k$ serait sans doute de définir un nouvel écart moyen de deux éléments aléatoires X, Y tel qu'il reste fini non seulement quand l'écart moyen d'ordre $k$ est fini, mais encore dans certains cas plus généraux et d'appliquer la première définition à cet écart.
+Si l'on prend pour Y un élément certain $a$ de $\mathfrak{D}$, le nouvel écart de X et de $a$ serait une fonction $h(a)$ de X et une position typique de X serait un élément certain $\gamma$ tel que $h(\gamma)$ soit le minimum de $h(a)$.
+Pour que $h(a)$ ait bien le caractère d'un écart il faudrait qu'il se réduise à $(c, a)$ dans le cas particulier où X se réduit à un élément certain, $c$, de $\mathfrak{D}$.
+Pour généraliser la première définition, il faudrait choisir cet écart de sorte que dans le cas où X est borné en moyenne d'ordre $k$, les deux définitions coïncident.
+Il serait intéressant de chercher un tel écart ou simplement de chercher s'il est possible qu'il existe un tel écart.
+
+Comme première tentative dans cette voie, on peut définir une telle fonction, quand on néglige la condition posée plus haut pour le cas de $X = c$, en donnant une autre forme à la seconde définition.
+
+Considérons la différence
+\[
+    h_{nb}(a) = \mathfrak{M}(X_n^b, a)^k - (m_{nkb})^k.
+\]
+Cette fonction est évidemment $\geq 0$.
+Nous appellerons $h_b(a)$ la plus petite des limites de $h_{nb}(a)$ quand $n \to \infty$.
+Pour tout $a$ de $\mathfrak{D}$, $h_b(a)$ sera finie ou infinie mais $\geq 0$.
+
+S'il existe un élément certain $\gamma^{(k)}$ de $\mathfrak{D}$ indépendant de $b$ et tel que $h_b(\gamma^{(k)}) = 0$, nous l'appellerons position typique d'ordre $k$ de X.
+Il est clair que cet élément $\gamma^{(k)}$ réalise le minimum d'une fonction $h_b(a)$, qui, sans être exactement de la nature d'un écart entre X et $a$, reflète assez bien (sinon dans sa valeur absolue, du moins dans ses variations avec $a$) l'idée intuitive qu'on peut se faire d'un tel écart.
+D'autre part, il est bien évident que cette définition est entièrement équivalente à la seconde définition (donnée p.~\pageref{sub:second_definition}).
+
+\medskip\noindent\textit{Remarque.} ---
+On aurait pu penser plus naturel de faire intervenir dans les deux formes de la seconde définition l'écart moyen d'ordre $k$, $\sqrt[k]{\mathfrak{M}(X_n^b, a)^k}$ et non $\mathfrak{M}(X_n^b, a)^k$.
+Nous verrons, page~\pageref{sub:specific_natures}, qu'une telle substitution ne peut être admise.
+
+\subsection*{Définition auxiliaire}
+
+Une interprétation de notre exposé intuitif de la page~\pageref{sub:first_definition} qui aurait pu paraître plus naturelle que celle qui a conduit à la seconde définition, est celle qui conduit à ce que nous appellerons une définition auxiliaire d'une position typique d'ordre $k$ de X~: c'est un élément certain $\gamma^{(k)}$ de $\mathfrak{D}$ indépendant de $b$ et qui est la limite\footnote{Bien entendu, on dit que $\gamma_n^{(k)} \to \gamma^{(k)}$ si la distance $(\gamma_n^{(k)}, \gamma^{(k)}) \to 0$ avec $\frac{1}{n}$.} quand $n \to \infty$ d'une position typique d'ordre $k$, $\gamma_n^{(k)}$, de $X_n^b$.
+
+Cette définition est même celle que nous avons adoptée de préférence dans un mémoire\footnote{\textit{Nouvelles définitions de la valeur moyenne et des valeurs équiprobables d'un nombre aléatoire} (Ann. Scient. Université de Lyon, 3\textsuperscript{e} série, 1946, section~A, p.~5-26).} consacré à la traduction des résultats actuels dans le cas où X est un nombre.
+Car, dans ce cas, $X_n^b$ qui est borné dans l'ensemble des épreuves, a toujours au moins une valeur typique d'ordre $k$.
+Mais quand X se déplace dans un espace $\mathfrak{D}$ dont on sait seulement qu'il est distancié, l'existence des $\gamma_n^{(k)}$ n'est pas assurée, comme nous l'avons vu, page~\pageref{sub:dispersion}.
+De sorte que, non seulement, on ne peut dire que la définition auxiliaire soit équivalente à la seconde définition, mais on ne peut même pas dire que ce soit strictement une généralisation de la première définition.
+
+Cependant, si X est borné en moyenne d'ordre $k$ et s'il existe une position typique d'ordre $k$, $\gamma^{(k)}$ de X au sens de la définition auxiliaire, il en existera aussi au moins une au sens de la première définition, à savoir précisément $\gamma^{(k)}$.
+
+En effet on a, d'après~(9),
+\[
+    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right| = \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - \sqrt[k]{\mathfrak{M}(X_n^b, \gamma_n^{(k)})^k}\right| \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
+\]
+
+La limite du premier membre est donc nulle~; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
+\[
+    \sqrt[k]{\mathfrak{M}(X, \gamma^{(k)})^k} - m_k.
+\]
+
+Donc $\gamma^{(k)}$ réalise bien le minimum $(m_k)^k$ de $\mathfrak{M}(X, a)^k$ quand $a$ varie sur $\mathfrak{D}$.
+
+La réciproque n'est pas vraie, d'abord parce que nous ne savons pas si les $\gamma_n^{(k)}$ existent, ni ensuite, quand ils existent, s'ils convergent.
+Même si X a au moins une position typique au sens de la définition auxiliaire et est borné en moyenne d'ordre $k$, on peut seulement dire que l'ensemble des positions typiques d'ordre $k$ de X au sens auxiliaire est \textit{compris} dans l'ensemble de celles au sens de la première définition.
+
+\subsection*{Les positions typiques d'éléments aléatoires de diverses natures particulières}
+
+\subsubsection{Cas où X est un nombre}
+
+Pour que les considérations précédentes aient une base solide, il faut qu'elles se raccordent de façon satisfaisante dans le cas où X est un nombre aléatoire [et bien entendu en prenant dans ce cas $(X, Y) = |X - Y|$] avec la théorie classique des nombres aléatoires.
+
+\topic{Valeurs équiprobables}
+Nous avons montré ailleurs\footnote{Voir la note~(2), p.~\pageref{sub:auxiliary_definition}.} que si X est un nombre aléatoire, sa valeur équiprobable ou son segment équiprobable au sens des deux formes de la seconde définition des valeurs typiques d'ordres 1 le sont aussi en son sens classique et inversement, autrement dit que les deux définitions sont alors équivalentes.
+Elles ne sont, au contraire, équivalentes à la définition auxiliaire que lorsqu'il n'y a qu'une valeur équiprobable.
+Dans le cas où, de plus, l'écart moyen de X est fini (X borné en moyenne), on sait déjà depuis longtemps que la définition d'une valeur équiprobable au sens classique est équivalente à la première de la page~\pageref{sub:first_definition}.
+Donc, dans ce dernier cas, les quatre définitions sont équivalentes.
+
+\topic{Valeur moyenne}
+Dans le même cas où X est un nombre aléatoire, nous avons montré que s'il existe une position moyenne $\mathfrak{M}X$, au sens classique, c'est-à-dire si, en posant $F(x) = \text{Prob.}[X < x]$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\mathfrak{M}X$.
+
+Quand on ne sait pas s'il existe une position moyenne $\bar{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, dF(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x)$ existe et soit unique) et alors $\bar{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\bar{X}$.
+Mais il ne suffit pas que la valeur principale existe pour que la position moyenne au sens de la seconde définition existe.
+
+En effet, on a
+\begin{align*}
+    \psi_{n,b}(a) = \mathfrak{M}|X_n^b - a|^2 &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x) + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) = (a - R_n)^2 + m_{n,b}^2,
+\end{align*}
+avec
+\[
+    R_n = \int_{b-n}^{b+n} x \, dF(x) + \int_{-\infty}^{b-n} b \, dF(x) + \int_{b+n}^{+\infty} b \, dF(x),
+\]
+et, pour qu'il existe $\bar{X}$ tel que
+\[
+    0 = \lim_{n \to \infty} [\psi_{n,b}(\bar{X}) - m_{n,b}^2] = \lim_{n \to \infty} [\bar{X} - R_n]^2,
+\]
+il faut que $R_n$ tende vers une limite indépendante de $b$ quand $n \to \infty$ --- et alors cette limite sera $\bar{X}$.
+
+De sorte que pour que la définition de la moyenne à notre nouveau sens coïncide avec la définition de la moyenne par l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$, il faut et il suffit que cette intégrale soit définie, comme plus haut, comme la limite (indépendante de $b$) de $R_n$, ou plus simplement (puisque les deux derniers termes de $R_n$ tendent vers zéro) de l'intégrale
+\[
+    J_n = \int_{b-n}^{b+n} x \, dF(x).
+\]
+
+Dans le mémoire cité plus haut, nous avons donné deux exemples montrant que cette nouvelle définition de la moyenne est effectivement plus stricte que la définition de l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ par sa valeur principale et moins stricte que la définition classique qui exige sa convergence absolue.
+On peut dire que la valeur moyenne de X à notre nouveau sens est la valeur \textit{superprincipale} de $\int_{-\infty}^{+\infty} x \, dF(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, dF(x)$.
+
+On pourrait avoir l'idée de modifier la seconde définition en exigeant que soit infiniment petit avec $\frac{1}{n}$ non pas
+\[
+    \mathfrak{M}(X_n^b - a)^2 - (m_{nb})^2 \quad \text{mais} \quad \sqrt{\mathfrak{M}(X_n^b - a)^2} - m_{nb}.
+\]
+
+Dans le même mémoire nous avons montré que si X n'est pas borné en moyenne d'ordre~2 et a pourtant une moyenne au sens classique ou même au sens de notre première définition, la modification en question de la seconde définition conduirait à considérer \textit{tout} nombre certain $a$ comme une valeur moyenne à ce nouveau sens.
+Cette modification ne peut donc être retenue.
+
+Remarquons enfin que la fonction
+\[
+    h_{n,b}(a) = \mathfrak{M}(X_n^b, a)^k - (m_{nkb})^k,
+\]
+considérée page~\pageref{sub:auxiliary_definition}, a ici pour $k = 2$, la valeur $(a - R_n)^2$.
+De sorte que lorsque X a une valeur moyenne $\bar{X}$ au sens de notre seconde définition, $R_n$ tendant vers $\bar{X}$, $h_{n,b}(a)$ a bien une limite
+\[
+    h(a) = (a - \bar{X})^2.
+\]
+
+Ainsi, même quand X n'est pas borné en moyenne quadratique (c'est-à-dire quand $\int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty$), on peut dire que $\bar{X}$ réalise le minimum d'une certaine fonction de $a$, $h(a)$, jouant presque le rôle du carré d'un écart entre X et $a$ ou, tout au moins, le rôle de la «~partie finie~» de l'intégrale $\int_{-\infty}^{+\infty} (x - a)^2 \, dF(x)$ dans le langage de M.~Hadamard.
+
+\subsubsection{Cas de l'espace cartésien}
+
+Un point aléatoire X de l'espace cartésien à $r$ dimensions est défini par ses $r$ coordonnées $X_1, \ldots, X_r$~; avec des notations évidentes, la distance y est définie par
+\[
+    (X, Y) = \sqrt{[X_1 - Y_1]^2 + \ldots + [X_r - Y_r]^2}.
+\]
+
+\medskip\noindent\textbf{1. Position moyenne.} ---
+Pour définir la position moyenne de X, on considère d'abord la quantité
+\[
+    \mathfrak{M}(X, a)^2 = \mathfrak{M}(X_1 - a_1)^2 + \ldots + \mathfrak{M}(X_r - a_r)^2;
+\]
+où $a_1, \ldots, a_r$ sont les coordonnées d'un point certain $a$, dans le cas où X est quadratiquement borné en moyenne, c'est-à-dire où $\mathfrak{M}(X, b)^2$ est fini pour tout point certain $b$.
+En prenant pour $b$ l'origine, on voit que c'est le cas où $\mathfrak{M}X_1^2, \ldots, \mathfrak{M}X_r^2$ sont finis.
+Dans ce cas, $\mathfrak{M}X_1, \ldots, \mathfrak{M}X_r$ existent au sens classique et l'on a
+\[
+    \mathfrak{M}(X, a)^2 = (a_1 - \mathfrak{M}X_1)^2 + \ldots + (a_r - \mathfrak{M}X_r)^2 + m,
+\]
+où $m$ est indépendant de $a$.
+
+Alors $\mathfrak{M}(X, a)^2$ atteint son minimum pour $a \equiv \bar{X}$ où $\bar{X}$ a les coordonnées
+\[
+    a_1 = \mathfrak{M}X_1, \ldots, a_r = \mathfrak{M}X_r,
+\]
+et pour ce point seulement~: le point moyen est le point de coordonnées moyennes.
+
+Passons au cas où X n'est pas quadratiquement borné en moyenne.
+Avec les notations déjà employées, $X^{n,b}$ (où $b$ est un point certain de coordonnées $b_1, \ldots, b_r$) est un point aléatoire pour lequel $\mathfrak{M}(X^{n,b}, a)^2$ est fini.
+Par suite cette quantité a quand $a$ varie un minimum fini $m_{n,b}^2$.
+Il s'agit d'étudier un cas où notre définition générale s'applique, c'est-à-dire, il s'agit de chercher s'il existe un point certain $\gamma$, $(\gamma_1, \ldots, \gamma_r)$, indépendant de $b$ et de $n$ et tel que
+\[
+    \mathfrak{M}(X^{n,b}, \gamma)^2 - m_{n,b}^2 = (\gamma_1 - \mathfrak{M}X_1^{n,b})^2 + \ldots + (\gamma_r - \mathfrak{M}X_r^{n,b})^2,
+\]
+tende vers zéro avec $\frac{1}{n}$.
+Il faut donc que
+\[
+    \mathfrak{M}X_1^{n,b}, \ldots, \mathfrak{M}X_r^{n,b},
+\]
+tendent vers des limites respectives, $\gamma_1, \ldots, \gamma_r$ indépendantes de $b$.
+
+Si donc, il y a à notre sens une position moyenne $\bar{X} = \gamma$, de coordonnées $\gamma_1, \ldots, \gamma_r$, \textit{il n'y en a qu'une} et elle est donnée par
+\[
+    \gamma_1 = \lim_{n \to \infty} \mathfrak{M}X_1^{n,b}, \ldots, \gamma_r = \lim_{n \to \infty} \mathfrak{M}X_r^{n,b}.
+\]
+
+Et réciproquement si ces dernières limites existent et sont indépendantes de $b$, il y a une position moyenne de X à notre sens et il n'y en a qu'une dont les coordonnées sont égales à ces limites.
+
+Notons qu'ici $b$ est un point et non un nombre, de sorte qu'on ne peut encore dire que ces limites sont $\mathfrak{M}X_1, \ldots, \mathfrak{M}X_r$.
+
+La définition de $X_1^{n,b}$, qui fait intervenir aussi les valeurs de $X_2, \ldots, X_n$ par la considération de $(b, X)$, est complexe.
+Pour simplifier, considérons le nombre aléatoire $Y_k^{n,b}$ égal à $X_k$ quand $|X_k - b_k| \leq n$ et à $b_k$ dans le cas contraire\footnote{C'est $Y_k^{n,b}$ et non $X_k^{n,b}$, que la définition de la page~\pageref{sub:second_definition} ferait intervenir pour la détermination de $\bar{X}_k$.}.
+Alors $|X_k^{n,b} - Y_k^{n,b}|$ ne sera différent de zéro que si l'on a à la fois
+\[
+    |X_k - b_k| \leq n, \quad (b, X) > n,
+\]
+ou à la fois
+\[
+    n < |X_k - b_k| \quad \text{et} \quad (b, X) \leq n.
+\]
+
+Le dernier cas ne peut se présenter puisque $|X_k - b_k| \leq (b, X)$.
+On voit alors qu'on a
+\[
+    |X_k^{n,b} - Y_k^{n,b}| \leq Z_k,
+\]
+où $Z_k$ n'est différent de zéro que si $(b, X) > n$, cas où l'on peut le prendre égal à $(b, X)$.
+
+Or supposons que $X_1, \ldots, X_r$ aient chacun une moyenne $\bar{X}_1, \ldots, \bar{X}_r$ au sens classique.
+Alors $|X_1|, \ldots, |X_r|$ ou aussi $|X_1 - b_1|, \ldots, |X_r - b_r|$ auront aussi une moyenne finie et par suite aussi, aura une moyenne finie la quantité
+\[
+    (b, X) \leq |X_1 - b_1| + \ldots + |X_r - b_r|.
+\]
+
+Soit
+\[
+    g(t) = \text{Prob}\bigl[(b, X) < t\bigr].
+\]
+
+On aura
+\begin{equation*}
+    |\mathfrak{M}X_k^{n,b} - \mathfrak{M}Y_k^{n,b}| \leq \mathfrak{M}|X_k^{n,b} - Y_k^{n,b}| \leq \mathfrak{M}Z_k = \int_n^{+\infty} t \, dg(t). \tag{30}
+\end{equation*}
+
+Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, dg(t) = \mathfrak{M}(b, X)$, est fini.
+Donc le dernier membre de~(30) tend vers zéro avec $\frac{1}{n}$.
+Or dans le cas actuel si $X_k$ a une valeur moyenne à notre sens, $\mathfrak{M}Y_k^{n,b} \to \bar{X}_k$.
+
+Donc $\mathfrak{M}X_k^{n,b}$ tend aussi vers $\bar{X}_k$.
+
+En résumé quand les coordonnées $X_1, \ldots, X_r$ du point aléatoire X ont respectivement des moyennes $\bar{X}_1, \ldots, \bar{X}_r$ au sens classique, le point aléatoire X a une position moyenne et une seule, $\bar{X}$, à notre sens et les coordonnées de $\bar{X}$ sont les valeurs moyennes, aussi à notre sens, des coordonnées de X.
+
+\medskip\noindent\textit{Remarque.} ---
+Il est évidemment plus rapide de poser \textit{a priori} et par définition que la position moyenne d'un point aléatoire est le point dont les coordonnées sont les moyennes des coordonnées du point aléatoire.
+On trouvera peut-être, néanmoins, qu'il était intéressant de justifier cette définition analytiquement en la déduisant d'un principe général applicable non seulement aux points aléatoires mais aux éléments de nature quelconque.
+Et ceci d'autant mieux que ces deux façons de procéder appliquées à des éléments de nature importante peuvent donner des résultats discordants, comme on le montrera plus loin (p.~\pageref{ssub:discordant_example}).
+
+\medskip\noindent\textbf{2. Positions équiprobables.} ---
+Nous n'en dirons que quelques mots en les considérant comme cas particuliers ($k = 1$) des positions moyennes d'ordre $k$.
+
+Nous avons déjà montré par l'exemple de la valeur équiprobable d'un nombre aléatoire qu'il peut y avoir dans un espace cartésien, plus d'une position moyenne d'ordre $k$.
+Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un point aléatoire X d'un espace cartésien, au moins quand ce point est borné en moyenne d'ordre $k$, c'est-à-dire quand $\varphi(a) = \sqrt[k]{\mathfrak{M}(X, a)^k}$ est fini pour chaque point certain $a$.
+
+En effet, notons d'abord que $\varphi(a)$ est continu.
+Cela résulte de ce que d'après~(9)
+\[
+    |\varphi(a) - \varphi(b)| \leq (a, b).
+\]
+Mais on a de même
+\[
+    |(a, b) - \sqrt[k]{\mathfrak{M}(X, a)^k}| \leq \sqrt[k]{\mathfrak{M}(X, b)^k}, \quad \varphi(a) \geq (a, b) - \varphi(b).
+\]
+
+Si donc, on prend $a$ assez loin pour que
+\[
+    (a, b) \geq 2\varphi(b),
+\]
+on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si S est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans S seulement.
+Or une fonction qui comme $\varphi(a)$ est continue dans la sphère S y atteint certainement son minimum dans S (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
+Il y a bien au moins un point certain, à savoir $\gamma^{(k)}$ qui est position moyenne d'ordre $k$ de X.
+
+\subsubsection{Cas ou l'élément aléatoire est une fonction. Deux notations.}
+
+Lorsque les éléments aléatoires sont pris dans une famille $\mathfrak{F}$ de fonctions numériques $x(t)$ d'une variable numérique $t$ $(\alpha \leq t \leq \beta)$, on a à distinguer deux sortes de notations.
+On peut désigner par $\overline{X(t)}$ la valeur moyenne du nombre aléatoire X$(t)$ pour $t$ donné et par $[\overline{X(t)}]$ la position moyenne de l'élément aléatoire $[X(t)]$ défini par la correspondance entre l'ensemble des valeurs de $t$ et l'ensemble des valeurs de X$(t)$ (Pour abréger, nous supprimerons souvent les crochets).
+
+Dans la littérature actuelle, on considère comme évident que la définition de la position moyenne de X$(t)$ doit être la suivante~: c'est la fonction égale pour chaque valeur de $t$ à la valeur moyenne $\overline{X(t)}$ du nombre X$(t)$.
+Mais il n'y a aucune raison pour qu'il en soit nécessairement ainsi.
+Nous allons en donner un exemple.
+
+\medskip\noindent\textbf{1. Cas des fonctions continues.} ---
+Si la famille $\mathfrak{F}$ est constituée par les fonctions continues sur un segment fixe $(\alpha, \beta)$, la définition usuelle et d'ailleurs la plus naturelle, de la distance, est, avec des notations évidentes,
+\begin{equation*}
+    (x, y) = \text{Maximum de } |x(t) - y(t)|, \tag{31}
+\end{equation*}
+quand $t$ varie sur $(\alpha, \beta)$.
+
+\medskip\noindent\textit{Exemple particulier où les deux notations ne sont pas équivalentes.} ---
+Considérons le cas où X$(t)$, pris au hasard dans cette famille $\mathfrak{F}$, ne peut prendre que les déterminations $x_1(t)$, $x_2(t)$ avec les probabilités respectives $p$ et $q$.
+Alors, si $a(t)$ est une fonction certaine continue sur $(\alpha, \beta)$, on a
+\[
+    \varphi(a) = \mathfrak{M}(X, a)^2 = p(x_1, a)^2 + q(x_2, a)^2.
+\]
+
+Posons
+\[
+    x_2(t) - x_1(t) = x(t);
+\]
+on aura en posant $b(t) = a(t) - x_1(t)$
+\begin{align*}
+    \varphi(a) &= p[\text{Max}|b(t)|]^2 + q[\text{Max}|x(t) - b(t)|]^2 \\
+               &= p\,\text{Max}\,b^2(t) + q\,\text{Max}[x(t) - b(t)]^2.
+\end{align*}
+
+Cherchons si $\varphi(a)$ atteint sa borne inférieure.
+On a en appelant $m$ et M le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
+\[
+    \text{Max}|x(t) - b(t)| \geq \text{Max}[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
+\]
+
+Lorsque $\mu \leq m (\leq M)$, on a donc
+\begin{equation*}
+    \varphi(a) \geq p\mu^2 + q(M - \mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}
+\end{equation*}
+Donc $\varphi(a) \geq pqM^2$.
+Quand $\mu \geq m$, on peut écrire
+\[
+    \varphi(a) \geq p\mu^2 \geq pm^2,
+\]
+et pour que le second membre soit encore $\geq pqM^2$, il suffit que $pm^2 \geq pqM^2$, ou
+\begin{equation*}
+    q \leq \frac{m^2}{M^2}, \tag{33}
+\end{equation*}
+cas où nous nous placerons maintenant.
+
+Donc, lorsque cette condition est satisfaite, on a toujours
+\begin{equation*}
+    \varphi(a) \geq pqM^2. \tag{34}
+\end{equation*}
+
+Si l'on suppose $x(t)$ toujours $\geq 0$, on a même dans~(34) l'égalité pour un choix convenable de $a$, c'est-à-dire de $b$.
+Il suffit de prendre $b(t) = qM$.
+Car alors
+\[
+    x(t) - b(t) = x(t) - qM \geq m - qM = m\left(1 - \frac{m}{M}\right) \geq 0,
+\]
+donc
+\[
+    |x - b| = x(t) - b(t),
+\]
+dont le maximum est $M - qM = pM$, d'où, puisqu'alors $a = x_1 + qM$,
+\[
+    \varphi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
+\]
+
+Ainsi une position moyenne de X existe, qui est $\overline{X(t)} = x_1(t) + qM$\footnote{On pourrait montrer que c'est la seule, mais, pour notre but, ce n'est pas nécessaire.}.
+
+D'autre part
+\[
+    \overline{X}(t) = px_1(t) + qx_2(t) = x_1(t) + qx(t).
+\]
+
+On voit alors qu'on a
+\[
+    x_1(t) \leq \overline{X}(t) \leq \overline{X(t)} \leq x_2(t),
+\]
+car en retranchant partout $x_1(t)$, cela revient à
+\[
+    0 \leq qx(t) \leq qM \leq m \leq x(t).
+\]
+
+De plus, si $x_1(t)$ n'est pas identique à $x_2(t)$, on a
+\[
+    \overline{X(t)} - \overline{X}(t) = q[M - x(t)] \geq 0,
+\]
+de sorte que $\overline{X(t)}$ n'est identique à $\overline{X}(t)$ que dans le cas où $x(t)$ est une constante.
+
+La dispersion sera, au nouveau sens, la racine carrée de
+\[
+    \sigma^2 = \mathfrak{M}(X, x_1 + qM)^2 = \varphi(x_1 + qM) = pqM^2,
+\]
+soit $\sigma = M\sqrt{pq}$.
+Tandis que la dispersion de X$(t)$ pour $t$ donnée sera $\sigma(t)$ où
+\begin{align*}
+    \sigma^2(t) &= \mathfrak{M}[X(t) - \overline{X}(t)]^2 = p[x_1 - (px_1 + qx_2)]^2 + q[x_2 - (px_1 + qx_2)]^2 \\
+                &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq^2(t).
+\end{align*}
+
+De sorte que $\sigma(t) < \sigma$ sauf pour la ou les valeurs de $t$ pour lesquelles $x(t) = M$.
+Ici encore on n'aura $\sigma(t) \equiv \sigma$ que lorsque $x(t)$ est lui-même constant.
+
+Par contre, avec cette même définition de la distance, la position équiprobable $\overline{X(t)}$ de X$(t)$ est identique, dans l'exemple actuel, à la fonction $\overline{X}(t)$ qui pour chaque valeur de $t$ est la valeur équiprobable de X$(t)$.
+Car pour $q < \frac{1}{2}$ par exemple, cette dernière fonction est $x_1(t)$.
+Or pour trouver $\overline{X(t)}$, formons
+\begin{align*}
+    \psi(a) &= \mathfrak{M}(X, a) = p\,\text{Max}|x_1 - a| + q\,\text{Max}|x_2 - a| \\
+            &= p\,\text{Max}|b(t)| + q\,\text{Max}|x(t) - b(t)|.
+\end{align*}
+
+On a
+\[
+    x(t) - b(t) \geq m - \mu.
+\]
+
+Si donc $\mu \leq m$, $\text{Max}|x(t) - b(t)| = M - \mu$ et si $\mu \leq m$,
+\begin{equation*}
+    \psi(a) \geq p\mu + q(M - \mu) = (p - q)\mu + qM \geq qM. \tag{35}
+\end{equation*}
+
+Si $\mu > m$, $\psi(a) \geq p\mu > pm \geq qM$ pourvu que $q \leq \frac{m}{m + M}$.
+Si $q$ est assez petit, $\psi(a)$ sera $\geq qM$ quel que soit $a$.
+Or pour $a(t) \equiv x_1(t)$, on a
+\[
+    \psi(a) = q\,\text{Max}|x_2 - x_1| = qM.
+\]
+
+Donc $\psi(a)$ atteint son minimum pour $a \equiv x_1$.
+Il ne l'atteint pas pour une autre fonction $a$.
+Car si $\mu > m$, $\psi(a) > qM$ et si $\mu \leq m$, on avait $\psi(a) = qM$, on aurait d'après~(35),
+\[
+    qM \geq (p - q)\mu + qM \geq qM,
+\]
+Donc
+\[
+    0 = \mu = \text{Max}|a(t) - x_1(t)|, \quad \text{c'est-à-dire} \quad a(t) = x_1(t).
+\]
+
+\medskip\noindent\textbf{2. Cas des fonctions de carré intégrable.} ---
+Pour la commodité du calcul (et non pas parce que la définition de la distance de deux fonctions que nous allons étudier maintenant est meilleure en soi), nous prendrons comme on le fait souvent pour distance de deux fonctions X$(t)$, Y$(t)$ définies sur un segment $(\alpha, \beta)$, l'expression
+\begin{equation*}
+    (X, Y) = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}
+\end{equation*}
+
+Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~265.}.
+Nous supposerons donc seulement que les fonctions X$(t)$, Y$(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \textit{presque partout}\footnote{C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
+
+Ceci étant, cherchons la position moyenne de X$(t)$.
+Si X$(t)$ est quadratiquement borné, cette position moyenne $\gamma(t)$ est une fonction, de carré intégrable, telle que $\mathfrak{M}(X, a)^2$ soit minimum quand la fonction certaine $a(t)$ est égale à $\gamma(t)$.
+
+Or
+\begin{equation*}
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \mathfrak{M} \int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt, \tag{37}
+\end{equation*}
+d'où\footnote{On suppose $\mathfrak{M}(X, a)^2$ fini, donc la moyenne de l'intégrale dans~(37) existe. En particulier en prenant $a = 0$, $\mathfrak{M} \int_\alpha^\beta X^2(t) \, dt$ existe. Donc, dans~(38) tous les termes existent et sont finis, sauf peut-être $\mathfrak{M} \int_\alpha^\beta X(t) a(t) \, dt$. Ainsi, par différence, on voit que ce terme (où $\int_\alpha^\beta X(t) a(t) \, dt$ est fini) existe aussi et est fini.}
+\begin{equation*}
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, dt - 2\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt + \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt \right\}, \tag{38}
+\end{equation*}
+dont les trois termes sont finis.
+Pour ne pas interrompre l'argument, admettons un instant~: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire X$(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle~; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$~; 3° que l'on ait
+\[
+    \mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt = \int_{\alpha}^{\beta} \mathfrak{M}[X(t) a(t)] \, dt.
+\]
+
+Alors
+\[
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, dt + m,
+\]
+où $m$ est indépendant de $a(t)$.
+Le minimum de $\mathfrak{M}(X, a)^2$ a lieu pour $a(t) = \overline{X}(t)$.
+Ainsi $\overline{X}(t)$ est une position moyenne de la \textit{fonction} X$(t)$ et (puisque l'on est convenu de considérer deux fonctions égales presque partout comme équivalentes), c'est la seule position moyenne.
+Si l'on représente la position moyenne de la fonction X$(t)$ par $[\overline{X(t)}]$ pour bien marquer que chaque épreuve consiste à choisir au hasard la fonction X$(t)$ toute entière et non successivement ses valeurs, $[\overline{X(t)}]$ et $\overline{X}(t)$ ont des origines et des significations différentes.
+Ici, et essentiellement parce que nous avons pris pour définition de la distance, l'expression~(36), ces deux notions se trouvent coïncider et l'on a
+\begin{equation*}
+    [\overline{X(t)}] = \overline{X}(t), \tag{39}
+\end{equation*}
+c'est-à-dire que ces deux fonctions sont égales presque partout.
+
+Revenons aux points laissés en suspens.
+Le point 1° n'est qu'une conséquence du point 2°.
+
+En ce qui concerne l'hypothèse 2°, comme, d'après l'inégalité de Schwarz, on a $[\mathfrak{M}X]^2 \leq \mathfrak{M}X^2$, il suffit de prouver que $\mathfrak{M}X^2(t)$ est intégrable.
+Or, comme nous l'avons vu en note de la page précédente,
+\[
+    \mathfrak{M}(X, 0)^2 = \frac{1}{\beta - \alpha} \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt,
+\]
+est fini.
+Si l'on peut prouver qu'on peut permuter $\mathfrak{M}$ avec le signe d'intégration, non seulement le point 2° sera prouvé mais aussi le point 3°.
+Nous avons, dans les deux cas, à prouver la propriété~(P)
+
+\begin{quote}
+Si $\int_{\alpha}^{\beta} Y(t) \, dt$ [où Y$(t)$ est une fonction aléatoire] est un nombre aléatoire $U$ fini qui possède une moyenne déterminée $\mathfrak{M}U$, alors Y$(t)$ a une intégrale finie
+\begin{equation*}
+    \int_{\alpha}^{\beta} Y(t) \, dt = \mathfrak{M} \int_{\alpha}^{\beta} Y(t) \, dt. \tag{40}
+\end{equation*}
+\end{quote}
+
+Il y a un cas simple où cette propriété a évidemment lieu.
+C'est celui où Y$(t)$ ne peut prendre qu'un nombre fini de déterminations $y_1(t), \ldots, y_r(t)$ chacune intégrable sur $(\alpha, \beta)$ et avec les probabilités respectives $p_1, \ldots, p_r$.
+
+Alors $W = \int_{\alpha}^{\beta} Y(t) \, dt$ est bien un nombre aléatoire qui prend les valeurs finies $\int_{\alpha}^{\beta} y_k(t) \, dt$, avec les probabilités $p_k$ et qui a, par suite, une moyenne déterminée
+\[
+    \mathfrak{M}W = \sum_k p_k \int_{\alpha}^{\beta} y_k \, dt.
+\]
+
+Or on a évidemment
+\[
+    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, dt = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, dt,
+\]
+c'est-à-dire que $\mathfrak{M}Y(t)$ est intégrable et qu'on a bien, dans ce cas, l'égalité~(39).
+
+Dans les points 2° et 3°, nous avons à supposer vérifiée la propriété~P pour $Y = X^2(t)$ et pour $Y = X(t) a(t)$.
+Si X$(t)$ n'a qu'un nombre fini de déterminations $x_1(t), \ldots, x_s(t)$, chacune de carré intégrable sur $\alpha$, $\beta$, d'abord $\mathfrak{M}X(t) = \sum p_k x_k(t)$ et X vérifie la propriété 1°.
+De plus $X^2(t)$ et $X(t) a(t)$ seront bien des fonctions aléatoires n'ayant qu'un nombre fini de déterminations chacune intégrable sur $(\alpha, \beta)$ et vérifieront la propriété~(P).
+Ainsi les points 1°, 2° et 3° sont vérifiés au moins quand X$(t)$ appartient à la classe $m$ des fonctions aléatoires qui n'ont qu'un nombre fini de déterminations, chacune de carré intégrable.
+
+Indiquons encore un autre cas où l'on démontre facilement que les conditions 1°, 2°, 3° sont vérifiées.
+
+Il suffit évidemment pour vérifier 1° et 2° de supposer que X$(t)$ est choisi au hasard dans un champ $\mathfrak{F}$ de fonctions $x(t)$ continues également bornées (c'est-à-dire telles qu'il existe un nombre certain K indépendant de $t$ pour toutes les fonctions de $\mathfrak{F}$, tel que $|x(t)| < K$).
+Pour vérifier de plus 3°, il nous suffira de supposer en outre que les fonctions $x(t)$ de $\mathfrak{F}$ sont également continues (c'est-à-dire telles que pour tout $\omega > 0$, il existe $\varepsilon > 0$, indépendant de $x(t)$, pour lequel
+\[
+    |x(t) - x(t')| < \omega \quad \text{quand} \quad |t - t'| < \varepsilon).
+\]
+
+En effet, divisons $(\alpha, \beta)$ en intervalles de longueurs $< \varepsilon$ par des points
+\[
+    \alpha_1 = \alpha < \ldots < \alpha_r < \ldots < \alpha_s = \beta.
+\]
+
+On aura d'abord
+\[
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2 \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt.
+\]
+
+Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
+De plus
+\begin{align*}
+    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| &= \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
+    &\leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
+\end{align*}
+
+où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où M est un nombre indépendant de X.
+Ainsi
+\[
+    \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r X(\alpha_r) + \theta\omega M,
+\]
+où les $\lambda_r = \int_{\alpha_r}^{\alpha_{r+1}} a(t) \, dt$ sont indépendants de X et où $\theta$ est un nombre aléatoire, en valeur absolue $\leq 1$.
+Les X$(\alpha_r)$ sont en valeur absolue, inférieurs à K.
+Donc le second membre, étant borné dans l'ensemble des épreuves, a une moyenne déterminée et par suite aussi le premier membre et l'on a
+\[
+    \mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r \mathfrak{M}X(\alpha_r) + \theta\omega M,
+\]
+où $\theta$ est un nombre certain en module $\leq 1$.
+On peut donc écrire
+\begin{equation*}
+    \left|\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt - \int_{\alpha}^{\beta} [\mathfrak{M}Z(t)] a(t) \, dt\right| < \omega M. \tag{41}
+\end{equation*}
+
+D'autre part, puisque $|X(t)| < K$, X$(t)$ a une moyenne déterminée $\overline{X}(t)$ qui est une fonction de $t$ bornée donc intégrable et même de carré intégrable.
+Par suite, on peut écrire
+\begin{equation*}
+    \left|\int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} [\mathfrak{M}X(\alpha_r)] a(t) \, dt\right| = \left|\int_{\alpha}^{\beta} \mathfrak{M}[X(t) - Z(t)] a(t) \, dt\right| \leq \omega M. \tag{42}
+\end{equation*}
+
+D'où, en combinant les deux inégalités~(41), (42)
+\[
+    \left|\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt - \int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt\right| \leq 2\omega M.
+\]
+
+Ceci ayant lieu pour tout $\omega > 0$, l'égalité constituant la condition 3° se trouve établie.
+
+Dès lors, ayant précédemment établi la relation
+\[
+    \overline{X(t)} = \overline{X}(t),
+\]
+pour toute famille $\mathfrak{F}$ de fonctions aléatoires X$(t)$ de carrés intégrables sur $\alpha\beta$ vérifiant les conditions 1°, 2°, 3°, nous voyons qu'il suffit de raisonnements élémentaires pour prouver qu'on peut prendre pour $\mathfrak{F}$ l'une ou l'autre des deux importantes familles particulières qui viennent d'être considérées.
+Puisqu'il s'agit seulement ici de donner un exemple d'application de notre théorie générale, nous ne chercherons pas à déterminer la famille $\mathfrak{F}$ la plus générale, vérifiant 1°, 2°, 3°, recherche qui ferait intervenir des raisonnements assez délicats.
+Nous signalerons seulement qu'on y arriverait en utilisant une indication de Kolmogoroff donnée dans un cas analogue et consistant à étendre au cas actuel les théorèmes de Fubini et de Tonelli signalés sous les n°s~5 et~6, à la page~262 de l'ouvrage \textit{Théorie de l'intégrale}, par Saks.
+
+\subsection*{Les positions typiques dans les espaces d'éléments aléatoires globaux}
+
+\topic{Premiers espaces d'éléments aléatoires globaux}
+L'inégalité~(9) peut, parmi d'autres motifs, conduire à l'idée de considérer des éléments aléatoires comme points d'un nouvel espace distancié.
+
+Quand chaque épreuve (d'une certaine catégorie C d'épreuves) détermine par son résultat R certains éléments Y, Z, \ldots, on peut considérer ceux-ci comme des fonctions de R
+\[
+    Y = g(\text{R}), \quad Z = h(\text{R}), \ldots
+\]
+Mais on peut à leur tour envisager ces fonctions comme points d'un certain espace fonctionnel et par suite Y, Z, \ldots comme éléments d'un certain espace $\Delta$ correspondant.
+
+Dans le cas particulier où Y, Z, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\mathfrak{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$~; ils appartiennent à un sous-espace $\mathfrak{B}_k$ de $\Delta$.
+L'inégalité~(9) conduit à considérer à son tour $\mathfrak{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments Y, Z (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
+\begin{equation*}
+    ([Y], [Z]) = \sqrt[k]{\mathfrak{M}(Y, Z)^k}. \tag{50}
+\end{equation*}
+
+Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
+\[
+    \sqrt[k]{\mathfrak{M}(Y, Z)^k} \leq \sqrt[k]{\mathfrak{M}(Y, a)^k} + \sqrt[k]{\mathfrak{M}(Z, a)^k},
+\]
+ou, dans $\mathfrak{B}_k$, le second membre est fini par hypothèse.
+Notons en passant, la différence des notations $(Y, Z)$ qui représente la distance des déterminations prises dans $\mathfrak{D}$ par Y et Z dans \textit{une} épreuve et $([Y], [Z])$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
+(Nous dirons que $[Y]$, $[Z]$ représentent les \textit{éléments aléatoires globaux}.)
+La première est une distance dans l'espace $\mathfrak{D}$, la seconde dans l'espace $\mathfrak{B}_k$.
+
+On voit qu'on a, pour cette distance globale,
+\begin{equation*}
+    \begin{cases}
+        ([Y], [Z]) = ([Z], [Y]) \geq 0, \\
+        ([Y], [Y]) = 0, \\
+        ([Y], [Z]) \leq ([Y], [T]) + ([T], [Z]).
+    \end{cases} \tag{51}
+\end{equation*}
+
+En ce qui concerne la réciproque de~(51), si l'on a $0 = ([Y], [Z])$, on a
+\[
+    \mathfrak{M}(Y, Z)^k = 0,
+\]
+ce qui exige seulement que Y soit identique à Z, \textit{presque certainement}\footnote{C'est-à-dire, identique, sauf peut-être dans un ensemble d'épreuves dont la probabilité est nulle.}.
+C'est donc seulement en considérant comme équivalentes deux éléments aléatoires de $\mathfrak{B}_k$ qui coïncident dans toute épreuve, sauf peut-être dans un cas de probabilité nulle, que l'on pourra considérer $\sqrt[k]{\mathfrak{M}(X, Y)^k}$ comme une distance et $\mathfrak{B}_k$ comme un espace distancié.
+Mais c'est là une restriction courante en analyse où, par exemple, l'espace des fonctions de carrés intégrables peut être distancié en considérant comme équivalentes deux fonctions qui ne sont égales qu'en dehors d'un ensemble de mesure nulle [voir note~(2), p.~\pageref{ssub:function_case}].
+
+\topic{Nouveaux espaces d'éléments aléatoires globaux}
+Nous venons de montrer que si l'on considère les éléments aléatoires de $\mathfrak{B}_k$, on peut y définir de manière naturelle, une distance, par la formule~(50).
+Mais nous verrons plus loin, page~263, qu'il est parfois utile de définir d'autres distances.
+Celles-ci seront définies en supposant encore que les éléments aléatoires considérés sont pris au hasard à chaque épreuve dans un espace distancié déterminé $\mathfrak{D}$.
+
+Mais ce dernier point n'est pas essentiel.
+Supposons donc que l'on considère un ensemble d'éléments aléatoires Y, Z, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière C d'épreuves et fonctions~: $Y = g(\text{R})$, $Z = h(\text{R})$, \ldots du résultat R de cette épreuve, fonction étant ici prise au sens général de transformation~: R, Y, Z, \ldots peuvent n'être pas des nombres.
+Nous pouvons considérer Y, Z, \ldots comme appartenant à deux sortes d'espaces.
+L'un est un espace $\mathfrak{E}$, où sont pris au hasard à chaque épreuve, les déterminations correspondantes de Y, Z, \ldots
+L'autre, $\Delta$, est un espace dont les éléments sont en fait des \textit{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux Y, Z, \ldots, pris chacun dans l'ensemble des épreuves.
+
+Par exemple, on choisit au hasard un individu R dans une population donnée~; Y, Z, T, U, V, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
+Les trois premiers sont des éléments pris à chaque épreuve dans l'espace des nombres réels.
+Mais on peut considérer aussi l'espace $\Delta$ dont les éléments sont.
+L'un le poids aléatoire de R, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
+Ceci étant, il se pourra qu'on puisse définir \textit{dans} $\Delta$ une distance de deux éléments et ceci de façon à répondre à notre intuition de la distance.
+Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait prendre comme distance de deux éléments $Y = g(\text{R})$, $Z = h(\text{R})$, le maximum de $|g(\text{R}) - h(\text{R})|$ quand R varie sur $\mathfrak{E}$ (sans qu'il soit nécessaire que R soit un nombre).
+
+Quand il s'agira d'éléments aléatoires, il sera en général préférable de donner une définition de la distance, où intervient le hasard et où l'on tient moins compte des ensembles d'épreuves dont la probabilité est plus petite.
+
+C'est par exemple ce qui a lieu dans $\mathfrak{B}_k$ où si par exemple $(X, Y)$ n'a que deux valeurs $\alpha$, $\beta$ prises avec les probabilités $p$, $q$, on a
+\[
+    ([X], [Y]) = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
+\]
+
+On voit que si $q$ est petit le premier membre dépendra surtout de $\alpha$ et peu de $\beta$.
+
+C'est dans l'hypothèse générale, dont cet exemple n'est qu'un cas particulier, que nous allons nous placer dans la suite.
+
+\topic{Produit scalaire}
+On peut établir une inégalité qui nous sera utile par la suite.
+
+Soient Y, Z, T trois points d'un espace distancié $\Delta$ d'éléments aléatoires globaux.
+En posant
+\[
+    a = ([Y], [Z]), \quad b = ([Y], [T]), \quad c = ([Z], [T]),
+\]
+on pourra considérer $a$, $b$, $c$ comme les côtés d'un triangle.
+Dans ce triangle, on a
+\begin{equation*}
+    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}
+\end{equation*}
+en appelant $\varphi$ l'angle des côtés $a$, $b$.
+L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
+Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par YZ.YT la quantité
+\[
+    \text{YZ.YT} = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2},
+\]
+où le second membre a un sens et une valeur indépendants de l'interprétation géométrique précédente.
+
+D'après~(52), on a
+\[
+    \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1.
+\]
+
+Et l'égalité n'a lieu que si
+\begin{equation*}
+    c = |a \pm b|, \tag{52\,bis}
+\end{equation*}
+c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.
+On a donc l'inégalité que nous voulions établir
+\begin{equation*}
+    |\text{YZ.ZT}| \leq ([Y],[Z])([Y],[T]). \tag{53}
+\end{equation*}
+
+\topic{Coefficient de linéarité}
+On pourra donc appeler le rapport
+\begin{equation*}
+    \varrho = \frac{\text{YZ.YT}}{([Y],[Z])([Y],[T])}, \tag{55}
+\end{equation*}
+coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des éléments aléatoires globaux.
+
+\topic{Cas de $\mathfrak{B}_2$}
+Considérons le cas particulier où à chaque épreuve Y, Z, T appartiennent à $\mathfrak{B}_2$.
+Dans ce cas, on peut préciser la signification géométrique de l'égalité $\varrho = \pm 1$, non seulement dans $\mathfrak{B}_2$ mais \textit{dans l'espace distancié} $\mathfrak{D}$.
+Quand $\varrho = \theta \equiv \pm 1$, (55) devient
+\begin{equation*}
+    \mathfrak{M}(Z, T)^2 = \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2}, \tag{56}
+\end{equation*}
+ou
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Z, T)^2} = \left|\sqrt{\mathfrak{M}(Y, Z)^2} - \theta\sqrt{\mathfrak{M}(Y, T)^2}\right|. \tag{57}
+\end{equation*}
+
+Or
+\[
+    |(Y, Z) - (Y, T)| \leq (Z, T) \leq (Y, Z) + (Y, T),
+\]
+d'où en élevant au carré et en prenant les moyennes
+\begin{equation*}
+    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - \mathfrak{M}(Z, T)^2 \leq 2\mathfrak{M}[(Y, Z)(Z, T)] \tag{58}
+\end{equation*}
+et en combinant~(56) et~(58)
+\[
+    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq 2\mathfrak{M}[(Y, Z)(Z, T)],
+\]
+donc
+\[
+    \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq \mathfrak{M}[(Y, Z)(Z, T)].
+\]
+
+Or d'après l'égalité de Schwarz
+\[
+    \mathfrak{M}[(Y, Z)(Z, T)] \leq \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2},
+\]
+donc
+\[
+    \mathfrak{M}[(Y, Z)(Z, T)] = \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2}.
+\]
+
+Mais on sait que l'inégalité de Schwarz
+\[
+    |\mathfrak{M}UV|^2 \leq \mathfrak{M}U^2 \mathfrak{M}V^2,
+\]
+ne peut devenir une égalité que si les nombres aléatoires U, V sont tels qu'il existe deux nombres certains $\lambda$, $\mu$ non tous deux nuls, tels que l'égalité $\lambda U + \mu V = 0$ ait lieu presque certainement.
+
+Donc ici
+\begin{equation*}
+    \lambda(Y, Z) + \mu(Y, T) = 0, \tag{59}
+\end{equation*}
+presque certainement.
+
+Nous venons d'établir une conséquence de la relation symétrique
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Z, T)^2} = \left|\sqrt{\mathfrak{M}(Y, Z)^2} - \theta\sqrt{\mathfrak{M}(Y, T)^2}\right| = 0, \tag{60}
+\end{equation*}
+condition non seulement nécessaire mais aussi suffisante pour que $\varrho = \pm 1$.
+On verrait de la même façon, en permutant Y, Z, T, qu'il existe aussi des nombres certains $\lambda'$, $\mu'$ non tous deux nuls tels que
+\begin{equation*}
+    \lambda'(Z, Y) + \mu'(Z, T) = 0 \tag{61}
+\end{equation*}
+presque certainement.
+L'évènement E consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
+Leur réalisation simultanée a lieu presque certainement.
+
+L'égalité~(60) a lieu évidemment quand une des trois racines carrées est nulle, cas où un couple déterminé des éléments Y, Z, T est formé de deux éléments aléatoires qui, dans chaque épreuve (sauf un cas de probabilité nulle) occupent la même position (aléatoire) dans l'espace distancié $\mathfrak{D}$.
+
+En dehors de ce cas, les trois racines de~(60) sont $\neq 0$ et par suite, comme en vertu de~(59) et~(61), on a
+\[
+    \lambda^2 \mathfrak{M}(Y, Z)^2 = \mu^2 \mathfrak{M}(Y, T)^2, \quad \lambda'^2 \mathfrak{M}(Z, Y)^2 = \mu'^2 \mathfrak{M}(Z, T)^2,
+\]
+où les trois moyennes sont maintenant supposées $\neq 0$, les nombres $\lambda$, $\mu$, $\lambda'$, $\mu'$ sont aussi tous $\neq 0$.
+Dès lors les égalités~(59) et~(61) peuvent s'écrire sous la forme
+\begin{equation*}
+    (Y, Z) = \gamma(Z, T), \quad (Y, T) = \delta(Z, T) \quad \text{avec } \gamma > 0, \delta > 0, \tag{62}
+\end{equation*}
+d'où
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Y, Z)^2} = \gamma\sqrt{\mathfrak{M}(Z, T)^2}, \quad \sqrt{\mathfrak{M}(Y, T)^2} = \delta\sqrt{\mathfrak{M}(Z, T)^2}. \tag{63}
+\end{equation*}
+
+Et en portant dans~(57), on aura
+\begin{equation*}
+    1 = |\gamma - \theta\delta|. \tag{64}
+\end{equation*}
+
+D'où en tenant compte de~(62)
+\begin{equation*}
+    (Z, T) = |(Y, Z) - \theta(Y, T)|, \tag{65}
+\end{equation*}
+ou, presque certainement
+\begin{equation*}
+    (Z, T) = |(Y, Z) \mp (Y, T)|, \tag{66}
+\end{equation*}
+suivant que $\varrho = +1$ ou $-1$.
+
+Réciproquement, si~(62) et~(66), ont lieu presque certainement, mais avec, pour~(66), un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~(62) et~(65) ont lieu en prenant pour $\theta$ un nombre \textit{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~(63),
+\[
+    \text{YZ.YT} = \frac{(\gamma^2 + \delta^2 - 1)}{2}\mathfrak{M}(Z, T)^2,
+\]
+et
+\[
+    \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} = \gamma\delta\,\mathfrak{M}(Z, T)^2;
+\]
+puis~(64) découle de~(63) et~(65).
+Par suite, en tenant compte de~(64),
+\[
+    \varrho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta} = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta, \quad \text{donc } |\varrho| = 1.
+\]
+
+Ainsi pour que $|\varrho| = 1$, il faut et il suffit que Z soit identique à T presque certainement, cas où $\varrho = 1$ ou plus généralement qu'on ait presque certainement les relations~(62) et~(65) où $\theta$ est un nombre certain égal à $\pm 1$, et s'il en est ainsi, on aura non seulement $|\varrho| = 1$, mais $\varrho = \theta$.
+On peut exprimer ces deux conditions dans un langage géométrique plus intuitif.
+Nous pouvons exprimer la relation~(66) dans l'espace $\mathfrak{D}$ comme plus haut la relation analogue dans l'espace $\mathfrak{B}_2$, en disant d'abord que, sauf un cas de probabilité nulle, dans chaque épreuve Y, Z, T seront alignés dans $\mathfrak{D}$.
+Il faut ensuite tenir compte de l'une des égalités~(62), car l'autre sera alors conséquence de~(64) en posant l'égalité~(65).
+On peut exprimer l'une ou l'autre de ces égalités~(62) en disant que, sauf un cas de probabilité nulle, les positions Y, Z, T déterminent dans chaque cas un segment rectiligne de longueur aléatoire, mais partagé dans un rapport certain.
+De plus, en s'inspirant de~(65), on pourra dire que si $\theta = 1$, Y est en dehors de ZT et si $\theta = -1$, que Y est entre Z et T.
+
+Dans le cas où Y, Z, T seraient des points aléatoires dans un espace $\mathfrak{D}$ qui serait euclidien et où l'on aurait pris pour distance la distance euclidienne, on n'aurait plus là de simples façons de s'exprimer, mais l'énoncé même des conditions pour que $\varrho = \pm 1$.
+
+\topic{Nouvelle généralisation des positions typiques d'un élément aléatoire}
+Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\bar{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $([Y], [a])$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\bar{Y}$.
+Il n'est certain, ni qu'un tel élément $\bar{Y}$ existe, ni qu'il soit unique.
+Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $([Y], [a])$ quand $a$ varie dans $\Delta$.
