@@ -186,10 +186,10 @@ But the existence of the principal value does not suffice for the mean position 
 
 Indeed, one has
 \begin{align*}
-    \varphi_{n,b}(a) &= \E{\bigl(X_n^b - a\bigr)^2}
-    = \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
-    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x)
-    + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    \varphi_{n,b}(a) &= \E{\bigl(X_n^b - a\bigr)^2} \\
+    &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
     &= (a - R_n)^2 + m_{n,b}^2,
 \end{align*}
 with
@@ -386,7 +386,8 @@ Then
 When \( \mu \leq m (\leq M) \), we therefore have
 \begin{align}
     \label{eqn:phiineq}
-    \varphi(a) \geq p\mu^2 + q(M - \mu)^2 = (\mu - qM)^2 + pqM^2.
+    \varphi(a) &\geq p\mu^2 + q(M - \mu)^2 \\
+    &= (\mu - qM)^2 + pqM^2.
 \end{align}
 Hence \( \varphi(a) \geq pqM^2 \).
 When \( \mu \geq m \), one can write \( \varphi(a) \geq p\mu^2 \geq pm^2 \), and for this to be \( \geq pqM^2 \) it suffices that
@@ -431,8 +432,8 @@ The dispersion will be, in the new sense, the square root of
 i.e., \( \sigma = M\sqrt{pq} \).
 The dispersion of \( X(t) \) for a given \( t \) will be \( \sigma(t) \) where
 \begin{align*}
-    \sigma^2(t) &= \E{[X(t) - \overline{X}(t)]^2}
-    = pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq\,x^2(t).
+    \sigma^2(t) &= \E{[X(t) - \overline{X}(t)]^2} \\
+    &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq\,x^2(t).
 \end{align*}
 So \( \sigma(t) < \sigma \) except at the values of \( t \) where \( x(t) = M \).
 
@@ -440,13 +441,16 @@ By contrast, with this same definition of distance, the equiprobable position \(
 For \( q < \frac{1}{2} \), for instance, this latter function is \( x_1(t) \).
 To find \( \typpos{X(t)} \), form
 \begin{align*}
-    \psi(a) &= \E{\dist{X}{a}} = p\max|x_1 - a| + q\max|x_2 - a| \\
-            &= p\max|b(t)| + q\max|x(t) - b(t)|.
+    \psi(a) &= \E{\dist{X}{a}} = p\max|x_1 - a| \\
+            &\quad + q\max|x_2 - a| \\
+            &= p\max|b(t)| \\
+            &\quad + q\max|x(t) - b(t)|.
 \end{align*}
 Since \( x(t) - b(t) \geq m - \mu \), if \( \mu \leq m \) then \( \max|x(t) - b(t)| = M - \mu \) and
 \begin{align}
     \label{eqn:psibound}
-    \psi(a) \geq p\mu + q(M - \mu) = (p - q)\mu + qM \geq qM.
+    \psi(a) &\geq p\mu + q(M - \mu) \\
+    &= (p - q)\mu + qM \geq qM.
 \end{align}
 If \( \mu > m \), \( \psi(a) \geq p\mu > pm \geq qM \) provided \( q \leq \frac{m}{m + M} \).
 For \( q \) sufficiently small, \( \psi(a) \geq qM \) for all \( a \).
@@ -471,10 +475,11 @@ Now
     \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt},
 \end{align}
 whence\footnote{We assume \( \E{\dist{X}{a}^2} \) finite, so the mean of the integral in \eqref{eqn:l2meansquare} exists. Taking \( a = 0 \) in particular, \( \E{\int_\alpha^\beta X^2(t) \, dt} \) exists. In \eqref{eqn:l2expansion} all terms therefore exist and are finite except possibly \( \E{\int_\alpha^\beta X(t) a(t) \, dt} \). By difference, this term also exists and is finite.}
-\begin{align}
+\begin{multline}
     \label{eqn:l2expansion}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, dt - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\},
-\end{align}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, dt \right. \\
+    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\},
+\end{multline}
 all three terms being finite.
 To avoid interrupting the argument, let us temporarily admit: (1°) that for each value of \( t \) on \( (\alpha, \beta) \), the random number \( X(t) \) has a finite mean value \( \overline{X}(t) \), except possibly on a set of measure zero; (2°) that the function \( \overline{X}(t) \) of \( t \) is square-integrable on \( (\alpha, \beta) \); (3°) that one has
 \[
@@ -586,11 +591,9 @@ The former is a distance in \( \frfont{D} \), the latter in \( \frfont{B}_k \).
 One sees that for this global distance,
 \begin{align}
     \label{eqn:globaldistaxioms}
-    \begin{cases}
-        ([Y],[Z]) = ([Z],[Y]) \geq 0, \\
-        ([Y],[Y]) = 0, \\
-        ([Y],[Z]) \leq ([Y],[T]) + ([T],[Z]).
-    \end{cases}
+    ([Y],[Z]) &= ([Z],[Y]) \geq 0, \\
+    ([Y],[Y]) &= 0, \\
+    ([Y],[Z]) &\leq ([Y],[T]) + ([T],[Z]).
 \end{align}
 
 As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost certainly}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
@@ -679,12 +682,11 @@ Now
     |\dist{Y}{Z} - \dist{Y}{T}| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
 so squaring and taking means,
-\begin{align}
+\begin{multline}
     \label{eqn:distexpansionbounds}
-    -2\E{[\dist{Y}{Z}][\dist{Z}{T}]}
-    \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - \E{\dist{Z}{T}^2}
-    \leq 2\E{[\dist{Y}{Z}][\dist{Z}{T}]}.
-\end{align}
+    -2\E{[\dist{Y}{Z}][\dist{Z}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
+    - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Z}{T}]}.
+\end{multline}
 Combining \eqref{eqn:distexpansion} and \eqref{eqn:distexpansionbounds},
 \[
     \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}} \leq \E{[\dist{Y}{Z}][\dist{Z}{T}]}.

@@ -136,9 +136,11 @@ De sorte que, non seulement, on ne peut dire que la définition auxiliaire soit 
 Cependant, si X est borné en moyenne d'ordre $k$ et s'il existe une position typique d'ordre $k$, $\gamma^{(k)}$ de X au sens de la définition auxiliaire, il en existera aussi au moins une au sens de la première définition, à savoir précisément $\gamma^{(k)}$.
 
 En effet on a, d'après~(9),
-\[
-    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right| = \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - \sqrt[k]{\mathfrak{M}(X_n^b, \gamma_n^{(k)})^k}\right| \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
-\]
+\begin{multline*}
+    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right|
+    = \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - \sqrt[k]{\mathfrak{M}(X_n^b, \gamma_n^{(k)})^k}\right| \\
+    \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
+\end{multline*}
 
 La limite du premier membre est donc nulle~; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
 \[
@@ -193,7 +195,11 @@ On peut dire que la valeur moyenne de X à notre nouveau sens est la valeur \tex
 
 On pourrait avoir l'idée de modifier la seconde définition en exigeant que soit infiniment petit avec $\frac{1}{n}$ non pas
 \[
-    \mathfrak{M}(X_n^b - a)^2 - (m_{nb})^2 \quad \text{mais} \quad \sqrt{\mathfrak{M}(X_n^b - a)^2} - m_{nb}.
+    \mathfrak{M}(X_n^b - a)^2 - (m_{nb})^2,
+\]
+mais
+\[
+    \sqrt{\mathfrak{M}(X_n^b - a)^2} - m_{nb}.
 \]
 
 Dans le même mémoire nous avons montré que si X n'est pas borné en moyenne d'ordre~2 et a pourtant une moyenne au sens classique ou même au sens de notre première définition, la modification en question de la seconde définition conduirait à considérer \textit{tout} nombre certain $a$ comme une valeur moyenne à ce nouveau sens.
@@ -576,8 +582,10 @@ On aura d'abord
 Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
 De plus
 \begin{align*}
-    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| &= \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
-    &\leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
+    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right|
+    &= \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
+    &\leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
+    &\leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
 \end{align*}
 
 où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où M est un nombre indépendant de X.
@@ -599,9 +607,10 @@ On peut donc écrire
 
 D'autre part, puisque $|X(t)| < K$, X$(t)$ a une moyenne déterminée $\overline{X}(t)$ qui est une fonction de $t$ bornée donc intégrable et même de carré intégrable.
 Par suite, on peut écrire
-\begin{equation*}
-    \left|\int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} [\mathfrak{M}X(\alpha_r)] a(t) \, dt\right| = \left|\int_{\alpha}^{\beta} \mathfrak{M}[X(t) - Z(t)] a(t) \, dt\right| \leq \omega M. \tag{42}
-\end{equation*}
+\begin{multline*}
+    \left|\int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} [\mathfrak{M}X(\alpha_r)] a(t) \, dt\right| \\
+    = \left|\int_{\alpha}^{\beta} \mathfrak{M}[X(t) - Z(t)] a(t) \, dt\right| \leq \omega M. \tag{42}
+\end{multline*}
 
 D'où, en combinant les deux inégalités~(41), (42)
 \[
