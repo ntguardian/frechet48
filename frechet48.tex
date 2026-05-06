@@ -17,6 +17,18 @@
 \newif\ifbilingual
 \bilingualtrue
 
+% In bilingual mode, columns are half-width — shrink math to fit.
+\ifbilingual
+  \everymath{\small}
+  \AtBeginEnvironment{equation}{\small}
+  \AtBeginEnvironment{equation*}{\small}
+  \AtBeginEnvironment{align}{\small}
+  \AtBeginEnvironment{align*}{\small}
+  \AtBeginEnvironment{multline}{\small}
+  \AtBeginEnvironment{multline*}{\small}
+  \AtBeginEnvironment{displaymath}{\small}
+\fi
+
 \title{Random elements of any nature in a metric space}
 \author{Maurice Fr\'{e}chet}
 \date{\today}
