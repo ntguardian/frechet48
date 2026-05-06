@@ -500,9 +500,10 @@ Or
     \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \mathfrak{M} \int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt, \tag{37}
 \end{equation*}
 d'où\footnote{On suppose $\mathfrak{M}(X, a)^2$ fini, donc la moyenne de l'intégrale dans~(37) existe. En particulier en prenant $a = 0$, $\mathfrak{M} \int_\alpha^\beta X^2(t) \, dt$ existe. Donc, dans~(38) tous les termes existent et sont finis, sauf peut-être $\mathfrak{M} \int_\alpha^\beta X(t) a(t) \, dt$. Ainsi, par différence, on voit que ce terme (où $\int_\alpha^\beta X(t) a(t) \, dt$ est fini) existe aussi et est fini.}
-\begin{equation*}
-    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, dt - 2\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt + \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt \right\}, \tag{38}
-\end{equation*}
+\begin{multline*}
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, dt \right. \\
+    \left. - 2\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt + \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt \right\}, \tag{38}
+\end{multline*}
 dont les trois termes sont finis.
 Pour ne pas interrompre l'argument, admettons un instant~: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire X$(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle~; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$~; 3° que l'on ait
 \[
@@ -581,12 +582,12 @@ On aura d'abord
 
 Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
 De plus
-\begin{align*}
-    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right|
-    &= \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
-    &\leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
-    &\leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
-\end{align*}
+\begin{multline*}
+    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
+    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right|
+    \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
+    \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
+\end{multline*}
 
 où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où M est un nombre indépendant de X.
 Ainsi

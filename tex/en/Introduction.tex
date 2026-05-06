@@ -442,11 +442,11 @@ We immediately deduce inequality \eqref{eqn:krootsumineqmean} by applying \eqref
     + \E{\left|W\right|\left|V+W\right|^{k-1}},
 \]
 which gives
-\[
+\begin{multline*}
     \E{\left|V+W\right|^k} \leq
-    \sqrt[k]{\E{\left|V\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}}
+    \sqrt[k]{\E{\left|V\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}} \\
     + \sqrt[k]{\E{\left|W\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}},
-\]
+\end{multline*}
 whence, dividing by the common factor of the right-hand side,\footnote{If this common factor were zero, inequality~\eqref{eqn:krootsumineqmean} would follow without proof.} inequality~\eqref{eqn:krootsumineqmean} is established for \( k > 1 \).
 It is moreover obvious for \( k = 1 \).
 
