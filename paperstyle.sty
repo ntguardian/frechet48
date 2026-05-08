@@ -30,6 +30,24 @@
 \tolerance=2000
 \hbadness=2000
 
+% --- Bilingual content macros ------------------------------------------------
+% Source files use \frchunk{French}\enchunk{English} pairs interleaved with
+% \bilingualeq{...display math...}. The wrapper opens \begin{paracol}{2} and
+% closes \end{paracol}; chunks fill the columns and \bilingualeq escapes
+% paracol to render math at full page width, then re-enters.
+%
+% In non-bilingual mode \frchunk is silent, \enchunk emits its argument, and
+% \bilingualeq just renders the math.
+\newcommand{\frchunk}[1]{%
+  \ifbilingual #1\switchcolumn\fi
+}
+\newcommand{\enchunk}[1]{%
+  \ifbilingual #1\switchcolumn*\else #1\fi
+}
+\newcommand{\bilingualeq}[1]{%
+  \ifbilingual\end{paracol}#1\begin{paracol}{2}\else #1\fi
+}
+
 % --- Subsubsection numbering: Roman numerals (I, II, III, ...) ---------------
 \renewcommand{\thesubsubsection}{\Roman{subsubsection}}
 

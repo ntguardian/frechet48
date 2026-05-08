@@ -11,12 +11,10 @@
 
 \ifbilingual
   \begin{paracol}{2}
-    \input{tex/fr/Preface}
-    \switchcolumn
-    \input{tex/en/Preface}
+    \input{tex/Preface-content}
   \end{paracol}
 \else
-  \input{tex/en/Preface}
+  \input{tex/Preface-content}
 \fi
 
 \ifcsname ifmainfile\endcsname\else\printbibliography\fi
