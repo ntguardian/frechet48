@@ -1,0 +1,1693 @@
+\frchunk{%
+\section{Les positions typiques}
+}%
+\enchunk{%
+\section{Typical Positions}%
+\label{sec:typical_positions}
+}%
+
+\frchunk{%
+\subsection*{Première définition d'une position typique d'ordre $k$}
+
+En nous plaçant au point de vue exposé page~\pageref{sub:dispersion}, on pourra appeler \textit{position typique d'ordre $k$} d'un élément aléatoire X borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\mathfrak{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$, $\sqrt[k]{\mathfrak{M}(X, a)^k}$, de X avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\mathfrak{M}(X, a)^k$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\mathfrak{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente [\textit{Sur la moyenne d'un élément aléatoire abstrait} (C. R. Acad. Sci., t.~226, 1948, p.~1418-1419)]. On peut définir d'autres positions typiques en partant d'une idée analogue (\textit{Sur une nouvelle définition des positions typiques}, par Maurice Fréchet, mêmes C. R. Acad. Sci., 226, 1948, p.~1419-1420. Cette Note est développée dans deux mémoires en cours d'impression.)}.
+
+Une position équiprobable et une position moyenne ne seront autres alors que des positions typiques d'ordres respectifs 1 et 2.
+
+Il s'agit maintenant de définir les positions typiques d'ordre $k$ de X, de sorte que la définition ait un sens même quand X n'est pas borné en moyenne d'ordre $k$.
+Il faut, de plus, qu'elle se réduise à la précédente quand X est borné en moyenne d'ordre $k$ et que, dans le cas où X est un nombre, elle concorde avec les définitions classiques quand celles-ci sont applicables.
+}%
+\enchunk{%
+\subsection{First definition of a typical position of order \( k \)}%
+\label{sub:first_definition}
+
+From the perspective set out on page~\pageref{sub:metric_spaces}, we may call a \emph{typical position of order \( k \)} of a random element \( X \) bounded in mean of order \( k \) any certain element \( c \) of \( \frfont{D} \), if one exists, such that the mean deviation of order \( k \),
+\[
+    \sqrt[k]{\E{\dist{X}{a}^k}},
+\]
+of \( X \) with a certain element \( a \) attains for \( a = c \) its minimum\footnote{
+    It is clear that in this statement one could replace the mean deviation by \( \E{\dist{X}{a}^k} \).
+    The substitution will be made in one of
+    the later generalizations (e.g., p.~\pageref{sub:specific_natures}).} as \( a \) varies over \( \frfont{D} \).\footnote{Since the writing of this Memoir, Shafik Doss has presented a third definition of the mean position based on a different idea [\textit{Sur la moyenne d'un \'{e}l\'{e}ment al\'{e}atoire abstrait}, C.~R.~Acad.~Sci., t.~226, 1948, p.~1418--1419].
+    Other typical positions can be defined starting from an analogous idea (\textit{Sur une nouvelle d\'{e}finition des positions typiques}, by Maurice Fr\'{e}chet, same C.~R.~Acad.~Sci., t.~226, 1948, p.~1419--1420).
+    This Note is developed in two memoirs in press.}
+
+An equiprobable position and a mean position are nothing other than typical positions of respective orders \( 1 \) and \( 2 \).
+
+It is now a matter of defining typical positions of order \( k \) of \( X \) in such a way that the definition makes sense even when \( X \) is not bounded in mean of order \( k \).
+Moreover, it must reduce to the previous definition when \( X \) is bounded in mean of order \( k \) and, in the case where \( X \) is a number, it must agree with the classical definitions whenever those apply.
+}%
+
+\frchunk{%
+\subsection*{Position typique généralisée}
+
+Pour arriver à cette définition, un moyen classique se présente~: remplacer approximativement X par un élément aléatoire $X_n$ borné en moyenne d'ordre $k$ et assujettir la position typique d'ordre $k$ de X à jouer approximativement le rôle d'une position typique d'ordre $k$ de $X_n$.
+On peut appliquer cette idée de diverses manières.
+Nous adopterons la suivante.
+Pour l'énoncer nous ferons intervenir un élément arbitraire $b$ de $\mathfrak{D}$ dont l'introduction paraît compliquer les choses, mais est due à ce qu'il n'y a, pour un espace distancié quelconque, aucun élément privilégié ne jouant le rôle du zéro.
+
+Soient $a$, $b$ deux éléments certains de $\mathfrak{D}$ l'un, $a$, qu'on fera varier, l'autre, $b$, fixe.
+Désignons par $X_n^b$ un élément identique à X quand $(b, X) \leq n$ et à $b$ dans le cas contraire.
+On a
+\begin{equation*}
+    (X_n^b, a) = \begin{cases} (X, a) & \text{dans le premier cas,} \\ (a, b) & \text{dans le second cas.} \end{cases} \tag{20}
+\end{equation*}
+D'ailleurs dans le premier cas
+\[
+    (X, a) \leq (X, b) + (a, b) \leq n + (a, b).
+\]
+Donc, dans toute épreuve, on a
+\[
+    (X_n^b, a) \leq n + (a, b),
+\]
+d'où
+\begin{equation*}
+    \sqrt[k]{\mathfrak{M}(X_n^b, a)^k} \leq n + (a, b). \tag{21}
+\end{equation*}
+Ainsi l'écart moyen d'ordre $k$ de $X_n^b$ avec $a$
+\[
+    \varphi_{n,b}(a) = \sqrt[k]{\mathfrak{M}(X_n^b, a)^k},
+\]
+est une fonction de $a$ finie quels que soient $a$ et $b$, il a donc une borne inférieure finie $m_{n,b,k} \geq 0$ quand $a$ varie sur $\mathfrak{D}$.
+}%
+\enchunk{%
+\subsection{Generalized typical position}%
+\label{sub:generalized_typical_position}
+
+To arrive at this definition, a classical approach presents itself: approximately replace \( X \) by a random element \( X_n \) bounded in mean of order \( k \), and constrain the typical position of order \( k \) of \( X \) to approximately play the role of a typical position of order \( k \) of \( X_n \).
+This idea can be applied in various ways.
+We will adopt the following.
+To state it, we introduce an arbitrary element \( b \) of \( \frfont{D} \) whose presence appears to complicate matters, but is due to the fact that in an arbitrary metric space no privileged element plays the role of zero.
+
+Let \( a \), \( b \) be two certain elements of \( \frfont{D} \), one, \( a \), to vary, the other, \( b \), fixed.
+Let \( X_n^b \) be an element identical to \( X \) when \( \dist{b}{X} \leq n \) and equal to \( b \) in the contrary case.  We have
+\begin{align}
+    \label{eqn:truncateddist}
+    \dist{X_n^b}{a} = \begin{cases}
+        \dist{X}{a} & \text{in the first case,} \\
+        \dist{a}{b} & \text{in the second case.}
+    \end{cases}
+\end{align}
+Moreover, in the first case,
+\[
+    \dist{X}{a} \leq \dist{X}{b} + \dist{a}{b} \leq n + \dist{a}{b}.
+\]
+Hence in every trial,
+\[
+    \dist{X_n^b}{a} \leq n + \dist{a}{b},
+\]
+whence
+\begin{align}
+    \label{eqn:truncatedmeanbound}
+    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + \dist{a}{b}.
+\end{align}
+
+Thus the mean deviation of order \( k \) of \( X_n^b \) with \( a \),
+\[
+    \varphi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
+\]
+is a finite function of \( a \) for any \( a \) and \( b \); it therefore has a finite lower bound \( m_{n,b,k} \geq 0 \) as \( a \) varies over \( \frfont{D} \).
+}%
+
+\frchunk{%
+\subsection*{Deuxième définition}
+
+Nous appellerons position typique d'ordre $k$ de X tout élément certain $\bar{\delta}$ de $\mathfrak{D}$, indépendant de $b$ et de $n$, tel que
+\[
+    \lim_{n \to \infty} \bigl[\mathfrak{M}(X_n^b, \bar{\delta})^k - (m_{n,b,k})^k\bigr] = 0.
+\]
+
+On peut se demander quelles sont les relations de cette deuxième définition avec la première.
+Nous allons démontrer que la première est un cas particulier de la seconde.
+La comparaison ne peut se faire que quand la première définition a un sens, c'est-à-dire quand X est borné en moyenne d'ordre $k$.
+Notons d'abord que dans ce cas $\varphi_{n,b}(a)$ converge uniformément vers $\varphi(a) = \sqrt[k]{\mathfrak{M}(X, a)^k}$ lorsque $a$ varie sur $\mathfrak{D}$.
+Car, on a
+\begin{equation*}
+    |\varphi(a) - \varphi_{n,b}(a)| = \left|\sqrt[k]{\mathfrak{M}(X, a)^k} - \sqrt[k]{\mathfrak{M}(X_n^b, a)^k}\right| \leq \sqrt[k]{\mathfrak{M}(X, X_n^b)^k}, \tag{22}
+\end{equation*}
+en vertu de~(9).
+
+Or si $g(x)$ est la fonction de répartition de la variable aléatoire $(X, b)^k$, puisque $(X, X_n^b) = 0$ si $(X, b)^k < n^k$ et $(X, X_n^b)^k = (X, b)^k$ dans le cas contraire, on a
+\[
+    \mathfrak{M}(X, X_n^b)^k = \int_{n^k}^{+\infty} x \, dg(x),
+\]
+et le second membre tend vers zéro avec $\frac{1}{n}$, puisque dans le cas actuel nous supposons fini $\int_0^{+\infty} x \, dg(x) = \mathfrak{M}(X, b)^k$.
+
+Comme d'ailleurs le second membre de~(22) est indépendant de $a$, on voit bien que la convergence de $\varphi_{n,b}(a)$ vers $\varphi(a)$ est uniforme.
+Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\varphi(a)$.
+C'est une conséquence connue de la convergence uniforme.
+Rappelons sa démonstration~: on vient de prouver que
+\[
+    |\varphi(a) - \varphi_{n,b}(a)| \leq \varepsilon_{n,b},
+\]
+où $\varepsilon_{n,b}$ indépendant de $a$, tend vers zéro avec $\frac{1}{n}$.
+On a donc
+\[
+    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \varepsilon_{n,b},
+\]
+d'où
+\[
+    m_k \leq m_{n,b,k} + \varepsilon_{n,b};
+\]
+de même
+\[
+    m_{n,b,k} \leq m_k + \varepsilon_{n,b},
+\]
+d'où
+\[
+    m_k = \lim_{n \to \infty} m_{n,b,k}.
+\]
+
+D'après ce qui précède, on a, quel que soit l'élément certain $\gamma$ de $\mathfrak{D}$,
+\[
+    \lim_{n \to \infty} \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr| = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+\]
+Donc si $\gamma$ est une position typique d'ordre $k$ de X, 1° au sens de la première définition, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la deuxième~; 2° au sens de la deuxième, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la première définition.
+
+En résumé, dans le cas où X est borné en moyenne d'ordre $k$, les deux ensembles de ses positions typiques d'ordre $k$ aux sens respectifs de la première et de la deuxième définition, sont identiques.
+En particulier ils sont vides en même temps.
+La première définition est bien exactement équivalente, lorsqu'elle est applicable, à la deuxième dont elle est un cas particulier.
+}%
+\enchunk{%
+\subsection{Second definition}%
+\label{sub:second_definition}
+
+We will call a \emph{typical position of order \( k \)} of \( X \) any certain element \( \delta \) of \( \frfont{D} \), independent of \( b \) and \( n \), such that
+\[
+    \liminf_{n \to \infty} \bigl[\E{\dist{X_n^b}{\delta}^k} - (m_{n,b,k})^k\bigr] = 0.
+\]
+
+One may ask about the relationship between this second definition and the first.  We will show that the first is a special case of the second.
+The comparison can only be made when the first definition has meaning, i.e., when \( X \) is bounded in mean of order \( k \).
+Note first that in this case \( \varphi_{n,b}(a) \) converges uniformly to \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
+Indeed, we have
+\begin{align}
+    \label{eqn:truncatedmeanapprox}
+    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr|
+    = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr|
+    \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}},
+\end{align}
+by virtue of \eqref{eqn:rvrootsquaremeandistineqgeneralk}.
+
+Now if \( g(x) \) is the distribution function of the random variable
+\( \dist{X}{b}^k \), since \( \dist{X}{X_n^b} = 0 \) if \( \dist{X}{b}^k < n^k
+\) and \( \dist{X}{X_n^b}^k = \dist{X}{b}^k \) in the contrary case, we have
+\[
+    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, dg(x),
+\]
+and the right-hand side tends to zero with \( \frac{1}{n} \), since in the present case we assume \( \int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k} \) is finite.
+
+Since moreover the right-hand side of \eqref{eqn:truncatedmeanapprox} is independent of \( a \), we see that the convergence of \( \varphi_{n,b}(a) \) to \( \varphi(a) \) is uniform.
+It follows that \( m_{n,b,k} \) tends to the lower bound \( m_k \) of \( \varphi(a) \).
+This is a well-known consequence of uniform convergence.
+Recall its proof: we have just shown that
+\[
+    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr| \leq \varepsilon_{n,b},
+\]
+where \( \varepsilon_{n,b} \), independent of \( a \), tends to zero with \( \frac{1}{n} \).
+We therefore have
+\[
+    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \varepsilon_{n,b},
+\]
+whence \( m_k \leq m_{n,b,k} + \varepsilon_{n,b} \); likewise
+\( m_{n,b,k} \leq m_k + \varepsilon_{n,b} \), whence
+\( m_k = \lim_{n \to \infty} m_{n,b,k} \).
+
+From the foregoing, for any certain element \( \gamma \) of \( \frfont{D} \),
+\[
+    \lim_{n \to \infty}
+    \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr|
+    = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+\]
+Therefore, if \( \gamma \) is a typical position of order \( k \) of \( X \): (1°) in the sense of the first definition, the left-hand limit is zero, so the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the second; (2°) in the sense of the second definition, the left-hand limit is zero, the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the first.
+
+In summary, when \( X \) is bounded in mean of order \( k \), the two sets of its typical positions of order \( k \) in the respective senses of the first and second definitions are identical.
+In particular, they are empty at the same time.
+ The first definition is exactly equivalent, when applicable, to the second, of which it is a special case.
+}%
+
+\frchunk{%
+\subsection*{Autre forme de la seconde définition}
+
+La meilleure manière d'étendre la première définition au cas où X n'est pas borné en moyenne d'ordre $k$ serait sans doute de définir un nouvel écart moyen de deux éléments aléatoires X, Y tel qu'il reste fini non seulement quand l'écart moyen d'ordre $k$ est fini, mais encore dans certains cas plus généraux et d'appliquer la première définition à cet écart.
+Si l'on prend pour Y un élément certain $a$ de $\mathfrak{D}$, le nouvel écart de X et de $a$ serait une fonction $h(a)$ de X et une position typique de X serait un élément certain $\gamma$ tel que $h(\gamma)$ soit le minimum de $h(a)$.
+Pour que $h(a)$ ait bien le caractère d'un écart il faudrait qu'il se réduise à $(c, a)$ dans le cas particulier où X se réduit à un élément certain, $c$, de $\mathfrak{D}$.
+Pour généraliser la première définition, il faudrait choisir cet écart de sorte que dans le cas où X est borné en moyenne d'ordre $k$, les deux définitions coïncident.
+Il serait intéressant de chercher un tel écart ou simplement de chercher s'il est possible qu'il existe un tel écart.
+
+Comme première tentative dans cette voie, on peut définir une telle fonction, quand on néglige la condition posée plus haut pour le cas de $X = c$, en donnant une autre forme à la seconde définition.
+
+Considérons la différence
+\[
+    h_{nb}(a) = \mathfrak{M}(X_n^b, a)^k - (m_{nkb})^k.
+\]
+Cette fonction est évidemment $\geq 0$.
+Nous appellerons $h_b(a)$ la plus petite des limites de $h_{nb}(a)$ quand $n \to \infty$.
+Pour tout $a$ de $\mathfrak{D}$, $h_b(a)$ sera finie ou infinie mais $\geq 0$.
+
+S'il existe un élément certain $\gamma^{(k)}$ de $\mathfrak{D}$ indépendant de $b$ et tel que $h_b(\gamma^{(k)}) = 0$, nous l'appellerons position typique d'ordre $k$ de X.
+Il est clair que cet élément $\gamma^{(k)}$ réalise le minimum d'une fonction $h_b(a)$, qui, sans être exactement de la nature d'un écart entre X et $a$, reflète assez bien (sinon dans sa valeur absolue, du moins dans ses variations avec $a$) l'idée intuitive qu'on peut se faire d'un tel écart.
+D'autre part, il est bien évident que cette définition est entièrement équivalente à la seconde définition (donnée p.~\pageref{sub:second_definition}).
+
+\medskip\noindent\textit{Remarque.} ---
+On aurait pu penser plus naturel de faire intervenir dans les deux formes de la seconde définition l'écart moyen d'ordre $k$, $\sqrt[k]{\mathfrak{M}(X_n^b, a)^k}$ et non $\mathfrak{M}(X_n^b, a)^k$.
+Nous verrons, page~\pageref{sub:specific_natures}, qu'une telle substitution ne peut être admise.
+}%
+\enchunk{%
+\subsection{Another form of the second definition}%
+\label{sub:another_form_second_def}
+
+The best way to extend the first definition to the case where \( X \) is not bounded in mean of order \( k \) would no doubt be to define a new mean deviation of two random elements \( X \), \( Y \) such that it remains finite not only when the mean deviation of order \( k \) is finite, but also in certain more general cases, and to apply the first definition to this deviation.
+If one takes for \( Y \) a certain element \( a \) of \( \frfont{D} \), the new deviation of \( X \) and \( a \) would be a function \( h(a) \), and a typical position of \( X \) would be a certain element \( \gamma \) such that \( h(\gamma) \) is the minimum of \( h(a) \).
+For \( h(a) \) to properly have the character of a deviation, it would need to reduce to \( \dist{c}{a} \) in the special case where \( X \) reduces to a certain element \( c \) of \( \frfont{D} \).
+To generalize the first definition, one would need to choose this deviation such that when \( X \) is bounded in mean of order \( k \), the two definitions coincide.
+It would be interesting to find such a deviation, or simply to determine whether one exists.
+
+As a first attempt in this direction, one can define such a function — neglecting the condition stated above for the case \( X = c \) — by giving another form to the second definition.
+
+Consider the difference
+\[
+    h_{nb}(a) = \E{\dist{X_n^b}{a}^k} - (m_{n,k,b})^k.
+\]
+This function is obviously \( \geq 0 \).
+We will call \( h_b(a) \) the smallest limit of \( h_{nb}(a) \) as \( n \to \infty \).
+For every \( a \) in \( \frfont{D} \), \( h_b(a) \) will be finite or infinite but \( \geq 0 \).
+
+If there exists a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), independent of \( b \), such that \( h_b(\gamma^{(k)}) = 0 \), we will call it a typical position of order \( k \) of \( X \).
+It is clear that this element realizes the minimum of a function \( h_b(a) \) which, without being exactly the nature of a deviation between \( X \) and \( a \), reflects quite well — if not in its absolute value, at least in its variations with \( a \) — the intuitive idea one can form of such a deviation.
+Moreover, it is clear that this definition is entirely equivalent to the second definition (given on p.~\pageref{sub:second_definition}).
+
+\begin{remark*}
+One might have thought it more natural to use, in both forms of the second definition, the mean deviation of order \( k \), \( \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \), rather than \( \E{\dist{X_n^b}{a}^k} \).
+We will see on page~\pageref{par:sqrtmodification} that such a substitution cannot be accepted.
+\end{remark*}
+}%
+
+\frchunk{%
+\subsection*{Définition auxiliaire}
+
+Une interprétation de notre exposé intuitif de la page~\pageref{sub:first_definition} qui aurait pu paraître plus naturelle que celle qui a conduit à la seconde définition, est celle qui conduit à ce que nous appellerons une définition auxiliaire d'une position typique d'ordre $k$ de X~: c'est un élément certain $\gamma^{(k)}$ de $\mathfrak{D}$ indépendant de $b$ et qui est la limite\footnote{Bien entendu, on dit que $\gamma_n^{(k)} \to \gamma^{(k)}$ si la distance $(\gamma_n^{(k)}, \gamma^{(k)}) \to 0$ avec $\frac{1}{n}$.} quand $n \to \infty$ d'une position typique d'ordre $k$, $\gamma_n^{(k)}$, de $X_n^b$.
+
+Cette définition est même celle que nous avons adoptée de préférence dans un mémoire\footnote{\textit{Nouvelles définitions de la valeur moyenne et des valeurs équiprobables d'un nombre aléatoire} (Ann. Scient. Université de Lyon, 3\textsuperscript{e} série, 1946, section~A, p.~5-26).} consacré à la traduction des résultats actuels dans le cas où X est un nombre.
+Car, dans ce cas, $X_n^b$ qui est borné dans l'ensemble des épreuves, a toujours au moins une valeur typique d'ordre $k$.
+Mais quand X se déplace dans un espace $\mathfrak{D}$ dont on sait seulement qu'il est distancié, l'existence des $\gamma_n^{(k)}$ n'est pas assurée, comme nous l'avons vu, page~\pageref{sub:dispersion}.
+De sorte que, non seulement, on ne peut dire que la définition auxiliaire soit équivalente à la seconde définition, mais on ne peut même pas dire que ce soit strictement une généralisation de la première définition.
+
+Cependant, si X est borné en moyenne d'ordre $k$ et s'il existe une position typique d'ordre $k$, $\gamma^{(k)}$ de X au sens de la définition auxiliaire, il en existera aussi au moins une au sens de la première définition, à savoir précisément $\gamma^{(k)}$.
+
+En effet on a, d'après~(9),
+\begin{multline*}
+    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right|
+    = \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - \sqrt[k]{\mathfrak{M}(X_n^b, \gamma_n^{(k)})^k}\right| \\
+    \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
+\end{multline*}
+
+La limite du premier membre est donc nulle~; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
+\[
+    \sqrt[k]{\mathfrak{M}(X, \gamma^{(k)})^k} - m_k.
+\]
+
+Donc $\gamma^{(k)}$ réalise bien le minimum $(m_k)^k$ de $\mathfrak{M}(X, a)^k$ quand $a$ varie sur $\mathfrak{D}$.
+
+La réciproque n'est pas vraie, d'abord parce que nous ne savons pas si les $\gamma_n^{(k)}$ existent, ni ensuite, quand ils existent, s'ils convergent.
+Même si X a au moins une position typique au sens de la définition auxiliaire et est borné en moyenne d'ordre $k$, on peut seulement dire que l'ensemble des positions typiques d'ordre $k$ de X au sens auxiliaire est \textit{compris} dans l'ensemble de celles au sens de la première définition.
+}%
+\enchunk{%
+\subsection{Auxiliary definition}%
+\label{sub:auxiliary_definition}
+
+An interpretation of our intuitive exposition on page~\pageref{sub:first_definition} that might have appeared more natural than the one leading to the second definition is the one leading to what we will call an \emph{auxiliary definition} of a typical position of order \( k \) of \( X \): it is a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), independent of \( b \), that is the limit\footnote{Of course, we say \( \gamma_n^{(k)} \to \gamma^{(k)} \) if the distance \( \dist{\gamma_n^{(k)}}{\gamma^{(k)}} \to 0 \) with \( \frac{1}{n} \).} as \( n \to \infty \) of a typical position of order \( k \), \( \gamma_n^{(k)} \), of \( X_n^b \).
+
+This definition is in fact the one we adopted as preferable in a memoir \parencite{frechet46} devoted to translating the current results to the case where \( X \) is a number.
+For in that case, \( X_n^b \), which is bounded across all trials, always has at least one typical value of order \( k \).
+ But when \( X \) moves in a space \( \frfont{D} \) known only to be metric, the existence of the \( \gamma_n^{(k)} \) is not guaranteed, as we saw on page~\pageref{sub:metric_spaces}.
+ Therefore, not only can one not say that the auxiliary definition is equivalent to the second definition, but one cannot even say that it is strictly a generalization of the first definition.
+
+However, if \( X \) is bounded in mean of order \( k \) and there exists a typical position of order \( k \), \( \gamma^{(k)} \), of \( X \) in the sense of the auxiliary definition, then there will also exist at least one in the sense of the first definition, namely \( \gamma^{(k)} \) itself.
+
+Indeed, from \eqref{eqn:rvrootsquaremeandistineqgeneralk},
+\begin{align*}
+    &\left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - m_{n,k,b}\right| \\
+    &= \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}}
+      - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right|
+    \leq \sqrt[k]{\E{\dist{\gamma^{(k)}}{\gamma_n^{(k)}}^k}} \to 0.
+\end{align*}
+The limit of the left-hand side is therefore zero; and from page~\pageref{sub:second_definition}, this is also
+\[
+    \sqrt[k]{\E{\dist{X}{\gamma^{(k)}}^k}} - m_k.
+\]
+Hence \( \gamma^{(k)} \) does indeed realize the minimum \( (m_k)^k \) of \( \E{\dist{X}{a}^k} \) as \( a \) varies over \( \frfont{D} \).
+
+The converse is not true: first, because we do not know whether the \( \gamma_n^{(k)} \) exist, and then, when they do, whether they converge.
+Even if \( X \) has at least one typical position in the sense of the auxiliary definition and is bounded in mean of order \( k \), one can only say that the set of typical positions of order \( k \) of \( X \) in the auxiliary sense is \emph{contained in} the set of those in the sense of the first definition.
+}%
+
+\frchunk{%
+\subsection*{Les positions typiques d'éléments aléatoires de diverses natures particulières}
+}%
+\enchunk{%
+\subsection{Typical positions of random elements of specific natures}%
+\label{sub:specific_natures}
+}%
+
+\frchunk{%
+\subsubsection{Cas où X est un nombre}
+
+Pour que les considérations précédentes aient une base solide, il faut qu'elles se raccordent de façon satisfaisante dans le cas où X est un nombre aléatoire [et bien entendu en prenant dans ce cas $(X, Y) = |X - Y|$] avec la théorie classique des nombres aléatoires.
+}%
+\enchunk{%
+\subsubsection{Case where \( X \) is a number}%
+\label{ssub:x_a_number}
+
+For the preceding considerations to have a solid foundation, they must connect satisfactorily to the classical theory of random numbers in the case where \( X \) is a random number — taking of course \( \dist{X}{Y} = |X - Y| \) in this case.
+}%
+
+\frchunk{%
+\topic{Valeurs équiprobables}
+Nous avons montré ailleurs\footnote{Voir la note~(2), p.~\pageref{sub:auxiliary_definition}.} que si X est un nombre aléatoire, sa valeur équiprobable ou son segment équiprobable au sens des deux formes de la seconde définition des valeurs typiques d'ordres 1 le sont aussi en son sens classique et inversement, autrement dit que les deux définitions sont alors équivalentes.
+Elles ne sont, au contraire, équivalentes à la définition auxiliaire que lorsqu'il n'y a qu'une valeur équiprobable.
+Dans le cas où, de plus, l'écart moyen de X est fini (X borné en moyenne), on sait déjà depuis longtemps que la définition d'une valeur équiprobable au sens classique est équivalente à la première de la page~\pageref{sub:first_definition}.
+Donc, dans ce dernier cas, les quatre définitions sont équivalentes.
+}%
+\enchunk{%
+\topic{Equiprobable values} We have shown elsewhere \parencite{frechet46} that if \( X \) is a random number, its equiprobable value or equiprobable segment, in the sense of both forms of the second definition for typical values of order~\( 1 \), is also such in the classical sense, and vice versa — that is, the two definitions are equivalent in this case. They are equivalent to the auxiliary definition, by contrast, only when there is a unique equiprobable value. In the case where, moreover, the mean deviation of \( X \) is finite (\( X \) bounded in mean), the classical definition of an equiprobable value has long been known to be equivalent to the first definition on page~\pageref{sub:first_definition}. In this last case, therefore, the four definitions are equivalent.
+}%
+
+\frchunk{%
+\topic{Valeur moyenne}
+Dans le même cas où X est un nombre aléatoire, nous avons montré que s'il existe une position moyenne $\mathfrak{M}X$, au sens classique, c'est-à-dire si, en posant $F(x) = \text{Prob.}[X < x]$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\mathfrak{M}X$.
+
+Quand on ne sait pas s'il existe une position moyenne $\bar{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, dF(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x)$ existe et soit unique) et alors $\bar{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\bar{X}$.
+Mais il ne suffit pas que la valeur principale existe pour que la position moyenne au sens de la seconde définition existe.
+
+En effet, on a
+\begin{align*}
+    \psi_{n,b}(a) = \mathfrak{M}|X_n^b - a|^2 &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x) + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) = (a - R_n)^2 + m_{n,b}^2,
+\end{align*}
+avec
+\[
+    R_n = \int_{b-n}^{b+n} x \, dF(x) + \int_{-\infty}^{b-n} b \, dF(x) + \int_{b+n}^{+\infty} b \, dF(x),
+\]
+et, pour qu'il existe $\bar{X}$ tel que
+\[
+    0 = \lim_{n \to \infty} [\psi_{n,b}(\bar{X}) - m_{n,b}^2] = \lim_{n \to \infty} [\bar{X} - R_n]^2,
+\]
+il faut que $R_n$ tende vers une limite indépendante de $b$ quand $n \to \infty$ --- et alors cette limite sera $\bar{X}$.
+
+De sorte que pour que la définition de la moyenne à notre nouveau sens coïncide avec la définition de la moyenne par l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$, il faut et il suffit que cette intégrale soit définie, comme plus haut, comme la limite (indépendante de $b$) de $R_n$, ou plus simplement (puisque les deux derniers termes de $R_n$ tendent vers zéro) de l'intégrale
+\[
+    J_n = \int_{b-n}^{b+n} x \, dF(x).
+\]
+
+Dans le mémoire cité plus haut, nous avons donné deux exemples montrant que cette nouvelle définition de la moyenne est effectivement plus stricte que la définition de l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ par sa valeur principale et moins stricte que la définition classique qui exige sa convergence absolue.
+On peut dire que la valeur moyenne de X à notre nouveau sens est la valeur \textit{superprincipale} de $\int_{-\infty}^{+\infty} x \, dF(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, dF(x)$.
+
+On pourrait avoir l'idée de modifier la seconde définition en exigeant que soit infiniment petit avec $\frac{1}{n}$ non pas
+\[
+    \mathfrak{M}(X_n^b - a)^2 - (m_{nb})^2,
+\]
+mais
+\[
+    \sqrt{\mathfrak{M}(X_n^b - a)^2} - m_{nb}.
+\]
+
+Dans le même mémoire nous avons montré que si X n'est pas borné en moyenne d'ordre~2 et a pourtant une moyenne au sens classique ou même au sens de notre première définition, la modification en question de la seconde définition conduirait à considérer \textit{tout} nombre certain $a$ comme une valeur moyenne à ce nouveau sens.
+Cette modification ne peut donc être retenue.
+
+Remarquons enfin que la fonction
+\[
+    h_{n,b}(a) = \mathfrak{M}(X_n^b, a)^k - (m_{nkb})^k,
+\]
+considérée page~\pageref{sub:auxiliary_definition}, a ici pour $k = 2$, la valeur $(a - R_n)^2$.
+De sorte que lorsque X a une valeur moyenne $\bar{X}$ au sens de notre seconde définition, $R_n$ tendant vers $\bar{X}$, $h_{n,b}(a)$ a bien une limite
+\[
+    h(a) = (a - \bar{X})^2.
+\]
+
+Ainsi, même quand X n'est pas borné en moyenne quadratique (c'est-à-dire quand $\int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty$), on peut dire que $\bar{X}$ réalise le minimum d'une certaine fonction de $a$, $h(a)$, jouant presque le rôle du carré d'un écart entre X et $a$ ou, tout au moins, le rôle de la «~partie finie~» de l'intégrale $\int_{-\infty}^{+\infty} (x - a)^2 \, dF(x)$ dans le langage de M.~Hadamard.
+}%
+\enchunk{%
+\topic{Mean value} In the same case where \( X \) is a random number, we have shown \parencite{frechet46} that if there exists a mean position \( \E{X} \), in the classical sense — that is, if setting \( F(x) = \Prob{X < x} \), the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) is absolutely convergent — then there exists a mean position in the sense of our second definition, as in the sense of the auxiliary definition; it is unique and equals \( \E{X} \).
+
+When it is not known whether there exists a mean position \( \typpos{X} \) in the classical sense, for one to exist in the sense of the second definition (or of the auxiliary definition, which is here equivalent), it is necessary and sufficient that the Cauchy principal value of \( \int_{-\infty}^{+\infty} x \, dF(x) \) exist — that is, that \( \lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x) \) exist and be unique — in which case \( \typpos{X} \) equals this principal value, so there is only one such \( \typpos{X} \).
+But the existence of the principal value does not suffice for the mean position in the sense of the second definition to exist.
+
+Indeed, one has
+\begin{align*}
+    \varphi_{n,b}(a) &= \E{\bigl(X_n^b - a\bigr)^2} \\
+    &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    &= (a - R_n)^2 + m_{n,b}^2,
+\end{align*}
+with
+\[
+    R_n = \int_{b-n}^{b+n} x \, dF(x)
+    + \int_{-\infty}^{b-n} b \, dF(x)
+    + \int_{b+n}^{+\infty} b \, dF(x),
+\]
+and for there to exist \( \typpos{X} \) such that
+\[
+    0 = \lim_{n \to \infty}\bigl[\varphi_{n,b}(\typpos{X}) - m_{n,b}^2\bigr]
+    = \lim_{n \to \infty}(\typpos{X} - R_n)^2,
+\]
+it is necessary that \( R_n \) tend to a limit independent of \( b \) as \( n \to \infty \) — and this limit will then be \( \typpos{X} \).
+
+Thus, for the definition of the mean in our new sense to coincide with the definition of the mean via the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \), it is necessary and sufficient that this integral be defined, as above, as the limit (independent of \( b \)) of \( R_n \), or more simply (since the last two terms of \( R_n \) tend to zero) as the limit of the integral
+\[
+    J_n = \int_{b-n}^{b+n} x \, dF(x).
+\]
+
+In the memoir cited above, we gave two examples showing that this new definition of the mean is strictly broader than the definition of the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) by its principal value, and stricter than the classical definition which requires absolute convergence.
+One can say that the mean value of \( X \) in our new sense is the \emph{superprincipal value} of \( \int_{-\infty}^{+\infty} x \, dF(x) \), meaning the limit (assumed unique and independent of \( b \)) of \( \int_{b-n}^{b+n} x \, dF(x) \).
+
+\label{par:sqrtmodification}%
+One might consider modifying the second definition by requiring that it be infinitely small with \( \frac{1}{n} \), not
+\[
+    \E{\bigl(X_n^b - a\bigr)^2} - (m_{nb})^2,
+    \quad\text{but}\quad
+    \sqrt{\E{\bigl(X_n^b - a\bigr)^2}} - m_{nb}.
+\]
+In the same memoir we showed that if \( X \) is not bounded in mean of order~\( 2 \) but has a mean in the classical sense or even in the sense of our first definition, this modification of the second definition would lead one to consider every certain number \( a \) as a mean value in this new sense.
+This modification cannot therefore be adopted.
+
+Note finally that the function \( h_{n,b}(a) = \E{\dist{X_n^b}{a}^k} - (m_{n,k,b})^k \), considered on page~\pageref{sub:another_form_second_def}, has here for \( k = 2 \) the value \( (a - R_n)^2 \).
+So when \( X \) has a mean value \( \typpos{X} \) in the sense of our second definition, with \( R_n \to \typpos{X} \), \( h_{n,b}(a) \) has the limit
+\[
+    h(a) = (a - \typpos{X})^2.
+\]
+Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty \) — one can say that \( \typpos{X} \) realizes the minimum of a certain function of \( a \), \( h(a) \), playing almost the role of the square of a deviation between \( X \) and \( a \), or at the very least the role of the ``finite part'' of the integral \( \int_{-\infty}^{+\infty} (x - a)^2 \, dF(x) \) in the sense of M.~Hadamard.
+}%
+
+\frchunk{%
+\subsubsection{Cas de l'espace cartésien}
+
+Un point aléatoire X de l'espace cartésien à $r$ dimensions est défini par ses $r$ coordonnées $X_1, \ldots, X_r$~; avec des notations évidentes, la distance y est définie par
+\[
+    (X, Y) = \sqrt{[X_1 - Y_1]^2 + \ldots + [X_r - Y_r]^2}.
+\]
+
+\medskip\noindent\textbf{1. Position moyenne.} ---
+Pour définir la position moyenne de X, on considère d'abord la quantité
+\[
+    \mathfrak{M}(X, a)^2 = \mathfrak{M}(X_1 - a_1)^2 + \ldots + \mathfrak{M}(X_r - a_r)^2;
+\]
+où $a_1, \ldots, a_r$ sont les coordonnées d'un point certain $a$, dans le cas où X est quadratiquement borné en moyenne, c'est-à-dire où $\mathfrak{M}(X, b)^2$ est fini pour tout point certain $b$.
+En prenant pour $b$ l'origine, on voit que c'est le cas où $\mathfrak{M}X_1^2, \ldots, \mathfrak{M}X_r^2$ sont finis.
+Dans ce cas, $\mathfrak{M}X_1, \ldots, \mathfrak{M}X_r$ existent au sens classique et l'on a
+\[
+    \mathfrak{M}(X, a)^2 = (a_1 - \mathfrak{M}X_1)^2 + \ldots + (a_r - \mathfrak{M}X_r)^2 + m,
+\]
+où $m$ est indépendant de $a$.
+
+Alors $\mathfrak{M}(X, a)^2$ atteint son minimum pour $a \equiv \bar{X}$ où $\bar{X}$ a les coordonnées
+\[
+    a_1 = \mathfrak{M}X_1, \ldots, a_r = \mathfrak{M}X_r,
+\]
+et pour ce point seulement~: le point moyen est le point de coordonnées moyennes.
+
+Passons au cas où X n'est pas quadratiquement borné en moyenne.
+Avec les notations déjà employées, $X^{n,b}$ (où $b$ est un point certain de coordonnées $b_1, \ldots, b_r$) est un point aléatoire pour lequel $\mathfrak{M}(X^{n,b}, a)^2$ est fini.
+Par suite cette quantité a quand $a$ varie un minimum fini $m_{n,b}^2$.
+Il s'agit d'étudier un cas où notre définition générale s'applique, c'est-à-dire, il s'agit de chercher s'il existe un point certain $\gamma$, $(\gamma_1, \ldots, \gamma_r)$, indépendant de $b$ et de $n$ et tel que
+\[
+    \mathfrak{M}(X^{n,b}, \gamma)^2 - m_{n,b}^2 = (\gamma_1 - \mathfrak{M}X_1^{n,b})^2 + \ldots + (\gamma_r - \mathfrak{M}X_r^{n,b})^2,
+\]
+tende vers zéro avec $\frac{1}{n}$.
+Il faut donc que
+\[
+    \mathfrak{M}X_1^{n,b}, \ldots, \mathfrak{M}X_r^{n,b},
+\]
+tendent vers des limites respectives, $\gamma_1, \ldots, \gamma_r$ indépendantes de $b$.
+
+Si donc, il y a à notre sens une position moyenne $\bar{X} = \gamma$, de coordonnées $\gamma_1, \ldots, \gamma_r$, \textit{il n'y en a qu'une} et elle est donnée par
+\[
+    \gamma_1 = \lim_{n \to \infty} \mathfrak{M}X_1^{n,b}, \ldots, \gamma_r = \lim_{n \to \infty} \mathfrak{M}X_r^{n,b}.
+\]
+
+Et réciproquement si ces dernières limites existent et sont indépendantes de $b$, il y a une position moyenne de X à notre sens et il n'y en a qu'une dont les coordonnées sont égales à ces limites.
+
+Notons qu'ici $b$ est un point et non un nombre, de sorte qu'on ne peut encore dire que ces limites sont $\mathfrak{M}X_1, \ldots, \mathfrak{M}X_r$.
+
+La définition de $X_1^{n,b}$, qui fait intervenir aussi les valeurs de $X_2, \ldots, X_n$ par la considération de $(b, X)$, est complexe.
+Pour simplifier, considérons le nombre aléatoire $Y_k^{n,b}$ égal à $X_k$ quand $|X_k - b_k| \leq n$ et à $b_k$ dans le cas contraire\footnote{C'est $Y_k^{n,b}$ et non $X_k^{n,b}$, que la définition de la page~\pageref{sub:second_definition} ferait intervenir pour la détermination de $\bar{X}_k$.}.
+Alors $|X_k^{n,b} - Y_k^{n,b}|$ ne sera différent de zéro que si l'on a à la fois
+\[
+    |X_k - b_k| \leq n, \quad (b, X) > n,
+\]
+ou à la fois
+\[
+    n < |X_k - b_k| \quad \text{et} \quad (b, X) \leq n.
+\]
+
+Le dernier cas ne peut se présenter puisque $|X_k - b_k| \leq (b, X)$.
+On voit alors qu'on a
+\[
+    |X_k^{n,b} - Y_k^{n,b}| \leq Z_k,
+\]
+où $Z_k$ n'est différent de zéro que si $(b, X) > n$, cas où l'on peut le prendre égal à $(b, X)$.
+
+Or supposons que $X_1, \ldots, X_r$ aient chacun une moyenne $\bar{X}_1, \ldots, \bar{X}_r$ au sens classique.
+Alors $|X_1|, \ldots, |X_r|$ ou aussi $|X_1 - b_1|, \ldots, |X_r - b_r|$ auront aussi une moyenne finie et par suite aussi, aura une moyenne finie la quantité
+\[
+    (b, X) \leq |X_1 - b_1| + \ldots + |X_r - b_r|.
+\]
+
+Soit
+\[
+    g(t) = \text{Prob}\bigl[(b, X) < t\bigr].
+\]
+
+On aura
+\begin{equation*}
+    |\mathfrak{M}X_k^{n,b} - \mathfrak{M}Y_k^{n,b}| \leq \mathfrak{M}|X_k^{n,b} - Y_k^{n,b}| \leq \mathfrak{M}Z_k = \int_n^{+\infty} t \, dg(t). \tag{30}
+\end{equation*}
+
+Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, dg(t) = \mathfrak{M}(b, X)$, est fini.
+Donc le dernier membre de~(30) tend vers zéro avec $\frac{1}{n}$.
+Or dans le cas actuel si $X_k$ a une valeur moyenne à notre sens, $\mathfrak{M}Y_k^{n,b} \to \bar{X}_k$.
+
+Donc $\mathfrak{M}X_k^{n,b}$ tend aussi vers $\bar{X}_k$.
+
+En résumé quand les coordonnées $X_1, \ldots, X_r$ du point aléatoire X ont respectivement des moyennes $\bar{X}_1, \ldots, \bar{X}_r$ au sens classique, le point aléatoire X a une position moyenne et une seule, $\bar{X}$, à notre sens et les coordonnées de $\bar{X}$ sont les valeurs moyennes, aussi à notre sens, des coordonnées de X.
+
+\medskip\noindent\textit{Remarque.} ---
+Il est évidemment plus rapide de poser \textit{a priori} et par définition que la position moyenne d'un point aléatoire est le point dont les coordonnées sont les moyennes des coordonnées du point aléatoire.
+On trouvera peut-être, néanmoins, qu'il était intéressant de justifier cette définition analytiquement en la déduisant d'un principe général applicable non seulement aux points aléatoires mais aux éléments de nature quelconque.
+Et ceci d'autant mieux que ces deux façons de procéder appliquées à des éléments de nature importante peuvent donner des résultats discordants, comme on le montrera plus loin (p.~\pageref{ssub:discordant_example}).
+
+\medskip\noindent\textbf{2. Positions équiprobables.} ---
+Nous n'en dirons que quelques mots en les considérant comme cas particuliers ($k = 1$) des positions moyennes d'ordre $k$.
+
+Nous avons déjà montré par l'exemple de la valeur équiprobable d'un nombre aléatoire qu'il peut y avoir dans un espace cartésien, plus d'une position moyenne d'ordre $k$.
+Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un point aléatoire X d'un espace cartésien, au moins quand ce point est borné en moyenne d'ordre $k$, c'est-à-dire quand $\varphi(a) = \sqrt[k]{\mathfrak{M}(X, a)^k}$ est fini pour chaque point certain $a$.
+
+En effet, notons d'abord que $\varphi(a)$ est continu.
+Cela résulte de ce que d'après~(9)
+\[
+    |\varphi(a) - \varphi(b)| \leq (a, b).
+\]
+Mais on a de même
+\[
+    |(a, b) - \sqrt[k]{\mathfrak{M}(X, a)^k}| \leq \sqrt[k]{\mathfrak{M}(X, b)^k}, \quad \varphi(a) \geq (a, b) - \varphi(b).
+\]
+
+Si donc, on prend $a$ assez loin pour que
+\[
+    (a, b) \geq 2\varphi(b),
+\]
+on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si S est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans S seulement.
+Or une fonction qui comme $\varphi(a)$ est continue dans la sphère S y atteint certainement son minimum dans S (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
+Il y a bien au moins un point certain, à savoir $\gamma^{(k)}$ qui est position moyenne d'ordre $k$ de X.
+}%
+\enchunk{%
+\subsubsection{Cartesian space}%
+\label{ssub:cartesian_space}
+
+A random point \( X \) in \( r \)-dimensional Cartesian space is defined by its \( r \) coordinates \( X_1, \dots, X_r \); with obvious notation, the distance is defined by
+\[
+    \dist{X}{Y} = \sqrt{[X_1 - Y_1]^2 + \dots + [X_r - Y_r]^2}.
+\]
+
+\medskip\noindent\textbf{1. Mean position.} ---
+To define the mean position of \( X \), we first consider the quantity
+\[
+    \E{\dist{X}{a}^2} = \E{(X_1 - a_1)^2} + \dots + \E{(X_r - a_r)^2},
+\]
+where \( a_1, \dots, a_r \) are the coordinates of a certain point \( a \), in the case where \( X \) is quadratically bounded in mean, i.e., where \( \E{\dist{X}{b}^2} \) is finite for every certain point \( b \).
+Taking \( b \) to be the origin, this is the case where \( \E{X_1^2}, \dots, \E{X_r^2} \) are finite.
+In this case \( \E{X_1}, \dots, \E{X_r} \) exist in the classical sense, and one has
+\[
+    \E{\dist{X}{a}^2} = (a_1 - \E{X_1})^2 + \dots + (a_r - \E{X_r})^2 + m,
+\]
+where \( m \) is independent of \( a \).
+
+Hence \( \E{\dist{X}{a}^2} \) attains its minimum for \( a \equiv \typpos{X} \) where \( \typpos{X} \) has coordinates
+\[
+    a_1 = \E{X_1}, \dots, a_r = \E{X_r},
+\]
+and for this point alone: the mean point is the point of mean coordinates.
+
+Now consider the case where \( X \) is not quadratically bounded in mean.
+Using the notation already employed, \( X^{n,b} \) (where \( b \) is a certain point with coordinates \( b_1, \dots, b_r \)) is a random point for which \( \E{\dist{X^{n,b}}{a}^2} \) is finite.
+This quantity therefore has, as \( a \) varies, a finite minimum \( m_{n,b}^2 \).
+The question is to study a case where our general definition applies — that is, to determine whether there exists a certain point \( \gamma = (\gamma_1, \dots, \gamma_r) \), independent of \( b \) and \( n \), such that
+\[
+    \E{\dist{X^{n,b}}{\gamma}^2} - m_{n,b}^2
+    = (\gamma_1 - \E{X_1^{n,b}})^2 + \dots + (\gamma_r - \E{X_r^{n,b}})^2
+\]
+tends to zero with \( \frac{1}{n} \).
+It is therefore required that
+\[
+    \E{X_1^{n,b}}, \dots, \E{X_r^{n,b}}
+\]
+tend to respective limits \( \gamma_1, \dots, \gamma_r \) independent of \( b \).
+
+If there is, in our sense, a mean position \( \typpos{X} = \gamma \) with coordinates \( \gamma_1, \dots, \gamma_r \), \emph{there is only one}, and it is given by
+\[
+    \gamma_1 = \lim_{n \to \infty} \E{X_1^{n,b}}, \dots, \gamma_r = \lim_{n \to \infty} \E{X_r^{n,b}}.
+\]
+
+Conversely, if these limits exist and are independent of \( b \), there is a mean position of \( X \) in our sense and there is only one, whose coordinates equal these limits.
+
+Note that here \( b \) is a point and not a number, so one cannot yet say that these limits are \( \E{X_1}, \dots, \E{X_r} \).
+
+The definition of \( X_1^{n,b} \), which involves the values of \( X_2, \dots, X_n \) through the consideration of \( \dist{b}{X} \), is complex.
+To simplify, consider the random number \( Y_k^{n,b} \) equal to \( X_k \) when \( |X_k - b_k| \leq n \) and to \( b_k \) in the contrary case.\footnote{It is \( Y_k^{n,b} \) and not \( X_k^{n,b} \) that the definition of p.~\pageref{sub:generalized_typical_position} would invoke for the determination of \( \typpos{X}_k \).}
+Then \( |X_k^{n,b} - Y_k^{n,b}| \) is nonzero only if either
+\[
+    |X_k - b_k| \leq n \quad \text{and} \quad \dist{b}{X} > n,
+\]
+or
+\[
+    n < |X_k - b_k| \quad \text{and} \quad \dist{b}{X} \leq n.
+\]
+The latter case cannot occur since \( |X_k - b_k| \leq \dist{b}{X} \).
+One then sees that
+\[
+    |X_k^{n,b} - Y_k^{n,b}| \leq Z_k,
+\]
+where \( Z_k \) is nonzero only if \( \dist{b}{X} > n \), in which case one can take it equal to \( \dist{b}{X} \).
+
+Now suppose that \( X_1, \dots, X_r \) each have a mean \( \typpos{X}_1, \dots, \typpos{X}_r \) in the classical sense.
+Then \( |X_1|, \dots, |X_r| \), or also \( |X_1 - b_1|, \dots, |X_r - b_r| \), will also have a finite mean, and consequently so will the quantity
+\[
+    \dist{b}{X} \leq |X_1 - b_1| + \dots + |X_r - b_r|.
+\]
+Let
+\[
+    g(t) = \Prob{\dist{b}{X} < t}.
+\]
+One has
+\begin{align}
+    \label{eqn:coordinatemeanapprox}
+    |\E{X_k^{n,b}} - \E{Y_k^{n,b}}|
+    \leq \E{|X_k^{n,b} - Y_k^{n,b}|}
+    \leq \E{Z_k}
+    = \int_n^{+\infty} t \, dg(t).
+\end{align}
+Since \( \int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
+In the present case, if \( X_k \) has a mean value in our sense, \( \E{Y_k^{n,b}} \to \typpos{X}_k \).
+Hence \( \E{X_k^{n,b}} \) also tends to \( \typpos{X}_k \).
+
+In summary: when the coordinates \( X_1, \dots, X_r \) of the random point \( X \) have respective means \( \typpos{X}_1, \dots, \typpos{X}_r \) in the classical sense, the random point \( X \) has a unique mean position \( \typpos{X} \) in our sense, and the coordinates of \( \typpos{X} \) are the mean values, also in our sense, of the coordinates of \( X \).
+
+\begin{remark*}
+It is obviously faster to posit \emph{a priori} and by definition that the mean position of a random point is the point whose coordinates are the means of the coordinates of the random point.
+One may nonetheless find it worthwhile to justify this definition analytically by deriving it from a general principle applicable not only to random points but to elements of any nature.
+This is all the more valuable because these two approaches, when applied to elements of a significant nature, can yield discordant results, as will be shown later (p.~\pageref{ssub:discordant_example}).
+\end{remark*}
+
+\medskip\noindent\textbf{2. Equiprobable positions.} ---
+We will say only a few words about these, viewing them as special cases (\( k = 1 \)) of mean positions of order \( k \).
+
+We have already shown, by the example of the equiprobable value of a random number, that there can be more than one mean position of order \( k \) in a Cartesian space.
+Let us show that there is always at least one mean position of order \( k \) for a random point \( X \) in a Cartesian space, at least when this point is bounded in mean of order \( k \), that is, when \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) is finite for each certain point \( a \).
+
+Indeed, note first that \( \varphi(a) \) is continuous.
+This follows from the fact that, by \eqref{eqn:rvrootsquaremeandistineqgeneralk},
+\[
+    |\varphi(a) - \varphi(b)| \leq \dist{a}{b}.
+\]
+But one also has
+\[
+    |\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}| \leq \sqrt[k]{\E{\dist{X}{b}^k}},
+    \quad \varphi(a) \geq \dist{a}{b} - \varphi(b).
+\]
+If one takes \( a \) far enough that \( \dist{a}{b} \geq 2\varphi(b) \), then \( \varphi(a) \geq \varphi(b) \), meaning that if \( S \) is the sphere of center \( b \) and radius \( 2\varphi(b) \), the lower bound of \( \varphi(a) \) over all of space equals the lower bound over \( S \) alone.
+Now a function like \( \varphi(a) \), which is continuous on the sphere \( S \), certainly attains its minimum in \( S \) (which is also its minimum over all space) at least one point \( \gamma^{(k)} \).
+There is therefore at least one certain point, namely \( \gamma^{(k)} \), that is a mean position of order \( k \) of \( X \).
+}%
+
+\frchunk{%
+\subsubsection{Cas ou l'élément aléatoire est une fonction. Deux notations.}
+
+Lorsque les éléments aléatoires sont pris dans une famille $\mathfrak{F}$ de fonctions numériques $x(t)$ d'une variable numérique $t$ $(\alpha \leq t \leq \beta)$, on a à distinguer deux sortes de notations.
+On peut désigner par $\overline{X(t)}$ la valeur moyenne du nombre aléatoire X$(t)$ pour $t$ donné et par $[\overline{X(t)}]$ la position moyenne de l'élément aléatoire $[X(t)]$ défini par la correspondance entre l'ensemble des valeurs de $t$ et l'ensemble des valeurs de X$(t)$ (Pour abréger, nous supprimerons souvent les crochets).
+
+Dans la littérature actuelle, on considère comme évident que la définition de la position moyenne de X$(t)$ doit être la suivante~: c'est la fonction égale pour chaque valeur de $t$ à la valeur moyenne $\overline{X(t)}$ du nombre X$(t)$.
+Mais il n'y a aucune raison pour qu'il en soit nécessairement ainsi.
+Nous allons en donner un exemple.
+
+\medskip\noindent\textbf{1. Cas des fonctions continues.} ---
+Si la famille $\mathfrak{F}$ est constituée par les fonctions continues sur un segment fixe $(\alpha, \beta)$, la définition usuelle et d'ailleurs la plus naturelle, de la distance, est, avec des notations évidentes,
+\begin{equation*}
+    (x, y) = \text{Maximum de } |x(t) - y(t)|, \tag{31}
+\end{equation*}
+quand $t$ varie sur $(\alpha, \beta)$.
+
+\medskip\noindent\textit{Exemple particulier où les deux notations ne sont pas équivalentes.} ---
+Considérons le cas où X$(t)$, pris au hasard dans cette famille $\mathfrak{F}$, ne peut prendre que les déterminations $x_1(t)$, $x_2(t)$ avec les probabilités respectives $p$ et $q$.
+Alors, si $a(t)$ est une fonction certaine continue sur $(\alpha, \beta)$, on a
+\[
+    \varphi(a) = \mathfrak{M}(X, a)^2 = p(x_1, a)^2 + q(x_2, a)^2.
+\]
+
+Posons
+\[
+    x_2(t) - x_1(t) = x(t);
+\]
+on aura en posant $b(t) = a(t) - x_1(t)$
+\begin{align*}
+    \varphi(a) &= p[\text{Max}|b(t)|]^2 + q[\text{Max}|x(t) - b(t)|]^2 \\
+               &= p\,\text{Max}\,b^2(t) + q\,\text{Max}[x(t) - b(t)]^2.
+\end{align*}
+
+Cherchons si $\varphi(a)$ atteint sa borne inférieure.
+On a en appelant $m$ et M le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
+\[
+    \text{Max}|x(t) - b(t)| \geq \text{Max}[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
+\]
+
+Lorsque $\mu \leq m (\leq M)$, on a donc
+\begin{equation*}
+    \varphi(a) \geq p\mu^2 + q(M - \mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}
+\end{equation*}
+Donc $\varphi(a) \geq pqM^2$.
+Quand $\mu \geq m$, on peut écrire
+\[
+    \varphi(a) \geq p\mu^2 \geq pm^2,
+\]
+et pour que le second membre soit encore $\geq pqM^2$, il suffit que $pm^2 \geq pqM^2$, ou
+\begin{equation*}
+    q \leq \frac{m^2}{M^2}, \tag{33}
+\end{equation*}
+cas où nous nous placerons maintenant.
+
+Donc, lorsque cette condition est satisfaite, on a toujours
+\begin{equation*}
+    \varphi(a) \geq pqM^2. \tag{34}
+\end{equation*}
+
+Si l'on suppose $x(t)$ toujours $\geq 0$, on a même dans~(34) l'égalité pour un choix convenable de $a$, c'est-à-dire de $b$.
+Il suffit de prendre $b(t) = qM$.
+Car alors
+\[
+    x(t) - b(t) = x(t) - qM \geq m - qM = m\left(1 - \frac{m}{M}\right) \geq 0,
+\]
+donc
+\[
+    |x - b| = x(t) - b(t),
+\]
+dont le maximum est $M - qM = pM$, d'où, puisqu'alors $a = x_1 + qM$,
+\[
+    \varphi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
+\]
+
+Ainsi une position moyenne de X existe, qui est $\overline{X(t)} = x_1(t) + qM$\footnote{On pourrait montrer que c'est la seule, mais, pour notre but, ce n'est pas nécessaire.}.
+
+D'autre part
+\[
+    \overline{X}(t) = px_1(t) + qx_2(t) = x_1(t) + qx(t).
+\]
+
+On voit alors qu'on a
+\[
+    x_1(t) \leq \overline{X}(t) \leq \overline{X(t)} \leq x_2(t),
+\]
+car en retranchant partout $x_1(t)$, cela revient à
+\[
+    0 \leq qx(t) \leq qM \leq m \leq x(t).
+\]
+
+De plus, si $x_1(t)$ n'est pas identique à $x_2(t)$, on a
+\[
+    \overline{X(t)} - \overline{X}(t) = q[M - x(t)] \geq 0,
+\]
+de sorte que $\overline{X(t)}$ n'est identique à $\overline{X}(t)$ que dans le cas où $x(t)$ est une constante.
+
+La dispersion sera, au nouveau sens, la racine carrée de
+\[
+    \sigma^2 = \mathfrak{M}(X, x_1 + qM)^2 = \varphi(x_1 + qM) = pqM^2,
+\]
+soit $\sigma = M\sqrt{pq}$.
+Tandis que la dispersion de X$(t)$ pour $t$ donnée sera $\sigma(t)$ où
+\begin{align*}
+    \sigma^2(t) &= \mathfrak{M}[X(t) - \overline{X}(t)]^2 = p[x_1 - (px_1 + qx_2)]^2 + q[x_2 - (px_1 + qx_2)]^2 \\
+                &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq^2(t).
+\end{align*}
+
+De sorte que $\sigma(t) < \sigma$ sauf pour la ou les valeurs de $t$ pour lesquelles $x(t) = M$.
+Ici encore on n'aura $\sigma(t) \equiv \sigma$ que lorsque $x(t)$ est lui-même constant.
+
+Par contre, avec cette même définition de la distance, la position équiprobable $\overline{X(t)}$ de X$(t)$ est identique, dans l'exemple actuel, à la fonction $\overline{X}(t)$ qui pour chaque valeur de $t$ est la valeur équiprobable de X$(t)$.
+Car pour $q < \frac{1}{2}$ par exemple, cette dernière fonction est $x_1(t)$.
+Or pour trouver $\overline{X(t)}$, formons
+\begin{align*}
+    \psi(a) &= \mathfrak{M}(X, a) = p\,\text{Max}|x_1 - a| + q\,\text{Max}|x_2 - a| \\
+            &= p\,\text{Max}|b(t)| + q\,\text{Max}|x(t) - b(t)|.
+\end{align*}
+
+On a
+\[
+    x(t) - b(t) \geq m - \mu.
+\]
+
+Si donc $\mu \leq m$, $\text{Max}|x(t) - b(t)| = M - \mu$ et si $\mu \leq m$,
+\begin{equation*}
+    \psi(a) \geq p\mu + q(M - \mu) = (p - q)\mu + qM \geq qM. \tag{35}
+\end{equation*}
+
+Si $\mu > m$, $\psi(a) \geq p\mu > pm \geq qM$ pourvu que $q \leq \frac{m}{m + M}$.
+Si $q$ est assez petit, $\psi(a)$ sera $\geq qM$ quel que soit $a$.
+Or pour $a(t) \equiv x_1(t)$, on a
+\[
+    \psi(a) = q\,\text{Max}|x_2 - x_1| = qM.
+\]
+
+Donc $\psi(a)$ atteint son minimum pour $a \equiv x_1$.
+Il ne l'atteint pas pour une autre fonction $a$.
+Car si $\mu > m$, $\psi(a) > qM$ et si $\mu \leq m$, on avait $\psi(a) = qM$, on aurait d'après~(35),
+\[
+    qM \geq (p - q)\mu + qM \geq qM,
+\]
+Donc
+\[
+    0 = \mu = \text{Max}|a(t) - x_1(t)|, \quad \text{c'est-à-dire} \quad a(t) = x_1(t).
+\]
+
+\medskip\noindent\textbf{2. Cas des fonctions de carré intégrable.} ---
+Pour la commodité du calcul (et non pas parce que la définition de la distance de deux fonctions que nous allons étudier maintenant est meilleure en soi), nous prendrons comme on le fait souvent pour distance de deux fonctions X$(t)$, Y$(t)$ définies sur un segment $(\alpha, \beta)$, l'expression
+\begin{equation*}
+    (X, Y) = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}
+\end{equation*}
+
+Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~265.}.
+Nous supposerons donc seulement que les fonctions X$(t)$, Y$(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \textit{presque partout}\footnote{C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
+
+Ceci étant, cherchons la position moyenne de X$(t)$.
+Si X$(t)$ est quadratiquement borné, cette position moyenne $\gamma(t)$ est une fonction, de carré intégrable, telle que $\mathfrak{M}(X, a)^2$ soit minimum quand la fonction certaine $a(t)$ est égale à $\gamma(t)$.
+
+Or
+\begin{equation*}
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \mathfrak{M} \int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt, \tag{37}
+\end{equation*}
+d'où\footnote{On suppose $\mathfrak{M}(X, a)^2$ fini, donc la moyenne de l'intégrale dans~(37) existe. En particulier en prenant $a = 0$, $\mathfrak{M} \int_\alpha^\beta X^2(t) \, dt$ existe. Donc, dans~(38) tous les termes existent et sont finis, sauf peut-être $\mathfrak{M} \int_\alpha^\beta X(t) a(t) \, dt$. Ainsi, par différence, on voit que ce terme (où $\int_\alpha^\beta X(t) a(t) \, dt$ est fini) existe aussi et est fini.}
+\begin{multline*}
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, dt \right. \\
+    \left. - 2\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt + \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt \right\}, \tag{38}
+\end{multline*}
+dont les trois termes sont finis.
+Pour ne pas interrompre l'argument, admettons un instant~: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire X$(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle~; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$~; 3° que l'on ait
+\[
+    \mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt = \int_{\alpha}^{\beta} \mathfrak{M}[X(t) a(t)] \, dt.
+\]
+
+Alors
+\[
+    \mathfrak{M}(X, a)^2 = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, dt + m,
+\]
+où $m$ est indépendant de $a(t)$.
+Le minimum de $\mathfrak{M}(X, a)^2$ a lieu pour $a(t) = \overline{X}(t)$.
+Ainsi $\overline{X}(t)$ est une position moyenne de la \textit{fonction} X$(t)$ et (puisque l'on est convenu de considérer deux fonctions égales presque partout comme équivalentes), c'est la seule position moyenne.
+Si l'on représente la position moyenne de la fonction X$(t)$ par $[\overline{X(t)}]$ pour bien marquer que chaque épreuve consiste à choisir au hasard la fonction X$(t)$ toute entière et non successivement ses valeurs, $[\overline{X(t)}]$ et $\overline{X}(t)$ ont des origines et des significations différentes.
+Ici, et essentiellement parce que nous avons pris pour définition de la distance, l'expression~(36), ces deux notions se trouvent coïncider et l'on a
+\begin{equation*}
+    [\overline{X(t)}] = \overline{X}(t), \tag{39}
+\end{equation*}
+c'est-à-dire que ces deux fonctions sont égales presque partout.
+
+Revenons aux points laissés en suspens.
+Le point 1° n'est qu'une conséquence du point 2°.
+
+En ce qui concerne l'hypothèse 2°, comme, d'après l'inégalité de Schwarz, on a $[\mathfrak{M}X]^2 \leq \mathfrak{M}X^2$, il suffit de prouver que $\mathfrak{M}X^2(t)$ est intégrable.
+Or, comme nous l'avons vu en note de la page précédente,
+\[
+    \mathfrak{M}(X, 0)^2 = \frac{1}{\beta - \alpha} \mathfrak{M} \int_{\alpha}^{\beta} X^2(t) \, dt,
+\]
+est fini.
+Si l'on peut prouver qu'on peut permuter $\mathfrak{M}$ avec le signe d'intégration, non seulement le point 2° sera prouvé mais aussi le point 3°.
+Nous avons, dans les deux cas, à prouver la propriété~(P)
+
+\begin{quote}
+Si $\int_{\alpha}^{\beta} Y(t) \, dt$ [où Y$(t)$ est une fonction aléatoire] est un nombre aléatoire $U$ fini qui possède une moyenne déterminée $\mathfrak{M}U$, alors Y$(t)$ a une intégrale finie
+\begin{equation*}
+    \int_{\alpha}^{\beta} Y(t) \, dt = \mathfrak{M} \int_{\alpha}^{\beta} Y(t) \, dt. \tag{40}
+\end{equation*}
+\end{quote}
+
+Il y a un cas simple où cette propriété a évidemment lieu.
+C'est celui où Y$(t)$ ne peut prendre qu'un nombre fini de déterminations $y_1(t), \ldots, y_r(t)$ chacune intégrable sur $(\alpha, \beta)$ et avec les probabilités respectives $p_1, \ldots, p_r$.
+
+Alors $W = \int_{\alpha}^{\beta} Y(t) \, dt$ est bien un nombre aléatoire qui prend les valeurs finies $\int_{\alpha}^{\beta} y_k(t) \, dt$, avec les probabilités $p_k$ et qui a, par suite, une moyenne déterminée
+\[
+    \mathfrak{M}W = \sum_k p_k \int_{\alpha}^{\beta} y_k \, dt.
+\]
+
+Or on a évidemment
+\[
+    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, dt = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, dt,
+\]
+c'est-à-dire que $\mathfrak{M}Y(t)$ est intégrable et qu'on a bien, dans ce cas, l'égalité~(39).
+
+Dans les points 2° et 3°, nous avons à supposer vérifiée la propriété~P pour $Y = X^2(t)$ et pour $Y = X(t) a(t)$.
+Si X$(t)$ n'a qu'un nombre fini de déterminations $x_1(t), \ldots, x_s(t)$, chacune de carré intégrable sur $\alpha$, $\beta$, d'abord $\mathfrak{M}X(t) = \sum p_k x_k(t)$ et X vérifie la propriété 1°.
+De plus $X^2(t)$ et $X(t) a(t)$ seront bien des fonctions aléatoires n'ayant qu'un nombre fini de déterminations chacune intégrable sur $(\alpha, \beta)$ et vérifieront la propriété~(P).
+Ainsi les points 1°, 2° et 3° sont vérifiés au moins quand X$(t)$ appartient à la classe $m$ des fonctions aléatoires qui n'ont qu'un nombre fini de déterminations, chacune de carré intégrable.
+
+Indiquons encore un autre cas où l'on démontre facilement que les conditions 1°, 2°, 3° sont vérifiées.
+
+Il suffit évidemment pour vérifier 1° et 2° de supposer que X$(t)$ est choisi au hasard dans un champ $\mathfrak{F}$ de fonctions $x(t)$ continues également bornées (c'est-à-dire telles qu'il existe un nombre certain K indépendant de $t$ pour toutes les fonctions de $\mathfrak{F}$, tel que $|x(t)| < K$).
+Pour vérifier de plus 3°, il nous suffira de supposer en outre que les fonctions $x(t)$ de $\mathfrak{F}$ sont également continues (c'est-à-dire telles que pour tout $\omega > 0$, il existe $\varepsilon > 0$, indépendant de $x(t)$, pour lequel
+\[
+    |x(t) - x(t')| < \omega \quad \text{quand} \quad |t - t'| < \varepsilon).
+\]
+
+En effet, divisons $(\alpha, \beta)$ en intervalles de longueurs $< \varepsilon$ par des points
+\[
+    \alpha_1 = \alpha < \ldots < \alpha_r < \ldots < \alpha_s = \beta.
+\]
+
+On aura d'abord
+\[
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2 \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt.
+\]
+
+Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
+De plus
+\begin{multline*}
+    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
+    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right|
+    \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
+    \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
+\end{multline*}
+
+où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où M est un nombre indépendant de X.
+Ainsi
+\[
+    \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r X(\alpha_r) + \theta\omega M,
+\]
+où les $\lambda_r = \int_{\alpha_r}^{\alpha_{r+1}} a(t) \, dt$ sont indépendants de X et où $\theta$ est un nombre aléatoire, en valeur absolue $\leq 1$.
+Les X$(\alpha_r)$ sont en valeur absolue, inférieurs à K.
+Donc le second membre, étant borné dans l'ensemble des épreuves, a une moyenne déterminée et par suite aussi le premier membre et l'on a
+\[
+    \mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r \mathfrak{M}X(\alpha_r) + \theta\omega M,
+\]
+où $\theta$ est un nombre certain en module $\leq 1$.
+On peut donc écrire
+\begin{equation*}
+    \left|\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt - \int_{\alpha}^{\beta} [\mathfrak{M}Z(t)] a(t) \, dt\right| < \omega M. \tag{41}
+\end{equation*}
+
+D'autre part, puisque $|X(t)| < K$, X$(t)$ a une moyenne déterminée $\overline{X}(t)$ qui est une fonction de $t$ bornée donc intégrable et même de carré intégrable.
+Par suite, on peut écrire
+\begin{multline*}
+    \left|\int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} [\mathfrak{M}X(\alpha_r)] a(t) \, dt\right| \\
+    = \left|\int_{\alpha}^{\beta} \mathfrak{M}[X(t) - Z(t)] a(t) \, dt\right| \leq \omega M. \tag{42}
+\end{multline*}
+
+D'où, en combinant les deux inégalités~(41), (42)
+\[
+    \left|\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt - \int_{\alpha}^{\beta} [\mathfrak{M}X(t)] a(t) \, dt\right| \leq 2\omega M.
+\]
+
+Ceci ayant lieu pour tout $\omega > 0$, l'égalité constituant la condition 3° se trouve établie.
+
+Dès lors, ayant précédemment établi la relation
+\[
+    \overline{X(t)} = \overline{X}(t),
+\]
+pour toute famille $\mathfrak{F}$ de fonctions aléatoires X$(t)$ de carrés intégrables sur $\alpha\beta$ vérifiant les conditions 1°, 2°, 3°, nous voyons qu'il suffit de raisonnements élémentaires pour prouver qu'on peut prendre pour $\mathfrak{F}$ l'une ou l'autre des deux importantes familles particulières qui viennent d'être considérées.
+Puisqu'il s'agit seulement ici de donner un exemple d'application de notre théorie générale, nous ne chercherons pas à déterminer la famille $\mathfrak{F}$ la plus générale, vérifiant 1°, 2°, 3°, recherche qui ferait intervenir des raisonnements assez délicats.
+Nous signalerons seulement qu'on y arriverait en utilisant une indication de Kolmogoroff donnée dans un cas analogue et consistant à étendre au cas actuel les théorèmes de Fubini et de Tonelli signalés sous les n°s~5 et~6, à la page~262 de l'ouvrage \textit{Théorie de l'intégrale}, par Saks.
+}%
+\enchunk{%
+\subsubsection{Case where the random element is a function. Two notations.}%
+\label{ssub:function_case}
+
+When the random elements are taken from a family \( \frfont{F} \) of numerical functions \( x(t) \) of a numerical variable \( t \) (\( \alpha \leq t \leq \beta \)), two kinds of notation must be distinguished.
+One may denote by \( \overline{X(t)} \) the mean value of the random number \( X(t) \) for a given \( t \), and by \( [\overline{X(t)}] \) the mean position of the random element \( [X(t)] \) defined by the correspondence between the set of values of \( t \) and the set of values of \( X(t) \) (we will often suppress the brackets for brevity).
+
+In the current literature, it is taken as evident that the definition of the mean position of \( X(t) \) must be the following: it is the function equal for each value of \( t \) to the mean value \( \overline{X(t)} \) of the number \( X(t) \).
+But there is no reason why this must necessarily be so.
+We will give an example.
+
+\medskip\noindent\textbf{1. Case of continuous functions.} ---
+If the family \( \frfont{F} \) consists of the continuous functions on a fixed segment \( (\alpha, \beta) \), the natural definition of the distance, with obvious notation, is
+\begin{align}
+    \label{eqn:maxdist}
+    \dist{x}{y} = \max_{t \in (\alpha,\beta)} |x(t) - y(t)|.
+\end{align}
+
+\label{ssub:discordant_example}%
+\emph{Particular example where the two notations are not equivalent.} ---
+Consider the case where \( X(t) \), drawn at random from this family \( \frfont{F} \), can take only the values \( x_1(t) \), \( x_2(t) \) with respective probabilities \( p \) and \( q \).
+Then, if \( a(t) \) is a certain continuous function on \( (\alpha, \beta) \), one has
+\[
+    \varphi(a) = \E{\dist{X}{a}^2} = p\dist{x_1}{a}^2 + q\dist{x_2}{a}^2.
+\]
+Set \( x_2(t) - x_1(t) = x(t) \); then setting \( b(t) = a(t) - x_1(t) \),
+\begin{align*}
+    \varphi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
+               &= p\max b^2(t) + q\max[x(t) - b(t)]^2.
+\end{align*}
+
+Let us determine whether \( \varphi(a) \) attains its lower bound.
+Let \( m \) and \( M \) denote the minimum and maximum of \( |x(t)| \), and \( \mu \) the maximum of \( |b(t)| \).
+Then
+\[
+    \max|x(t) - b(t)| \geq \max[|x(t)| - |b(t)|] \geq M - \mu \quad \text{for } \mu \leq M.
+\]
+When \( \mu \leq m (\leq M) \), we therefore have
+\begin{align}
+    \label{eqn:phiineq}
+    \varphi(a) &\geq p\mu^2 + q(M - \mu)^2 \\
+    &= (\mu - qM)^2 + pqM^2.
+\end{align}
+Hence \( \varphi(a) \geq pqM^2 \).
+When \( \mu \geq m \), one can write \( \varphi(a) \geq p\mu^2 \geq pm^2 \), and for this to be \( \geq pqM^2 \) it suffices that
+\[
+    q \leq \frac{m^2}{M^2},
+\]
+which we now assume.
+Under this condition one always has
+\begin{align}
+    \label{eqn:phibound}
+    \varphi(a) \geq pqM^2.
+\end{align}
+If one supposes \( x(t) \geq 0 \), equality holds in \eqref{eqn:phibound} for the choice \( b(t) = qM \), i.e., \( a = x_1 + qM \), since
+\[
+    x(t) - b(t) = x(t) - qM \geq m - qM = m\!\left(1 - \frac{m}{M}\right) \geq 0,
+\]
+so \( |x - b| = x(t) - b(t) \) with maximum \( pM \), giving
+\[
+    \varphi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
+\]
+Thus a mean position of \( X \) exists, namely \( \typpos{X(t)} = x_1(t) + qM \).\footnote{One could show that it is the unique such position, but this is not necessary for our purpose.}
+
+On the other hand,
+\[
+    \overline{X}(t) = px_1(t) + qx_2(t) = x_1(t) + qx(t).
+\]
+One then sees that
+\[
+    x_1(t) \leq \overline{X}(t) \leq \typpos{X(t)} \leq x_2(t),
+\]
+since subtracting \( x_1(t) \) throughout reduces this to \( 0 \leq qx(t) \leq qM \leq m \leq x(t) \).
+Moreover, if \( x_1(t) \) is not identical to \( x_2(t) \),
+\[
+    \typpos{X(t)} - \overline{X}(t) = q[M - x(t)] \geq 0,
+\]
+so \( \typpos{X(t)} \) is identical to \( \overline{X}(t) \) only when \( x(t) \) is a constant.
+
+The dispersion will be, in the new sense, the square root of
+\[
+    \sigma^2 = \E{\dist{X}{x_1 + qM}^2} = \varphi(x_1 + qM) = pqM^2,
+\]
+i.e., \( \sigma = M\sqrt{pq} \).
+The dispersion of \( X(t) \) for a given \( t \) will be \( \sigma(t) \) where
+\begin{align*}
+    \sigma^2(t) &= \E{[X(t) - \overline{X}(t)]^2} \\
+    &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq\,x^2(t).
+\end{align*}
+So \( \sigma(t) < \sigma \) except at the values of \( t \) where \( x(t) = M \).
+
+By contrast, with this same definition of distance, the equiprobable position \( \typpos{X(t)} \) of \( X(t) \) is identical in the present example to the function \( \overline{X}(t) \) whose value at each \( t \) is the equiprobable value of \( X(t) \).
+For \( q < \frac{1}{2} \), for instance, this latter function is \( x_1(t) \).
+To find \( \typpos{X(t)} \), form
+\begin{align*}
+    \psi(a) &= \E{\dist{X}{a}} = p\max|x_1 - a| \\
+            &\quad + q\max|x_2 - a| \\
+            &= p\max|b(t)| \\
+            &\quad + q\max|x(t) - b(t)|.
+\end{align*}
+Since \( x(t) - b(t) \geq m - \mu \), if \( \mu \leq m \) then \( \max|x(t) - b(t)| = M - \mu \) and
+\begin{align}
+    \label{eqn:psibound}
+    \psi(a) &\geq p\mu + q(M - \mu) \\
+    &= (p - q)\mu + qM \geq qM.
+\end{align}
+If \( \mu > m \), \( \psi(a) \geq p\mu > pm \geq qM \) provided \( q \leq \frac{m}{m + M} \).
+For \( q \) sufficiently small, \( \psi(a) \geq qM \) for all \( a \).
+For \( a(t) \equiv x_1(t) \), one has \( \psi(a) = q\max|x_2 - x_1| = qM \).
+Hence \( \psi(a) \) attains its minimum for \( a \equiv x_1 \), and not for any other function: if \( \mu \leq m \) and \( \psi(a) = qM \), then from \eqref{eqn:psibound}, \( 0 = \mu = \max|a(t) - x_1(t)| \), hence \( a(t) = x_1(t) \).
+
+\medskip\noindent\textbf{2. Case of square-integrable functions.} ---
+For computational convenience (and not because the distance definition we now study is intrinsically better), we take as distance between two functions \( X(t) \), \( Y(t) \) defined on \( (\alpha, \beta) \) the expression
+\begin{align}
+    \label{eqn:l2dist}
+    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}.
+\end{align}
+If we restricted to continuous functions on \( (\alpha, \beta) \), this distance would yield a space that is not metrically complete.\footnote{See the definition, p.~265.}
+We therefore suppose only that the functions \( X(t) \), \( Y(t) \) are square-integrable on \( (\alpha, \beta) \), with two functions equal \emph{almost everywhere}\footnote{That is, equal except possibly on a set of values of \( t \) of measure zero (a set that can be enclosed in a countable union of intervals whose total length is arbitrarily small).} on \( (\alpha, \beta) \) considered equivalent.
+
+Given this, let us find the mean position of \( X(t) \).
+If \( X(t) \) is quadratically bounded, this mean position \( \gamma(t) \) is a square-integrable function such that \( \E{\dist{X}{a}^2} \) is minimized when the certain function \( a(t) \) equals \( \gamma(t) \).
+
+Now
+\begin{align}
+    \label{eqn:l2meansquare}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt},
+\end{align}
+whence\footnote{We assume \( \E{\dist{X}{a}^2} \) finite, so the mean of the integral in \eqref{eqn:l2meansquare} exists. Taking \( a = 0 \) in particular, \( \E{\int_\alpha^\beta X^2(t) \, dt} \) exists. In \eqref{eqn:l2expansion} all terms therefore exist and are finite except possibly \( \E{\int_\alpha^\beta X(t) a(t) \, dt} \). By difference, this term also exists and is finite.}
+\begin{multline}
+    \label{eqn:l2expansion}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, dt \right. \\
+    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\},
+\end{multline}
+all three terms being finite.
+To avoid interrupting the argument, let us temporarily admit: (1°) that for each value of \( t \) on \( (\alpha, \beta) \), the random number \( X(t) \) has a finite mean value \( \overline{X}(t) \), except possibly on a set of measure zero; (2°) that the function \( \overline{X}(t) \) of \( t \) is square-integrable on \( (\alpha, \beta) \); (3°) that one has
+\[
+    \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, dt.
+\]
+Then
+\[
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, dt + m,
+\]
+where \( m \) is independent of \( a(t) \).
+The minimum of \( \E{\dist{X}{a}^2} \) occurs for \( a(t) = \overline{X}(t) \).
+Thus \( \overline{X}(t) \) is the mean position of the \emph{function} \( X(t) \) and (since two functions equal almost everywhere are considered equivalent) it is the unique mean position.
+If one denotes the mean position of the function \( X(t) \) by \( [\overline{X(t)}] \) to emphasize that each trial consists of choosing the entire function \( X(t) \) at random rather than successively its values, \( [\overline{X(t)}] \) and \( \overline{X}(t) \) have different origins and meanings.
+Here, and essentially because we took \eqref{eqn:l2dist} as the definition of distance, these two notions coincide, and one has
+\begin{align}
+    \label{eqn:l2meancoincide}
+    [\overline{X(t)}] = \overline{X}(t),
+\end{align}
+meaning these two functions are equal almost everywhere.
+
+Let us return to the points left pending.
+Point (1°) is a consequence of (2°).
+
+For hypothesis (2°): since by Schwarz's inequality \( [\E{X}]^2 \leq \E{X^2} \), it suffices to show that \( \E{X^2(t)} \) is integrable.
+Now, as we saw in the footnote to the preceding page, \( \E{\dist{X}{0}^2} = \frac{1}{\beta-\alpha}\E{\int_\alpha^\beta X^2(t) \, dt} \) is finite.
+If we can show that \( \E{\cdot} \) can be permuted with the sign of integration, not only will (2°) be proved but also (3°).
+In both cases, we must prove property (P):
+
+\begin{quote}
+If \( \int_{\alpha}^{\beta} Y(t) \, dt \) [where \( Y(t) \) is a random function] is a finite random number \( U \) possessing a determined mean \( \E{U} \), then \( Y(t) \) has a finite integral
+\begin{align}
+    \label{eqn:fubinirv}
+    \int_{\alpha}^{\beta} \E{Y(t)} \, dt = \E{\int_{\alpha}^{\beta} Y(t) \, dt}.
+\end{align}
+\end{quote}
+
+There is a simple case where this property obviously holds: when \( Y(t) \) can take only finitely many values \( y_1(t), \dots, y_r(t) \) each integrable on \( (\alpha, \beta) \), with respective probabilities \( p_1, \dots, p_r \).
+Then \( W = \int_{\alpha}^{\beta} Y(t) \, dt \) is a finite random number with \( \E{W} = \sum_k p_k \int_{\alpha}^{\beta} y_k \, dt \), and
+\[
+    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, dt = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, dt,
+\]
+so \( \E{Y(t)} \) is integrable and \eqref{eqn:l2meancoincide} holds.
+
+For points (2°) and (3°), property~(P) must be verified for \( Y = X^2(t) \) and for \( Y = X(t)a(t) \).
+If \( X(t) \) has only finitely many values \( x_1(t), \dots, x_s(t) \) each of square-integrable, then \( \E{X(t)} = \sum p_k x_k(t) \) and \( X \) satisfies (1°).
+Moreover \( X^2(t) \) and \( X(t)a(t) \) are random functions with finitely many square-integrable values and verify property~(P).
+Thus (1°), (2°), (3°) hold at least when \( X(t) \) belongs to the class \( m \) of random functions having only finitely many values, each of square-integrable.
+
+We give another case where conditions (1°), (2°), (3°) are easily verified.
+
+To verify (1°) and (2°) it obviously suffices to assume that \( X(t) \) is drawn at random from a field \( \frfont{F} \) of equally bounded continuous functions (i.e., there exists a certain number \( K \) independent of \( t \) for all functions of \( \frfont{F} \) such that \( |x(t)| < K \)).
+To verify (3°) as well, it suffices further to assume that the functions \( x(t) \) of \( \frfont{F} \) are equally continuous (i.e., for every \( \omega > 0 \) there exists \( \varepsilon > 0 \), independent of \( x(t) \), such that \( |x(t) - x(t')| < \omega \) when \( |t - t'| < \varepsilon \)).
+
+Indeed, divide \( (\alpha, \beta) \) into subintervals of length \( < \varepsilon \) by points \( \alpha_1 = \alpha < \dots < \alpha_r < \dots < \alpha_s = \beta \).
+One has
+\[
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
+    \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt
+    \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
+\]
+so \( \int_{\alpha}^{\beta} X(t) a(t) \, dt \) exists and is a bounded random number with a determined mean.
+Moreover,
+\begin{align}
+    \label{eqn:riemannmean}
+    \left|\mathfrak{M} \int_{\alpha}^{\beta} X(t) a(t) \, dt - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M,
+\end{align}
+where \( Z(t) = X(\alpha_r) \) on \( (\alpha_r, \alpha_{r+1}) \) and \( M \) is independent of \( X \), by the same Schwarz estimate.
+And since \( |X(t)| < K \), \( X(t) \) has a bounded mean \( \overline{X}(t) \), giving
+\begin{align}
+    \label{eqn:riemannmean2}
+    \left|\int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M.
+\end{align}
+Combining \eqref{eqn:riemannmean} and \eqref{eqn:riemannmean2},
+\[
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt\right| \leq 2\omega M.
+\]
+Since this holds for all \( \omega > 0 \), condition (3°) is established.
+
+Having established the relation \( [\overline{X(t)}] = \overline{X}(t) \) for every family \( \frfont{F} \) of square-integrable random functions satisfying (1°), (2°), (3°), we see that elementary arguments suffice to show that \( \frfont{F} \) can be taken to be either of the two important particular families just considered.
+Since our aim here is only to give an example of application of our general theory, we will not seek to determine the most general \( \frfont{F} \) satisfying (1°), (2°), (3°) — a question that would require more delicate arguments.
+We note only that one would reach it by using an indication of Kolmogoroff given in an analogous case, consisting in extending to the present case the theorems of Fubini and Tonelli cited in nos.~5 and~6, on page~262 of the work \emph{Théorie de l'intégrale}, by Saks.
+}%
+
+\frchunk{%
+\subsection*{Les positions typiques dans les espaces d'éléments aléatoires globaux}
+}%
+\enchunk{%
+\subsection*{Typical positions in spaces of global random elements}%
+\label{sub:global_elements}
+}%
+
+\frchunk{%
+\topic{Premiers espaces d'éléments aléatoires globaux}
+L'inégalité~(9) peut, parmi d'autres motifs, conduire à l'idée de considérer des éléments aléatoires comme points d'un nouvel espace distancié.
+
+Quand chaque épreuve (d'une certaine catégorie C d'épreuves) détermine par son résultat R certains éléments Y, Z, \ldots, on peut considérer ceux-ci comme des fonctions de R
+\[
+    Y = g(\text{R}), \quad Z = h(\text{R}), \ldots
+\]
+Mais on peut à leur tour envisager ces fonctions comme points d'un certain espace fonctionnel et par suite Y, Z, \ldots comme éléments d'un certain espace $\Delta$ correspondant.
+
+Dans le cas particulier où Y, Z, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\mathfrak{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$~; ils appartiennent à un sous-espace $\mathfrak{B}_k$ de $\Delta$.
+L'inégalité~(9) conduit à considérer à son tour $\mathfrak{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments Y, Z (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
+\begin{equation*}
+    ([Y], [Z]) = \sqrt[k]{\mathfrak{M}(Y, Z)^k}. \tag{50}
+\end{equation*}
+
+Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
+\[
+    \sqrt[k]{\mathfrak{M}(Y, Z)^k} \leq \sqrt[k]{\mathfrak{M}(Y, a)^k} + \sqrt[k]{\mathfrak{M}(Z, a)^k},
+\]
+ou, dans $\mathfrak{B}_k$, le second membre est fini par hypothèse.
+Notons en passant, la différence des notations $(Y, Z)$ qui représente la distance des déterminations prises dans $\mathfrak{D}$ par Y et Z dans \textit{une} épreuve et $([Y], [Z])$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
+(Nous dirons que $[Y]$, $[Z]$ représentent les \textit{éléments aléatoires globaux}.)
+La première est une distance dans l'espace $\mathfrak{D}$, la seconde dans l'espace $\mathfrak{B}_k$.
+
+On voit qu'on a, pour cette distance globale,
+\begin{equation*}
+    \begin{cases}
+        ([Y], [Z]) = ([Z], [Y]) \geq 0, \\
+        ([Y], [Y]) = 0, \\
+        ([Y], [Z]) \leq ([Y], [T]) + ([T], [Z]).
+    \end{cases} \tag{51}
+\end{equation*}
+
+En ce qui concerne la réciproque de~(51), si l'on a $0 = ([Y], [Z])$, on a
+\[
+    \mathfrak{M}(Y, Z)^k = 0,
+\]
+ce qui exige seulement que Y soit identique à Z, \textit{presque certainement}\footnote{C'est-à-dire, identique, sauf peut-être dans un ensemble d'épreuves dont la probabilité est nulle.}.
+C'est donc seulement en considérant comme équivalentes deux éléments aléatoires de $\mathfrak{B}_k$ qui coïncident dans toute épreuve, sauf peut-être dans un cas de probabilité nulle, que l'on pourra considérer $\sqrt[k]{\mathfrak{M}(X, Y)^k}$ comme une distance et $\mathfrak{B}_k$ comme un espace distancié.
+Mais c'est là une restriction courante en analyse où, par exemple, l'espace des fonctions de carrés intégrables peut être distancié en considérant comme équivalentes deux fonctions qui ne sont égales qu'en dehors d'un ensemble de mesure nulle [voir note~(2), p.~\pageref{ssub:function_case}].
+}%
+\enchunk{%
+\topic{First spaces of global random elements} The inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} can, among other motivations, lead to the idea of treating random elements as points of a new metric space.
+
+When each trial (of a certain category \( C \) of trials) determines through its outcome \( R \) certain elements \( Y \), \( Z \), \dots, one can view these as functions of \( R \):
+\[
+    Y = g(R), \quad Z = h(R), \dots
+\]
+These functions can in turn be viewed as points of a certain functional space, and hence \( Y \), \( Z \), \dots as elements of a certain space \( \Delta \).
+
+In the particular case where \( Y \), \( Z \), \dots are random elements that in every trial are drawn at random from a metric space \( \frfont{D} \), one can distinguish among the elements of \( \Delta \) those that are bounded in mean of order \( k \); they belong to a subspace \( \frfont{B}_k \) of \( \Delta \).
+Inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} leads one to regard \( \frfont{B}_k \) in turn as a metric space, by adopting as distance between two elements \( Y \), \( Z \) (considered \emph{globally} across all trials) the expression
+\begin{align}
+    \label{eqn:globaldist}
+    ([Y], [Z]) = \sqrt[k]{\E{\dist{Y}{Z}^k}}.
+\end{align}
+This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \), \dots to be constant — that is, a certain element \( a \) — one has for \( k \geq 1 \),
+\[
+    \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
+\]
+and in \( \frfont{B}_k \) the right-hand side is finite by hypothesis.
+Note the distinction between \( \dist{Y}{Z} \), which is the distance between the values taken in \( \frfont{D} \) by \( Y \) and \( Z \) in \emph{one} trial, and \( ([Y],[Z]) \), which is the distance between two \emph{functions} \( Y = g(R) \), \( Z = h(R) \), i.e., between two random elements considered \emph{globally} across all trials.
+(We say that \( [Y] \), \( [Z] \) represent the \emph{global random elements}.)
+The former is a distance in \( \frfont{D} \), the latter in \( \frfont{B}_k \).
+
+One sees that for this global distance,
+\begin{align}
+    \label{eqn:globaldistaxioms}
+    ([Y],[Z]) &= ([Z],[Y]) \geq 0, \\
+    ([Y],[Y]) &= 0, \\
+    ([Y],[Z]) &\leq ([Y],[T]) + ([T],[Z]).
+\end{align}
+
+As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost certainly}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
+It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
+But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~(2), p.~\pageref{ssub:function_case}].
+}%
+
+\frchunk{%
+\topic{Nouveaux espaces d'éléments aléatoires globaux}
+Nous venons de montrer que si l'on considère les éléments aléatoires de $\mathfrak{B}_k$, on peut y définir de manière naturelle, une distance, par la formule~(50).
+Mais nous verrons plus loin, page~263, qu'il est parfois utile de définir d'autres distances.
+Celles-ci seront définies en supposant encore que les éléments aléatoires considérés sont pris au hasard à chaque épreuve dans un espace distancié déterminé $\mathfrak{D}$.
+
+Mais ce dernier point n'est pas essentiel.
+Supposons donc que l'on considère un ensemble d'éléments aléatoires Y, Z, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière C d'épreuves et fonctions~: $Y = g(\text{R})$, $Z = h(\text{R})$, \ldots du résultat R de cette épreuve, fonction étant ici prise au sens général de transformation~: R, Y, Z, \ldots peuvent n'être pas des nombres.
+Nous pouvons considérer Y, Z, \ldots comme appartenant à deux sortes d'espaces.
+L'un est un espace $\mathfrak{E}$, où sont pris au hasard à chaque épreuve, les déterminations correspondantes de Y, Z, \ldots
+L'autre, $\Delta$, est un espace dont les éléments sont en fait des \textit{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux Y, Z, \ldots, pris chacun dans l'ensemble des épreuves.
+
+Par exemple, on choisit au hasard un individu R dans une population donnée~; Y, Z, T, U, V, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
+Les trois premiers sont des éléments pris à chaque épreuve dans l'espace des nombres réels.
+Mais on peut considérer aussi l'espace $\Delta$ dont les éléments sont.
+L'un le poids aléatoire de R, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
+Ceci étant, il se pourra qu'on puisse définir \textit{dans} $\Delta$ une distance de deux éléments et ceci de façon à répondre à notre intuition de la distance.
+Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait prendre comme distance de deux éléments $Y = g(\text{R})$, $Z = h(\text{R})$, le maximum de $|g(\text{R}) - h(\text{R})|$ quand R varie sur $\mathfrak{E}$ (sans qu'il soit nécessaire que R soit un nombre).
+
+Quand il s'agira d'éléments aléatoires, il sera en général préférable de donner une définition de la distance, où intervient le hasard et où l'on tient moins compte des ensembles d'épreuves dont la probabilité est plus petite.
+
+C'est par exemple ce qui a lieu dans $\mathfrak{B}_k$ où si par exemple $(X, Y)$ n'a que deux valeurs $\alpha$, $\beta$ prises avec les probabilités $p$, $q$, on a
+\[
+    ([X], [Y]) = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
+\]
+
+On voit que si $q$ est petit le premier membre dépendra surtout de $\alpha$ et peu de $\beta$.
+
+C'est dans l'hypothèse générale, dont cet exemple n'est qu'un cas particulier, que nous allons nous placer dans la suite.
+}%
+\enchunk{%
+\topic{New spaces of global random elements} We have just shown that if one considers the random elements of \( \frfont{B}_k \), one can define a distance on them naturally by formula \eqref{eqn:globaldist}.
+But we will see later, on page~263, that it is sometimes useful to define other distances.
+These will be defined by still assuming that the random elements considered are drawn at random in each trial from a fixed metric space \( \frfont{D} \).
+
+But this last point is not essential.
+Suppose then that one considers a collection of random elements \( Y \), \( Z \), \dots all simultaneously determined at each trial of a particular category \( C \) of trials and functions \( Y = g(R) \), \( Z = h(R) \), \dots of the outcome \( R \) of this trial, function being taken here in the general sense of transformation: \( R \), \( Y \), \( Z \), \dots need not be numbers.
+We can view \( Y \), \( Z \), \dots as belonging to two kinds of spaces.
+One is a space \( \frfont{E} \) where the corresponding values of \( Y \), \( Z \), \dots are drawn at random at each trial.
+The other, \( \Delta \), is a space whose elements are in fact certain \emph{functions} \( g \), \( h \), \dots, but which can also be called the space of global random elements \( Y \), \( Z \), \dots, each taken across all trials.
+
+For example, one draws an individual \( R \) at random from a given population; \( Y \), \( Z \), \( T \), \( U \), \( V \), \dots will be his weight, height, age, the shape of his nose, the idea he has in mind at the moment of selection, etc.
+The first three are elements drawn at each trial from the space of real numbers.
+But one can also consider the space \( \Delta \) whose elements are the random weight of \( R \), the random height, the random age, etc.
+Given this, it may be possible to define a distance between two elements of \( \Delta \), in a way that accords with our intuition of distance.
+For example, if the functions \( g \), \( h \), \dots are numerical, one could take as the distance between two elements \( Y = g(R) \), \( Z = h(R) \) the maximum of \( |g(R) - h(R)| \) as \( R \) varies over \( \frfont{E} \).
+
+When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
+This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( ([X],[Y]) = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).
+
+It is the general hypothesis, of which this example is a special case, that we will adopt in what follows.
+}%
+
+\frchunk{%
+\topic{Produit scalaire}
+On peut établir une inégalité qui nous sera utile par la suite.
+
+Soient Y, Z, T trois points d'un espace distancié $\Delta$ d'éléments aléatoires globaux.
+En posant
+\[
+    a = ([Y], [Z]), \quad b = ([Y], [T]), \quad c = ([Z], [T]),
+\]
+on pourra considérer $a$, $b$, $c$ comme les côtés d'un triangle.
+Dans ce triangle, on a
+\begin{equation*}
+    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}
+\end{equation*}
+en appelant $\varphi$ l'angle des côtés $a$, $b$.
+L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
+Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par YZ.YT la quantité
+\[
+    \text{YZ.YT} = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2},
+\]
+où le second membre a un sens et une valeur indépendants de l'interprétation géométrique précédente.
+
+D'après~(52), on a
+\[
+    \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1.
+\]
+
+Et l'égalité n'a lieu que si
+\begin{equation*}
+    c = |a \pm b|, \tag{52\,bis}
+\end{equation*}
+c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.
+On a donc l'inégalité que nous voulions établir
+\begin{equation*}
+    |\text{YZ.ZT}| \leq ([Y],[Z])([Y],[T]). \tag{53}
+\end{equation*}
+}%
+\enchunk{%
+\topic{Scalar product} One can establish an inequality that will be useful later.
+
+Let \( Y \), \( Z \), \( T \) be three points of a metric space \( \Delta \) of global random elements.
+Setting
+\[
+    a = ([Y],[Z]), \quad b = ([Y],[T]), \quad c = ([Z],[T]),
+\]
+one may regard \( a \), \( b \), \( c \) as the sides of a triangle.
+In this triangle,
+\begin{align}
+    \label{eqn:scalarproductlaw}
+    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2},
+\end{align}
+where \( \varphi \) is the angle between sides \( a \) and \( b \).
+The expression \( ab\cos\varphi \) is the scalar product of sides \( a \) and \( b \).
+We may therefore call the quantity
+\[
+    YZ \cdot YT = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2}
+\]
+the \emph{generalized scalar product} of \( YZ \) and \( YT \), where the right-hand side has a meaning and value independent of the preceding geometric interpretation.
+
+From \eqref{eqn:scalarproductlaw},
+\[
+    \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1,
+\]
+with equality only if
+\begin{align}
+    \label{eqn:collinearcondition}
+    c = |a \pm b|,
+\end{align}
+i.e., if the triangle is degenerate (the three vertices are collinear).
+Hence the inequality we wished to establish:
+\begin{align}
+    \label{eqn:scalarproductbound}
+    |YZ \cdot ZT| \leq ([Y],[Z])([Y],[T]).
+\end{align}
+}%
+
+\frchunk{%
+\topic{Coefficient de linéarité}
+On pourra donc appeler le rapport
+\begin{equation*}
+    \varrho = \frac{\text{YZ.YT}}{([Y],[Z])([Y],[T])}, \tag{55}
+\end{equation*}
+coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des éléments aléatoires globaux.
+}%
+\enchunk{%
+\topic{Linearity coefficient} One may call the ratio
+\begin{align}
+    \label{eqn:linearitycoeff}
+    \varrho = \frac{YZ \cdot YT}{([Y],[Z])([Y],[T])}
+\end{align}
+the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \) in the space of global random elements.
+}%
+
+\frchunk{%
+\topic{Cas de $\mathfrak{B}_2$}
+Considérons le cas particulier où à chaque épreuve Y, Z, T appartiennent à $\mathfrak{B}_2$.
+Dans ce cas, on peut préciser la signification géométrique de l'égalité $\varrho = \pm 1$, non seulement dans $\mathfrak{B}_2$ mais \textit{dans l'espace distancié} $\mathfrak{D}$.
+Quand $\varrho = \theta \equiv \pm 1$, (55) devient
+\begin{equation*}
+    \mathfrak{M}(Z, T)^2 = \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2}, \tag{56}
+\end{equation*}
+ou
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Z, T)^2} = \left|\sqrt{\mathfrak{M}(Y, Z)^2} - \theta\sqrt{\mathfrak{M}(Y, T)^2}\right|. \tag{57}
+\end{equation*}
+
+Or
+\[
+    |(Y, Z) - (Y, T)| \leq (Z, T) \leq (Y, Z) + (Y, T),
+\]
+d'où en élevant au carré et en prenant les moyennes
+\begin{equation*}
+    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - \mathfrak{M}(Z, T)^2 \leq 2\mathfrak{M}[(Y, Z)(Z, T)] \tag{58}
+\end{equation*}
+et en combinant~(56) et~(58)
+\[
+    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq 2\mathfrak{M}[(Y, Z)(Z, T)],
+\]
+donc
+\[
+    \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq \mathfrak{M}[(Y, Z)(Z, T)].
+\]
+
+Or d'après l'égalité de Schwarz
+\[
+    \mathfrak{M}[(Y, Z)(Z, T)] \leq \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2},
+\]
+donc
+\[
+    \mathfrak{M}[(Y, Z)(Z, T)] = \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2}.
+\]
+
+Mais on sait que l'inégalité de Schwarz
+\[
+    |\mathfrak{M}UV|^2 \leq \mathfrak{M}U^2 \mathfrak{M}V^2,
+\]
+ne peut devenir une égalité que si les nombres aléatoires U, V sont tels qu'il existe deux nombres certains $\lambda$, $\mu$ non tous deux nuls, tels que l'égalité $\lambda U + \mu V = 0$ ait lieu presque certainement.
+
+Donc ici
+\begin{equation*}
+    \lambda(Y, Z) + \mu(Y, T) = 0, \tag{59}
+\end{equation*}
+presque certainement.
+
+Nous venons d'établir une conséquence de la relation symétrique
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Z, T)^2} = \left|\sqrt{\mathfrak{M}(Y, Z)^2} - \theta\sqrt{\mathfrak{M}(Y, T)^2}\right| = 0, \tag{60}
+\end{equation*}
+condition non seulement nécessaire mais aussi suffisante pour que $\varrho = \pm 1$.
+On verrait de la même façon, en permutant Y, Z, T, qu'il existe aussi des nombres certains $\lambda'$, $\mu'$ non tous deux nuls tels que
+\begin{equation*}
+    \lambda'(Z, Y) + \mu'(Z, T) = 0 \tag{61}
+\end{equation*}
+presque certainement.
+L'évènement E consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
+Leur réalisation simultanée a lieu presque certainement.
+
+L'égalité~(60) a lieu évidemment quand une des trois racines carrées est nulle, cas où un couple déterminé des éléments Y, Z, T est formé de deux éléments aléatoires qui, dans chaque épreuve (sauf un cas de probabilité nulle) occupent la même position (aléatoire) dans l'espace distancié $\mathfrak{D}$.
+
+En dehors de ce cas, les trois racines de~(60) sont $\neq 0$ et par suite, comme en vertu de~(59) et~(61), on a
+\[
+    \lambda^2 \mathfrak{M}(Y, Z)^2 = \mu^2 \mathfrak{M}(Y, T)^2, \quad \lambda'^2 \mathfrak{M}(Z, Y)^2 = \mu'^2 \mathfrak{M}(Z, T)^2,
+\]
+où les trois moyennes sont maintenant supposées $\neq 0$, les nombres $\lambda$, $\mu$, $\lambda'$, $\mu'$ sont aussi tous $\neq 0$.
+Dès lors les égalités~(59) et~(61) peuvent s'écrire sous la forme
+\begin{equation*}
+    (Y, Z) = \gamma(Z, T), \quad (Y, T) = \delta(Z, T) \quad \text{avec } \gamma > 0, \delta > 0, \tag{62}
+\end{equation*}
+d'où
+\begin{equation*}
+    \sqrt{\mathfrak{M}(Y, Z)^2} = \gamma\sqrt{\mathfrak{M}(Z, T)^2}, \quad \sqrt{\mathfrak{M}(Y, T)^2} = \delta\sqrt{\mathfrak{M}(Z, T)^2}. \tag{63}
+\end{equation*}
+
+Et en portant dans~(57), on aura
+\begin{equation*}
+    1 = |\gamma - \theta\delta|. \tag{64}
+\end{equation*}
+
+D'où en tenant compte de~(62)
+\begin{equation*}
+    (Z, T) = |(Y, Z) - \theta(Y, T)|, \tag{65}
+\end{equation*}
+ou, presque certainement
+\begin{equation*}
+    (Z, T) = |(Y, Z) \mp (Y, T)|, \tag{66}
+\end{equation*}
+suivant que $\varrho = +1$ ou $-1$.
+
+Réciproquement, si~(62) et~(66), ont lieu presque certainement, mais avec, pour~(66), un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~(62) et~(65) ont lieu en prenant pour $\theta$ un nombre \textit{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~(63),
+\[
+    \text{YZ.YT} = \frac{(\gamma^2 + \delta^2 - 1)}{2}\mathfrak{M}(Z, T)^2,
+\]
+et
+\[
+    \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} = \gamma\delta\,\mathfrak{M}(Z, T)^2;
+\]
+puis~(64) découle de~(63) et~(65).
+Par suite, en tenant compte de~(64),
+\[
+    \varrho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta} = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta, \quad \text{donc } |\varrho| = 1.
+\]
+
+Ainsi pour que $|\varrho| = 1$, il faut et il suffit que Z soit identique à T presque certainement, cas où $\varrho = 1$ ou plus généralement qu'on ait presque certainement les relations~(62) et~(65) où $\theta$ est un nombre certain égal à $\pm 1$, et s'il en est ainsi, on aura non seulement $|\varrho| = 1$, mais $\varrho = \theta$.
+On peut exprimer ces deux conditions dans un langage géométrique plus intuitif.
+Nous pouvons exprimer la relation~(66) dans l'espace $\mathfrak{D}$ comme plus haut la relation analogue dans l'espace $\mathfrak{B}_2$, en disant d'abord que, sauf un cas de probabilité nulle, dans chaque épreuve Y, Z, T seront alignés dans $\mathfrak{D}$.
+Il faut ensuite tenir compte de l'une des égalités~(62), car l'autre sera alors conséquence de~(64) en posant l'égalité~(65).
+On peut exprimer l'une ou l'autre de ces égalités~(62) en disant que, sauf un cas de probabilité nulle, les positions Y, Z, T déterminent dans chaque cas un segment rectiligne de longueur aléatoire, mais partagé dans un rapport certain.
+De plus, en s'inspirant de~(65), on pourra dire que si $\theta = 1$, Y est en dehors de ZT et si $\theta = -1$, que Y est entre Z et T.
+
+Dans le cas où Y, Z, T seraient des points aléatoires dans un espace $\mathfrak{D}$ qui serait euclidien et où l'on aurait pris pour distance la distance euclidienne, on n'aurait plus là de simples façons de s'exprimer, mais l'énoncé même des conditions pour que $\varrho = \pm 1$.
+}%
+\enchunk{%
+\topic{Case of \( \frfont{B}_2 \)} Consider the special case where at each trial \( Y \), \( Z \), \( T \) belong to \( \frfont{B}_2 \).
+In this case, one can clarify the geometric meaning of the equality \( \varrho = \pm 1 \), not only in \( \frfont{B}_2 \) but \emph{in the metric space} \( \frfont{D} \).
+When \( \varrho = \theta \equiv \pm 1 \), \eqref{eqn:linearitycoeff} becomes
+\begin{align}
+    \label{eqn:distexpansion}
+    \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
+\end{align}
+or
+\begin{align}
+    \label{eqn:distexpansionsqrt}
+    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right|.
+\end{align}
+Now
+\[
+    |\dist{Y}{Z} - \dist{Y}{T}| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
+\]
+so squaring and taking means,
+\begin{multline}
+    \label{eqn:distexpansionbounds}
+    -2\E{[\dist{Y}{Z}][\dist{Z}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
+    - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Z}{T}]}.
+\end{multline}
+Combining \eqref{eqn:distexpansion} and \eqref{eqn:distexpansionbounds},
+\[
+    \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}} \leq \E{[\dist{Y}{Z}][\dist{Z}{T}]}.
+\]
+But by Schwarz's inequality,
+\[
+    \E{[\dist{Y}{Z}][\dist{Z}{T}]} \leq \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
+\]
+therefore
+\[
+    \E{[\dist{Y}{Z}][\dist{Z}{T}]} = \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}.
+\]
+
+Now, the Schwarz inequality \( |\E{UV}|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost certainly.
+Hence here
+\begin{align}
+    \label{eqn:linearrelationYZ}
+    \lambda\dist{Y}{Z} + \mu\dist{Y}{T} = 0
+\end{align}
+almost certainly.
+
+We have thus established a consequence of the symmetric relation
+\begin{align}
+    \label{eqn:rhopm1cond}
+    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right| = 0,
+\end{align}
+a condition that is not only necessary but also sufficient for \( \varrho = \pm 1 \).
+By the same argument with \( Y \), \( Z \), \( T \) permuted, there also exist certain numbers \( \lambda' \), \( \mu' \) not both zero such that
+\begin{align}
+    \label{eqn:linearrelationZT}
+    \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0
+\end{align}
+almost certainly.
+The event \( E \) consisting of at least one of these relations failing has probability zero.
+Both hold simultaneously almost certainly.
+
+Equality \eqref{eqn:rhopm1cond} obviously holds when one of the three square roots is zero, a case where a certain pair of elements \( Y \), \( Z \), \( T \) consists of two random elements that, in each trial (except a set of probability zero), occupy the same (random) position in \( \frfont{D} \).
+
+Outside this case, the three roots of \eqref{eqn:rhopm1cond} are all \( \neq 0 \) and, by \eqref{eqn:linearrelationYZ} and \eqref{eqn:linearrelationZT},
+\[
+    \lambda^2\E{\dist{Y}{Z}^2} = \mu^2\E{\dist{Y}{T}^2},
+    \quad
+    \lambda'^2\E{\dist{Z}{Y}^2} = \mu'^2\E{\dist{Z}{T}^2},
+\]
+where all three means are \( \neq 0 \), so \( \lambda \), \( \mu \), \( \lambda' \), \( \mu' \) are all \( \neq 0 \).
+Relations \eqref{eqn:linearrelationYZ} and \eqref{eqn:linearrelationZT} may then be written as
+\begin{align}
+    \label{eqn:proportions}
+    \dist{Y}{Z} = \gamma\dist{Z}{T}, \quad \dist{Y}{T} = \delta\dist{Z}{T} \quad \text{with } \gamma > 0,\ \delta > 0,
+\end{align}
+whence
+\begin{align}
+    \label{eqn:proportionmeans}
+    \sqrt{\E{\dist{Y}{Z}^2}} = \gamma\sqrt{\E{\dist{Z}{T}^2}},
+    \quad
+    \sqrt{\E{\dist{Y}{T}^2}} = \delta\sqrt{\E{\dist{Z}{T}^2}}.
+\end{align}
+Substituting in \eqref{eqn:distexpansionsqrt},
+\begin{align}
+    \label{eqn:gammadeltarelation}
+    1 = |\gamma - \theta\delta|.
+\end{align}
+Accounting for \eqref{eqn:proportions},
+\begin{align}
+    \label{eqn:distlinearcond}
+    \dist{Z}{T} = |\dist{Y}{Z} - \theta\dist{Y}{T}|,
+\end{align}
+or, almost certainly,
+\begin{align}
+    \label{eqn:distlinearcondsign}
+    \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|,
+\end{align}
+according as \( \varrho = +1 \) or \( -1 \).
+
+Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost certainly with a non-random sign — i.e., if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then \eqref{eqn:gammadeltarelation} gives \( |\varrho| = 1 \) with \( \varrho = \theta \).
+In geometric language: for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost certainly identical to \( T \), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost certainly.
+If \( \theta = 1 \), \( Y \) lies outside segment \( ZT \); if \( \theta = -1 \), \( Y \) lies between \( Z \) and \( T \).
+}%
+
+\frchunk{%
+\topic{Nouvelle généralisation des positions typiques d'un élément aléatoire}
+Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\bar{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $([Y], [a])$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\bar{Y}$.
+Il n'est certain, ni qu'un tel élément $\bar{Y}$ existe, ni qu'il soit unique.
+Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $([Y], [a])$ quand $a$ varie dans $\Delta$.
+}%
+\enchunk{%
+\topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \typpos{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( ([Y],[a]) \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \typpos{Y} \).
+Whether or not such \( \typpos{Y} \) exists, we will call the \emph{dispersion} of \( Y \) (relative to the definition of distance adopted in \( \Delta \)) the lower bound (\( \geq 0 \)), which always exists, of \( ([Y],[a]) \) as \( a \) varies in \( \Delta \).
+}%
