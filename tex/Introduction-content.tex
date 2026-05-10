@@ -133,9 +133,10 @@ De sorte que pour déterminer la loi de probabilité, on se contente généralem
 On introduit ainsi la «~fonction de répartition de X~»~: $F(x) = \Prob{X < x}$, qui n'est autre que $p(e_x)$ où $e_x$ est l'ensemble des nombres $X < x$\footnote{Ici, comme dans toutes nos publications, nous représentons les éléments aléatoires par de grandes lettres et les éléments certains par des minuscules. On évite ainsi nombre de confusions qui se présentent dans les mémoires négligeant cette distinction typographique.}.
 
 De même, dans la théorie des fonctions numériques aléatoires $\mathrm{X}(t)$ d'un nombre numérique certain $t$, on définit généralement la loi de probabilité par l'ensemble des fonctions
-\[
-    F_n(x_1, x_2, \dots, x_n \mid t_1, t_2, \dots, t_n) = \Prob{X(t_1) < x_1, \dots, X(t_n) < x_n},
-\]
+\begin{multline*}
+    F_n(x_1, x_2, \dots, x_n \mid t_1, t_2, \dots, t_n) \\
+    = \Prob{X(t_1) < x_1, \dots, X(t_n) < x_n},
+\end{multline*}
 où sont variables $n$, $t_1, \dots, t_n$, $x_1, \dots, x_n$.
 
 Mais ce sont là des restrictions d'ordre pratique et l'on ne peut considérer la loi de probabilité d'un élément aléatoire comme complètement déterminée que si l'on connaît $p(e)$ pour tout ensemble probabilisable $e$.
@@ -177,7 +178,12 @@ Therefore, to determine the probability law, it is generally sufficient in this 
 This introduces the ``distribution function of \( X \)'':  \( F(x) = \Prob{X \leq x}, \)  which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X \leq x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
 This avoids many confusions that arise in works neglecting this typographical distinction.}.
 
-Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions  \[ F_{n}\left(x_1, \dots, x_n \middle| t_1, \dots, t_n\right) = \Prob{X(t_1) < x_1, \dots, X(t_n) < x_n}, \]  where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
+Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions
+\begin{multline*}
+    F_{n}\left(x_1, \dots, x_n \middle| t_1, \dots, t_n\right) \\
+    = \Prob{X(t_1) < x_1, \dots, X(t_n) < x_n},
+\end{multline*}
+where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
 
 However, these are practical restrictions, and the probability law of a random element cannot be considered completely determined unless \( p(e) \) is known for every probabilizable set \( e \).
 Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its distribution function \( F(x) \) implies the knowledge of its probability function \( p(e) \).
@@ -208,18 +214,6 @@ Pour les contours crâniens dont les formes sont infiniment moins variées, nous
 
 Les calculs sont en cours, mais sans être encore à même d'en tirer des conclusions définitives, nous nous sommes déjà posé le problème suivant.
 Si l'on représente par
-\[
-    \rho = a_0 + a_1 \cos\omega + b_1 \sin\omega + \dots + a_n \cos n\omega + b_n \sin n\omega + \dots,
-\]
-le développement en série de Fourier de l'équation en coordonnées polaires $\rho$, $\omega$, d'un contour crânien, on pourrait assez naturellement être conduit à supposer comme premier cas simple que chaque coefficient $a_k$ ou $b_k$ obéit à la loi de Laplace et que les coefficients $a_0, a_1, b_1, a_2, b_2, \dots$, sont indépendants\footnote{Nous appliquons ici, dans un cas particulier, l'idée de définir la loi de probabilité d'un élément aléatoire par celle d'une suite de nombres définissant cet élément, idée précisée dans la Note additionnelle de la page~306.}.
-
-Les premiers calculs faits semblent révéler que \textit{les coefficients, s'ils ne sont pas indépendants}, ont au moins une dépendance assez lâche et qu'ils suivent, quoique assez grossièrement, \textit{la loi de Laplace}.
-
-En attendant d'avoir terminé cette étude statistique des contours crâniens, M\textsuperscript{lle} Duhamel a bien voulu entreprendre, sur notre demande, une analyse statistique basée sur les tableaux de coefficients de Fourier aimablement fournis par M.~Ozil.
-Celui-ci, guidé par de tout autres motifs que notre étude des éléments aléatoires de nature quelconque a, dès 1938, émis l'idée qu'on pourrait aider à la classification des races au moyen de l'analyse harmonique des profils humains et a procédé depuis, à cette analyse et à sa discussion grâce aux moyens de recherche et de publication mis à sa disposition par M.~Canac, Directeur du Centre de Recherches scientifiques industrielles et maritimes de Marseille.
-Les tableaux de M.~Ozil ne correspondent pour des formes en fait assez compliquées qu'à 9 harmoniques et représentent seulement la moitié expressive du profil, c'est-à-dire une fonction \textit{non} périodique.
-C'est pourquoi, nous ne considérons leur étude statistique que comme pouvant seulement nous donner de premières indications qui pourront nous guider dans la poursuite de l'étude des trois catégories de courbes aléatoires mentionnées plus haut et de celles qui pourront être entreprises plus tard.
-On pourra sans doute assez vite aborder l'étude statistique des surfaces aléatoires, puis plus tard celle d'éléments aléatoires de natures plus complexes.
 }%
 \enchunk{%
 \subsection*{Statistical determination of the probability law}%
@@ -246,7 +240,28 @@ For the threads, approximately 120 (!) coefficients \emph{each} per thread shape
 For the cranial contours, whose shapes are infinitely less varied, we settled on 12 harmonics, or 24 coefficients per skull.
 
 The calculations are ongoing, but without yet being able to draw definitive conclusions, we have already raised the following problem.
-If we represent by \[ \rho = a_0 + a_1 \cos \omega + b_1 \sin \omega + \dots + a_n \cos n\omega + b_n \sin n\omega + \dots, \]  the Fourier series expansion of the equation in polar coordinates \( \rho, \omega \) of a cranial contour, one might naturally be led to assume, as a first simple case, that each coefficient \( a_k \) or \( b_k \) follows the Laplace law and that the coefficients \( a_0, a_1, b_1, a_2, b_2, \dots \) are independent\footnote{Here, in a specific case, we apply the idea of defining the probability law of a random element by that of a sequence of numbers defining this element, an idea detailed in the Additional Note on page 306.}.
+If we represent by
+}%
+
+\bilingualeq{%
+\[
+    \rho = a_0 + a_1 \cos\omega + b_1 \sin\omega + \dots + a_n \cos n\omega + b_n \sin n\omega + \dots,
+\]
+}
+
+\frchunk{%
+le développement en série de Fourier de l'équation en coordonnées polaires $\rho$, $\omega$, d'un contour crânien, on pourrait assez naturellement être conduit à supposer comme premier cas simple que chaque coefficient $a_k$ ou $b_k$ obéit à la loi de Laplace et que les coefficients $a_0, a_1, b_1, a_2, b_2, \dots$, sont indépendants\footnote{Nous appliquons ici, dans un cas particulier, l'idée de définir la loi de probabilité d'un élément aléatoire par celle d'une suite de nombres définissant cet élément, idée précisée dans la Note additionnelle de la page~306.}.
+
+Les premiers calculs faits semblent révéler que \textit{les coefficients, s'ils ne sont pas indépendants}, ont au moins une dépendance assez lâche et qu'ils suivent, quoique assez grossièrement, \textit{la loi de Laplace}.
+
+En attendant d'avoir terminé cette étude statistique des contours crâniens, M\textsuperscript{lle} Duhamel a bien voulu entreprendre, sur notre demande, une analyse statistique basée sur les tableaux de coefficients de Fourier aimablement fournis par M.~Ozil.
+Celui-ci, guidé par de tout autres motifs que notre étude des éléments aléatoires de nature quelconque a, dès 1938, émis l'idée qu'on pourrait aider à la classification des races au moyen de l'analyse harmonique des profils humains et a procédé depuis, à cette analyse et à sa discussion grâce aux moyens de recherche et de publication mis à sa disposition par M.~Canac, Directeur du Centre de Recherches scientifiques industrielles et maritimes de Marseille.
+Les tableaux de M.~Ozil ne correspondent pour des formes en fait assez compliquées qu'à 9 harmoniques et représentent seulement la moitié expressive du profil, c'est-à-dire une fonction \textit{non} périodique.
+C'est pourquoi, nous ne considérons leur étude statistique que comme pouvant seulement nous donner de premières indications qui pourront nous guider dans la poursuite de l'étude des trois catégories de courbes aléatoires mentionnées plus haut et de celles qui pourront être entreprises plus tard.
+On pourra sans doute assez vite aborder l'étude statistique des surfaces aléatoires, puis plus tard celle d'éléments aléatoires de natures plus complexes.
+}%
+\enchunk{%
+the Fourier series expansion of the equation in polar coordinates \( \rho, \omega \) of a cranial contour, one might naturally be led to assume, as a first simple case, that each coefficient \( a_k \) or \( b_k \) follows the Laplace law and that the coefficients \( a_0, a_1, b_1, a_2, b_2, \dots \) are independent\footnote{Here, in a specific case, we apply the idea of defining the probability law of a random element by that of a sequence of numbers defining this element, an idea detailed in the Additional Note on page 306.}.
 
 The initial calculations seem to reveal that \emph{the coefficients, if not independent}, at least exhibit a fairly loose dependence and that they follow, albeit roughly, \emph{the Laplace law}.
 
@@ -431,10 +446,6 @@ Cela ne doit pas nous surprendre puisque, même dans ce cas simple, la définiti
 D'autre part, si $\mathfrak{M}(X, a)$ et $\mathfrak{M}(X, a)^2$ sont finis, chacun pour au moins une position de l'élément certain $a$ de $\mathfrak{D}$, leurs bornes inférieures sont finies mais ne sont pas nécessairement atteintes.
 C'est ce qu'on verrait en prenant par exemple pour X un élément appartenant à l'espace distancié $\mathfrak{D}$ constitué par les nombres réels entre $-1$ et $+1$, \textit{sauf} zéro, en prenant $|a - b|$ pour distance $(a, b)$ et en supposant la loi de probabilité uniforme.
 Alors
-\[
-    \mathfrak{M}(X, a)^2 = \frac{1}{2}\int_{-1}^{1} (x - a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
-\]
-a une borne inférieure finie $\frac{1}{2}\int_{-1}^{1} x^2 \, dx$, mais cette borne n'est pas atteinte puisque $a$ n'atteint pas la valeur zéro sur $\mathfrak{D}$.
 }%
 \enchunk{%
 \subsection*{Metric spaces}%
@@ -445,21 +456,21 @@ This is no longer the case if the notation \( \dist{a}{b} \) denotes not only a 
     \label{eqn:metricinequality}
 \quad \dist{a}{b} \leq \dist{a}{c} + \dist{c}{b}.
 .\end{align}
-Then, there is no reason why we would necessarily also have  
+Then, there is no reason why we would necessarily also have
 \[
     \dist{a}{b}^2 \leq \dist{a}{c}^2 + \dist{c}{b}^2 \text{ for any } a, b, c \text{ in }
     \frfont{E},
-\]  
+\]
 so that the square of a distance generally cannot itself be considered a distance.
 
 When a distance, understood in the preceding sense, can be associated with every pair of elements \( a, b \) of a set \( \frfont{E} \), we will say that these elements belong to a \emph{metric space} \( \frfont{D} \).
 
 In what follows, we will always assume that the random elements \( X, Y, \dots \), determined simultaneously by the same trial, are defined on the same category of trials and that these elements can be considered as abstract points belonging to the same metric space \( \frfont{D} \).
 
-Henceforth, if we can continue to say, when \( \dist{a}{b} \) is a deviation, that if \( \E{\dist{X}{a}} \) reaches its minimum at a certain element \( a = c \) of \( \frfont{E} \), then \( c \) is a typical position of \( X \), it is only when the notation \( \dist{a}{b} \) represents a distance in a metric space \(\frfont{D}\) that we will say:  
+Henceforth, if we can continue to say, when \( \dist{a}{b} \) is a deviation, that if \( \E{\dist{X}{a}} \) reaches its minimum at a certain element \( a = c \) of \( \frfont{E} \), then \( c \) is a typical position of \( X \), it is only when the notation \( \dist{a}{b} \) represents a distance in a metric space \(\frfont{D}\) that we will say:
 
 \begin{enumerate}[label=\textnormal{\Roman*.}]
-\item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}} \) reaches a finite minimum for \( a = \typpos{X} \), then \( \typpos{X} \) is an equiprobable position of \( X \).  
+\item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}} \) reaches a finite minimum for \( a = \typpos{X} \), then \( \typpos{X} \) is an equiprobable position of \( X \).
 \item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}^2} \) reaches a finite minimum for \( a = \typpos{X} \), then \( \typpos{X} \) is a mean position of \( X \).
 \end{enumerate}
 
@@ -474,11 +485,19 @@ metric space \( \frfont{D} \) consisting of the real numbers between \(-1\) and
 \(+1\), excluding zero, taking \( |a - b| \) as the distance \( \dist{a}{b} \), and
 assuming a uniform probability law.
 Then
+}%
+
+\bilingualeq{%
 \[
-    \E{\dist{X}{a}^2}=\frac{1}{2}\int_{-1}^{1} (x-a)^2 dx = a^2 +
-    \frac{1}{2}\int_{-1}^{1} x^2 dx ,
+    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
 \]
-has a finite lower bound \( \frac{1}{2}\int_{-1}^{1} x^2 dx   \), but this bound is not attained since \( a \) does not reach the value zero in \( \frfont{D} \).
+}
+
+\frchunk{%
+a une borne inférieure finie $\frac{1}{2}\int_{-1}^{1} x^2 \, dx$, mais cette borne n'est pas atteinte puisque $a$ n'atteint pas la valeur zéro sur $\mathfrak{D}$.
+}%
+\enchunk{%
+has a finite lower bound \( \frac{1}{2}\int_{-1}^{1} x^2 \, dx \), but this bound is not attained since \( a \) does not reach the value zero in \( \frfont{D} \).
 }%
 
 \frchunk{%
@@ -715,9 +734,10 @@ On en déduit immédiatement l'inégalité~(9) en appliquant~(14) aux deux terme
     \mathfrak{M}|V + W|^k \leq \mathfrak{M}|V||V + W|^{k-1} + \mathfrak{M}|W||V + W|^{k-1},
 \]
 ce qui donne
-\[
-    \mathfrak{M}|V + W|^k \leq \sqrt[k]{\mathfrak{M}|V|^k} \cdot \sqrt[\frac{k}{k-1}]{\mathfrak{M}|V + W|^k} + \sqrt[k]{\mathfrak{M}|W|^k} \cdot \sqrt[\frac{k}{k-1}]{\mathfrak{M}|V + W|^k},
-\]
+\begin{multline*}
+    \mathfrak{M}|V + W|^k \leq \sqrt[k]{\mathfrak{M}|V|^k} \cdot \sqrt[\frac{k}{k-1}]{\mathfrak{M}|V + W|^k} \\
+    + \sqrt[k]{\mathfrak{M}|W|^k} \cdot \sqrt[\frac{k}{k-1}]{\mathfrak{M}|V + W|^k},
+\end{multline*}
 d'où, en divisant par le facteur commun du second membre\footnote{Si ce facteur commun était nul, l'inégalité~(9) s'ensuivrait sans démonstration.}, l'inégalité~(9) qui se trouve établie pour $k > 1$.
 Elle est d'ailleurs évidente pour $k = 1$.
 

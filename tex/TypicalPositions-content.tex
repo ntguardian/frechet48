@@ -121,9 +121,10 @@ Nous allons démontrer que la première est un cas particulier de la seconde.
 La comparaison ne peut se faire que quand la première définition a un sens, c'est-à-dire quand X est borné en moyenne d'ordre $k$.
 Notons d'abord que dans ce cas $\varphi_{n,b}(a)$ converge uniformément vers $\varphi(a) = \sqrt[k]{\mathfrak{M}(X, a)^k}$ lorsque $a$ varie sur $\mathfrak{D}$.
 Car, on a
-\begin{equation*}
-    |\varphi(a) - \varphi_{n,b}(a)| = \left|\sqrt[k]{\mathfrak{M}(X, a)^k} - \sqrt[k]{\mathfrak{M}(X_n^b, a)^k}\right| \leq \sqrt[k]{\mathfrak{M}(X, X_n^b)^k}, \tag{22}
-\end{equation*}
+\begin{multline*}
+    |\varphi(a) - \varphi_{n,b}(a)| = \left|\sqrt[k]{\mathfrak{M}(X, a)^k} - \sqrt[k]{\mathfrak{M}(X_n^b, a)^k}\right| \\
+    \leq \sqrt[k]{\mathfrak{M}(X, X_n^b)^k}, \tag{22}
+\end{multline*}
 en vertu de~(9).
 
 Or si $g(x)$ est la fonction de répartition de la variable aléatoire $(X, b)^k$, puisque $(X, X_n^b) = 0$ si $(X, b)^k < n^k$ et $(X, X_n^b)^k = (X, b)^k$ dans le cas contraire, on a
@@ -180,12 +181,12 @@ One may ask about the relationship between this second definition and the first.
 The comparison can only be made when the first definition has meaning, i.e., when \( X \) is bounded in mean of order \( k \).
 Note first that in this case \( \varphi_{n,b}(a) \) converges uniformly to \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
 Indeed, we have
-\begin{align}
+\begin{multline}
     \label{eqn:truncatedmeanapprox}
     \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr|
-    = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr|
+    = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr| \\
     \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}},
-\end{align}
+\end{multline}
 by virtue of \eqref{eqn:rvrootsquaremeandistineqgeneralk}.
 
 Now if \( g(x) \) is the distribution function of the random variable
@@ -296,7 +297,7 @@ Cependant, si X est borné en moyenne d'ordre $k$ et s'il existe une position ty
 
 En effet on a, d'après~(9),
 \begin{multline*}
-    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right|
+    \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - m_{nkb}\right| \\
     = \left|\sqrt[k]{\mathfrak{M}(X_n^b, \gamma^{(k)})^k} - \sqrt[k]{\mathfrak{M}(X_n^b, \gamma_n^{(k)})^k}\right| \\
     \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
 \end{multline*}
@@ -328,8 +329,8 @@ Indeed, from \eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \begin{align*}
     &\left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - m_{n,k,b}\right| \\
     &= \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}}
-      - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right|
-    \leq \sqrt[k]{\E{\dist{\gamma^{(k)}}{\gamma_n^{(k)}}^k}} \to 0.
+      - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right| \\
+    &\leq \sqrt[k]{\E{\dist{\gamma^{(k)}}{\gamma_n^{(k)}}^k}} \to 0.
 \end{align*}
 The limit of the left-hand side is therefore zero; and from page~\pageref{sub:second_definition}, this is also
 \[
@@ -381,8 +382,10 @@ Mais il ne suffit pas que la valeur principale existe pour que la position moyen
 
 En effet, on a
 \begin{align*}
-    \psi_{n,b}(a) = \mathfrak{M}|X_n^b - a|^2 &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x) + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
-    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) = (a - R_n)^2 + m_{n,b}^2,
+    \psi_{n,b}(a) = \mathfrak{M}|X_n^b - a|^2 &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x) \\
+    &\quad + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    & = (a - R_n)^2 + m_{n,b}^2,
 \end{align*}
 avec
 \[
@@ -823,7 +826,8 @@ La dispersion sera, au nouveau sens, la racine carrée de
 soit $\sigma = M\sqrt{pq}$.
 Tandis que la dispersion de X$(t)$ pour $t$ donnée sera $\sigma(t)$ où
 \begin{align*}
-    \sigma^2(t) &= \mathfrak{M}[X(t) - \overline{X}(t)]^2 = p[x_1 - (px_1 + qx_2)]^2 + q[x_2 - (px_1 + qx_2)]^2 \\
+    \sigma^2(t) &= \mathfrak{M}[X(t) - \overline{X}(t)]^2 \\
+                &= p[x_1 - (px_1 + qx_2)]^2 + q[x_2 - (px_1 + qx_2)]^2 \\
                 &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq^2(t).
 \end{align*}
 
@@ -959,15 +963,17 @@ En effet, divisons $(\alpha, \beta)$ en intervalles de longueurs $< \varepsilon$
 \]
 
 On aura d'abord
-\[
-    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2 \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt.
-\]
+\begin{multline*}
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
+    \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
+    \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt.
+\end{multline*}
 
 Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
 De plus
 \begin{multline*}
     \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
-    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right|
+    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
     \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
     \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
 \end{multline*}
@@ -1229,7 +1235,7 @@ We note only that one would reach it by using an indication of Kolmogoroff given
 }%
 
 \frchunk{%
-\subsection*{Les positions typiques dans les espaces d'éléments aléatoires globaux}
+\subsection*{Les positions typiques dans les espaces\protect\\ d'éléments aléatoires globaux}
 }%
 \enchunk{%
 \subsection*{Typical positions in spaces of global random elements}%
@@ -1479,13 +1485,17 @@ Or
     |(Y, Z) - (Y, T)| \leq (Z, T) \leq (Y, Z) + (Y, T),
 \]
 d'où en élevant au carré et en prenant les moyennes
-\begin{equation*}
-    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - \mathfrak{M}(Z, T)^2 \leq 2\mathfrak{M}[(Y, Z)(Z, T)] \tag{58}
-\end{equation*}
+\begin{multline*}
+    -2\mathfrak{M}[(Y, Z)(Z, T)]
+    \leq \mathfrak{M}(Y, Z)^2 + \mathfrak{M}(Y, T)^2 - \mathfrak{M}(Z, T)^2 \\
+    \leq 2\mathfrak{M}[(Y, Z)(Z, T)] \tag{58}
+\end{multline*}
 et en combinant~(56) et~(58)
-\[
-    -2\mathfrak{M}[(Y, Z)(Z, T)] \leq 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq 2\mathfrak{M}[(Y, Z)(Z, T)],
-\]
+\begin{multline*}
+    -2\mathfrak{M}[(Y, Z)(Z, T)]
+    \leq 2\theta\sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \\
+    \leq 2\mathfrak{M}[(Y, Z)(Z, T)],
+\end{multline*}
 donc
 \[
     \sqrt{\mathfrak{M}(Y, Z)^2 \mathfrak{M}(Y, T)^2} \leq \mathfrak{M}[(Y, Z)(Z, T)].
