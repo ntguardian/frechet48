@@ -383,7 +383,7 @@ Donc, dans ce dernier cas, les quatre définitions sont équivalentes.
 
 \frchunk{%
 \topic{Valeur moyenne}
-Dans le même cas où X est un nombre aléatoire, nous avons montré que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \text{Prob.}[X < x]$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
+Dans le même cas où X est un nombre aléatoire, nous avons montré que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \Prob{X < x}$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
 
 Quand on ne sait pas s'il existe une position moyenne $\typpos{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, dF(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x)$ existe et soit unique) et alors $\typpos{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\typpos{X}$.
 Mais il ne suffit pas que la valeur principale existe pour que la position moyenne au sens de la seconde définition existe.
@@ -573,7 +573,7 @@ Alors $|X_1|, \ldots, |X_r|$ ou aussi $|X_1 - b_1|, \ldots, |X_r - b_r|$ auront 
 
 Soit
 \[
-    g(t) = \text{Prob}\bigl[(b, X) < t\bigr].
+    g(t) = \Prob{(b, X) < t}.
 \]
 
 On aura
