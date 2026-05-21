@@ -4,7 +4,10 @@ Tracks per-section completion. Update each column as work is done.
 
 Journal pagination: original paper runs pp. 215–329 (NUMDAM scan).
 
-| Section | Pages | `tex/fr/` digitized | `tex/en/` translated | Cross-refs | QC |
+Note: content lives in `tex/*-content.tex` files (chunked bilingual architecture),
+not in the old `tex/en/` and `tex/fr/` directories.
+
+| Section | Pages | Digitized (FR) | Translated (EN) | Cross-refs | QC |
 |---|---|---|---|---|---|
 | Preface | 215 | ✅ | ✅ | ✅ | ❌ |
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ |
@@ -15,15 +18,15 @@ Journal pagination: original paper runs pp. 215–329 (NUMDAM scan).
 
 ## Column definitions
 
-- **`tex/fr/` digitized** — French LaTeX exists in `tex/fr/<Name>.tex` (real content, not a stub)
-- **`tex/en/` translated** — English translation exists in `tex/en/<Name>.tex`
+- **Digitized (FR)** — French content exists in `tex/*-content.tex` (real content, not a stub)
+- **Translated (EN)** — English translation exists alongside FR in `tex/*-content.tex`
 - **Cross-refs** — all raw original page numbers replaced with `\pageref{}` where applicable; all `\eqref{}` labels verified
-- **QC** — transcribed equations verified against PDF; notation consistent with `notation.md`
+- **QC** — equations verified against original PDF; FR/EN structural parity confirmed; notation consistent
 
 ## Next actions (in order)
 
-1. ~~Digitize Preface and Introduction into `tex/fr/`~~ ✅
-2. ~~Digitize Chapter I pp. 233–258 into `tex/fr/TypicalPositions.tex`~~ ✅
-3. ~~Continue translating Chapter I pp. 240–258 into `tex/en/TypicalPositions.tex`~~ ✅
-4. ~~Cross-reference pass on Introduction and Chapter I~~ ✅
-5. QC Introduction and Chapter I (Opus)
+1. Preface QC
+2. Digitize Ch. II (pp. 259–?) into `tex/StochasticConvergences-content.tex`
+3. Translate Ch. II
+4. Continue with Ch. III and Note additionnelle
+5. Final whole-paper synthesis pass (Opus)
