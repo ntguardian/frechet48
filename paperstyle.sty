@@ -83,20 +83,15 @@
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
 \newcommand{\icode}[1]{\texttt{#1}}
 
-% Fréchet-style named-theorem environment for bilingual use.
-% Usage in FR: \begin{fremarque} ... \end{fremarque}
-%              \begin{frlemme}    ... \end{frlemme}
-% Usage in EN: \begin{enremark}  ... \end{enremark}
-%              \begin{enlemma}   ... \end{enlemma}
-% Renders as: \medskip\noindent\textit{Name.} --- body paragraph
-\newenvironment{bilingualthm}[1]{%
-  \medskip\noindent\textit{#1.} ---\ignorespaces
-}{\par}
-
-\newenvironment{fremarque}{\begin{bilingualthm}{Remarque}}{\end{bilingualthm}}
-\newenvironment{enremark}{\begin{bilingualthm}{Remark}}{\end{bilingualthm}}
-\newenvironment{frlemme}{\begin{bilingualthm}{Lemme}}{\end{bilingualthm}}
-\newenvironment{enlemma}{\begin{bilingualthm}{Lemma}}{\end{bilingualthm}}
-\newenvironment{frtheoreme}{\begin{bilingualthm}{Th\'{e}or\`{e}me}}{\end{bilingualthm}}
-\newenvironment{entheorem}{\begin{bilingualthm}{Theorem}}{\end{bilingualthm}}
+% Named theorem environments for bilingual use.
+% Each renders as: \medskip\noindent\textit{Name.} --- body paragraph
+\newcommand{\@thmhead}[1]{\medskip\noindent\textit{#1.} ---\ignorespaces}
+\newenvironment{fremarque} {\@thmhead{Remarque}}  {\par}
+\newenvironment{fremarques}{\@thmhead{Remarques}} {\par}
+\newenvironment{enremark}  {\@thmhead{Remark}}    {\par}
+\newenvironment{enremarks} {\@thmhead{Remarks}}   {\par}
+\newenvironment{frlemme}   {\@thmhead{Lemme}}     {\par}
+\newenvironment{enlemma}   {\@thmhead{Lemma}}     {\par}
+\newenvironment{frtheoreme}{\@thmhead{Th\'{e}or\`{e}me}}{\par}
+\newenvironment{entheorem} {\@thmhead{Theorem}}   {\par}
 
