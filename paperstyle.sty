@@ -70,15 +70,11 @@
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
 \newcommand{\typpos}[1]{\overline{#1}}      % mean position (order 2): single overline
 % equiprobable position (order 1): two close overlines.
-% Builds \overline{#1} as a box, reduces its reported height by .15ex so the
-% outer \overline lands closer. \ThisStyle/\SavedStyle (scalerel) makes it
-% work correctly in display, text, script, and scriptscript sizes.
-% Increase .15 to bring bars closer; decrease to move them apart.
-\newcommand{\eqipos}[1]{\ThisStyle{%
-  \setbox0=\hbox{$\SavedStyle\overline{#1}$}%
-  \ht0=\dimexpr\ht0-.15ex\relax%
+\newcommand{\eqipos}[1]{%
+  \setbox0=\hbox{$\overline{#1}$}%
+  \ht0=\dimexpr\ht0-.25ex\relax%
   \overline{\copy0}%
-}}
+}
 
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
