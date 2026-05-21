@@ -1425,9 +1425,9 @@ Dans ce triangle, on a
 \end{equation*}
 en appelant $\varphi$ l'angle des côtés $a$, $b$.
 L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
-Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par YZ.YT la quantité
+Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par $YZ \cdot YT$ la quantité
 \[
-    \text{YZ.YT} = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2},
+    YZ \cdot YT = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2},
 \]
 où le second membre a un sens et une valeur indépendants de l'interprétation géométrique précédente.
 
@@ -1435,15 +1435,14 @@ D'après~\eqref{eqn:fr:scalarproductlaw}, on a
 \[
     \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1.
 \]
-
-Et l'égalité n'a lieu que si
+[et l'égalité n'a lieu que si
 \begin{equation*}
     c = |a \pm b|, \tag{52\,bis}\label{eqn:fr:collinearcondition}
 \end{equation*}
-c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.
+c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.]
 On a donc l'inégalité que nous voulions établir
 \begin{equation*}
-    \left|\text{YZ.ZT}\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:fr:scalarproductbound}
+    \left|YZ \cdot ZT\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:fr:scalarproductbound}
 \end{equation*}
 }%
 \enchunk{%
@@ -1472,11 +1471,11 @@ From \eqref{eqn:scalarproductlaw},
     \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1.
 \]
 
-With equality only if
+[with equality only if
 \begin{equation*}
     c = |a \pm b|, \tag{52\,bis}\label{eqn:collinearcondition}
 \end{equation*}
-i.e., if the triangle is degenerate (the three vertices are collinear).
+i.e., if the triangle is degenerate (the three vertices are collinear).]
 Hence the inequality we wished to establish:
 \begin{equation*}
     \left|YZ \cdot ZT\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:scalarproductbound}
@@ -1487,7 +1486,7 @@ Hence the inequality we wished to establish:
 \topic{Coefficient de linéarité}
 On pourra donc appeler le rapport
 \begin{equation*}
-    \varrho = \frac{\text{YZ.YT}}{([Y],[Z])([Y],[T])}, \tag{55}\label{eqn:fr:linearitycoeff}
+    \varrho = \frac{YZ \cdot YT}{([Y],[Z])([Y],[T])}, \tag{55}\label{eqn:fr:linearitycoeff}
 \end{equation*}
 coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des éléments aléatoires globaux.
 }%
@@ -1600,7 +1599,7 @@ suivant que $\varrho = +1$ ou $-1$.
 
 Réciproquement, si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcondsign}, ont lieu presque certainement, mais avec, pour~\eqref{eqn:fr:distlinearcondsign}, un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} ont lieu en prenant pour $\theta$ un nombre \textit{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~\eqref{eqn:fr:proportionmeans},
 \[
-    \text{YZ.YT} = \frac{(\gamma^2 + \delta^2 - 1)}{2}\E{\dist{Z}{T}^2},
+    YZ \cdot YT = \frac{(\gamma^2 + \delta^2 - 1)}{2}\E{\dist{Z}{T}^2},
 \]
 et
 \[
