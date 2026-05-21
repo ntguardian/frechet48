@@ -9,7 +9,7 @@
 \frchunk{%
 \subsection*{Première définition d'une position typique d'ordre $k$}
 
-En nous plaçant au point de vue exposé page~\pageref{sub:metric_spaces}, on pourra appeler \textit{position typique d'ordre $k$} d'un élément aléatoire X borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\frfont{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$, $\sqrt[k]{\E{\dist{X}{a}^k}}$, de X avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\E{\dist{X}{a}^k}$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\frfont{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente [\textit{Sur la moyenne d'un élément aléatoire abstrait} (C. R. Acad. Sci., t.~226, 1948, p.~1418-1419)]. On peut définir d'autres positions typiques en partant d'une idée analogue (\textit{Sur une nouvelle définition des positions typiques}, par Maurice Fréchet, mêmes C. R. Acad. Sci., 226, 1948, p.~1419-1420. Cette Note est développée dans deux mémoires en cours d'impression.)}.
+En nous plaçant au point de vue exposé page~\pageref{sub:metric_spaces}, on pourra appeler \textit{position typique d'ordre $k$} d'un élément aléatoire X borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\frfont{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$: $\sqrt[k]{\E{\dist{X}{a}^k}}$, de X avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\E{\dist{X}{a}^k}$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\frfont{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente [\textit{Sur la moyenne d'un élément aléatoire abstrait} (C. R. Acad. Sci., t.~226, 1948, p.~1418-1419)]. On peut définir d'autres positions typiques en partant d'une idée analogue (\textit{Sur une nouvelle définition des positions typiques}, par Maurice Fréchet, mêmes C. R. Acad. Sci., 226, 1948, p.~1419-1420. Cette Note est développée dans deux mémoires en cours d'impression.)}.
 
 Une position équiprobable et une position moyenne ne seront autres alors que des positions typiques d'ordres respectifs 1 et 2.
 
@@ -20,7 +20,7 @@ Il faut, de plus, qu'elle se réduise à la précédente quand X est borné en m
 \subsection*{First definition of a typical position of order \( k \)}%
 \label{sub:first_definition}
 
-From the perspective set out on page~\pageref{sub:metric_spaces}, we may call a \emph{typical position of order \( k \)} of a random element \( X \) bounded in mean of order \( k \) any certain element \( c \) of \( \frfont{D} \), if one exists, such that the mean deviation of order \( k \),
+From the perspective set out on page~\pageref{sub:metric_spaces}, we may call a \emph{typical position of order \( k \)} of a random element \( X \) bounded in mean of order \( k \) any certain element \( c \) of \( \frfont{D} \), if one exists, such that the mean deviation of order \( k \):
 \[
     \sqrt[k]{\E{\dist{X}{a}^k}},
 \]
@@ -40,7 +40,7 @@ Moreover, it must reduce to the previous definition when \( X \) is bounded in m
 \frchunk{%
 \subsection*{Position typique généralisée}
 
-Pour arriver à cette définition, un moyen classique se présente~: remplacer approximativement X par un élément aléatoire $X_n$ borné en moyenne d'ordre $k$ et assujettir la position typique d'ordre $k$ de X à jouer approximativement le rôle d'une position typique d'ordre $k$ de $X_n$.
+Pour arriver à cette définition, un moyen classique se présente: remplacer approximativement X par un élément aléatoire $X_n$ borné en moyenne d'ordre $k$ et assujettir la position typique d'ordre $k$ de X à jouer approximativement le rôle d'une position typique d'ordre $k$ de $X_n$.
 On peut appliquer cette idée de diverses manières.
 Nous adopterons la suivante.
 Pour l'énoncer nous ferons intervenir un élément arbitraire $b$ de $\frfont{D}$ dont l'introduction paraît compliquer les choses, mais est due à ce qu'il n'y a, pour un espace distancié quelconque, aucun élément privilégié ne jouant le rôle du zéro.
@@ -302,11 +302,11 @@ De sorte que, non seulement, on ne peut dire que la définition auxiliaire soit 
 Cependant, si X est borné en moyenne d'ordre $k$ et s'il existe une position typique d'ordre $k$, $\gamma^{(k)}$ de X au sens de la définition auxiliaire, il en existera aussi au moins une au sens de la première définition, à savoir précisément $\gamma^{(k)}$.
 
 En effet on a, d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
-\begin{multline*}
-    \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - m_{n,k,b}\right| \\
-    = \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right| \\
-    \leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
-\end{multline*}
+\begin{align*}
+    &\left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - m_{n,k,b}\right| \\
+    &= \left|\sqrt[k]{\E{\dist{X_n^b}{\gamma^{(k)}}^k}} - \sqrt[k]{\E{\dist{X_n^b}{\gamma_n^{(k)}}^k}}\right| \\
+    &\leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
+\end{align*}
 
 La limite du premier membre est donc nulle~; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
 \[
