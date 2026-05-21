@@ -22,6 +22,7 @@
 \usepackage{probmath}
 \usepackage{enumitem}
 \usepackage{paracol}
+\usepackage{scalerel}
 
 % --- Bilingual side-by-side tuning -------------------------------------------
 \setlength{\columnseprule}{0.4pt}      % vertical rule between FR and EN columns
@@ -69,12 +70,15 @@
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
 \newcommand{\typpos}[1]{\overline{#1}}      % mean position (order 2): single overline
 % equiprobable position (order 1): two close overlines.
-% Temporarily reduce \fontdimen8 (overline gap + bar thickness) so the two
-% bars sit tightly together, matching the original 1948 paper.
-\newcommand{\eqipos}[1]{%
-  \begingroup\fontdimen8\textfont3=0.5pt%
-  \overline{\overline{#1}}%
-  \endgroup}
+% Builds \overline{#1} as a box, reduces its reported height by .15ex so the
+% outer \overline lands closer. \ThisStyle/\SavedStyle (scalerel) makes it
+% work correctly in display, text, script, and scriptscript sizes.
+% Increase .15 to bring bars closer; decrease to move them apart.
+\newcommand{\eqipos}[1]{\ThisStyle{%
+  \setbox0=\hbox{$\SavedStyle\overline{#1}$}%
+  \ht0=\dimexpr\ht0-.15ex\relax%
+  \overline{\copy0}%
+}}
 
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
