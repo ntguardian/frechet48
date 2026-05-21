@@ -390,10 +390,11 @@ Mais il ne suffit pas que la valeur principale existe pour que la position moyen
 
 En effet, on a
 \begin{align*}
-    \psi_{n,b}(a) = \E{|X_n^b - a|^2} &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x) \\
-    &\quad + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
+    \psi_{n,b}(a) &= \E{|X_n^b - a|^2} \\
+    &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
     &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
-    & = (a - R_n)^2 + m_{n,b}^2,
+    &= (a - R_n)^2 + m_{n,b}^2,
 \end{align*}
 avec
 \[
