@@ -67,7 +67,8 @@
 
 \newcommand{\dist}[2]{(#1, #2)}            % distance / deviation
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
-\newcommand{\typpos}[1]{\overline{#1}}     % typical / equiprobable position
+\newcommand{\typpos}[1]{\overline{#1}}      % mean position (order 2): single overline
+\newcommand{\eqipos}[1]{\overline{\overline{#1}}} % equiprobable position (order 1): double overline
 
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
