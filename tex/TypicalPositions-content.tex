@@ -119,7 +119,7 @@ La comparaison ne peut se faire que quand la première définition a un sens, c'
 Notons d'abord que dans ce cas $\varphi_{n,b}(a)$ converge uniformément vers $\varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}}$ lorsque $a$ varie sur $\frfont{D}$.
 Car, on a
 \begin{multline*}
-    |\varphi(a) - \varphi_{n,b}(a)| = \left|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\right| \\
+    \left|\varphi(a) - \varphi_{n,b}(a)\right| = \left|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\right| \\
     \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}}, \tag{22}\label{eqn:fr:truncatedmeanapprox}
 \end{multline*}
 en vertu de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
@@ -135,7 +135,7 @@ Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\varphi(
 C'est une conséquence connue de la convergence uniforme.
 Rappelons sa démonstration~: on vient de prouver que
 \[
-    |\varphi(a) - \varphi_{n,b}(a)| \leq \varepsilon_{n,b},
+    \left|\varphi(a) - \varphi_{n,b}(a)\right| \leq \varepsilon_{n,b},
 \]
 où $\varepsilon_{n,b}$ indépendant de $a$, tend vers zéro avec $\frac{1}{n}$.
 On a donc
@@ -523,7 +523,7 @@ Alors $\E{\dist{X}{a}^2}$ atteint son minimum pour $a \equiv \typpos{X}$ où $\t
 \[
     a_1 = \E{X_1}, \ldots, a_r = \E{X_r},
 \]
-et pour ce point seulement~: le point moyen est le point de coordonnées moyennes.
+et pour ce point seulement: le point moyen est le point de coordonnées moyennes.
 
 Passons au cas où X n'est pas quadratiquement borné en moyenne.
 Avec les notations déjà employées, $X^{n,b}$ (où $b$ est un point certain de coordonnées $b_1, \ldots, b_r$) est un point aléatoire pour lequel $\E{\dist{X^{n,b}}{a}^2}$ est fini.
@@ -552,17 +552,17 @@ La définition de $X_1^{n,b}$, qui fait intervenir aussi les valeurs de $X_2, \l
 Pour simplifier, considérons le nombre aléatoire $Y_k^{n,b}$ égal à $X_k$ quand $|X_k - b_k| \leq n$ et à $b_k$ dans le cas contraire\footnote{C'est $Y_k^{n,b}$ et non $X_k^{n,b}$, que la définition de la page~\pageref{sub:second_definition} ferait intervenir pour la détermination de $\typpos{X}_k$.}.
 Alors $|X_k^{n,b} - Y_k^{n,b}|$ ne sera différent de zéro que si l'on a à la fois
 \[
-    |X_k - b_k| \leq n, \quad (b, X) > n,
+    \left|X_k - b_k\right| \leq n, \quad (b, X) > n,
 \]
 ou à la fois
 \[
-    n < |X_k - b_k| \quad \text{et} \quad (b, X) \leq n.
+    n < \left|X_k - b_k\right| \quad \text{et} \quad (b, X) \leq n.
 \]
 
 Le dernier cas ne peut se présenter puisque $|X_k - b_k| \leq (b, X)$.
 On voit alors qu'on a
 \[
-    |X_k^{n,b} - Y_k^{n,b}| \leq Z_k,
+    \left|X_k^{n,b} - Y_k^{n,b}\right| \leq Z_k,
 \]
 où $Z_k$ n'est différent de zéro que si $(b, X) > n$, cas où l'on peut le prendre égal à $(b, X)$.
 
@@ -579,13 +579,12 @@ Soit
 
 On aura
 \begin{equation*}
-    |\E{X_k^{n,b}} - \E{Y_k^{n,b}}| \leq \E{|X_k^{n,b} - Y_k^{n,b}|} \leq \E{Z_k} = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:fr:coordinatemeanapprox}
+    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| \leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \leq \E{Z_k} = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:fr:coordinatemeanapprox}
 \end{equation*}
 
 Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}}$, est fini.
 Donc le dernier membre de~\eqref{eqn:fr:coordinatemeanapprox} tend vers zéro avec $\frac{1}{n}$.
 Or dans le cas actuel si $X_k$ a une valeur moyenne à notre sens, $\E{Y_k^{n,b}} \to \typpos{X}_k$.
-
 Donc $\E{X_k^{n,b}}$ tend aussi vers $\typpos{X}_k$.
 
 En résumé quand les coordonnées $X_1, \ldots, X_r$ du point aléatoire X ont respectivement des moyennes $\typpos{X}_1, \ldots, \typpos{X}_r$ au sens classique, le point aléatoire X a une position moyenne et une seule, $\typpos{X}$, à notre sens et les coordonnées de $\typpos{X}$ sont les valeurs moyennes, aussi à notre sens, des coordonnées de X.
@@ -605,11 +604,12 @@ Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un
 En effet, notons d'abord que $\varphi(a)$ est continu.
 Cela résulte de ce que d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}
 \[
-    |\varphi(a) - \varphi(b)| \leq (a, b).
+    \left|\varphi(a) - \varphi(b)\right| \leq (a, b).
 \]
+
 Mais on a de même
 \[
-    |(a, b) - \sqrt[k]{\E{\dist{X}{a}^k}}| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \varphi(a) \geq (a, b) - \varphi(b).
+    \left|(a, b) - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \varphi(a) \geq (a, b) - \varphi(b).
 \]
 
 Si donc, on prend $a$ assez loin pour que
@@ -676,16 +676,16 @@ The definition of \( X_1^{n,b} \), which involves the values of \( X_2, \dots, X
 To simplify, consider the random number \( Y_k^{n,b} \) equal to \( X_k \) when \( |X_k - b_k| \leq n \) and to \( b_k \) in the contrary case.\footnote{It is \( Y_k^{n,b} \) and not \( X_k^{n,b} \) that the definition of p.~\pageref{sub:generalized_typical_position} would invoke for the determination of \( \typpos{X}_k \).}
 Then \( |X_k^{n,b} - Y_k^{n,b}| \) is nonzero only if either
 \[
-    |X_k - b_k| \leq n \quad \text{and} \quad \dist{b}{X} > n,
+    \left|X_k - b_k\right| \leq n \quad \text{and} \quad \dist{b}{X} > n,
 \]
 or
 \[
-    n < |X_k - b_k| \quad \text{and} \quad \dist{b}{X} \leq n.
+    n < \left|X_k - b_k\right| \quad \text{and} \quad \dist{b}{X} \leq n.
 \]
-The latter case cannot occur since \( |X_k - b_k| \leq \dist{b}{X} \).
+The latter case cannot occur since \( \left|X_k - b_k\right| \leq \dist{b}{X} \).
 One then sees that
 \[
-    |X_k^{n,b} - Y_k^{n,b}| \leq Z_k,
+    \left|X_k^{n,b} - Y_k^{n,b}\right| \leq Z_k,
 \]
 where \( Z_k \) is nonzero only if \( \dist{b}{X} > n \), in which case one can take it equal to \( \dist{b}{X} \).
 
@@ -702,15 +702,14 @@ Let
 
 One has
 \begin{equation*}
-    |\E{X_k^{n,b}} - \E{Y_k^{n,b}}|
-    \leq \E{|X_k^{n,b} - Y_k^{n,b}|}
+    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right|
+    \leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|}
     \leq \E{Z_k}
     = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:coordinatemeanapprox}
 \end{equation*}
 
 Since \( \int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
 In the present case, if \( X_k \) has a mean value in our sense, \( \E{Y_k^{n,b}} \to \typpos{X}_k \).
-
 Hence \( \E{X_k^{n,b}} \) also tends to \( \typpos{X}_k \).
 
 In summary: when the coordinates \( X_1, \dots, X_r \) of the random point \( X \) have respective means \( \typpos{X}_1, \dots, \typpos{X}_r \) in the classical sense, the random point \( X \) has a unique mean position \( \typpos{X} \) in our sense, and the coordinates of \( \typpos{X} \) are the mean values, also in our sense, of the coordinates of \( X \).
@@ -730,11 +729,12 @@ Let us show that there is always at least one mean position of order \( k \) for
 Indeed, note first that \( \varphi(a) \) is continuous.
 This follows from the fact that, by \eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \[
-    |\varphi(a) - \varphi(b)| \leq \dist{a}{b}.
+    \left|\varphi(a) - \varphi(b)\right| \leq \dist{a}{b}.
 \]
+
 But one also has
 \[
-    |\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}| \leq \sqrt[k]{\E{\dist{X}{b}^k}},
+    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}},
     \quad \varphi(a) \geq \dist{a}{b} - \varphi(b).
 \]
 If one takes \( a \) far enough that \( \dist{a}{b} \geq 2\varphi(b) \), then \( \varphi(a) \geq \varphi(b) \), meaning that if \( S \) is the sphere of center \( b \) and radius \( 2\varphi(b) \), the lower bound of \( \varphi(a) \) over all of space equals the lower bound over \( S \) alone.
@@ -1445,7 +1445,7 @@ Et l'égalité n'a lieu que si
 c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.
 On a donc l'inégalité que nous voulions établir
 \begin{equation*}
-    |\text{YZ.ZT}| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:fr:scalarproductbound}
+    \left|\text{YZ.ZT}\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:fr:scalarproductbound}
 \end{equation*}
 }%
 \enchunk{%
@@ -1481,7 +1481,7 @@ With equality only if
 i.e., if the triangle is degenerate (the three vertices are collinear).
 Hence the inequality we wished to establish:
 \begin{equation*}
-    |YZ \cdot ZT| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:scalarproductbound}
+    \left|YZ \cdot ZT\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:scalarproductbound}
 \end{equation*}
 }%
 
@@ -1516,7 +1516,7 @@ ou
 
 Or
 \[
-    |(Y, Z) - (Y, T)| \leq (Z, T) \leq (Y, Z) + (Y, T),
+    \left|(Y, Z) - (Y, T)\right| \leq (Z, T) \leq (Y, Z) + (Y, T),
 \]
 d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $(Y, Z)(Z, T)$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $(Z, T)^2$ par l'inégalité triangulaire faisant apparaître le produit $(Y, Z)(Y, T)$.}
 \begin{multline*}
@@ -1546,7 +1546,7 @@ donc
 
 Mais on sait que l'inégalité de Schwarz
 \[
-    |\E{UV}|^2 \leq \E{U^2} \E{V^2},
+    \left|\E{UV}\right|^2 \leq \E{U^2} \E{V^2},
 \]
 ne peut devenir une égalité que si les nombres aléatoires U, V sont tels qu'il existe deux nombres certains $\lambda$, $\mu$ non tous deux nuls, tels que l'égalité $\lambda U + \mu V = 0$ ait lieu presque certainement.
 
@@ -1637,7 +1637,7 @@ or
 
 Now
 \[
-    |\dist{Y}{Z} - \dist{Y}{T}| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
+    \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
 so squaring and taking means,\footnote{Fréchet's original text has $(Y, Z)(Z, T)$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $(Z, T)^2$ yields the product $(Y, Z)(Y, T)$.}
 \begin{multline*}
@@ -1657,7 +1657,7 @@ therefore
     \E{[\dist{Y}{Z}][\dist{Y}{T}]} = \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}.
 \]
 
-Now, the Schwarz inequality \( |\E{UV}|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost certainly.
+Now, the Schwarz inequality \( \left|\E{UV}\right|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost certainly.
 Hence here
 \begin{equation*}
     \lambda\dist{Y}{Z} + \mu\dist{Y}{T} = 0 \tag{59}\label{eqn:linearrelationYZ}
