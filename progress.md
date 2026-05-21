@@ -9,7 +9,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 
 | Section | Pages | Digitized (FR) | Translated (EN) | Cross-refs | QC |
 |---|---|---|---|---|---|
-| Preface | 215 | ✅ | ✅ | ✅ | ❌ |
+| Preface | 215 | ✅ | ✅ | ✅ | ✅ |
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–? | ❌ | ❌ | ❌ | ❌ |
