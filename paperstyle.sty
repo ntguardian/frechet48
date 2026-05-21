@@ -68,7 +68,21 @@
 \newcommand{\dist}[2]{(#1, #2)}            % distance / deviation
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
 \newcommand{\typpos}[1]{\overline{#1}}      % mean position (order 2): single overline
-\newcommand{\eqipos}[1]{\overline{\overline{#1}}} % equiprobable position (order 1): double overline
+% equiprobable position (order 1): two close overlines.
+% \mathpalette makes it style-aware (display/text/script).
+% We measure the height of #2 in the current style, then use \raisebox to
+% report a height of h(#2)+1.5pt to the outer \overline, so that it places
+% its bar only 1.5pt above the inner bar — matching the tightly-spaced double
+% overline in the original 1948 paper.
+\makeatletter
+\newcommand{\eqipos}[1]{\mathpalette\@@eqipos{#1}}
+\def\@@eqipos#1#2{%
+  \setbox\@tempboxa\hbox{$\m@th#1#2$}%
+  \overline{%
+    \raisebox{\z@}[\dimexpr\ht\@tempboxa+1.5pt\relax][\z@]{$\m@th#1\overline{#2}$}%
+  }%
+}
+\makeatother
 
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
