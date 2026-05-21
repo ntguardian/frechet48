@@ -76,5 +76,20 @@
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
 \newcommand{\icode}[1]{\texttt{#1}}
 
-\newtheorem*{remark*}{Remark}
+% Fréchet-style named-theorem environment for bilingual use.
+% Usage in FR: \begin{fremarque} ... \end{fremarque}
+%              \begin{frlemme}    ... \end{frlemme}
+% Usage in EN: \begin{enremark}  ... \end{enremark}
+%              \begin{enlemma}   ... \end{enlemma}
+% Renders as: \medskip\noindent\textit{Name.} --- body paragraph
+\newenvironment{bilingualthm}[1]{%
+  \medskip\noindent\textit{#1.} ---\ignorespaces
+}{\par}
+
+\newenvironment{fremarque}{\begin{bilingualthm}{Remarque}}{\end{bilingualthm}}
+\newenvironment{enremark}{\begin{bilingualthm}{Remark}}{\end{bilingualthm}}
+\newenvironment{frlemme}{\begin{bilingualthm}{Lemme}}{\end{bilingualthm}}
+\newenvironment{enlemma}{\begin{bilingualthm}{Lemma}}{\end{bilingualthm}}
+\newenvironment{frtheoreme}{\begin{bilingualthm}{Th\'{e}or\`{e}me}}{\end{bilingualthm}}
+\newenvironment{entheorem}{\begin{bilingualthm}{Theorem}}{\end{bilingualthm}}
 

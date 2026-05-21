@@ -163,10 +163,9 @@ If, for example, \( X \) is a random number between \( 0 \) and \( 1 \) with a s
 It is clear that the function \( p(e) \) cannot be arbitrary.
 First, we have \( 0 \leq p(e) \leq 1 \), and naturally \( p(\frfont{E}) = 1 \).
 Moreover, if \( e_1, e_2, \dots, e_n \) are probabilizable subsets of \( \frfont{E} \) that are disjoint, that is, without common elements, we have, by virtue of the principle of total probabilities,
-\begin{align}
-    \label{eqn:disjointprob}
-    p(e_1) + p(e_2) + \dots + p(e_n) = p(e_1 + \dots + e_n),
-\end{align}
+\begin{equation*}
+    p(e_1) + p(e_2) + \dots + p(e_n) = p(e_1 + \dots + e_n), \tag{1}\label{eqn:disjointprob}
+\end{equation*}
 (where \( e_1 + \dots + e_n \) denotes the union of the elements of \( e_1, e_2, \dots, e_n \)), provided that \( e_1 + \dots + e_n \) is also probabilizable.
 
 To avoid difficulties in applying this equality, we will assume that the family of probabilizable sets is additive in the restricted sense, meaning that if \( e_1, e_2, \dots, e_n \) are disjoint probabilizable sets, then \( e_1 + \dots + e_n \) is also probabilizable.
@@ -459,10 +458,9 @@ Alors
 \label{sub:metric_spaces}
 
 This is no longer the case if the notation \( \dist{a}{b} \) denotes not only a deviation but a distance, that is, if this deviation satisfies, for any \( a, b, c \) in \( \frfont{E} \), the ``triangular inequality''
-\begin{align}
-    \label{eqn:metricinequality}
-    \dist{a}{b} \leq \dist{a}{c} + \dist{c}{b}.
-\end{align}
+\begin{equation*}
+    \dist{a}{b} \leq \dist{a}{c} + \dist{c}{b}. \tag{2}\label{eqn:metricinequality}
+\end{equation*}
 Then, there is no reason why we would necessarily also have
 \[
     \dist{a}{b}^2 \leq \dist{a}{c}^2 + \dist{c}{b}^2 \text{ for any } a, b, c \text{ in }
@@ -525,7 +523,7 @@ et par suite
 Nous venons de rappeler des définitions déjà données dans notre Mémoire cité plus haut.
 Les extensions qui suivent au cas d'un ordre $k$ quelconque et surtout au cas d'une dispersion infinie sont inédites.
 
-\medskip\noindent\textit{Remarque.} ---
+\begin{fremarque}
 Observons que l'on a
 \begin{equation*}
     \dist{X}{a} \leq \dist{X}{b} + \dist{b}{a}, \tag{3}\label{eqn:fr:triineq}
@@ -538,6 +536,7 @@ L'inégalité
 \end{equation*}
 déduite de~\eqref{eqn:fr:triineq}, montre de même que $\E{\dist{X}{a}^2}$ est fini quel que soit $a$ ou infini quel que soit $a$.
 D'ailleurs, l'inégalité de Schwarz montre que si $\E{\dist{X}{a}^2}$ est fini, il en est de même de $\E{\dist{X}{a}}$, la réciproque n'ayant pas lieu.
+\end{fremarque}
 }%
 \enchunk{%
 \subsection*{Dispersion}%
@@ -558,26 +557,21 @@ and consequently,
 We have just recalled definitions already given in our aforementioned memoir.
 The extensions that follow, to the case of an arbitrary order \( k \) and especially to the case of infinite dispersion, are original.
 
-\begin{remark*}
-    \label{rmk:triineqmeanexist}
-    Observe that we have  
-\begin{align}
-    \label{eqn:triineq}
-    \quad \dist{X}{a} \leq \dist{X}{b} + \dist{b}{a},
-\end{align}
+\begin{enremark}
+\label{rmk:triineqmeanexist}
+Observe that we have
+\begin{equation*}
+    \dist{X}{a} \leq \dist{X}{b} + \dist{b}{a}, \tag{3}\label{eqn:triineq}
+\end{equation*}
 so if there exists an element \( b \) of \( \frfont{D} \) such that \( \E{\dist{X}{b}} \) is finite, then \( \E{\dist{X}{a}} \) is also finite for any \( a \) (though it is not necessarily bounded as \( a \) varies).
-
 Thus, \( \E{\dist{X}{a}} \) is finite for all \( a \), or infinite for all \( a \).
-
-The inequality  
-\begin{align}
-    \label{eqn:squareerrorbounds}
-\quad \dist{X}{a}^2 \leq 2\dist{X}{b}^2 + 2\dist{a}{b}^2,
-\end{align}
+The inequality
+\begin{equation*}
+    \dist{X}{a}^2 \leq 2\dist{X}{b}^2 + 2\dist{a}{b}^2, \tag{4}\label{eqn:squareerrorbounds}
+\end{equation*}
 deduced from \eqref{eqn:triineq}, similarly shows that \( \E{\dist{X}{a}^2} \) is finite for all \( a \) or infinite for all \( a \).
 Moreover, Schwarz's inequality shows that if \( \E{\dist{X}{a}^2} \) is finite, the same holds for \( \E{\dist{X}{a}} \), though the converse is not true.
-
-\end{remark*}
+\end{enremark}
 }%
 
 \frchunk{%
@@ -605,10 +599,9 @@ Nous pourrons appeler dispersion d'ordre $k$ ou \textit{écart moyen d'ordre $k$
 \label{sub:order}
 
 More generally, the inequality  
-\begin{align}
-    \label{eqn:kerrorbounds}
-\quad \dist{X}{a}^k \leq 2^{k-1} \left( \dist{X}{b}^k + \dist{b}{a}^k \right) \quad \text{for } k \geq 1,
-\end{align}
+\begin{equation*}
+    \dist{X}{a}^k \leq 2^{k-1} \bigl( \dist{X}{b}^k + \dist{b}{a}^k \bigr) \quad \text{for } k \geq 1, \tag{5}\label{eqn:kerrorbounds}
+\end{equation*}
 easily established from the inequality  
 \[
     \left( 1+\lambda \right) ^{k}\le 2^{k-1}\left( 1+\lambda^{k} \right) \quad
@@ -748,7 +741,7 @@ ce qui donne
 d'où, en divisant par le facteur commun du second membre\footnote{Si ce facteur commun était nul, l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} s'ensuivrait sans démonstration.}, l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} qui se trouve établie pour $k > 1$.
 Elle est d'ailleurs évidente pour $k = 1$.
 
-\medskip\noindent\textit{Remarques.} ---
+\begin{bilingualthm}{Remarques}
 I. L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
 \[
     |\E{VW}| \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[h]{\E{|W|^h}},
@@ -770,21 +763,20 @@ Cette dernière relation se déduit immédiatement de l'inégalité facile à pr
     |a + b|^k \leq |a|^k + |b|^k \quad \text{pour } 0 < k \leq 1,
 \]
 quels que soient les nombres $a$ et $b$.
+\end{bilingualthm}
 }%
 \enchunk{%
 \subsection*{A useful inequality}%
 \label{sub:a_useful_inequality}
 
 We have, in \( \frfont{D} \),  
-\begin{align}
-    \label{eqn:triineqrv}
-    \quad \dist{X}{Y} \leq \dist{X}{Z} + \dist{Z}{Y},
-\end{align}
+\begin{equation*}
+    \dist{X}{Y} \leq \dist{X}{Z} + \dist{Z}{Y}, \tag{6}\label{eqn:triineqrv}
+\end{equation*}
 hence
-\begin{align}
-    \label{eqn:momenttriineq}
-    \E{\dist{X}{Y}} \leq\E{\dist{X}{Z}} +\E{\dist{Z}{Y}}
-.\end{align}
+\begin{equation*}
+    \E{\dist{X}{Y}} \leq \E{\dist{X}{Z}} + \E{\dist{Z}{Y}}. \tag{7}\label{eqn:momenttriineq}
+\end{equation*}
 
 Let us extend this property of mean deviations to mean square deviations.
 From \eqref{eqn:triineqrv}, we have
@@ -798,17 +790,15 @@ hence
 \end{align*}
 by virtue of Schwarz's inequality.
 Consequently,  
-\begin{align}
-    \label{eqn:rvrootsquaremeandistineq}
-    \sqrt {\E{\dist{X}{Y}^2}} \leq \sqrt{\E{\dist{X}{Z}^2}} + \sqrt{\E{\dist{Y}{Z}^2}}.
-\end{align}
+\begin{equation*}
+    \sqrt{\E{\dist{X}{Y}^2}} \leq \sqrt{\E{\dist{X}{Z}^2}} + \sqrt{\E{\dist{Y}{Z}^2}}. \tag{8}\label{eqn:rvrootsquaremeandistineq}
+\end{equation*}
 
-Thus, we have established the relation  
-\begin{align}
-    \label{eqn:rvrootsquaremeandistineqgeneralk}
+Thus, we have established the relation
+\begin{equation*}
     \sqrt[k]{\E{\dist{X}{Y}^k}} \leq \sqrt[k]{\E{\dist{X}{Z}^k}} +
-    \sqrt[k]{\E{\dist{Y}{Z}^k}}.
-\end{align}
+    \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{9}\label{eqn:rvrootsquaremeandistineqgeneralk}
+\end{equation*}
 for \( k = 1, 2 \).
 However, \emph{this inequality holds} for other values of \( k \geq 1 \), as we will now see.
 
@@ -852,29 +842,24 @@ But this inequality is weaker than \eqref{eqn:rvrootsquaremeandistineqgeneralk} 
 \]
 
 To prove inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk}, it is evidently sufficient to prove that for any two random numbers \( V \) and \( W \), defined simultaneously in each trial, we have  
-\begin{align}
-    \label{eqn:krootsumineqmean}
-    \sqrt[k]{\E{\left| V+W \right| ^{k}}} \le \sqrt[k]{\E{\left| V \right| ^{k}}}
-    +\sqrt[k]{\E{\left| W \right| ^{k}}} \quad \text{for }k\ge 1
-.\end{align}
+\begin{equation*}
+    \sqrt[k]{\E{\left|V+W\right|^k}} \leq \sqrt[k]{\E{\left|V\right|^k}}
+    + \sqrt[k]{\E{\left|W\right|^k}} \quad \text{for } k \geq 1. \tag{10}\label{eqn:krootsumineqmean}
+\end{equation*}
 
 This inequality can be deduced from an inequality known as Hölder's inequality concerning certain numbers.
 On the contrary, we will recover the latter as a special case of \eqref{eqn:krootsumineqmean}, which we will establish directly by following exactly a reasoning of F.
 Riesz, given to prove two inequalities in integral calculus (he himself, moreover, declared his reasoning extendable to more general cases).
 
 He first shows that we have  
-\begin{align}
-    \label{eqn:holderstart}
-    x^{\alpha}\le \alpha x + 1 - \alpha \quad \text{for }x\ge 0,0<\alpha<1
-.\end{align}
-noting that the derivative \(\alpha \left( x^{\alpha - 1}-1 \right) \) of
-\(x^{\alpha}-\alpha x - 1 + \alpha\)
-is \( > 0 \) for \( 0 < x < 1 \) and \( < 0 \) for \( x > 1 \).
-Substituting into \eqref{eqn:holderstart}, $x$ by $\frac{A}{B}$, ($A\ge 0$, $B>0$), we have
-\begin{align}
-    \label{eqn:holderstep}
-    A^{\alpha}B^{1-\alpha}\le \alpha A + (1 - \alpha)B
-,\end{align}
+\begin{equation*}
+    x^{\alpha} \leq \alpha x + 1 - \alpha \quad \text{for } x \geq 0,\ 0 < \alpha < 1, \tag{11}\label{eqn:holderstart}
+\end{equation*}
+noting that the derivative \(\alpha(x^{\alpha-1}-1)\) of \(x^{\alpha}-\alpha x - 1 + \alpha\) is \( > 0 \) for \( 0 < x < 1 \) and \( < 0 \) for \( x > 1 \).
+Substituting \( x \) by \( \frac{A}{B} \) (\( A \geq 0 \), \( B > 0 \)) in \eqref{eqn:holderstart}, we have
+\begin{equation*}
+    A^{\alpha}B^{1-\alpha} \leq \alpha A + (1-\alpha)B, \tag{12}\label{eqn:holderstep}
+\end{equation*}
 which remains valid for \( B = 0 \).
 
 Let \( Y \) and \( Z \) be two non-negative random numbers such that
@@ -901,18 +886,16 @@ The mean value of the right-hand side is, by hypothesis, finite and equals
 \]
 
 Hence the mean value of the left-hand side is also finite: \( \E{YZ} \) exists, and we have \( \frac{\E{YZ}}{\mu\nu} \leq 1 \), that is, a first interesting inequality generalizing Schwarz's inequality (obtained for \( k = 2 \)):
-\begin{align}
-    \label{eqn:generalschwarz}
+\begin{equation*}
     \E{YZ} \leq \sqrt[k]{\E{Y^k}} \cdot
-    \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}},
-\end{align}
+    \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}, \tag{13}\label{eqn:generalschwarz}
+\end{equation*}
 whence
-\begin{align}
-    \label{eqn:holderrv}
+\begin{equation*}
     \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
     \sqrt[\frac{k}{k-1}]{\E{\left|W\right|^{\frac{k}{k-1}}}}
-    \quad \text{for } k > 1.
-\end{align}
+    \quad \text{for } k > 1. \tag{14}\label{eqn:holderrv}
+\end{equation*}
 
 We immediately deduce inequality \eqref{eqn:krootsumineqmean} by applying \eqref{eqn:holderrv} to both terms on the right-hand side of the obvious inequality
 \[
@@ -928,32 +911,30 @@ which gives
 whence, dividing by the common factor of the right-hand side,\footnote{If this common factor were zero, inequality~\eqref{eqn:krootsumineqmean} would follow without proof.} inequality~\eqref{eqn:krootsumineqmean} is established for \( k > 1 \).
 It is moreover obvious for \( k = 1 \).
 
-\begin{remark*}
+\begin{bilingualthm}{Remarks}
 I. Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
 \[
     \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
     \sqrt[h]{\E{\left|W\right|^h}},
 \]
 by setting \( \frac{1}{k} + \frac{1}{h} = 1 \), with \( k > 1 \).
-
 When \( V \) and \( W \) are random numbers taking, with equal probabilities, the values \( a_1, \dots, a_n \) and \( b_1, \dots, b_n \) respectively, this inequality reduces to Hölder's inequality:
 \[
     \left|\sum_{r=1}^{n} a_r b_r\right| \leq
     \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \cdot
     \sqrt[h]{\sum_{r=1}^{n} \left|b_r\right|^h}.
 \]
-
-II. In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.  Many of these properties could be extended to the case \( 0 < k < 1 \) using a formula we thought of only after sending our manuscript, namely:
-\begin{align}
-    \label{eqn:momentineqsmallk}
+II. In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
+Many of these properties could be extended to the case \( 0 < k < 1 \) using a formula we thought of only after sending our manuscript, namely:
+\begin{equation*}
     \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k}
-    \quad \text{for } 0 < k \leq 1.
-\end{align}
+    \quad \text{for } 0 < k \leq 1. \tag{$9^{\text{bis}}$}\label{eqn:momentineqsmallk}
+\end{equation*}
 This relation follows immediately from the easily proved inequality
 \[
     \left|a + b\right|^k \leq \left|a\right|^k + \left|b\right|^k
     \quad \text{for } 0 < k \leq 1,
 \]
 for any numbers \( a \) and \( b \).
-\end{remark*}
+\end{bilingualthm}
 }%

@@ -7,8 +7,8 @@ Journal pagination: original paper runs pp. 215–329 (NUMDAM scan).
 | Section | Pages | `tex/fr/` digitized | `tex/en/` translated | Cross-refs | QC |
 |---|---|---|---|---|---|
 | Preface | 215 | ✅ | ✅ | ✅ | ❌ |
-| Introduction | 215–232 | ✅ | ✅ | ✅ | ❌ |
-| Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ❌ |
+| Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ |
+| Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–? | ❌ | ❌ | ❌ | ❌ |
 | Ch. III | ?–? | ❌ | ❌ | ❌ | ❌ |
 | Note additionnelle | ?–329 | ❌ | ❌ | ❌ | ❌ |

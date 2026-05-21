@@ -17,7 +17,7 @@ Il s'agit maintenant de définir les positions typiques d'ordre $k$ de X, de sor
 Il faut, de plus, qu'elle se réduise à la précédente quand X est borné en moyenne d'ordre $k$ et que, dans le cas où X est un nombre, elle concorde avec les définitions classiques quand celles-ci sont applicables.
 }%
 \enchunk{%
-\subsection{First definition of a typical position of order \( k \)}%
+\subsection*{First definition of a typical position of order \( k \)}%
 \label{sub:first_definition}
 
 From the perspective set out on page~\pageref{sub:metric_spaces}, we may call a \emph{typical position of order \( k \)} of a random element \( X \) bounded in mean of order \( k \) any certain element \( c \) of \( \frfont{D} \), if one exists, such that the mean deviation of order \( k \),
@@ -70,7 +70,7 @@ Ainsi l'écart moyen d'ordre $k$ de $X_n^b$ avec $a$
 est une fonction de $a$ finie quels que soient $a$ et $b$, il a donc une borne inférieure finie $m_{n,b,k} \geq 0$ quand $a$ varie sur $\frfont{D}$.
 }%
 \enchunk{%
-\subsection{Generalized typical position}%
+\subsection*{Generalized typical position}%
 \label{sub:generalized_typical_position}
 
 To arrive at this definition, a classical approach presents itself: approximately replace \( X \) by a random element \( X_n \) bounded in mean of order \( k \), and constrain the typical position of order \( k \) of \( X \) to approximately play the role of a typical position of order \( k \) of \( X_n \).
@@ -80,13 +80,12 @@ To state it, we introduce an arbitrary element \( b \) of \( \frfont{D} \) whose
 
 Let \( a \), \( b \) be two certain elements of \( \frfont{D} \), one, \( a \), to vary, the other, \( b \), fixed.
 Let \( X_n^b \) be an element identical to \( X \) when \( \dist{b}{X} \leq n \) and equal to \( b \) in the contrary case.  We have
-\begin{align}
-    \label{eqn:truncateddist}
+\begin{equation*}
     \dist{X_n^b}{a} = \begin{cases}
         \dist{X}{a} & \text{in the first case,} \\
         \dist{a}{b} & \text{in the second case.}
-    \end{cases}
-\end{align}
+    \end{cases} \tag{20}\label{eqn:truncateddist}
+\end{equation*}
 Moreover, in the first case,
 \[
     \dist{X}{a} \leq \dist{X}{b} + \dist{a}{b} \leq n + \dist{a}{b}.
@@ -96,10 +95,9 @@ Hence in every trial,
     \dist{X_n^b}{a} \leq n + \dist{a}{b},
 \]
 whence
-\begin{align}
-    \label{eqn:truncatedmeanbound}
-    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + \dist{a}{b}.
-\end{align}
+\begin{equation*}
+    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + \dist{a}{b}. \tag{21}\label{eqn:truncatedmeanbound}
+\end{equation*}
 
 Thus the mean deviation of order \( k \) of \( X_n^b \) with \( a \),
 \[
@@ -113,7 +111,7 @@ is a finite function of \( a \) for any \( a \) and \( b \); it therefore has a 
 
 Nous appellerons position typique d'ordre $k$ de X tout élément certain $\typpos{\delta}$ de $\frfont{D}$, indépendant de $b$ et de $n$, tel que
 \[
-    \lim_{n \to \infty} \bigl[\E{\dist{X_n^b}{\typpos{\delta}}^k} - (m_{n,b,k})^k\bigr] = 0.
+    \liminf_{n \to \infty} \bigl[\E{\dist{X_n^b}{\typpos{\delta}}^k} - (m_{n,b,k})^k\bigr] = 0.
 \]
 
 On peut se demander quelles sont les relations de cette deuxième définition avec la première.
@@ -169,7 +167,7 @@ En particulier ils sont vides en même temps.
 La première définition est bien exactement équivalente, lorsqu'elle est applicable, à la deuxième dont elle est un cas particulier.
 }%
 \enchunk{%
-\subsection{Second definition}%
+\subsection*{Second definition}%
 \label{sub:second_definition}
 
 We will call a \emph{typical position of order \( k \)} of \( X \) any certain element \( \delta \) of \( \frfont{D} \), independent of \( b \) and \( n \), such that
@@ -181,12 +179,11 @@ One may ask about the relationship between this second definition and the first.
 The comparison can only be made when the first definition has meaning, i.e., when \( X \) is bounded in mean of order \( k \).
 Note first that in this case \( \varphi_{n,b}(a) \) converges uniformly to \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
 Indeed, we have
-\begin{multline}
-    \label{eqn:truncatedmeanapprox}
+\begin{multline*}
     \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr|
     = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr| \\
-    \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}},
-\end{multline}
+    \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}}, \tag{22}\label{eqn:truncatedmeanapprox}
+\end{multline*}
 by virtue of \eqref{eqn:rvrootsquaremeandistineqgeneralk}.
 
 Now if \( g(x) \) is the distribution function of the random variable
@@ -249,12 +246,13 @@ S'il existe un élément certain $\gamma^{(k)}$ de $\frfont{D}$ indépendant de 
 Il est clair que cet élément $\gamma^{(k)}$ réalise le minimum d'une fonction $h_b(a)$, qui, sans être exactement de la nature d'un écart entre X et $a$, reflète assez bien (sinon dans sa valeur absolue, du moins dans ses variations avec $a$) l'idée intuitive qu'on peut se faire d'un tel écart.
 D'autre part, il est bien évident que cette définition est entièrement équivalente à la seconde définition (donnée p.~\pageref{sub:second_definition}).
 
-\medskip\noindent\textit{Remarque.} ---
+\begin{fremarque}
 On aurait pu penser plus naturel de faire intervenir dans les deux formes de la seconde définition l'écart moyen d'ordre $k$, $\sqrt[k]{\E{\dist{X_n^b}{a}^k}}$ et non $\E{\dist{X_n^b}{a}^k}$.
 Nous verrons, page~\pageref{sub:specific_natures}, qu'une telle substitution ne peut être admise.
+\end{fremarque}
 }%
 \enchunk{%
-\subsection{Another form of the second definition}%
+\subsection*{Another form of the second definition}%
 \label{sub:another_form_second_def}
 
 The best way to extend the first definition to the case where \( X \) is not bounded in mean of order \( k \) would no doubt be to define a new mean deviation of two random elements \( X \), \( Y \) such that it remains finite not only when the mean deviation of order \( k \) is finite, but also in certain more general cases, and to apply the first definition to this deviation.
@@ -277,10 +275,10 @@ If there exists a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), indepe
 It is clear that this element realizes the minimum of a function \( h_b(a) \) which, without being exactly the nature of a deviation between \( X \) and \( a \), reflects quite well — if not in its absolute value, at least in its variations with \( a \) — the intuitive idea one can form of such a deviation.
 Moreover, it is clear that this definition is entirely equivalent to the second definition (given on p.~\pageref{sub:second_definition}).
 
-\begin{remark*}
+\begin{enremark}
 One might have thought it more natural to use, in both forms of the second definition, the mean deviation of order \( k \), \( \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \), rather than \( \E{\dist{X_n^b}{a}^k} \).
 We will see on page~\pageref{par:sqrtmodification} that such a substitution cannot be accepted.
-\end{remark*}
+\end{enremark}
 }%
 
 \frchunk{%
@@ -313,7 +311,7 @@ La réciproque n'est pas vraie, d'abord parce que nous ne savons pas si les $\ga
 Même si X a au moins une position typique au sens de la définition auxiliaire et est borné en moyenne d'ordre $k$, on peut seulement dire que l'ensemble des positions typiques d'ordre $k$ de X au sens auxiliaire est \textit{compris} dans l'ensemble de celles au sens de la première définition.
 }%
 \enchunk{%
-\subsection{Auxiliary definition}%
+\subsection*{Auxiliary definition}%
 \label{sub:auxiliary_definition}
 
 An interpretation of our intuitive exposition on page~\pageref{sub:first_definition} that might have appeared more natural than the one leading to the second definition is the one leading to what we will call an \emph{auxiliary definition} of a typical position of order \( k \) of \( X \): it is a certain element \( \gamma^{(k)} \) of \( \frfont{D} \), independent of \( b \), that is the limit\footnote{Of course, we say \( \gamma_n^{(k)} \to \gamma^{(k)} \) if the distance \( \dist{\gamma_n^{(k)}}{\gamma^{(k)}} \to 0 \) with \( \frac{1}{n} \).} as \( n \to \infty \) of a typical position of order \( k \), \( \gamma_n^{(k)} \), of \( X_n^b \).
@@ -346,7 +344,7 @@ Even if \( X \) has at least one typical position in the sense of the auxiliary 
 \subsection*{Les positions typiques d'éléments aléatoires de diverses natures particulières}
 }%
 \enchunk{%
-\subsection{Typical positions of random elements of specific natures}%
+\subsection*{Typical positions of random elements of specific natures}%
 \label{sub:specific_natures}
 }%
 
@@ -574,10 +572,11 @@ Donc $\E{X_k^{n,b}}$ tend aussi vers $\typpos{X}_k$.
 
 En résumé quand les coordonnées $X_1, \ldots, X_r$ du point aléatoire X ont respectivement des moyennes $\typpos{X}_1, \ldots, \typpos{X}_r$ au sens classique, le point aléatoire X a une position moyenne et une seule, $\typpos{X}$, à notre sens et les coordonnées de $\typpos{X}$ sont les valeurs moyennes, aussi à notre sens, des coordonnées de X.
 
-\medskip\noindent\textit{Remarque.} ---
+\begin{fremarque}
 Il est évidemment plus rapide de poser \textit{a priori} et par définition que la position moyenne d'un point aléatoire est le point dont les coordonnées sont les moyennes des coordonnées du point aléatoire.
 On trouvera peut-être, néanmoins, qu'il était intéressant de justifier cette définition analytiquement en la déduisant d'un principe général applicable non seulement aux points aléatoires mais aux éléments de nature quelconque.
 Et ceci d'autant mieux que ces deux façons de procéder appliquées à des éléments de nature importante peuvent donner des résultats discordants, comme on le montrera plus loin (p.~\pageref{ssub:discordant_example}).
+\end{fremarque}
 
 \medskip\noindent\textbf{2. Positions équiprobables.} ---
 Nous n'en dirons que quelques mots en les considérant comme cas particuliers ($k = 1$) des positions moyennes d'ordre $k$.
@@ -682,24 +681,23 @@ Let
     g(t) = \Prob{\dist{b}{X} < t}.
 \]
 One has
-\begin{align}
-    \label{eqn:coordinatemeanapprox}
+\begin{equation*}
     |\E{X_k^{n,b}} - \E{Y_k^{n,b}}|
     \leq \E{|X_k^{n,b} - Y_k^{n,b}|}
     \leq \E{Z_k}
-    = \int_n^{+\infty} t \, dg(t).
-\end{align}
+    = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:coordinatemeanapprox}
+\end{equation*}
 Since \( \int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
 In the present case, if \( X_k \) has a mean value in our sense, \( \E{Y_k^{n,b}} \to \typpos{X}_k \).
 Hence \( \E{X_k^{n,b}} \) also tends to \( \typpos{X}_k \).
 
 In summary: when the coordinates \( X_1, \dots, X_r \) of the random point \( X \) have respective means \( \typpos{X}_1, \dots, \typpos{X}_r \) in the classical sense, the random point \( X \) has a unique mean position \( \typpos{X} \) in our sense, and the coordinates of \( \typpos{X} \) are the mean values, also in our sense, of the coordinates of \( X \).
 
-\begin{remark*}
+\begin{enremark}
 It is obviously faster to posit \emph{a priori} and by definition that the mean position of a random point is the point whose coordinates are the means of the coordinates of the random point.
 One may nonetheless find it worthwhile to justify this definition analytically by deriving it from a general principle applicable not only to random points but to elements of any nature.
 This is all the more valuable because these two approaches, when applied to elements of a significant nature, can yield discordant results, as will be shown later (p.~\pageref{ssub:discordant_example}).
-\end{remark*}
+\end{enremark}
 
 \medskip\noindent\textbf{2. Equiprobable positions.} ---
 We will say only a few words about these, viewing them as special cases (\( k = 1 \)) of mean positions of order \( k \).
@@ -828,7 +826,7 @@ Tandis que la dispersion de X$(t)$ pour $t$ donnée sera $\sigma(t)$ où
 \begin{align*}
     \sigma^2(t) &= \E{[X(t) - \typpos{X}(t)]^2} \\
                 &= p[x_1 - (px_1 + qx_2)]^2 + q[x_2 - (px_1 + qx_2)]^2 \\
-                &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq^2(t).
+                &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq \, x^2(t).
 \end{align*}
 
 De sorte que $\sigma(t) < \sigma$ sauf pour la ou les valeurs de $t$ pour lesquelles $x(t) = M$.
@@ -1030,10 +1028,9 @@ We will give an example.
 
 \medskip\noindent\textbf{1. Case of continuous functions.} ---
 If the family \( \frfont{F} \) consists of the continuous functions on a fixed segment \( (\alpha, \beta) \), the natural definition of the distance, with obvious notation, is
-\begin{align}
-    \label{eqn:maxdist}
-    \dist{x}{y} = \max_{t \in (\alpha,\beta)} |x(t) - y(t)|.
-\end{align}
+\begin{equation*}
+    \dist{x}{y} = \max_{t \in (\alpha,\beta)} |x(t) - y(t)|. \tag{31}\label{eqn:maxdist}
+\end{equation*}
 
 \label{ssub:discordant_example}%
 \emph{Particular example where the two notations are not equivalent.} ---
@@ -1055,22 +1052,19 @@ Then
     \max|x(t) - b(t)| \geq \max[|x(t)| - |b(t)|] \geq M - \mu \quad \text{for } \mu \leq M.
 \]
 When \( \mu \leq m (\leq M) \), we therefore have
-\begin{align}
-    \label{eqn:phiineq}
-    \varphi(a) &\geq p\mu^2 + q(M - \mu)^2 \\
-    &= (\mu - qM)^2 + pqM^2.
-\end{align}
+\begin{equation*}
+    \varphi(a) \geq p\mu^2 + q(M-\mu)^2 = (\mu - qM)^2 + pqM^2. \tag{32}\label{eqn:phiineq}
+\end{equation*}
 Hence \( \varphi(a) \geq pqM^2 \).
 When \( \mu \geq m \), one can write \( \varphi(a) \geq p\mu^2 \geq pm^2 \), and for this to be \( \geq pqM^2 \) it suffices that
-\[
-    q \leq \frac{m^2}{M^2},
-\]
+\begin{equation*}
+    q \leq \frac{m^2}{M^2}, \tag{33}\label{eqn:smallqcondition}
+\end{equation*}
 which we now assume.
 Under this condition one always has
-\begin{align}
-    \label{eqn:phibound}
-    \varphi(a) \geq pqM^2.
-\end{align}
+\begin{equation*}
+    \varphi(a) \geq pqM^2. \tag{34}\label{eqn:phibound}
+\end{equation*}
 If one supposes \( x(t) \geq 0 \), equality holds in \eqref{eqn:phibound} for the choice \( b(t) = qM \), i.e., \( a = x_1 + qM \), since
 \[
     x(t) - b(t) = x(t) - qM \geq m - qM = m\!\left(1 - \frac{m}{M}\right) \geq 0,
@@ -1118,22 +1112,19 @@ To find \( \typpos{X(t)} \), form
             &\quad + q\max|x(t) - b(t)|.
 \end{align*}
 Since \( x(t) - b(t) \geq m - \mu \), if \( \mu \leq m \) then \( \max|x(t) - b(t)| = M - \mu \) and
-\begin{align}
-    \label{eqn:psibound}
-    \psi(a) &\geq p\mu + q(M - \mu) \\
-    &= (p - q)\mu + qM \geq qM.
-\end{align}
+\begin{equation*}
+    \psi(a) \geq p\mu + q(M-\mu) = (p-q)\mu + qM \geq qM. \tag{35}\label{eqn:psibound}
+\end{equation*}
 If \( \mu > m \), \( \psi(a) \geq p\mu > pm \geq qM \) provided \( q \leq \frac{m}{m + M} \).
 For \( q \) sufficiently small, \( \psi(a) \geq qM \) for all \( a \).
 For \( a(t) \equiv x_1(t) \), one has \( \psi(a) = q\max|x_2 - x_1| = qM \).
-Hence \( \psi(a) \) attains its minimum for \( a \equiv x_1 \), and not for any other function: if \( \mu \leq m \) and \( \psi(a) = qM \), then from \eqref{eqn:psibound}, \( 0 = \mu = \max|a(t) - x_1(t)| \), hence \( a(t) = x_1(t) \).
+Hence \( \psi(a) \) attains its minimum for \( a \equiv x_1 \), and not for any other function: if \( \mu \leq m \) and \( \psi(a) = qM \), then \eqref{eqn:psibound} gives \( 0 = \mu = \max|a(t) - x_1(t)| \), hence \( a(t) = x_1(t) \).
 
 \medskip\noindent\textbf{2. Case of square-integrable functions.} ---
 For computational convenience (and not because the distance definition we now study is intrinsically better), we take as distance between two functions \( X(t) \), \( Y(t) \) defined on \( (\alpha, \beta) \) the expression
-\begin{align}
-    \label{eqn:l2dist}
-    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}.
-\end{align}
+\begin{equation*}
+    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:l2dist}
+\end{equation*}
 If we restricted to continuous functions on \( (\alpha, \beta) \), this distance would yield a space that is not metrically complete.\footnote{See the definition, p.~265.}
 We therefore suppose only that the functions \( X(t) \), \( Y(t) \) are square-integrable on \( (\alpha, \beta) \), with two functions equal \emph{almost everywhere}\footnote{That is, equal except possibly on a set of values of \( t \) of measure zero (a set that can be enclosed in a countable union of intervals whose total length is arbitrarily small).} on \( (\alpha, \beta) \) considered equivalent.
 
@@ -1141,16 +1132,14 @@ Given this, let us find the mean position of \( X(t) \).
 If \( X(t) \) is quadratically bounded, this mean position \( \gamma(t) \) is a square-integrable function such that \( \E{\dist{X}{a}^2} \) is minimized when the certain function \( a(t) \) equals \( \gamma(t) \).
 
 Now
-\begin{align}
-    \label{eqn:l2meansquare}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt},
-\end{align}
+\begin{equation*}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt}, \tag{37}\label{eqn:l2meansquare}
+\end{equation*}
 whence\footnote{We assume \( \E{\dist{X}{a}^2} \) finite, so the mean of the integral in \eqref{eqn:l2meansquare} exists. Taking \( a = 0 \) in particular, \( \E{\int_\alpha^\beta X^2(t) \, dt} \) exists. In \eqref{eqn:l2expansion} all terms therefore exist and are finite except possibly \( \E{\int_\alpha^\beta X(t) a(t) \, dt} \). By difference, this term also exists and is finite.}
-\begin{multline}
-    \label{eqn:l2expansion}
+\begin{multline*}
     \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, dt \right. \\
-    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\},
-\end{multline}
+    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\}, \tag{38}\label{eqn:l2expansion}
+\end{multline*}
 all three terms being finite.
 To avoid interrupting the argument, let us temporarily admit: (1°) that for each value of \( t \) on \( (\alpha, \beta) \), the random number \( X(t) \) has a finite mean value \( \overline{X}(t) \), except possibly on a set of measure zero; (2°) that the function \( \overline{X}(t) \) of \( t \) is square-integrable on \( (\alpha, \beta) \); (3°) that one has
 \[
@@ -1165,10 +1154,9 @@ The minimum of \( \E{\dist{X}{a}^2} \) occurs for \( a(t) = \overline{X}(t) \).
 Thus \( \overline{X}(t) \) is the mean position of the \emph{function} \( X(t) \) and (since two functions equal almost everywhere are considered equivalent) it is the unique mean position.
 If one denotes the mean position of the function \( X(t) \) by \( [\typpos{X(t)}] \) to emphasize that each trial consists of choosing the entire function \( X(t) \) at random rather than successively its values, \( [\typpos{X(t)}] \) and \( \overline{X}(t) \) have different origins and meanings.
 Here, and essentially because we took \eqref{eqn:l2dist} as the definition of distance, these two notions coincide, and one has
-\begin{align}
-    \label{eqn:l2meancoincide}
-    [\typpos{X(t)}] = \overline{X}(t),
-\end{align}
+\begin{equation*}
+    [\typpos{X(t)}] = \overline{X}(t), \tag{39}\label{eqn:l2meancoincide}
+\end{equation*}
 meaning these two functions are equal almost everywhere.
 
 Let us return to the points left pending.
@@ -1181,10 +1169,9 @@ In both cases, we must prove property (P):
 
 \begin{quote}
 If \( \int_{\alpha}^{\beta} Y(t) \, dt \) [where \( Y(t) \) is a random function] is a finite random number \( U \) possessing a determined mean \( \E{U} \), then \( Y(t) \) has a finite integral
-\begin{align}
-    \label{eqn:fubinirv}
-    \int_{\alpha}^{\beta} \E{Y(t)} \, dt = \E{\int_{\alpha}^{\beta} Y(t) \, dt}.
-\end{align}
+\begin{equation*}
+    \int_{\alpha}^{\beta} \E{Y(t)} \, dt = \E{\int_{\alpha}^{\beta} Y(t) \, dt}. \tag{40}\label{eqn:fubinirv}
+\end{equation*}
 \end{quote}
 
 There is a simple case where this property obviously holds: when \( Y(t) \) can take only finitely many values \( y_1(t), \dots, y_r(t) \) each integrable on \( (\alpha, \beta) \), with respective probabilities \( p_1, \dots, p_r \).
@@ -1213,16 +1200,14 @@ One has
 \]
 so \( \int_{\alpha}^{\beta} X(t) a(t) \, dt \) exists and is a bounded random number with a determined mean.
 Moreover,
-\begin{align}
-    \label{eqn:riemannmean}
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M,
-\end{align}
+\begin{equation*}
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M, \tag{41}\label{eqn:riemannmean}
+\end{equation*}
 where \( Z(t) = X(\alpha_r) \) on \( (\alpha_r, \alpha_{r+1}) \) and \( M \) is independent of \( X \), by the same Schwarz estimate.
 And since \( |X(t)| < K \), \( X(t) \) has a bounded mean \( \overline{X}(t) \), giving
-\begin{align}
-    \label{eqn:riemannmean2}
-    \left|\int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M.
-\end{align}
+\begin{equation*}
+    \left|\int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:riemannmean2}
+\end{equation*}
 Combining \eqref{eqn:riemannmean} and \eqref{eqn:riemannmean2},
 \[
     \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt\right| \leq 2\omega M.
@@ -1295,10 +1280,9 @@ These functions can in turn be viewed as points of a certain functional space, a
 
 In the particular case where \( Y \), \( Z \), \dots are random elements that in every trial are drawn at random from a metric space \( \frfont{D} \), one can distinguish among the elements of \( \Delta \) those that are bounded in mean of order \( k \); they belong to a subspace \( \frfont{B}_k \) of \( \Delta \).
 Inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} leads one to regard \( \frfont{B}_k \) in turn as a metric space, by adopting as distance between two elements \( Y \), \( Z \) (considered \emph{globally} across all trials) the expression
-\begin{align}
-    \label{eqn:globaldist}
-    ([Y], [Z]) = \sqrt[k]{\E{\dist{Y}{Z}^k}}.
-\end{align}
+\begin{equation*}
+    ([Y], [Z]) = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:globaldist}
+\end{equation*}
 This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \), \dots to be constant — that is, a certain element \( a \) — one has for \( k \geq 1 \),
 \[
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
@@ -1309,12 +1293,13 @@ Note the distinction between \( \dist{Y}{Z} \), which is the distance between th
 The former is a distance in \( \frfont{D} \), the latter in \( \frfont{B}_k \).
 
 One sees that for this global distance,
-\begin{align}
-    \label{eqn:globaldistaxioms}
-    ([Y],[Z]) &= ([Z],[Y]) \geq 0, \\
-    ([Y],[Y]) &= 0, \\
-    ([Y],[Z]) &\leq ([Y],[T]) + ([T],[Z]).
-\end{align}
+\begin{equation*}
+    \begin{cases}
+        ([Y],[Z]) = ([Z],[Y]) \geq 0, \\
+        ([Y],[Y]) = 0, \\
+        ([Y],[Z]) \leq ([Y],[T]) + ([T],[Z]).
+    \end{cases} \tag{51}\label{eqn:globaldistaxioms}
+\end{equation*}
 
 As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost certainly}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
 It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
@@ -1421,10 +1406,9 @@ Setting
 \]
 one may regard \( a \), \( b \), \( c \) as the sides of a triangle.
 In this triangle,
-\begin{align}
-    \label{eqn:scalarproductlaw}
-    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2},
-\end{align}
+\begin{equation*}
+    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}\label{eqn:scalarproductlaw}
+\end{equation*}
 where \( \varphi \) is the angle between sides \( a \) and \( b \).
 The expression \( ab\cos\varphi \) is the scalar product of sides \( a \) and \( b \).
 We may therefore call the quantity
@@ -1438,16 +1422,14 @@ From \eqref{eqn:scalarproductlaw},
     \left|\frac{a^2 + b^2 - c^2}{2ab}\right| \leq 1,
 \]
 with equality only if
-\begin{align}
-    \label{eqn:collinearcondition}
-    c = |a \pm b|,
-\end{align}
+\begin{equation*}
+    c = |a \pm b|, \tag{52\,bis}\label{eqn:collinearcondition}
+\end{equation*}
 i.e., if the triangle is degenerate (the three vertices are collinear).
 Hence the inequality we wished to establish:
-\begin{align}
-    \label{eqn:scalarproductbound}
-    |YZ \cdot ZT| \leq ([Y],[Z])([Y],[T]).
-\end{align}
+\begin{equation*}
+    |YZ \cdot ZT| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:scalarproductbound}
+\end{equation*}
 }%
 
 \frchunk{%
@@ -1460,10 +1442,9 @@ coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des élémen
 }%
 \enchunk{%
 \topic{Linearity coefficient} One may call the ratio
-\begin{align}
-    \label{eqn:linearitycoeff}
-    \varrho = \frac{YZ \cdot YT}{([Y],[Z])([Y],[T])}
-\end{align}
+\begin{equation*}
+    \varrho = \frac{YZ \cdot YT}{([Y],[Z])([Y],[T])} \tag{55}\label{eqn:linearitycoeff}
+\end{equation*}
 the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \) in the space of global random elements.
 }%
 
@@ -1484,30 +1465,30 @@ Or
 \[
     |(Y, Z) - (Y, T)| \leq (Z, T) \leq (Y, Z) + (Y, T),
 \]
-d'où en élevant au carré et en prenant les moyennes
+d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $(Y, Z)(Z, T)$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $(Z, T)^2$ par l'inégalité triangulaire faisant apparaître le produit $(Y, Z)(Y, T)$.}
 \begin{multline*}
-    -2\E{\dist{Y}{Z}\dist{Z}{T}}
+    -2\E{\dist{Y}{Z}\dist{Y}{T}}
     \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - \E{\dist{Z}{T}^2} \\
-    \leq 2\E{\dist{Y}{Z}\dist{Z}{T}} \tag{58}\label{eqn:fr:distexpansionbounds}
+    \leq 2\E{\dist{Y}{Z}\dist{Y}{T}} \tag{58}\label{eqn:fr:distexpansionbounds}
 \end{multline*}
 et en combinant~\eqref{eqn:fr:distexpansion} et~\eqref{eqn:fr:distexpansionbounds}
 \begin{multline*}
-    -2\E{\dist{Y}{Z}\dist{Z}{T}}
+    -2\E{\dist{Y}{Z}\dist{Y}{T}}
     \leq 2\theta\sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}} \\
-    \leq 2\E{\dist{Y}{Z}\dist{Z}{T}},
+    \leq 2\E{\dist{Y}{Z}\dist{Y}{T}},
 \end{multline*}
 donc
 \[
-    \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}} \leq \E{\dist{Y}{Z}\dist{Z}{T}}.
+    \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}} \leq \E{\dist{Y}{Z}\dist{Y}{T}}.
 \]
 
 Or d'après l'égalité de Schwarz
 \[
-    \E{\dist{Y}{Z}\dist{Z}{T}} \leq \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}},
+    \E{\dist{Y}{Z}\dist{Y}{T}} \leq \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}},
 \]
 donc
 \[
-    \E{\dist{Y}{Z}\dist{Z}{T}} = \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}}.
+    \E{\dist{Y}{Z}\dist{Y}{T}} = \sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}}.
 \]
 
 Mais on sait que l'inégalité de Schwarz
@@ -1593,57 +1574,51 @@ Dans le cas où Y, Z, T seraient des points aléatoires dans un espace $\frfont{
 \topic{Case of \( \frfont{B}_2 \)} Consider the special case where at each trial \( Y \), \( Z \), \( T \) belong to \( \frfont{B}_2 \).
 In this case, one can clarify the geometric meaning of the equality \( \varrho = \pm 1 \), not only in \( \frfont{B}_2 \) but \emph{in the metric space} \( \frfont{D} \).
 When \( \varrho = \theta \equiv \pm 1 \), \eqref{eqn:linearitycoeff} becomes
-\begin{align}
-    \label{eqn:distexpansion}
-    \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
-\end{align}
+\begin{equation*}
+    \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:distexpansion}
+\end{equation*}
 or
-\begin{align}
-    \label{eqn:distexpansionsqrt}
-    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right|.
-\end{align}
+\begin{equation*}
+    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right|. \tag{57}\label{eqn:distexpansionsqrt}
+\end{equation*}
 Now
 \[
     |\dist{Y}{Z} - \dist{Y}{T}| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-so squaring and taking means,
-\begin{multline}
-    \label{eqn:distexpansionbounds}
-    -2\E{[\dist{Y}{Z}][\dist{Z}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
-    - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Z}{T}]}.
-\end{multline}
+so squaring and taking means,\footnote{Fréchet's original text has $(Y, Z)(Z, T)$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $(Z, T)^2$ yields the product $(Y, Z)(Y, T)$.}
+\begin{multline*}
+    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
+    - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
+\end{multline*}
 Combining \eqref{eqn:distexpansion} and \eqref{eqn:distexpansionbounds},
 \[
-    \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}} \leq \E{[\dist{Y}{Z}][\dist{Z}{T}]}.
+    \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}} \leq \E{[\dist{Y}{Z}][\dist{Y}{T}]}.
 \]
 But by Schwarz's inequality,
 \[
-    \E{[\dist{Y}{Z}][\dist{Z}{T}]} \leq \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
+    \E{[\dist{Y}{Z}][\dist{Y}{T}]} \leq \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
 \]
 therefore
 \[
-    \E{[\dist{Y}{Z}][\dist{Z}{T}]} = \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}.
+    \E{[\dist{Y}{Z}][\dist{Y}{T}]} = \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}.
 \]
 
 Now, the Schwarz inequality \( |\E{UV}|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost certainly.
 Hence here
-\begin{align}
-    \label{eqn:linearrelationYZ}
-    \lambda\dist{Y}{Z} + \mu\dist{Y}{T} = 0
-\end{align}
+\begin{equation*}
+    \lambda\dist{Y}{Z} + \mu\dist{Y}{T} = 0 \tag{59}\label{eqn:linearrelationYZ}
+\end{equation*}
 almost certainly.
 
 We have thus established a consequence of the symmetric relation
-\begin{align}
-    \label{eqn:rhopm1cond}
-    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right| = 0,
-\end{align}
+\begin{equation*}
+    \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right| = 0, \tag{60}\label{eqn:rhopm1cond}
+\end{equation*}
 a condition that is not only necessary but also sufficient for \( \varrho = \pm 1 \).
 By the same argument with \( Y \), \( Z \), \( T \) permuted, there also exist certain numbers \( \lambda' \), \( \mu' \) not both zero such that
-\begin{align}
-    \label{eqn:linearrelationZT}
-    \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0
-\end{align}
+\begin{equation*}
+    \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:linearrelationZT}
+\end{equation*}
 almost certainly.
 The event \( E \) consisting of at least one of these relations failing has probability zero.
 Both hold simultaneously almost certainly.
@@ -1658,37 +1633,52 @@ Outside this case, the three roots of \eqref{eqn:rhopm1cond} are all \( \neq 0 \
 \]
 where all three means are \( \neq 0 \), so \( \lambda \), \( \mu \), \( \lambda' \), \( \mu' \) are all \( \neq 0 \).
 Relations \eqref{eqn:linearrelationYZ} and \eqref{eqn:linearrelationZT} may then be written as
-\begin{align}
-    \label{eqn:proportions}
-    \dist{Y}{Z} = \gamma\dist{Z}{T}, \quad \dist{Y}{T} = \delta\dist{Z}{T} \quad \text{with } \gamma > 0,\ \delta > 0,
-\end{align}
+\begin{equation*}
+    \dist{Y}{Z} = \gamma\dist{Z}{T}, \quad \dist{Y}{T} = \delta\dist{Z}{T} \quad \text{with } \gamma > 0,\ \delta > 0, \tag{62}\label{eqn:proportions}
+\end{equation*}
 whence
-\begin{align}
-    \label{eqn:proportionmeans}
+\begin{equation*}
     \sqrt{\E{\dist{Y}{Z}^2}} = \gamma\sqrt{\E{\dist{Z}{T}^2}},
     \quad
-    \sqrt{\E{\dist{Y}{T}^2}} = \delta\sqrt{\E{\dist{Z}{T}^2}}.
-\end{align}
+    \sqrt{\E{\dist{Y}{T}^2}} = \delta\sqrt{\E{\dist{Z}{T}^2}}. \tag{63}\label{eqn:proportionmeans}
+\end{equation*}
 Substituting in \eqref{eqn:distexpansionsqrt},
-\begin{align}
-    \label{eqn:gammadeltarelation}
-    1 = |\gamma - \theta\delta|.
-\end{align}
+\begin{equation*}
+    1 = |\gamma - \theta\delta|. \tag{64}\label{eqn:gammadeltarelation}
+\end{equation*}
 Accounting for \eqref{eqn:proportions},
-\begin{align}
-    \label{eqn:distlinearcond}
-    \dist{Z}{T} = |\dist{Y}{Z} - \theta\dist{Y}{T}|,
-\end{align}
+\begin{equation*}
+    \dist{Z}{T} = |\dist{Y}{Z} - \theta\dist{Y}{T}|, \tag{65}\label{eqn:distlinearcond}
+\end{equation*}
 or, almost certainly,
-\begin{align}
-    \label{eqn:distlinearcondsign}
-    \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|,
-\end{align}
+\begin{equation*}
+    \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|, \tag{66}\label{eqn:distlinearcondsign}
+\end{equation*}
 according as \( \varrho = +1 \) or \( -1 \).
 
-Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost certainly with a non-random sign — i.e., if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then \eqref{eqn:gammadeltarelation} gives \( |\varrho| = 1 \) with \( \varrho = \theta \).
-In geometric language: for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost certainly identical to \( T \), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost certainly.
-If \( \theta = 1 \), \( Y \) lies outside segment \( ZT \); if \( \theta = -1 \), \( Y \) lies between \( Z \) and \( T \).
+Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost certainly with a non-random sign — that is, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then by \eqref{eqn:proportionmeans},
+\[
+    YZ \cdot YT = \frac{\gamma^2 + \delta^2 - 1}{2}\,\E{\dist{Z}{T}^2},
+\]
+and
+\[
+    \sqrt{\E{\dist{Y}{Z}^2}\,\E{\dist{Y}{T}^2}} = \gamma\delta\,\E{\dist{Z}{T}^2};
+\]
+moreover, \eqref{eqn:gammadeltarelation} follows from \eqref{eqn:proportionmeans} and \eqref{eqn:distlinearcond}.
+Accounting for \eqref{eqn:gammadeltarelation},
+\[
+    \varrho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta}
+    = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta,
+    \quad\text{hence } |\varrho| = 1.
+\]
+Thus for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost certainly identical to \( T \) (in which case \( \varrho = 1 \)), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost certainly with \( \theta \) a certain number equal to \( \pm 1 \), in which case \( \varrho = \theta \).
+These two conditions may be expressed in more intuitive geometric language.
+Relation \eqref{eqn:distlinearcondsign} in \( \frfont{D} \) expresses, just as the analogous relation did in \( \frfont{B}_2 \) above, that except in a set of trials of probability zero, in each trial \( Y \), \( Z \), \( T \) are collinear in \( \frfont{D} \).
+One of the equalities \eqref{eqn:proportions} must also hold — the other then follows from \eqref{eqn:gammadeltarelation} once \eqref{eqn:distlinearcond} is imposed.
+Either equality in \eqref{eqn:proportions} states that, except in a set of probability zero, the positions \( Y \), \( Z \), \( T \) determine in each trial a rectilinear segment of random length divided in a fixed ratio.
+From \eqref{eqn:distlinearcond}: if \( \theta = 1 \), \( Y \) lies outside segment \( ZT \); if \( \theta = -1 \), \( Y \) lies between \( Z \) and \( T \).
+
+In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frfont{D} \) that is Euclidean with the Euclidean distance, these are no longer merely ways of expressing the conditions for \( \varrho = \pm 1 \) — they are the exact statement of those conditions.
 }%
 
 \frchunk{%
