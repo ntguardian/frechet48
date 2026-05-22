@@ -93,8 +93,11 @@ The project's notation conventions are not fully captured by `paperstyle.sty` an
 
 - **One sentence per line.** Each sentence in `tex/en/` and `tex/fr/` files occupies its own line, however long. No hard line wraps within a sentence.
 - **LaTeX quotation marks.** Use `` ``...'' `` not `"..."`.
-- **Probability macro.** Use `\Prob{...}` (defined in `paperstyle.sty`), never `\text{Prob}`.
+- **Probability macro.** Use `\Prob{...}` (defined in `paperstyle.sty`), never `\text{Prob}`. This macro is for *events* with an explicit argument. Scalar probability values (e.g., a variable already defined as a probability) are written as plain math variables — no prefix.
 - **Footnote-only citations.** If a footnote contains only a `\parencite{}`, move it inline; remove the footnote.
 - **Page references.** Use `\pageref{label}` for cross-references to already-translated sections. Use raw page numbers only for content not yet translated or references to other works.
 - **`\liminf` vs `\lim`.** In Fréchet's original, an underlined `lim` is `\liminf`. Check carefully in definitions — the distinction is mathematically meaningful.
 - **Introduction structure.** The Introduction is `\section*{Introduction}` (unnumbered) with `\subsection*{}` headings. Chapter I is the first numbered section.
+- **Equation width.** The bilingual layout gives each column roughly half the normal text width. Every display equation must be mentally pre-screened against this constraint during transcription — not caught in a later review pass. Use `multline*` or `align*` proactively for any chain of inequalities or equality that would be borderline in a full-width column.
+- **Definitions require PDF verification, not just symbols.** A mathematically plausible definition can be hallucinated just as easily as a symbol. Verify every named definition (events, sets, functions) directly against the original PDF at the point where it is introduced. Also check that the consequences stated immediately after a definition match the original — these are equally at risk.
+- **Establish constructs before repeating them.** If a new named environment or heading style is needed (e.g., numbered Remarques, Application headings with variants), add a macro or environment to `paperstyle.sty` on first occurrence rather than writing it ad-hoc. Ad-hoc patterns get copied and then require global sweeps to fix.
