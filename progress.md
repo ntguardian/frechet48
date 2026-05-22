@@ -12,7 +12,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Preface | 215 | ✅ | ✅ | ✅ | ✅ |
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ |
-| Ch. II: Stochastic Convergences | 259–292 | ✅ | ❌ | ❌ | ❌ |
+| Ch. II: Stochastic Convergences | 259–292 | ✅ | ❌ | ⚠️ | ⚠️ |
 | Ch. III | 293–? | ❌ | ❌ | ❌ | ❌ |
 | Note additionnelle | ?–329 | ❌ | ❌ | ❌ | ❌ |
 
@@ -25,10 +25,11 @@ not in the old `tex/en/` and `tex/fr/` directories.
 
 ## Known gaps to resolve before Ch. II QC
 
-- Equations (68), (69) are missing from the early Ch. II digitization (between eqs 67 and 70)
-- Equation (79) is missing (between eqs 78 and 80)
-- The reference to eq (86) in the Kolmogorov proof (p. 286) may be a typo for (84) — flag for QC
-- One `\text{Prob}` in a multline display (Kolmogorov condition spelled out) — violates convention; needs refactor
+- ~~Equations (68), (69) are missing from the early Ch. II digitization~~ (resolved 2026-05-22: inserted with labels eqn:fr:typposdistsplit and eqn:fr:typposdiffvanish)
+- Equation (79) is still missing (between eqs 78 and 80) — no margin number visible in hi-res scan; needs archival check
+- ~~The reference to eq (86) in the Kolmogorov proof may be a typo for (84)~~ (resolved: verified against PDF p. 281; Fréchet does write "(86)"; the typo is in the original — flag for EN translator)
+- ~~One `\text{Prob}` in a multline display~~ (resolved: replaced with new `\Probbig{}` macro)
+- ⚠️ 7 overfull \hbox warnings around line 921 (italic block with `\Prob{}` inside `\emph{}`) — Opus typography decision pending
 
 ## Next actions (in order)
 
