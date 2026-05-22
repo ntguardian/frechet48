@@ -23,42 +23,42 @@ Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouv
 
 \frchunk{%
 \topic{Limite des dispersions et des positions typiques}
-Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient D et $\mathrm{D}_n$ les dispersions de X, $X_n$.
+Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient D et $D_n$ les dispersions de X, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
-    \mathrm{D} \leq ([X], [a_n]) < \mathrm{D} + \frac{1}{n},
+    D \leq ([X], [a_n]) < D + \frac{1}{n},
 \]
 \[
-    \mathrm{D}_n \leq ([X_n], [b_n]) < \mathrm{D}_n + \frac{1}{n}.
+    D_n \leq ([X_n], [b_n]) < D_n + \frac{1}{n}.
 \]
 
 D'où
 \[
-    \mathrm{D} \leq ([X], [b_n]) \leq ([X], [X_n]) + ([X_n], [b_n]) < ([X], [X_n]) + \mathrm{D}_n + \frac{1}{n},
+    D \leq ([X], [b_n]) \leq ([X], [X_n]) + ([X_n], [b_n]) < ([X], [X_n]) + D_n + \frac{1}{n},
 \]
 et de même
 \[
-    \mathrm{D}_n \leq ([X_n], [a_n]) \leq ([X_n], [X]) + ([X], [a_n]) < ([X], [X_n]) + \mathrm{D} + \frac{1}{n}.
+    D_n \leq ([X_n], [a_n]) \leq ([X_n], [X]) + ([X], [a_n]) < ([X], [X_n]) + D + \frac{1}{n}.
 \]
 Donc
 \[
-    \left|\mathrm{D} - \mathrm{D}_n\right| \leq ([X], [X_n]) + \frac{1}{n},
+    \left|D - D_n\right| \leq ([X], [X_n]) + \frac{1}{n},
 \]
 ce qui montre que \textit{si $X_n$ converge stochastiquement vers X, la dispersion de $X_n$ tend vers celle de X} (pourvu que les dispersions et cette convergence stochastique soient relatives à la même définition de la distance des deux éléments globaux).
 Par exemple, si $X_n$ converge en moyenne quadratique vers X, l'écart quadratique moyen de $X_n$ tend vers celui de X (que ce dernier soit fini ou non).
 
-Supposons maintenant qu'il existe pour chaque $X_n$ au moins une position typique $\bar{X}_n$.
+Supposons maintenant qu'il existe pour chaque $X_n$ au moins une position typique $\hat{X}_n$.
 Alors
-\[
-    \mathrm{D} \leq ([X], [\bar{X}_n]) \leq ([X], [X_n]) + ([X_n], [\bar{X}_n]),
-\]
+\begin{equation*}
+    D \leq ([X], [\hat{X}_n]) \leq ([X], [X_n]) + ([X_n], [\hat{X}_n]), \tag{68}\label{eqn:fr:typposdistsplit}
+\end{equation*}
 ou
-\[
-    0 \leq ([X], [\bar{X}_n]) - \mathrm{D} \leq ([X], [X_n]) + (\mathrm{D}_n - \mathrm{D}) \to 0.
-\]
+\begin{equation*}
+    0 \leq ([X], [\hat{X}_n]) - D \leq ([X], [X_n]) + (D_n - D) \to 0. \tag{69}\label{eqn:fr:typposdiffvanish}
+\end{equation*}
 Donc
 \begin{equation*}
-    \mathrm{D} = \lim_{n \to \infty} ([X], [\hat{X}_n]). \tag{67}\label{eqn:fr:dispersionlimit}
+    D = \lim_{n \to \infty} ([X], [\hat{X}_n]). \tag{67}\label{eqn:fr:dispersionlimit}
 \end{equation*}
 
 Supposons en outre que les positions typiques $\hat{X}_n$ tendent vers un élément certain $\alpha$\footnote{À dire vrai, nous supposerons ici, ce qui n'a pas encore été fait, qu'il a été donné une définition de la convergence des points certains dans $\Delta$ et que celle-ci est celle qu'on obtient en considérant les points certains comme des éléments globaux particuliers.} ou même plus généralement qu'on puisse extraire de la suite des $\hat{X}_n$ une suite convergente et soit $\alpha$ sa limite.
@@ -66,7 +66,7 @@ On aura alors
 \[
     \left|([X], [\alpha]) - ([\hat{X}_n], [X])\right| \leq ([\alpha], [\hat{X}_n]).
 \]
-Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = \mathrm{D}$, c'est-à-dire que X a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de X.
+Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = D$, c'est-à-dire que X a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de X.
 }%
 \enchunk{%
 \topic{Limit of dispersions and typical positions}
@@ -115,7 +115,7 @@ Quand $Y_n$ et Y sont choisis au hasard dans un espace distancié $\frfont{D}$, 
     \lim_{n \to \infty} \Prob{(Y_n, Y) > \varepsilon} = 0.
 \]
 
-Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les Y sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive~: la fréquence $f_n$ d'un évènement de probabilité constante $p_n$ au cours de $n$ épreuves, converge en probabilité vers $p$.
+Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les Y sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive~: la fréquence $f_n$ d'un évènement de probabilité constante $p$ au cours de $n$ épreuves, converge en probabilité vers $p$.
 
 \begin{fremarque}
 Cette définition suppose que l'évènement $(Y_n, Y) > \varepsilon$ a une probabilité déterminée.
@@ -505,9 +505,9 @@ Or on a évidemment
 d'où
 \begin{align*}
     \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{(a, b)}{n} \right] \\
-    &< \sqrt[k]{\varepsilon} \left[ 1 + \frac{(a, b)}{2\mathrm{N}} \right]
+    &< \sqrt[k]{\varepsilon} \left[ 1 + \frac{(a, b)}{2N} \right]
 \end{align*}
-pour $p \geq (a, b) + 2\mathrm{N}$, en prenant $n = 2\mathrm{N}$.
+pour $p \geq (a, b) + 2N$, en prenant $n = 2N$.
 On voit qu'en prenant $\varepsilon$ assez petit, le premier membre sera aussi petit que l'on veut pour $p$ assez grand: $b$ peut jouer le rôle de $a$.
 
 \papplication[I] Supposons que $X_n \to X$ en probabilité et que X et $X_n$ soient également sommables en moyenne d'ordre $r$.
@@ -564,14 +564,14 @@ Donc
     &\leq p^r \Prob{(X, X_n) > \varepsilon} + \eta.
 \end{align*}
 Soit $\omega > 0$.
-Pour $n$ assez grand, $n > \mathrm{N}$, $\Prob{(X, X_n) > \varepsilon} < \omega$, d'où
+Pour $n$ assez grand, $n > N$, $\Prob{(X, X_n) > \varepsilon} < \omega$, d'où
 \[
-    \E{(W_n)^r} \leq p^r \omega + \eta < 2\eta \quad \text{pour } n > \mathrm{N},
+    \E{(W_n)^r} \leq p^r \omega + \eta < 2\eta \quad \text{pour } n > N,
 \]
 où, $\eta$ étant arbitraire, $p$ est alors choisi et où l'on a pris $\omega < \frac{\eta}{p^r}$.
 Donc $\E{(W_n)^r} \to 0$.
 On montrerait de même que $\E{(T_n)^r} \to 0$, donc aussi $\E{V_n}$.
-En prenant $n$ assez grand, $n > \mathrm{N}'$, on aura $\E{V_n} < \varepsilon^r$, d'où, par~\eqref{eqn:fr:moyrbound}, $\E{(X, X_n)^r} < 2\varepsilon^r$.
+En prenant $n$ assez grand, $n > N'$, on aura $\E{V_n} < \varepsilon^r$, d'où, par~\eqref{eqn:fr:moyrbound}, $\E{(X, X_n)^r} < 2\varepsilon^r$.
 Finalement
 \[
     \E{(X, X_n)^r} \to 0 \quad \text{quand } n \to \infty.
@@ -770,7 +770,7 @@ Quand on suppose que $P(h)$ est continu pour $h = E$, on en conclut
 \end{equation*}
 II. Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
 
-Nous nous limiterons au cas où l'espace distancié $\frfont{D}$ est \textit{séparable}, c'est-à-dire où il existe une suite N dénombrable d'éléments $a_1$, $a_2$, \ldots, $a_r$, \ldots, de $\frfont{D}$ tel que tout élément $x$ de $\frfont{D}$ soit limite d'une suite $a_{n_1}$, $a_{n_2}$, \ldots, d'éléments, distincts ou non, convenablement extraite de la suite N.
+Nous nous limiterons au cas où l'espace distancié $\frfont{D}$ est \textit{séparable}\label{sub:separable}, c'est-à-dire où il existe une suite N dénombrable d'éléments $a_1$, $a_2$, \ldots, $a_r$, \ldots, de $\frfont{D}$ tel que tout élément $x$ de $\frfont{D}$ soit limite d'une suite $a_{n_1}$, $a_{n_2}$, \ldots, d'éléments, distincts ou non, convenablement extraite de la suite N.
 La plupart des espaces distanciés importants (mais non tous) sont séparables et en particulier l'espace des nombres réels.
 
 D'autre part, considérons un élément fixe $b$ de $\frfont{D}$ et le sphéroïde $S_\rho$ de centre $b$ et de rayon $\rho$.
@@ -1026,11 +1026,9 @@ Inversement, si cette égalité a lieu pour au moins une valeur positive de $\va
 \end{equation*}
 
 Ainsi quand les $X_n$ appartiennent à un espace distancié \textit{métriquement complet}, la condition nécessaire et suffisante pour la convergence presque certaine de $X_n$ est (comme l'a observé Kozakiewicz, dans le cas où les $X_n$ sont des nombres), que pour au moins une valeur de $\varepsilon > 0$, on ait~\eqref{eqn:fr:kolmogorovcond}, c'est-à-dire
-\begin{multline*}
-    \lim_{n \to \infty} \lim_{m \to \infty}
-    \text{Prob}\{(X_n, X_{n+1}) < \varepsilon \text{ et } (X_n, X_{n+2}) < \varepsilon \\
-    \text{ et } \ldots \text{ et } (X_n, X_{n+m}) < \varepsilon\} = 1.
-\end{multline*}
+\[
+    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{(X_n, X_{n+1}) < \varepsilon, (X_n, X_{n+2}) < \varepsilon, \ldots, (X_n, X_{n+m}) < \varepsilon} = 1.
+\]
 
 \topic{Intervention de la limite}
 La condition précédente est commode en ce qu'elle n'exige pas la connaissance de la limite presque certaine de $X_n$.
@@ -1082,26 +1080,26 @@ En désignant encore par $i$ l'intérieur de E et par $\varepsilon_x$ le rayon d
 \end{align*}
 d'où
 \begin{equation*}
-    P_n(E) \geq \Prob{X \in i} + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phibound}
+    P_n(E) \geq \Prob{X \in i} + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phidefbound}
 \end{equation*}
 Or comme on l'a vu plus haut page~276, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
 \[
     \Prob{\varepsilon_X \leq \varepsilon} < \eta.
 \]
-D'autre part, en appelant A l'avant-dernier terme de~\eqref{eqn:fr:phibound},
+D'autre part, en appelant A l'avant-dernier terme de~\eqref{eqn:fr:phidefbound},
 \begin{align*}
     A &\geq \Prob{\varepsilon_X \geq \varepsilon, (X_n, X) < \varepsilon, \ldots, (X_{n+r}, X) < \varepsilon} \\
     &\geq \Prob{\varepsilon_X \geq \varepsilon} + \Gamma_{n,n+r}(\varepsilon) - 1 \geq \Gamma_{n,n+r}(\varepsilon) - \eta
 \end{align*}
 et par suite
 \begin{equation*}
-    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{96}\label{eqn:fr:phibound2}
+    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{96}\label{eqn:fr:phidefbound2}
 \end{equation*}
 où $\Gamma_{n,n+r}(\varepsilon)$ a la signification donnée page~287.
-A cet endroit on a montré que $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon)$ et que si $X_n \to X$ presque certainement, $\Gamma_n(\varepsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > \mathrm{N}$), on a
+A cet endroit on a montré que $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon)$ et que si $X_n \to X$ presque certainement, $\Gamma_n(\varepsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > N$), on a
 \begin{align*}
     &\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon) \geq 1 - \eta. \\
-    &P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) - 2\eta \quad \text{pour } n > \mathrm{N}.
+    &P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) - 2\eta \quad \text{pour } n > N.
 \end{align*}
 
 Si $P(h)$ est continu pour $h = E$, $P_n(E) \to P(E) = P(i)$ et puisque $\eta$ est arbitraire ($> 0$), on en conclut
@@ -1129,7 +1127,7 @@ On a
 \[
     P(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
 \]
-et, d'après ce qui précède, le dernier terme est $> P(i) - 2\eta$ pour $n > \mathrm{N}$.
+et, d'après ce qui précède, le dernier terme est $> P(i) - 2\eta$ pour $n > N$.
 Dès lors, on voit comme plus haut que, si $P(h)$ est continu pour $h = E$, on a
 \begin{equation*}
     P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{100}\label{eqn:fr:psilimit}
@@ -1168,13 +1166,13 @@ Pour $\omega > 0$ donné, il existe donc $N_k$ tel que pour $n > N_k$
 \[
     \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
 \]
-d'où, pour $n > \mathrm{N}' = N_1 + \ldots + N_\alpha$,
+d'où, pour $n > N' = N_1 + \ldots + N_\alpha$,
 \begin{align*}
     \Gamma_{n,n+r}(\varepsilon_q) &\geq P(V_1^q) + \ldots + P(V_\alpha^q) - \omega \\
     &= P(V_1^q + \ldots + V_\alpha^q) - \omega = P(U_1^q + \ldots + U_\alpha^q) - \omega.
 \end{align*}
 $\alpha$ étant arbitraire, prenons-le de sorte que $P(U_1^q + \ldots + U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
-On voit qu'on a pour $r$ quelconque et $n > \mathrm{N}$
+On voit qu'on a pour $r$ quelconque et $n > N$
 \[
     1 \geq \Gamma_{n,n+r}(2\varepsilon_q) \geq 1 - 2\omega.
 \]
