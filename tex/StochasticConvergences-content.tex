@@ -884,3 +884,289 @@ Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble E tel que $P(h)$ et $\Pi(h
 \topic{Condition for probability convergence of $X_n$ to X}
 [EN translation pending]
 }%
+
+\frchunk{%
+\topic{Convergence presque certaine}
+Si $X_n$ et X sont deux éléments aléatoires, définis simultanément sur chaque épreuve d'une catégorie déterminée, on définit la convergence presque certaine de $X_n$ vers X par la condition que la probabilité de l'événement C consistant dans la convergence de $X_n$ vers X soit $= 1$.
+Cette définition, contrairement à celle de la convergence en probabilité, suppose donc que (quand C a lieu) on a donné un sens à l'expression: $X_n$ converge vers X.
+Pour satisfaire à cette condition, nous pouvons ne pas nous en tenir au cas où $X_n$ et X sont des nombres et considérer le cas où ils sont choisis au hasard (à chaque épreuve) dans un espace distancié $\frfont{D}$.
+Nous allons exprimer de plusieurs manières, ne faisant intervenir que des fonctions certaines, une condition nécessaire et suffisante pour la convergence presque certaine.
+Mais auparavant, nous allons prouver ce fait, qui, intuitivement, est évident: si $X_n \to X$ presque certainement, il converge aussi vers X en probabilité.
+Car soit $\varepsilon > 0$ arbitraire et $E_n$ l'événement consistant en ce que, simultanément
+\[
+    (X, X_n) < \varepsilon, \quad (X, X_{n+1}) < \varepsilon, \quad \ldots
+\]
+Il est clair que $E_1 \subset E_2 \subset E_3 \ldots$.
+D'où, par~\eqref{eqn:fr:limitunion},
+\[
+    \Prob{X_n \to X} \leq \Prob{E_1 \text{ ou } E_2 \text{ ou } \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
+\]
+Si donc $X_n \to X$ presque certainement, on a $\lim_{n \to \infty} \Prob{E_n} = 1$ et comme
+\[
+    \Prob{E_n} \leq \Prob{(X_n, X) < \varepsilon} \leq 1,
+\]
+on a bien, pour chaque $\varepsilon > 0$,
+\[
+    \lim_{n \to \infty} \Prob{(X_n, X) < \varepsilon} = 1.
+\]
+D'ailleurs, on sait bien que la convergence en probabilité n'entraîne pas inversement la convergence presque certaine.
+Et même, on peut citer des cas où $X_n \to X$ en probabilité alors que $X_n$ ne converge vers X dans aucune épreuve.
+
+\topic{Cas de l'espace cartésien}
+Quand l'espace distancié est un espace cartésien à un nombre entier $r$ de dimensions, $X^{(n)}$ a $r$ coordonnées $X_1^{(n)}, \ldots, X_r^{(n)}$.
+Si l'on prend, comme plus haut, avec des notations évidentes $[X, X^{(n)}] = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \textit{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X_i^{(n)}$ converge vers la coordonnée correspondante de X.
+Dès lors, la condition nécessaire et suffisante pour que $X^{(n)} \to X$ presque certainement est que \textit{chacune des coordonnées} de $X^{(n)}$ converge presque certainement vers la coordonnée correspondante de X.
+
+\topic{Formule de Kolmogoroff généralisée}
+Chaque épreuve déterminant encore à la fois $X_1, X_2, \ldots$, dans un espace distancié $\frfont{D}$, soit C l'événement consistant dans la convergence de cette série.
+Pour calculer la probabilité de C, appelons $C(\varepsilon)$ l'événement consistant en ce qu'il existe un entier $n$ tel que $(X_q, X_m) < \varepsilon$ pour $q$ et $m > n$.
+\textit{Si} l'espace distancié $\frfont{D}$ où se meuvent les $X_i$ est \textit{métriquement complet}, C est le concours des $C(\varepsilon)$ où $\varepsilon$ prend toutes les valeurs positives.
+Il est clair que si $\varepsilon > \varepsilon'$, on a $C(\varepsilon') \subset C(\varepsilon)$ et alors, d'après~\eqref{eqn:fr:limitintersect},
+\[
+    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(\varepsilon)}.
+\]
+Mais $C(\varepsilon)$ est la réunion des événements $C_n(\varepsilon)$ où $C(\varepsilon)$ a lieu, $n$ étant, cette fois, donné.
+Puisque $C_n(\varepsilon) \subset C_{n+1}(\varepsilon)$, on a, d'après~\eqref{eqn:fr:limitunion},
+\[
+    \Prob{C(\varepsilon)} = \lim_{n \to \infty} \Prob{C_n(\varepsilon)}.
+\]
+De même, $C_n(\varepsilon)$ est le concours de $C_{n,n+1}(\varepsilon), C_{n,n+2}(\varepsilon), \ldots, C_{n,m}(\varepsilon), \ldots$, où $C_{n,m}(\varepsilon)$ est l'événement consistant dans la réalisation des inégalités $(X_q, X_r) < \varepsilon$ où $q, r$ prennent indépendamment les valeurs $n, n+1, \ldots, m$.
+On a donc
+\[
+    \Prob{C_n(\varepsilon)} = \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)}
+\]
+et par suite
+\begin{equation*}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)} \Bigr] \Bigr\}. \tag{89}\label{eqn:fr:kolmogorov}
+\end{equation*}
+Il est parfois plus commode de faire intervenir les événements $H_{n,m}(\varepsilon)$ consistant dans la réalisation simultanée des inégalités $(X_n, X_r) < \varepsilon$ pour $r = n+1, n+2, \ldots, m$.
+On a évidemment $C_{n,m}(\varepsilon) \subset H_{n,m}(\varepsilon) \subset C_{n,m}(2\varepsilon)$.
+Donc
+\[
+    \Prob{C_{n,m}(\varepsilon)} \leq \Prob{H_{n,m}(\varepsilon)} \leq \Prob{C_{n,m}(2\varepsilon)}
+\]
+et, par suite,
+\[
+    \Prob{C(\varepsilon)} \leq \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \leq \Prob{C(2\varepsilon)}
+\]
+et
+\begin{equation*}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{89\textit{bis}}\label{eqn:fr:kolmogorovbis}
+\end{equation*}
+qui, dans le cas des nombres aléatoires, est la forme donnée à sa formule par Kolmogoroff.
+
+\textit{Application.} --- Si $X_n$ converge presque certainement,
+\[
+    \Prob{C} = 1; \quad \text{d'où} \quad 1 = \lim_{\varepsilon \to 0} \Prob{C(\varepsilon)},
+\]
+où $\Prob{C(\varepsilon)}$ ne peut croître quand $\varepsilon$ décroît.
+Par conséquent,
+\[
+    1 \leq \Prob{C(\varepsilon)} \leq 1.
+\]
+Donc, quel que soit $\varepsilon$, $\Prob{C(\varepsilon)}$ doit être égal à 1.
+Dès lors on doit avoir simplement
+\begin{equation*}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} = 1 \tag{90}\label{eqn:fr:kolmogorovcond}
+\end{equation*}
+pour chaque valeur positive de $\varepsilon$.
+Inversement, si cette égalité a lieu pour au moins une valeur positive de $\varepsilon$, on aura $\Prob{C(2\varepsilon)} = 1$, d'où
+\begin{equation*}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(2\varepsilon)} = 1. \tag{91}\label{eqn:fr:kolmogorovcondconv}
+\end{equation*}
+Ainsi quand les $X_n$ appartiennent à un espace distancié \textit{métriquement complet}, la condition nécessaire et suffisante pour la convergence presque certaine de $X_n$ est (comme l'a observé Kozakiewicz, dans le cas où les $X_n$ sont des nombres), que pour au moins une valeur de $\varepsilon > 0$, on ait~\eqref{eqn:fr:kolmogorovcond}, c'est-à-dire
+\begin{multline*}
+    \lim_{n \to \infty} \lim_{m \to \infty}
+    \text{Prob}\{(X_n, X_{n+1}) < \varepsilon \text{ et } (X_n, X_{n+2}) < \varepsilon \\
+    \text{ et } \ldots \text{ et } (X_n, X_{n+m}) < \varepsilon\} = 1.
+\end{multline*}
+
+\topic{Intervention de la limite}
+La condition précédente est commode en ce qu'elle n'exige pas la connaissance de la limite presque certaine de $X_n$.
+Mais pour la même raison, on peut et l'on doit lui en préférer une autre quand on veut que cette limite soit un élément aléatoire déterminé X.
+A cet effet, il suffit de reprendre le raisonnement précédent en substituant aux distances $(X_n, X_q)$ les distances $(X, X_n)$.
+Appelons $\Gamma$, $\Gamma(\varepsilon)$, $\Gamma_n(\varepsilon)$, $\Gamma_{n,m}(\varepsilon)$ les probabilités respectives: pour que $X_n \to X$; pour qu'il existe un entier $n$, tel que $(X, X_q) < \varepsilon$ pour $q > n$; pour que ces inégalités aient lieu, $n$ étant donné, enfin pour que simultanément
+\[
+    (X, X_n) < \varepsilon, \quad (X, X_{n+1}) < \varepsilon, \quad \ldots, \quad (X, X_m) < \varepsilon.
+\]
+Alors
+\begin{gather*}
+    \Pr \Gamma = \lim_{\varepsilon \to 0} \Pr \Gamma(\varepsilon), \quad \Pr \Gamma(\varepsilon) = \lim_{n \to \infty} \Pr \Gamma_n(\varepsilon); \\
+    \Pr \Gamma_n(\varepsilon) = \lim_{m \to \infty} \Pr \Gamma_{n,m}(\varepsilon),
+\end{gather*}
+d'où
+\begin{equation*}
+    \Pr \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Pr \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{89\textit{ter}}\label{eqn:fr:kolmogorovter}
+\end{equation*}
+Quand $X_n \to X$ presque certainement, on a $1 = \Pr \Gamma = \lim_{\varepsilon \to 0} \Pr \Gamma(\varepsilon)$.
+Et puisque $\Pr \Gamma(\varepsilon)$ ne peut croître quand $\varepsilon$ décroît, on a $\Pr \Gamma(\varepsilon) = 1$ pour tout $\varepsilon$.
+Dès lors on doit avoir pour chaque $\varepsilon > 0$,
+\begin{equation*}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Pr \Gamma_{n,m}(\varepsilon) = 1. \tag{92}\label{eqn:fr:aslimcond}
+\end{equation*}
+Réciproquement si cette égalité a lieu, comme le premier membre est $\Pr \Gamma(\varepsilon)$ et que $\Pr \Gamma = \lim_{\varepsilon \to 0} \Pr \Gamma(\varepsilon)$, on aura $\Pr \Gamma = 1$.
+Ainsi la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est la condition~\eqref{eqn:fr:aslimcond}, \textit{c'est-à-dire},
+\begin{equation*}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{(X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \ldots, (X, X_m) < \varepsilon} = 1. \tag{93}\label{eqn:fr:aslimcondexplicit}
+\end{equation*}
+On observera qu'au contraire de la condition~\eqref{eqn:fr:kolmogorovcondconv}, cette condition vient d'être établie \textit{sans supposer} que soit métriquement complet l'espace distancié où X et les $X_n$ sont choisis au hasard.
+}%
+\enchunk{%
+\topic{Almost sure convergence}
+[EN translation pending]
+}%
+
+\frchunk{%
+\topic{Autre forme de condition}
+Établissons une condition pour la convergence presque certaine de $X_n$ vers X, exprimée au moyen d'une fonction certaine analogue à la fonction de distribution, savoir ici
+\begin{equation*}
+    \Phi_{n,n+r}(E) = \Prob{X_n \in E, \ldots, X_{n+r} \in E}. \tag{94}\label{eqn:fr:phidef}
+\end{equation*}
+En désignant encore par $i$ l'intérieur de E et par $\varepsilon_x$ le rayon d'un sphéroïde $S_x$ ayant pour centre l'élément $x$ de $i$ et appartenant à E et prenant $\varepsilon_x = 1$ quand $x$ n'appartient pas à $i$, on a
+\begin{align*}
+    P_n(E) = \Prob{X_n \in E} &\geq \Phi_{n,n+r}(E) \\
+    &\geq \Prob{X \in i, X_n \in S_X, \ldots, X_{n+r} \in S_X},
+\end{align*}
+d'où
+\begin{equation*}
+    P_n(E) \geq \Prob{X \in i} + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phibound}
+\end{equation*}
+Or comme on l'a vu plus haut page~276, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
+\[
+    \Prob{\varepsilon_X \leq \varepsilon} < \eta.
+\]
+D'autre part, en appelant A l'avant-dernier terme de~\eqref{eqn:fr:phibound},
+\begin{align*}
+    A &\geq \Prob{\varepsilon_X \geq \varepsilon, (X_n, X) < \varepsilon, \ldots, (X_{n+r}, X) < \varepsilon} \\
+    &\geq \Prob{\varepsilon_X \geq \varepsilon} + \Pr \Gamma_{n,n+r}(\varepsilon) - 1 \geq \Pr \Gamma_{n,n+r}(\varepsilon) - \eta
+\end{align*}
+et par suite
+\begin{equation*}
+    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Pr \Gamma_{n,n+r}(\varepsilon) - 1 - \eta, \tag{96}\label{eqn:fr:phibound2}
+\end{equation*}
+où $\Gamma_{n,n+r}(\varepsilon)$ a la signification donnée page~287.
+A cet endroit on a montré que $\Pr \Gamma_{n,n+r}(\varepsilon) \geq \Pr \Gamma_n(\varepsilon)$ et que si $X_n \to X$ presque certainement, $\Pr \Gamma_n(\varepsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > \mathrm{N}$), on a
+\begin{align*}
+    &\Pr \Gamma_{n,n+r}(\varepsilon) \geq \Pr \Gamma_n(\varepsilon) \geq 1 - \eta. \\
+    &P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) - 2\eta \quad \text{pour } n > \mathrm{N}.
+\end{align*}
+Si $P(h)$ est continu pour $h = E$, $P_n(E) \to P(E) = P(i)$ et puisque $\eta$ est arbitraire ($> 0$), on en conclut
+\begin{equation*}
+    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:fr:philimit}
+\end{equation*}
+$r$, dans cette relation, étant fixe ou variable avec $n$.
+D'ailleurs, par sa définition même, $\Phi_{n,n+r}(E)$ ne peut croître quand $r$ croît et reste $\geq 0$, donc $\Phi_{n,n+r}(E)$ a une limite quand, $n$ restant fixe, $r \to \infty$.
+On peut donc aussi écrire
+\begin{equation*}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{98}\label{eqn:fr:philimitdouble}
+\end{equation*}
+c'est-à-dire
+\begin{equation*}
+    \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{99}\label{eqn:fr:philimitexplicit}
+\end{equation*}
+pourvu que $P(h)$ soit continu pour $h = E$.
+Pour la réciproque il sera plus commode de mettre la condition nécessaire sous une forme un peu différente, qui nécessite un petit changement dans la démonstration.
+Soit
+\[
+    \Psi_{n,n+r}(E) = \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}.
+\]
+On a
+\[
+    P(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
+\]
+et, d'après ce qui précède, le dernier terme est $> P(i) - 2\eta$ pour $n > \mathrm{N}$.
+Dès lors, on voit comme plus haut que, si $P(h)$ est continu pour $h = E$, on a
+\begin{equation*}
+    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{100}\label{eqn:fr:psilimit}
+\end{equation*}
+ou
+\begin{equation*}
+    \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{100\textit{bis}}\label{eqn:fr:psilimitexplicit}
+\end{equation*}
+Pour démontrer la réciproque, nous allons, comme pour la réciproque de la page~279, nous limiter au cas où l'espace distancié $\frfont{D}$ (où sont pris au hasard X et $X_n$) est aussi \textit{séparable}.
+Ceci étant, avec les notations précédentes, le concours $S_k$ des événements
+\[
+    X \in V_k^q, \quad X_n \in V_k^q, \quad \ldots, \quad X_{n+r} \in V_k^q
+\]
+entraîne le concours de
+\[
+    X \in U_k^q, \quad X_n \in U_k^q, \quad \ldots, \quad X_{n+r} \in U_k^q,
+\]
+lequel entraîne $\Gamma_{n,n+r}(2\varepsilon_q)$.
+On a donc pour tout entier $\alpha > 0$
+\[
+    \Pr \Gamma_{n,n+r}(2\varepsilon_q) \geq \Prob{S_1 \text{ ou } S_2 \text{ ou } \ldots \text{ ou } S_\alpha}
+\]
+et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
+\[
+    \Pr \Gamma_{n,n+r}(\varepsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).
+\]
+Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
+\[
+    P(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \quad \ldots
+\]
+Pour $\omega > 0$ donné, il existe donc $N_k$ tel que pour $n > N_k$
+\[
+    \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
+\]
+d'où, pour $n > \mathrm{N}' = N_1 + \ldots + N_\alpha$,
+\begin{align*}
+    \Pr \Gamma_{n,n+r}(\varepsilon_q) &\geq P(V_1^q) + \ldots + P(V_\alpha^q) - \omega \\
+    &= P(V_1^q + \ldots + V_\alpha^q) - \omega = P(U_1^q + \ldots + U_\alpha^q) - \omega.
+\end{align*}
+$\alpha$ étant arbitraire, prenons-le de sorte que $P(U_1^q + \ldots + U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
+On voit qu'on a pour $r$ quelconque et $n > \mathrm{N}$
+\[
+    1 \geq \Pr \Gamma_{n,n+r}(2\varepsilon_q) \geq 1 - 2\omega.
+\]
+D'où
+\[
+    \lim_{n \to \infty} \Pr \Gamma_{n,n+r}(2\varepsilon_q) = 1.
+\]
+Et si $\varepsilon$ est un nombre positif arbitraire, en prenant $2\varepsilon_q < \varepsilon$, on aura $\Pr \Gamma_{n,n+r}(\varepsilon) \geq \Pr \Gamma_{n,n+r}(2\varepsilon_q)$, d'où
+\[
+    \lim_{n \to \infty} \Pr \Gamma_{n,n+r}(\varepsilon) = 1.
+\]
+Dès lors, comme on l'a vu plus haut, $X_n \to X$ presque certainement.
+Ainsi, quand X et $X_n$ sont choisis au hasard dans un espace distancié \textit{séparable}, la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est que l'égalité~\eqref{eqn:fr:psilimit} [explicitée par~\eqref{eqn:fr:psilimitexplicit}] soit vérifiée \textit{pour tout} ensemble E tel que $P(h)$ soit continu pour $h = E$.
+
+\topic{Condition de convergence presque certaine}
+On a vu que si $X_n$ converge presque certainement: 1° $\Phi_{n,n+r}(E)$ a une limite quand, $n$ croissant indéfiniment, E n'appartient pas à une certaine famille exceptionnelle $\mathcal{G}$; 2° la limite est une fonction $\varpi(E)$ additive au sens complet, $\geq 0$ et telle que $\varpi(\frfont{D}) = 1$; 3° on peut prendre pour $\mathcal{G}$ la famille des ensembles E tels que $\varpi(h)$ ne soit ni défini ni continu pour $h = E$\footnote{On suppose que les ensembles de points de $\frfont{D}$ ne faisant pas partie de $\mathcal{G}$ forment une famille additive au sens complet et comprenant tout sphéroïde de $\frfont{D}$.}.
+Montrons que si $\frfont{D}$ est séparable et complet la réciproque est vraie.
+On a
+\begin{align*}
+    \Prob{X_n \in E} &\geq \Prob{X_n \in E, X_{n+r} \in E} \\
+    &\geq \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}
+\end{align*}
+ou avec les notations précédentes,
+\begin{equation*}
+    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{100\textit{ter}}\label{eqn:fr:psiboundchain}
+\end{equation*}
+On a supposé que $\Phi_{n,n+r}(E) \to \varpi(E)$ si $\varpi(h)$ est continu pour $h = E$, quand $n \to \infty$, de quelque façon que varie $r$ entier $\geq 0$.
+Pour $r = 0$, $\Phi_{n,n+r}(E)$ se réduit à $P_n(E)$.
+Donc dans~\eqref{eqn:fr:psiboundchain} les termes extrêmes tendent vers $\varpi(E)$ et par suite aussi $p_{n,n+r}(E)$.
+Dès lors on en conclut que $X_n$ converge au moins en probabilité vers un élément aléatoire X.
+Mais on peut aller plus loin et montrer directement que $X_n$ converge presque certainement.
+Il suffit de procéder comme aux pages~290--291, mais en remplaçant $\Psi_{n,n+r}$ par $\Phi_{n,n+r}$ et $\Gamma_{n,n+r}(\varepsilon)$ par $C_{n,n+r}(\varepsilon)$.
+
+\medskip\noindent\textit{Remarque I.} ---
+On pourrait prendre aussi pour condition nécessaire et suffisante l'égalité~\eqref{eqn:fr:philimitexplicit} où le second membre ne contenant pas X est donc un peu plus simple.
+Mais pour que le raisonnement subsiste, il faudrait faire intervenir la condition~\eqref{eqn:fr:kolmogorovbis} au lieu de~\eqref{eqn:fr:kolmogorovter} et par suite supposer que l'espace $\frfont{D}$ est non seulement distancié et séparable, mais encore, comme précédemment, métriquement complet.
+
+\medskip\noindent\textit{Remarque II.} ---
+On a vu comment la simple introduction de la notion de distance de deux éléments aléatoires (se substituant à la valeur absolue de la différence de deux nombres aléatoires) permet une \textit{énorme} généralisation de la théorie des diverses convergences stochastiques des nombres aléatoires.
+On pourrait se demander s'il est possible d'aller au delà.
+La notion de convergence en probabilité (par exemple) d'une suite de nombres aléatoires a été étendue page~262 au cas d'une suite d'éléments aléatoires d'une façon qui fait intervenir essentiellement l'idée de distance de ces éléments.
+Pourrait-on la définir dans des cas plus généraux?
+La réponse est donnée par le théorème de la page~282.
+Ce théorème pourrait fournir une définition de la convergence en probabilité par la formule~\eqref{eqn:fr:probconvlegalbis} qui ne fait pas intervenir explicitement la distance.
+Celle-ci paraît être implicitement utilisée dans la condition de continuité de $P(h)$, quand on impose la condition que $P(f) = 0$, $f$ étant la frontière de E.
+Mais la frontière d'un ensemble peut se définir sans intervention de la distance quand l'ensemble appartient à un espace \textit{topologique}.
+De même pour la condition de séparabilité qui, avec les notations de la page~279, pourrait s'exprimer en disant que $\frfont{D} = \overline{N}$ où $\overline{N}$, est la fermeture de N.
+Ainsi une extension est possible.
+Nous nous contentons de le signaler ici, car pour les applications les plus importantes, il suffit de se limiter au cas où les éléments aléatoires considérés restent dans un espace distancié.
+}%
+\enchunk{%
+\topic{Almost sure convergence: Kolmogorov formula and other conditions}
+[EN translation pending]
+}%
