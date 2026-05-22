@@ -1,0 +1,22 @@
+%-------------------------------------------------------------------------------
+% StochasticConvergences.tex  —  wrapper
+%-------------------------------------------------------------------------------
+
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\documentclass[../frechet48.tex]{subfiles}
+
+\begin{document}
+
+\ifbilingual
+  \begin{paracol}{2}
+    \input{tex/StochasticConvergences-content}
+  \end{paracol}
+\else
+  \input{tex/StochasticConvergences-content}
+\fi
+
+\ifcsname ifmainfile\endcsname\else\printbibliography\fi
+
+\end{document}
