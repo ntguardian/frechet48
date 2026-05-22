@@ -86,10 +86,18 @@
 % Named theorem environments for bilingual use.
 % Each renders as: \medskip\noindent\textit{Name.} --- body paragraph
 \newcommand{\@thmhead}[1]{\medskip\noindent\textit{#1.} ---\ignorespaces}
-\newenvironment{fremarque} {\@thmhead{Remarque}}  {\par}
+% fremarque accepts an optional label: \begin{fremarque} or \begin{fremarque}[I]
+\newenvironment{fremarque}[1][]%
+  {\def\@fremarquenum{#1}%
+   \ifx\@fremarquenum\@empty\@thmhead{Remarque}\else\@thmhead{Remarque~#1}\fi}%
+  {\par}
 \newenvironment{fremarques}{\@thmhead{Remarques}} {\par}
 \newenvironment{enremark}  {\@thmhead{Remark}}    {\par}
 \newenvironment{enremarks} {\@thmhead{Remarks}}   {\par}
+% \papplication[I] for labelled applications; \papplication for unlabelled
+\newcommand{\papplication}[1][]{%
+  \def\@papnum{#1}%
+  \ifx\@papnum\@empty\@thmhead{Application}\else\@thmhead{Application~#1}\fi}
 \newenvironment{frlemme}   {\@thmhead{Lemme}}     {\par}
 \newenvironment{enlemma}   {\@thmhead{Lemma}}     {\par}
 \newenvironment{frtheoreme}{\@thmhead{Th\'{e}or\`{e}me}}{\par}

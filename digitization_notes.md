@@ -7,38 +7,21 @@ author: "Curtis Miller"
 
 ## ``StochasticConvergences.tex``
 * I have made manual edits to the tex file; examine them and consider what could be done to reduce the number of manual edits needed.
-* Equation on line 263 is too large and bleeds across divider.
-* The paragraph from lines 261 to 292 is significantly off and contains hallucinations. Unacceptable!
-* On line 276 and the surrounding paragraph, I can see that you can't tell whether Y should be Roman or not.
-  Or perhaps the problem is various things associated with X.
-  Make a decision, but don't mix them; it looks bad.
-  I'd say this is a global problem, through the whole document.
-  I have been fine with italics for these, even though in the original document they are often shown as Roman except for lower-case letters.
-  I think it's fine to have the upper-case letters be non-roman too.
-* On line 302 I that similar confusion exists for Z.
-  Harmonize this across the document.
-* Fix the length of the equation on line 413; it's too long.
-* Line 433 has a similar issue of Roman font for math concepts that are inconsistently roman/non-roman.
-* On line 447 I see a sudden fraktur character I was not expecting, and it was not even fraktur in the original document!
-* The equation starting at line 498 needs multiple lines, but the end result looks sloppy; make it better.
-* The equation on line 737 and on is too long.
-* The equation on line 792 does technically fit, but gets too close to the dividing line; improve the display.
-* Equation on line 801 is too long.
-* Equation including line 809 is too long, as is the one on 822, 845, 858, 878, and 887.
-* Starting at line 902 you have a large section in italics.
-  First, you probably should use \emph, not \textit.
-  Second, you need to narrow down what should or should not be in italics.
-* I want a macro that better handles sections called "Application", as seen on line 998.
-  A more uniform standard should be used.
-  LaTeX, in general, has a philosophy of writing what you mean, not what you see.
-* From line 1035 on, you switch conventions on how to write probabilities (if those, in fact, are probabilities).
-  Examine what's going on and what should be fixed.
-* Equation on line 1054 is too long.
-* Equation starting line 1071 could look better.
-* Equation line 1077 is too long, as is line 1111.
-* On line 1198 and onward, that character is omega with a bar over it, not the character you chose.
-  Fix it everywhere, please.
-* I'm seeing skips on line 1205 and others for remarks.
-  That's sloppy; you should be better handling remarks, not just throwing in medium skips.
-  Find a better method.
+
+## Resolved in session (2026-05-22)
+* Lines 261–292 hallucination: fixed — wrong e_p definition replaced with correct consecutive-pair definition and its consequence.
+* Y/Z Roman vs italic (global): fixed — \mathrm{Y} and \mathrm{Z} replaced with plain italic throughout.
+* \mathfrak{B}_k on line 447: fixed — replaced with \frfont{B}_k.
+* Line 413 long equation: fixed — split with multline*.
+* Line 498 sloppy multline: fixed — converted to align* for proper alignment.
+* Lines 737, 792, 801, 809, 822, 830, 895, 1097, 1118, 1137: long equations fixed.
+* Lines 902–913 large italic block: refactored — the display equation removed from italic scope; \emph used instead of \textit.
+* Application macro: added \papplication[label] to paperstyle.sty; all Application occurrences updated.
+* Pr vs Prob consistency (line 1035+): fixed — \Pr \Gamma etc. replaced with plain \Gamma (scalar probability values need no prefix).
+* \varpi → \bar{\omega}: fixed globally.
+* Remarks environment (lines 1205+): fixed — \medskip\noindent\textit{Remarque I.} replaced with \begin{fremarque}[I]...\end{fremarque}; fremarque environment updated to accept optional label.
+
+## Open
+* Line 433 Roman font inconsistency — check whether any \mathrm{} usages remain in non-Y/Z contexts.
+* Equation overflow scan on lines 1054, 1071, 1077, 1111 — confirm visually in next review session.
 
