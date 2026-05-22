@@ -6,24 +6,39 @@ author: "Curtis Miller"
 # Digitization Notes
 
 ## ``StochasticConvergences.tex``
-* The equation on line 38 bleeds into the footer, and is right by the page number.
-* Check whether `\typpos` is actually correct based on context; it's unclear to me even from the scan whether that's a hat over the X or not.
-  But given what appears in the PDF on the following page, it looks like that should be a hat and not `typpos`.
-  Based on the decision, check the surrounding paragraphs too.
-* Equation number missing in PDF render corresponding to line 66.
-  Deal with this at some point.
-* The equation on line 96 is incomplete.
-* Line 117 has curly brackets that do not belong.
-* You are consistently making a new paragraph for "Donc" that is incorrect.
-* If we agreed that initial digitization should match the original as close as possible, the equation on line 141 is out of line, but it also seems like you're using the appropriate probability LaTeX macro, so I suppose we can ignore that, especially since the meaning is preserved.
-  More importantly, though, the equation does not match what is in the original document.
-* Line 178 does not match; the tripple-equals is used instead of `=`.
-* Line 199's math is wrong.
-  Furthermore, the whole paragraph from line 199 on appears to have something wrong.
-  I don't think it's matching the original.~
-* On line 221 you put `~` before `:`; yes, there's space in the original document, but I don't want that anymore here.
-* One line 225, you wrote `\to 1`, and there's no hint of that in the original French document.
-  That's actually very alarming because it indicates you are hallucinating more.
-* On line 240, not only did you not get the nuance of the italics not right, you should not use `\textit` here; `\emph` is more appropriate.
-  I'd like for you to be more sensitive to the difference between the two.
-* Why did you cut the digitization on page 267?
+* I have made manual edits to the tex file; examine them and consider what could be done to reduce the number of manual edits needed.
+* Equation on line 263 is too large and bleeds across divider.
+* The paragraph from lines 261 to 292 is significantly off and contains hallucinations. Unacceptable!
+* On line 276 and the surrounding paragraph, I can see that you can't tell whether Y should be Roman or not.
+  Or perhaps the problem is various things associated with X.
+  Make a decision, but don't mix them; it looks bad.
+  I'd say this is a global problem, through the whole document.
+  I have been fine with italics for these, even though in the original document they are often shown as Roman except for lower-case letters.
+  I think it's fine to have the upper-case letters be non-roman too.
+* On line 302 I that similar confusion exists for Z.
+  Harmonize this across the document.
+* Fix the length of the equation on line 413; it's too long.
+* Line 433 has a similar issue of Roman font for math concepts that are inconsistently roman/non-roman.
+* On line 447 I see a sudden fraktur character I was not expecting, and it was not even fraktur in the original document!
+* The equation starting at line 498 needs multiple lines, but the end result looks sloppy; make it better.
+* The equation on line 737 and on is too long.
+* The equation on line 792 does technically fit, but gets too close to the dividing line; improve the display.
+* Equation on line 801 is too long.
+* Equation including line 809 is too long, as is the one on 822, 845, 858, 878, and 887.
+* Starting at line 902 you have a large section in italics.
+  First, you probably should use \emph, not \textit.
+  Second, you need to narrow down what should or should not be in italics.
+* I want a macro that better handles sections called "Application", as seen on line 998.
+  A more uniform standard should be used.
+  LaTeX, in general, has a philosophy of writing what you mean, not what you see.
+* From line 1035 on, you switch conventions on how to write probabilities (if those, in fact, are probabilities).
+  Examine what's going on and what should be fixed.
+* Equation on line 1054 is too long.
+* Equation starting line 1071 could look better.
+* Equation line 1077 is too long, as is line 1111.
+* On line 1198 and onward, that character is omega with a bar over it, not the character you chose.
+  Fix it everywhere, please.
+* I'm seeing skips on line 1205 and others for remarks.
+  That's sloppy; you should be better handling remarks, not just throwing in medium skips.
+  Find a better method.
+
