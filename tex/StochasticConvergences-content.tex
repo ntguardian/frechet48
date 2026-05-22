@@ -14,7 +14,7 @@ Supposons que chaque épreuve d'une certaine catégorie C détermine à la fois 
 Nous appellerons \textit{convergence stochastique de Y$_n$ vers Y} (dans l'ensemble des épreuves de C) tout mode de convergence qui est d'autant moins strict sur un ensemble particulier $e$ d'épreuves que la probabilité qu'une épreuve appartienne à $e$ est plus petite.
 Sous cette désignation intuitive et encore vague, on range un certain nombre de modes de convergence, de définitions très précises et déjà profondément étudiées dans le cas des nombres aléatoires~: les convergences \textit{légale}, \textit{en probabilité}, \textit{en moyenne d'ordre $k$}, (en particulier pour $k = 2$, \textit{en moyenne quadratique}) et \textit{presque certaine}.
 La notion de distance de deux éléments aléatoires \textit{globaux}, introduite page~\pageref{sub:global_elements}, permet de considérer des convergences stochastiques plus variées encore.
-Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous pouvons en effet dire que Y$_n$ converge stochastiquement vers Y dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $([Y_n], [Y])$ tend vers zéro avec $\frac{1}{n}$.
+Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que Y$_n$ converge stochastiquement vers Y dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $([Y_n], [Y])$ tend vers zéro avec $\frac{1}{n}$.
 }%
 \enchunk{%
 \topic{General notion}
@@ -26,7 +26,10 @@ Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous pouvon
 Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient D et $\mathrm{D}_n$ les dispersions de X, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
-    \mathrm{D} \leq ([X], [a_n]) < \mathrm{D} + \frac{1}{n}, \qquad \mathrm{D}_n \leq ([X_n], [b_n]) < \mathrm{D}_n + \frac{1}{n}.
+    \mathrm{D} \leq ([X], [a_n]) < \mathrm{D} + \frac{1}{n},
+\]
+\[
+    \mathrm{D}_n \leq ([X_n], [b_n]) < \mathrm{D}_n + \frac{1}{n}.
 \]
 
 D'où
@@ -37,7 +40,6 @@ et de même
 \[
     \mathrm{D}_n \leq ([X_n], [a_n]) \leq ([X_n], [X]) + ([X], [a_n]) < ([X], [X_n]) + \mathrm{D} + \frac{1}{n}.
 \]
-
 Donc
 \[
     \left|\mathrm{D} - \mathrm{D}_n\right| \leq ([X], [X_n]) + \frac{1}{n},
@@ -54,19 +56,17 @@ ou
 \[
     0 \leq ([X], [\bar{X}_n]) - \mathrm{D} \leq ([X], [X_n]) + (\mathrm{D}_n - \mathrm{D}) \to 0.
 \]
-
 Donc
 \begin{equation*}
-    \mathrm{D} = \lim_{n \to \infty} ([X], [\typpos{X}_n]). \tag{67}\label{eqn:fr:dispersionlimit}
+    \mathrm{D} = \lim_{n \to \infty} ([X], [\hat{X}_n]). \tag{67}\label{eqn:fr:dispersionlimit}
 \end{equation*}
 
-Supposons en outre que les positions typiques $\typpos{X}_n$ tendent vers un élément certain $\alpha$\footnote{À dire vrai, nous supposerons ici, ce qui n'a pas encore été fait, qu'il a été donné une définition de la convergence des points certains dans $\Delta$ et que celle-ci est celle qu'on obtient en considérant les points certains comme des éléments globaux particuliers.} ou même plus généralement qu'on puisse extraire de la suite des $\typpos{X}_n$ une suite convergente et soit $\alpha$ sa limite.
+Supposons en outre que les positions typiques $\hat{X}_n$ tendent vers un élément certain $\alpha$\footnote{À dire vrai, nous supposerons ici, ce qui n'a pas encore été fait, qu'il a été donné une définition de la convergence des points certains dans $\Delta$ et que celle-ci est celle qu'on obtient en considérant les points certains comme des éléments globaux particuliers.} ou même plus généralement qu'on puisse extraire de la suite des $\hat{X}_n$ une suite convergente et soit $\alpha$ sa limite.
 On aura alors
 \[
-    \left|([X], [\alpha]) - ([\typpos{X}_n], [X])\right| \leq ([\alpha], [\typpos{X}_n]).
+    \left|([X], [\alpha]) - ([\hat{X}_n], [X])\right| \leq ([\alpha], [\hat{X}_n]).
 \]
-
-Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = \mathrm{D}$, c'est-à-dire que X a au moins une position typique et que la limite $\alpha$ des positions typiques $\typpos{X}_n$ des $X_n$ est une position typique $\typpos{X} = \alpha$ de X.
+Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = \mathrm{D}$, c'est-à-dire que X a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de X.
 }%
 \enchunk{%
 \topic{Limit of dispersions and typical positions}
@@ -95,13 +95,13 @@ En posant $U_j = (Y_j - Z_j)^2$, on a
     (Z, Y)^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
 \]
 d'où
-\[
-    \sqrt[k]{\E{(Y_j, Z_j)^k}} = \sqrt[k]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{(Z, Y)^k}}.
-\]
-
+\begin{align*}
+    \sqrt[k]{\E{(Y_j, Z_j)^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{(Z, Y)^k}} \\
+    &= \left[\sqrt[k/2]{\E{(\Sigma U_j)^{k/2}}}\right]^{1/2} \leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
+\end{align*}
 Donc la condition \textit{nécessaire et suffisante} pour que Z converge en m.~o.~$k$ vers Y est que \textit{chaque coordonnée} de Z converge en m.~o.~$k$ vers la coordonnée correspondante de Y.
-Toutefois, l'avant-dernière inégalité, étant une conséquence de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, n'est établie que pour $k \geq 1$.
-La conclusion ci-dessus n'est donc démontrée que pour $k \geq 1$.
+Toutefois, l'avant-dernière inégalité, étant une conséquence de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, n'est établie que pour $\frac{k}{2} \geq 1$.
+La conclusion ci-dessus n'est donc démontrée que pour $k \geq 2$.
 }%
 \enchunk{%
 \topic{Convergence in mean of order \( k \)}
@@ -118,7 +118,7 @@ Quand $Y_n$ et Y sont choisis au hasard dans un espace distancié $\frfont{D}$, 
 Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les Y sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive~: la fréquence $f_n$ d'un évènement de probabilité constante $p_n$ au cours de $n$ épreuves, converge en probabilité vers $p$.
 
 \begin{fremarque}
-Cette définition suppose que l'évènement $\{(Y_n, Y) > \varepsilon\}$ a une probabilité déterminée.
+Cette définition suppose que l'évènement $(Y_n, Y) > \varepsilon$ a une probabilité déterminée.
 Dans la suite, il sera entendu que tous les évènements dont les probabilités auront été considérées dans les raisonnements sont supposés avoir chacun une probabilité déterminée.
 Nous avons déjà fait observer qu'en pratique tous les évènements qu'on rencontre sont \textit{probabilisables}, de sorte qu'il y aura là une précaution de rigueur sans importance pratique.
 \end{fremarque}
@@ -133,21 +133,18 @@ d'où
 \[
     \Prob{\left|X_k - X_k^{(n)}\right| < \varepsilon} \geq \Prob{(X, X^{(n)}) < \varepsilon}.
 \]
-
 Donc si $X^{(n)} \to X$ en probabilité, $X_k^{(n)}$ converge en probabilité vers $X_k$, pour $k = 1, \ldots, r$.
 
 D'autre part, si l'on a simultanément
 \[
-    \left|X_1 - X_1^{(n)}\right| < \varepsilon, \quad \ldots, \quad \left|X_r - X_r^{(n)}\right| < \varepsilon,
+    \left|X_1 - X_1^{(n)}\right| < \varepsilon, \ldots, \left|X_r - X_r^{(n)}\right| < \varepsilon,
 \]
 on a $(X, X^{(n)}) < \varepsilon\sqrt{r}$.
-
 Donc, en utilisant la formule de Boole (rappelée page~266), on a
 \begin{multline*}
     \Prob{(X, X^{(n)}) < \varepsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \varepsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \varepsilon} - r + 1.
 \end{multline*}
-
 Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabilité vers $X_1, \ldots, X_r$, le dernier membre tend vers $1$, donc aussi le premier et par suite $X^{(n)}$ converge en probabilité vers X~; en résumé~: \textit{la condition nécessaire et suffisante} pour qu'un point aléatoire $X^{(n)}$ de l'espace euclidien converge en probabilité vers un point aléatoire X est \textit{que chaque coordonnée de $X^{(n)}$ converge en probabilité} vers la coordonnée correspondante de X.
 }%
 \enchunk{%
@@ -182,7 +179,7 @@ On appellera $f$-\textit{écart} de Z et de Y, la quantité $\lambda \geq 0$ qui
 \end{equation*}
 où $f(x)$ est une fonction $\geq 0$, continue, croissante, définie pour $x \geq 0$, avec $f(0) = 0$.
 
-Quand $f(x) = x$, $\lambda$ est l'écart moyen de Z et de Y~; quand $f(x) = x^2$, $\lambda$ est leur écart quadratique moyen.
+Quand $f(x) \equiv x$, $\lambda$ est l'écart moyen de Z et de Y~; quand $f(x) \equiv x^2$, $\lambda$ est leur écart quadratique moyen.
 Mais il peut arriver que ces quantités soient infinies.
 Il y a, au contraire, deux cas importants où $\lambda$ est nécessairement fini, d'abord le cas où, dans toute épreuve, $(Z, Y)$ est fini, ce qui a lieu en particulier quand il existe au moins un point certain $c$ tel que les écarts $(c, Z)$ et $(c, Y)$ soient bornés dans la catégorie d'épreuves envisagée.
 Alors $\lambda$ est fini pour chaque fonction $f$.
@@ -199,13 +196,18 @@ ou
 où $\lambda_n$ est le $f$-écart de $Y_n$ et de Y.
 
 On voit alors que si $\lambda_n \to 0$, $Y_n \to Y$ en probabilité.
-Inversement, si $Y_n \to Y$ en probabilité, comme on a
+Inversement, si $Y_n \to Y$ en probabilité, en appelant M la borne supérieure de $f(x)$, on voit que pour $n$ assez grand, on aura
 \[
-    \E{f\bigl((Y_n, Y)\bigr)} \leq f(\varepsilon) + \mathrm{M} \cdot \Prob{(Y_n, Y) \geq \varepsilon},
+    f(\lambda_n) = \E{f\bigl((Y_n, Y)\bigr)} < f(\varepsilon) + \varepsilon,
 \]
-en appelant M la borne supérieure de $f(x)$, on voit que pour $n$ assez grand, on aura $f(\lambda_n) = \E{f\bigl((Y_n, Y)\bigr)} < f(\varepsilon) + \mathrm{M} \cdot \Prob{(Y_n, Y) \geq \varepsilon}$, c'est-à-dire que $f(\lambda_n)$ et par suite $\lambda$ tendent vers zéro avec $\frac{1}{n}$.
-Ainsi la condition nécessaire et suffisante pour que le $f$-écart de $Y_n$ et Y tende vers zéro est une condition indépendante de la forme de la fonction $f(x)$ (pourvu qu'elle possède les propriétés admises plus haut) et cette condition c'est que $Y_n \to Y$ en probabilité.
-De même que nous l'avons montré dans le cas des nombres aléatoires, on peut même énoncer la même propriété pour une $f$-distance~; et il suffit, à cet effet, de prendre pour $f$ une fonction telle que $f(a + x) = f(a) + f(x)$, et de prendre pour $f$-distance de Y, Z non pas le nombre $\lambda$ donné par~\eqref{eqn:fr:fecart}, mais la quantité $f(\lambda)$ elle-même.
+c'est-à-dire que $f(\lambda_n)$ et par suite $\lambda_n$ tendent vers zéro avec $\frac{1}{n}$.
+Ainsi la condition nécessaire et suffisante pour que le $f$-écart de $Y_n$ et Y tende vers zéro avec $\frac{1}{n}$ est une condition indépendante de la forme de la fonction $f(\lambda)$ (pourvu qu'elle possède les propriétés admises plus haut) et cette condition c'est que $Y_n \to Y$ en probabilité.
+De même que nous l'avons montré dans le cas des nombres aléatoires, on peut même énoncer la même propriété pour une $f$-distance si l'on renonce à cette condition pourtant bien naturelle que, dans le cas de deux éléments aléatoires Y, Z dont la distance $(Y, Z)$ reste constante et égale à $\alpha$, la $f$-distance soit égale à $\alpha$.
+Il suffit, à cet effet, de prendre pour $f$ une fonction telle que
+\[
+    f(\lambda + \mu) \leq f(\lambda) + f(\mu)
+\]
+et de prendre pour $f$-distance de Y, Z non pas le nombre $\lambda$ donné par~\eqref{eqn:fr:fecart}, mais la quantité $f(\lambda)$ elle-même.
 }%
 \enchunk{%
 \topic{Convergence in probability defined by a distance}
@@ -220,15 +222,16 @@ Maintenant, il va nous être nécessaire d'introduire et d'employer la notion d'
 Une autre généralisation, page~\pageref{sub:separable}, nécessitera celle d'espace \textit{séparable}, etc.
 Le risque d'erreur provient de ce qu'en espace euclidien étant à la fois complet, séparable, etc., notre habitude de raisonner sur l'espace euclidien peut nous faire négliger la nécessité de l'une de ces conditions.
 
-Dans un espace distancié $\frfont{D}$, on voit, grâce à l'inégalité triangulaire, que si une suite d'éléments $x_1, x_2, \ldots, x_n, \ldots$ converge, alors $(x_n, x_m) \to 0$ quand le plus petit des nombres $n$ et $m \to \infty$, ce que nous exprimerons en disant que toute suite convergente dans $\frfont{D}$ vérifie le critère de Cauchy.
+Dans un espace distancié $\frfont{D}$, on voit, grâce à l'inégalité
+triangulaire, que si une suite d'éléments $x_1, x_2, \ldots, x_n, \ldots$, est convergente, alors $(x_n, x_m) \to 0$ quand le plus petit des nombres $n$ et $m \to \infty$, ce que nous exprimerons en disant que toute suite convergente dans $\frfont{D}$ vérifie le critère de Cauchy.
 Mais la réciproque n'est pas vraie.
 On dira qu'un espace distancié est (métriquement) \textit{complet} quand elle est vraie.
 
-Ceci étant, en généralisant la démonstration donnée\footnote{Voir, par exemple, nos \textit{Recherches théoriques modernes sur le Calcul des Probabilités}, Gauthier-Villars, Livre~I, p.~167-169 de la Première édition, 1928. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire~; Nous désignerons dans la suite ce Livre par R.~T..)} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire~:
+Ceci étant, en généralisant la démonstration donnée\footnote{Voir, par exemple, nos \textit{Recherches théoriques modernes sur le Calcul des Probabilités}, Gauthier-Villars, Livre~I, p.~167-169 de la Première édition, 1928. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire~; Nous désignerons dans la suite ce Livre par R.~T..)} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire :
 
 Pour qu'une suite d'éléments aléatoires d'un espace distancié métriquement complet $\frfont{D}$ soit convergente en probabilité, il faut et il suffit que pour tout $\varepsilon > 0$,
 \begin{equation*}
-    \Prob{(X_n, X_m) \leq \varepsilon} \to 1 \tag{71}\label{eqn:fr:slutsky}
+    \Prob{(X_n, X_m) \leq \varepsilon} \tag{71}\label{eqn:fr:slutsky}
 \end{equation*}
 tende vers l'unité quand le plus petit des nombres $n$ et $m$ tend vers l'infini.
 
@@ -243,7 +246,7 @@ On peut exprimer cette proposition sous une forme différente et la démontrer a
 \topic{Condition de convergence en probabilité}
 Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $[X]$, est un élément aléatoire dont les positions appartiennent à un espace distancié $\frfont{D}$ \textit{complet} et où la distance est définie, comme plus haut, par $([X], [Y])$ = borne inférieure quand $\varepsilon$ positif varie de $\left\{\varepsilon + \Prob{(X, Y) > \varepsilon}\right\}$.
 
-\textit{Cet espace $\Delta$ est métriquement complet.}
+\emph{Cet espace $\Delta$ est métriquement complet.}
 Soit, en effet, une suite d'éléments aléatoires \textit{globaux} $[X_n]$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \varepsilon_p$ une série convergente de nombres $> 0$.
 Il existe un nombre $N_p$, tel que
 \begin{equation*}
