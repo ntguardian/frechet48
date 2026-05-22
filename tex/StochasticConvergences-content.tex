@@ -22,7 +22,7 @@ Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouv
 }%
 
 \frchunk{%
-\topic{Limite des dispersions et des positions typiques}
+\topic{Limite des dispersions et des positions typiques}\label{sub:dispersion_limit}
 Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient D et $D_n$ les dispersions de X, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
@@ -97,7 +97,9 @@ En posant $U_j = (Y_j - Z_j)^2$, on a
 d'où
 \begin{align*}
     \sqrt[k]{\E{(Y_j, Z_j)^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{(Z, Y)^k}} \\
-    &= \left[\sqrt[k/2]{\E{(\Sigma U_j)^{k/2}}}\right]^{1/2} \leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
+    &= \left[\sqrt[k/2]{\E{(\Sigma U_j)^{k/2}}}\right]^{1/2} \\
+    &\leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \\
+    &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
 \end{align*}
 Donc la condition \textit{nécessaire et suffisante} pour que Z converge en m.~o.~$k$ vers Y est que \textit{chaque coordonnée} de Z converge en m.~o.~$k$ vers la coordonnée correspondante de Y.
 Toutefois, l'avant-dernière inégalité, étant une conséquence de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, n'est établie que pour $\frac{k}{2} \geq 1$.
@@ -109,7 +111,7 @@ La conclusion ci-dessus n'est donc démontrée que pour $k \geq 2$.
 }%
 
 \frchunk{%
-\topic{Convergence en probabilité}
+\topic{Convergence en probabilité}\label{sub:convergence_in_probability}
 Quand $Y_n$ et Y sont choisis au hasard dans un espace distancié $\frfont{D}$, nous dirons que $Y_n \to Y$ en probabilité lorsque pour tout nombre $\varepsilon > 0$, on a
 \[
     \lim_{n \to \infty} \Prob{(Y_n, Y) > \varepsilon} = 0.
@@ -140,7 +142,7 @@ D'autre part, si l'on a simultanément
     \left|X_1 - X_1^{(n)}\right| < \varepsilon, \ldots, \left|X_r - X_r^{(n)}\right| < \varepsilon,
 \]
 on a $(X, X^{(n)}) < \varepsilon\sqrt{r}$.
-Donc, en utilisant la formule de Boole (rappelée page~266), on a
+Donc, en utilisant la formule de Boole (rappelée page~\pageref{eqn:fr:limitintersect}), on a
 \begin{multline*}
     \Prob{(X, X^{(n)}) < \varepsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \varepsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \varepsilon} - r + 1.
@@ -327,7 +329,7 @@ Or, on vient de démontrer qu'alors $X_n$ converge en probabilité.
 \]
 que si une suite d'éléments aléatoires $Y_n$ converge vers Y en moyenne d'ordre $k$, cette suite converge aussi en probabilité.
 Mais la réciproque n'est pas vraie en général.
-On pourrait démontrer qu'elle est vraie quand les $Y_n$ sont \textit{également bornés}, mais nous la démontrerons plus loin, page~272, dans le cas plus général où les $Y_n$ sont \textit{également sommables} d'ordre $k$.
+On pourrait démontrer qu'elle est vraie quand les $Y_n$ sont \textit{également bornés}, mais nous la démontrerons plus loin, page~\pageref{sub:equal_summability}, dans le cas plus général où les $Y_n$ sont \textit{également sommables} d'ordre $k$.
 
 \medskip
 \textbf{II.} Si $Y_n$ converge en m.~o.~$k$ vers Y, il résulte de l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} ou ici
@@ -349,7 +351,7 @@ Quand cette condition est vérifiée, il résulte de l'inégalité de Bienaymé
     \Prob{(Y_n, Y_m) > \varepsilon} \leq \frac{\E{(Y_n, Y_m)^k}}{\varepsilon^k}
 \]
 que la condition de Slutsky est vérifiée et par suite que, si l'espace $\frfont{D}$ est complet, $Y_n$ converge en probabilité vers un élément aléatoire Y.
-Il suffit de prouver que sa convergence vers Y a lieu aussi en m.~o.~$k$.\footnote{Si une suite $V_1, V_2, \ldots$ converge en probabilité vers V ou même presque certainement (voir p.~284), vers V, elle ne converge pas nécessairement en m.~o.~$k$. On le voit en prenant par exemple pour V un nombre aléatoire fini dans chaque épreuve, mais non borné et même tel que $\E{|V|^k}$ soit infini et $V_n = \frac{V}{n}$.}
+Il suffit de prouver que sa convergence vers Y a lieu aussi en m.~o.~$k$.\footnote{Si une suite $V_1, V_2, \ldots$ converge en probabilité vers V ou même presque certainement (voir p.~\pageref{sub:almost_sure_convergence}), vers V, elle ne converge pas nécessairement en m.~o.~$k$. On le voit en prenant par exemple pour V un nombre aléatoire fini dans chaque épreuve, mais non borné et même tel que $\E{|V|^k}$ soit infini et $V_n = \frac{V}{n}$.}
 Cette proposition est déjà connue quand les $Y_n$ sont des nombres.
 La démonstration donnée pour ce cas par Paul Lévy\footnote{Voir sa \textit{Théorie de l'addition des variables aléatoires}, Gauthier-Villars, p.~56-57.} peut même, avec des modifications convenables, se prêter à une triple généralisation d'un lemme préalable du même auteur sous la forme suivante.
 
@@ -460,7 +462,7 @@ Ainsi, quand l'espace distancié $\frfont{D}$ (où à chaque épreuve sont chois
 }%
 
 \frchunk{%
-\topic{Égale sommabilité}
+\topic{Égale sommabilité}\label{sub:equal_summability}
 Nous dirons que des éléments aléatoires X formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose
 \begin{equation*}
     U_n(a, X) = \begin{cases} (a, X)^k & \text{pour } (a, X) \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{80}\label{eqn:fr:unifsummdef}
@@ -585,7 +587,7 @@ Et quelles sont leurs relations avec $\typpos{X}$ et $\eqipos{X}$ si celles-ci e
 On peut donner des exemples dès le cas le plus simple, celui où les $X_n$ et X sont des nombres aléatoires, où $X_n \to X$ en probabilité, où $X_n$ et X ont des moyennes, $\typpos{X}_n$ et $\typpos{X}$ et où $\typpos{X}_n$ a une limite sans que cette limite soit égale à $\typpos{X}$\footnote{\textit{Voir} un exemple dû à Slutsky, p.~176, R.~T., 1\textsuperscript{er}.}.
 
 Mais supposons que X et les $X_n$ soient également bornées ou plus généralement qu'elles soient également sommables en moyenne d'ordre $r$ ($r = 1$ ou 2).
-Dans le premier cas: $r = 1$, on a vu, page~261, que si les positions équiprobables $\eqipos{X}_n$ existent et si l'on peut en extraire une suite $\sigma$ convergente, alors $\eqipos{X}$ existe aussi et $\sigma$ tend vers une position équiprobable de X.
+Dans le premier cas: $r = 1$, on a vu, page~\pageref{sub:dispersion_limit}, que si les positions équiprobables $\eqipos{X}_n$ existent et si l'on peut en extraire une suite $\sigma$ convergente, alors $\eqipos{X}$ existe aussi et $\sigma$ tend vers une position équiprobable de X.
 Dans le cas où $r = 2$, on sait que les X et $X_n$ seront aussi également sommables d'ordre~1, donc non seulement le résultat précédent s'étend aux positions moyennes, mais il subsiste pour les positions équiprobables.
 }%
 \enchunk{%
@@ -594,8 +596,8 @@ Dans le cas où $r = 2$, on sait que les X et $X_n$ seront aussi également somm
 }%
 
 \frchunk{%
-\topic{Convergence légale}
-Nous dirons que $Y_n$ converge \textit{légalement} vers Y lorsque la loi de probabilité de $Y_n$ converge vers celle de Y ou plus précisément quand la fonction de distribution $p_n(e)$ de $Y_n$ converge vers la fonction de distribution $p(e)$ de Y\footnote{Toutefois nous verrons qu'on est amené naturellement à élargir légèrement cette définition en n'imposant pas la convergence quand $e$ appartient à une certaine catégorie exceptionnelle d'ensembles précisée plus loin, page~277, en particulier note~(²).}.
+\topic{Convergence légale}\label{sub:legal_convergence}
+Nous dirons que $Y_n$ converge \textit{légalement} vers Y lorsque la loi de probabilité de $Y_n$ converge vers celle de Y ou plus précisément quand la fonction de distribution $p_n(e)$ de $Y_n$ converge vers la fonction de distribution $p(e)$ de Y\footnote{Toutefois nous verrons qu'on est amené naturellement à élargir légèrement cette définition en n'imposant pas la convergence quand $e$ appartient à une certaine catégorie exceptionnelle d'ensembles précisée plus loin, page~\pageref{sub:legal_convergence}, en particulier note~(²).}.
 
 Déjà, dans le cas des nombres aléatoires, nous avons fait observer\footnote{\textit{Voir} la page~172 de notre livre, R.~T., 1\textsuperscript{er}.} que l'utilité de cette convergence légale consiste à fournir, quand on connaît $p(e)$, une expression asymptotique de $p_n(e)$, mais que pour une épreuve déterminée, elle ne fournit aucun renseignement sur $Y_n$ connaissant Y.
 
@@ -621,7 +623,7 @@ on a
 \end{equation*}
 \end{fremarque}
 
-\topic{La convergence en probabilité est légale}
+\topic{La convergence en probabilité est légale}\label{sub:prob_implies_legal}
 Soit $X_n$ convergeant en probabilité vers X.
 La loi de probabilité de X peut être exprimée par la probabilité que X appartienne à un ensemble donné E, soit P(E); de même, soit
 \[
@@ -740,7 +742,7 @@ La convergence en probabilité de $X_n$ vers X est une propriété qui, en princ
 \]
 La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E, E)$.
 
-\topic{Condition de convergence en probabilité de $X_n$ vers X}
+\topic{Condition de convergence en probabilité de $X_n$ vers X}\label{sub:condition_prob_conv_to_X}
 I. On a, avec les notations précédentes,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ et } X \in i} \\
@@ -862,7 +864,7 @@ En résumé, si X et $X_n$ sont pris au hasard dans un espace \textit{distancié
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{$87^{\mathrm{bis}}$}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
 
-\topic{Condition de convergence en probabilité de $X_n$}
+\topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
 Les raisonnements précédents s'adaptent facilement au cas où l'on ne considère que la suite des $X_n$ sans faire intervenir leur limite éventuelle X.
 
 On a d'abord
@@ -922,7 +924,7 @@ Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble E tel que $P(h)$ et $\Pi(h
 }%
 
 \frchunk{%
-\topic{Convergence presque certaine}
+\topic{Convergence presque certaine}\label{sub:almost_sure_convergence}
 Si $X_n$ et X sont deux éléments aléatoires, définis simultanément sur chaque épreuve d'une catégorie déterminée, on définit la convergence presque certaine de $X_n$ vers X par la condition que la probabilité de l'événement C consistant dans la convergence de $X_n$ vers X soit $= 1$.
 
 Cette définition, contrairement à celle de la convergence en probabilité, suppose donc que (quand C a lieu) on a donné un sens à l'expression: $X_n$ converge vers X.
@@ -1026,11 +1028,12 @@ Inversement, si cette égalité a lieu pour au moins une valeur positive de $\va
 \end{equation*}
 
 Ainsi quand les $X_n$ appartiennent à un espace distancié \textit{métriquement complet}, la condition nécessaire et suffisante pour la convergence presque certaine de $X_n$ est (comme l'a observé Kozakiewicz, dans le cas où les $X_n$ sont des nombres), que pour au moins une valeur de $\varepsilon > 0$, on ait~\eqref{eqn:fr:kolmogorovcond}, c'est-à-dire
-\[
-    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{(X_n, X_{n+1}) < \varepsilon, (X_n, X_{n+2}) < \varepsilon, \ldots, (X_n, X_{n+m}) < \varepsilon} = 1.
-\]
+\begin{multline*}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X_n, X_{n+1}) < \varepsilon, (X_n, X_{n+2}) < \varepsilon, \\
+    \ldots, (X_n, X_{n+m}) < \varepsilon} = 1.
+\end{multline*}
 
-\topic{Intervention de la limite}
+\topic{Intervention de la limite}\label{sub:intervention_limite}
 La condition précédente est commode en ce qu'elle n'exige pas la connaissance de la limite presque certaine de $X_n$.
 Mais pour la même raison, on peut et l'on doit lui en préférer une autre quand on veut que cette limite soit un élément aléatoire déterminé X.
 A cet effet, il suffit de reprendre le raisonnement précédent en substituant aux distances $(X_n, X_q)$ les distances $(X, X_n)$.
@@ -1056,9 +1059,10 @@ Dès lors on doit avoir pour chaque $\varepsilon > 0$,
 \end{equation*}
 Réciproquement si cette égalité a lieu, comme le premier membre est $\Gamma(\varepsilon)$ et que $\Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$, on aura $\Gamma = 1$.
 Ainsi la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est la condition~\eqref{eqn:fr:aslimcond}, \textit{c'est-à-dire},
-\begin{equation*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{(X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \ldots, (X, X_m) < \varepsilon} = 1. \tag{93}\label{eqn:fr:aslimcondexplicit}
-\end{equation*}
+\begin{multline*}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \\
+    \ldots, (X, X_m) < \varepsilon} = 1. \tag{93}\label{eqn:fr:aslimcondexplicit}
+\end{multline*}
 On observera qu'au contraire de la condition~\eqref{eqn:fr:kolmogorovcondconv}, cette condition vient d'être établie \textit{sans supposer} que soit métriquement complet l'espace distancié où X et les $X_n$ sont choisis au hasard.
 }%
 \enchunk{%
@@ -1082,7 +1086,7 @@ d'où
 \begin{equation*}
     P_n(E) \geq \Prob{X \in i} + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phidefbound}
 \end{equation*}
-Or comme on l'a vu plus haut page~276, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
+Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
 \[
     \Prob{\varepsilon_X \leq \varepsilon} < \eta.
 \]
@@ -1095,7 +1099,7 @@ et par suite
 \begin{equation*}
     P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{96}\label{eqn:fr:phidefbound2}
 \end{equation*}
-où $\Gamma_{n,n+r}(\varepsilon)$ a la signification donnée page~287.
+où $\Gamma_{n,n+r}(\varepsilon)$ a la signification donnée page~\pageref{sub:intervention_limite}.
 A cet endroit on a montré que $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon)$ et que si $X_n \to X$ presque certainement, $\Gamma_n(\varepsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > N$), on a
 \begin{align*}
     &\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon) \geq 1 - \eta. \\
@@ -1138,7 +1142,7 @@ ou
     \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{100\textit{bis}}\label{eqn:fr:psilimitexplicit}
 \end{multline*}
 
-Pour démontrer la réciproque, nous allons, comme pour la réciproque de la page~279, nous limiter au cas où l'espace distancié $\frfont{D}$ (où sont pris au hasard X et $X_n$) est aussi \textit{séparable}.
+Pour démontrer la réciproque, nous allons, comme pour la réciproque de la page~\pageref{sub:condition_prob_conv_to_X}, nous limiter au cas où l'espace distancié $\frfont{D}$ (où sont pris au hasard X et $X_n$) est aussi \textit{séparable}.
 
 Ceci étant, avec les notations précédentes, le concours $S_k$ des événements
 \[
@@ -1218,13 +1222,13 @@ Mais pour que le raisonnement subsiste, il faudrait faire intervenir la conditio
 \begin{fremarque}[II]
 On a vu comment la simple introduction de la notion de distance de deux éléments aléatoires (se substituant à la valeur absolue de la différence de deux nombres aléatoires) permet une \emph{énorme} généralisation de la théorie des diverses convergences stochastiques des nombres aléatoires.
 On pourrait se demander s'il est possible d'aller au delà.
-La notion de convergence en probabilité (par exemple) d'une suite de nombres aléatoires a été étendue page~262 au cas d'une suite d'éléments aléatoires d'une façon qui fait intervenir essentiellement l'idée de distance de ces éléments.
+La notion de convergence en probabilité (par exemple) d'une suite de nombres aléatoires a été étendue page~\pageref{sub:convergence_in_probability} au cas d'une suite d'éléments aléatoires d'une façon qui fait intervenir essentiellement l'idée de distance de ces éléments.
 Pourrait-on la définir dans des cas plus généraux?
-La réponse est donnée par le théorème de la page~282.
+La réponse est donnée par le théorème de la page~\pageref{sub:condition_prob_conv_xn}.
 Ce théorème pourrait fournir une définition de la convergence en probabilité par la formule~\eqref{eqn:fr:probconvlegalbis} qui ne fait pas intervenir explicitement la distance.
 Celle-ci paraît être implicitement utilisée dans la condition de continuité de $P(h)$, quand on impose la condition que $P(f) = 0$, $f$ étant la frontière de E.
 Mais la frontière d'un ensemble peut se définir sans intervention de la distance quand l'ensemble appartient à un espace \emph{topologique}.
-De même pour la condition de séparabilité qui, avec les notations de la page~279, pourrait s'exprimer en disant que $\frfont{D} = \overline{N}$ où $\overline{N}$ est la fermeture de N.
+De même pour la condition de séparabilité qui, avec les notations de la page~\pageref{sub:separable}, pourrait s'exprimer en disant que $\frfont{D} = \overline{N}$ où $\overline{N}$ est la fermeture de N.
 Ainsi une extension est possible.
 Nous nous contentons de le signaler ici, car pour les applications les plus importantes, il suffit de se limiter au cas où les éléments aléatoires considérés restent dans un espace distancié.
 \end{fremarque}

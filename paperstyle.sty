@@ -79,6 +79,11 @@
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
 
+% Variant of \Prob for multline displays: uses \bigl\{ ... \bigr\} delimiters
+% (which can be broken across multline rows, unlike \left\{ ... \right\}).
+% Use \Probbig{...} when the argument is too wide for a single column line.
+\newcommand{\Probbig}[1]{\text{Prob}\bigl\{#1\bigr\}}
+
 \addbibresource{./references.bib}
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file
 \newcommand{\icode}[1]{\texttt{#1}}
