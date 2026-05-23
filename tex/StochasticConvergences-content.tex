@@ -870,13 +870,12 @@ En résumé, si X et $X_n$ sont pris au hasard dans un espace \textit{distancié
 Les raisonnements précédents s'adaptent facilement au cas où l'on ne considère que la suite des $X_n$ sans faire intervenir leur limite éventuelle X.
 
 On a d'abord
-\begin{multline*}
-    \Prob{X_n \in E} \geq \Prob{X_n \in E, X_m \in E} \\
-    \geq \Prob{X_n \in i, X_m \in E} \\
-    \geq \Prob{X_n \in i, (X_n, X_m) < \varepsilon_{X_n}} \\
-    \geq \Prob{X_n \in i} + \Prob{(X_n, X_m) < \varepsilon} \\
-    + \Prob{\varepsilon < \varepsilon_{X_n}} - 2.
-\end{multline*}
+\begin{align*}
+    \Prob{X_n \in E} &\geq \Prob{X_n \in E, X_m \in E} \geq \Prob{X_n \in i, X_m \in E} \\
+    &\geq \Prob{X_n \in i, (X_n, X_m) < \varepsilon_{X_n}} \\
+    &\geq \Prob{X_n \in i} + \Prob{(X_n, X_m) < \varepsilon} \\
+    &\phantom{{}\geq{}} + \Prob{\varepsilon < \varepsilon_{X_n}} - 2.
+\end{align*}
 Or si $X_n$ converge en probabilité vers X et si $P(h)$ est continu pour $h = E$, le premier membre et les trois premiers termes du dernier tendent respectivement vers $P(E)$, $P(E)$, 1, 1, quand $\frac{1}{n} + \frac{1}{m} \to 0$.
 
 On a donc
