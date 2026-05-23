@@ -27,7 +27,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 ## Ch. II FR QC — resolved items
 
 - ~~Equations (68), (69) missing~~ (resolved 2026-05-22)
-- ~~Equation (79) missing~~ (resolved 2026-05-23: never cited anywhere; confirmed numbering gap in Fréchet's original, not a digitization error)
+- ~~Equation (79) missing~~ (confirmed numbering gap in Fréchet's original, never cited; a renumbering pass is deferred to the final QC — see note on step 10 below)
 - ~~Four Fréchet typos~~ (resolved 2026-05-23: corrected with FR footnotes)
 - ~~`\text{Prob}` in multline~~ (resolved: replaced with `\Probbig{}`)
 - ~~Roman-font math variables throughout FR~~ (resolved 2026-05-23: 111-line Opus fix pass)
@@ -45,3 +45,5 @@ not in the old `tex/en/` and `tex/fr/` directories.
 8. EN QC for Ch. III
 9. Digitize Note additionnelle; repeat steps 6–8
 10. Final whole-paper synthesis pass (Opus)
+    - Cross-section notation consistency; all references resolve; terminology stable; narrative flow
+    - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Assign (79) to the equation that currently follows (78), renumber all subsequent equations in Ch. II accordingly, and update every `\eqref{}` and `\tag{}` that references the shifted numbers. The first equation to receive a new number (currently labelled (80)) should carry a footnote: *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*
