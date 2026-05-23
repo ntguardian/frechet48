@@ -12,7 +12,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Preface | 215 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Ch. II: Stochastic Convergences | 259–292 | ✅ | ⚠️ | ❌ | ❌ | ❌ |
+| Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Ch. III | 293–? | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Note additionnelle | ?–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
 
@@ -24,18 +24,19 @@ not in the old `tex/en/` and `tex/fr/` directories.
 - **Translated (EN)** — English translation exists alongside FR in `tex/*-content.tex`
 - **EN QC** — translation accurate and complete against FR; notation consistent with `notation.md` and existing chapters; FR editorial footnotes translated
 
-## Known gaps to resolve before Ch. II QC
+## Ch. II FR QC — resolved items
 
-- ~~Equations (68), (69) are missing from the early Ch. II digitization~~ (resolved 2026-05-22: inserted with labels eqn:fr:typposdistsplit and eqn:fr:typposdiffvanish)
-- Equation (79) is still missing (between eqs 78 and 80) — no margin number visible in hi-res scan; needs archival check
-- ~~Four Fréchet typos corrected in FR digitization (2026-05-23): `U_p(b,Z)` → `U_p(b,X)` (eq 81 context); `(c,X)` → `(c,X)^r` in Application I uniform-summability definition; eq~(86) → eq~(84) in Kolmogorov proof (increasing union, not decreasing intersection); `Γ_{n,n+r}(ε_q)` → `Γ_{n,n+r}(2ε_q)` in convergence presque certaine. Each correction carries a French footnote noting Fréchet's original wording.~~
-- ~~One `\text{Prob}` in a multline display~~ (resolved: replaced with new `\Probbig{}` macro)
-- ⚠️ 7 overfull \hbox warnings around line 921 (italic block with `\Prob{}` inside `\emph{}`) — Opus typography decision pending
+- ~~Equations (68), (69) missing~~ (resolved 2026-05-22)
+- ~~Equation (79) missing~~ (resolved 2026-05-23: never cited anywhere; confirmed numbering gap in Fréchet's original, not a digitization error)
+- ~~Four Fréchet typos~~ (resolved 2026-05-23: corrected with FR footnotes)
+- ~~`\text{Prob}` in multline~~ (resolved: replaced with `\Probbig{}`)
+- ~~Roman-font math variables throughout FR~~ (resolved 2026-05-23: 111-line Opus fix pass)
+- ~~`\small invalid in math mode` warnings near line 921~~ (resolved: eliminated by Roman-font fix pass)
+- ~~Overflows at lines 1054, 1071, 1077, 1111~~ (resolved per author verification)
 
 ## Next actions (in order)
 
-1. Resolve Ch. II FR QC blockers: investigate missing eq (79); resolve overfull at line 921
-2. FR cross-reference pass for Ch. II (Haiku)
+1. FR cross-reference pass for Ch. II (Haiku)
 3. Translate Ch. II into EN (Sonnet, paragraph by paragraph)
 4. EN QC for Ch. II (Opus)
 5. Digitize Ch. III (pp. 293–?)
