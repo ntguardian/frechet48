@@ -22,20 +22,82 @@ author: "Curtis Miller"
 * Remarks environment (lines 1205+): fixed — \medskip\noindent\textit{Remarque I.} replaced with \begin{fremarque}[I]...\end{fremarque}; fremarque environment updated to accept optional label.
 
 ## Open
-* Eq (79) location not yet identified. Between (78) and (80) on journal p. 271
-  (PDF p. 58), no equation number is visible in any margin (hi-res render
-  inspected). Multiple unnumbered displays appear in the Paul Lévy lemma
-  proof; the most likely candidate per sequential numbering is the final
-  inequality `\liminf_{p \to \infty} \E{(U_p, V)^k} \geq A` (line 440), but
-  this needs visual confirmation from someone who can compare with the
-  Centre Borel or other archival copies. Currently tagged as missing.
-* Line 921 italic block: 7 overfull \hbox warnings persist around the long
-  emphasized statement of the legal-convergence theorem. Splitting the
-  \emph{} block does not help — the warnings come paired with "Command
-  \small invalid in math mode" font warnings about \Prob{...\text{...}\}
-  inside the italic context. Needs an Opus-level decision: refactor the
-  paragraph (split sentences out of emph), define a math-mode-only Prob
-  variant, or accept the warnings as known typography quirks.
+* "Command \small invalid in math mode" warnings persist across many lines
+  in the bilingual output. Source is paracol column re-rendering of
+  \emph{}/\textit{} content that contains \text{} from \Prob{} macros.
+  Splitting individual blocks (e.g., line 921 theorem statement) reduces
+  but does not eliminate the warnings. Build succeeds; warnings are benign
+  but noisy. Long-term fix would require a math-mode-safe Prob variant or
+  global \emph{} → \textbf{} substitution.
+
+## Resolved in math QC pass (2026-05-23, Opus)
+
+* **Eq (79) confirmed absent in original.** Rendered PDF p. 58 (journal 271)
+  at 200 dpi and inspected. No equation number (79) appears in any margin
+  anywhere on the page; the sequence of displays in the Paul Lévy lemma
+  proof goes (78) → unnumbered chain → (80). Fréchet skipped (79). FR
+  file already had no (79); no change needed.
+
+* **Eq (71) corrected.** Original is `Prob[(X_m, X_n) < ε]` (strict `<`,
+  subscripts m,n). FR had `\Prob{(X_n, X_m) \leq \varepsilon}` — both the
+  order and the relation symbol were wrong. Fixed at line 236.
+
+* **Eq (71) Slutsky footnote: page reference fixed.** Footnote on line 600
+  pointed at `sub:legal_convergence` (self-reference to its own section).
+  Corrected to `sub:prob_implies_legal`, which is what the original's
+  "page 277, note (2)" actually references.
+
+* **R.T. citation footnote text restored.** Line 232 footnote had "; Nous"
+  joining sentences with a semicolon and was missing the "1\textsuperscript{er}"
+  designation. Restored to match the original's punctuation and "R.~T., 1\textsuperscript{er}.".
+
+* **Legal-convergence theorem footnote double-negation fixed.** Line 693
+  footnote had "n'imposant pas la convergence" — extra "pas" was a
+  digitization typo creating a double negation. Removed "pas".
+
+* **Line 807 multline subscripts fixed.** FR had `[X ∈ U_r^q et X_n ∈ U_r^q]
+  ou ... ou [X ∈ U_p^q et X_n ∈ U_p^q]` (using r and p indices); original
+  starts at 1 and ends at r. Corrected to `[X ∈ U_1^q ...] ou ... ou
+  [X ∈ U_r^q ...]`.
+
+* **Line 1097 ε_X relation symbol fixed.** Original on PDF p. 76 has
+  `Prob[ε_X < ε] < η` (strict `<` inside Prob). FR had `\leq`. Corrected
+  to strict `<` to match.
+
+* **Eq (86)/(84) Fréchet typo flagged.** Added `%QC: FRÉCHET TYPO` comment
+  at line 829 (the "en vertu de~\eqref{eqn:fr:limitintersect}" citation).
+  Original cites (86) but the limit of a nested-union is (84). EN
+  translator should add an editorial footnote.
+
+* **Eq (501) Fréchet typo flagged.** Line 501 LHS `\E{U_p(b, Z)}` is the
+  faithful original; analogy with the previous unaveraged inequality
+  shows the intended argument is `(b, X)`. Restored to `(b, Z)` and
+  flagged. (Earlier QC had silently "corrected" to `(b, X)`.)
+
+* **U_p definition Fréchet typo flagged.** Application I (line 532)
+  defines `U_p(c, X) = (c, X) pour (c, X) > p` without the `^r` exponent.
+  Original (PDF p. 60) confirms the typo — `(c, X)` is missing `^r`. The
+  later identity `W_n^r = (c, X)^r = U_p(c, X)` requires `^r`. Restored
+  to faithful `(c, X)` and added typo flag.
+
+* **Second Fréchet typo in convergence proof flagged.** Line 1168
+  argument `Γ_{n,n+r}(ε_q)` should be `Γ_{n,n+r}(2ε_q)` to match the
+  previous line. Faithful to the original with a QC flag.
+
+* **One-sentence-per-line fix (line 227–228).** "Dans un espace
+  distancié...critère de Cauchy" was split across two source lines.
+  Joined into a single line per style convention.
+
+* **\mathcal{S} and \mathcal{G} replaced with \frfont{S} and \frfont{G}.**
+  Project convention uses \mathscr (via \frfont) consistently; the
+  three \mathcal occurrences (lines 304, 310, 1202) were inherited from
+  pre-convention drafting.
+
+* **Line 921 typography refactored.** The legal-convergence theorem
+  statement had \Prob{...\text{...}} inside \emph{}, generating "small
+  invalid in math mode" warnings. Refactored to close the \emph{} block
+  around the \Prob{...} call and reopen it after. Warnings reduced but
+  not eliminated globally (see Open).
 
 ## Resolved in QC pass (2026-05-22, Opus)
 * Eqs (68) and (69) added on journal p. 261 — labels eqn:fr:typposdistsplit

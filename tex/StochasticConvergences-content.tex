@@ -224,16 +224,15 @@ Maintenant, il va nous être nécessaire d'introduire et d'employer la notion d'
 Une autre généralisation, page~\pageref{sub:separable}, nécessitera celle d'espace \textit{séparable}, etc.
 Le risque d'erreur provient de ce qu'en espace euclidien étant à la fois complet, séparable, etc., notre habitude de raisonner sur l'espace euclidien peut nous faire négliger la nécessité de l'une de ces conditions.
 
-Dans un espace distancié $\frfont{D}$, on voit, grâce à l'inégalité
-triangulaire, que si une suite d'éléments $x_1, x_2, \ldots, x_n, \ldots$, est convergente, alors $(x_n, x_m) \to 0$ quand le plus petit des nombres $n$ et $m \to \infty$, ce que nous exprimerons en disant que toute suite convergente dans $\frfont{D}$ vérifie le critère de Cauchy.
+Dans un espace distancié $\frfont{D}$, on voit, grâce à l'inégalité triangulaire, que si une suite d'éléments $x_1, x_2, \ldots, x_n, \ldots$, est convergente, alors $(x_n, x_m) \to 0$ quand le plus petit des nombres $n$ et $m \to \infty$, ce que nous exprimerons en disant que toute suite convergente dans $\frfont{D}$ vérifie le critère de Cauchy.
 Mais la réciproque n'est pas vraie.
 On dira qu'un espace distancié est (métriquement) \textit{complet} quand elle est vraie.
 
-Ceci étant, en généralisant la démonstration donnée\footnote{Voir, par exemple, nos \textit{Recherches théoriques modernes sur le Calcul des Probabilités}, Gauthier-Villars, Livre~I, p.~167-169 de la Première édition, 1928. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire~; Nous désignerons dans la suite ce Livre par R.~T..)} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire :
+Ceci étant, en généralisant la démonstration donnée\footnote{Voir, par exemple, nos \textit{Recherches théoriques modernes sur le Calcul des Probabilités}, Gauthier-Villars, Livre~I, p.~167-169 de la Première édition, 1928. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire.) Nous désignerons dans la suite ce Livre par R.~T., 1\textsuperscript{er}.} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire :
 
 Pour qu'une suite d'éléments aléatoires d'un espace distancié métriquement complet $\frfont{D}$ soit convergente en probabilité, il faut et il suffit que pour tout $\varepsilon > 0$,
 \begin{equation*}
-    \Prob{(X_n, X_m) \leq \varepsilon} \tag{71}\label{eqn:fr:slutsky}
+    \Prob{(X_m, X_n) < \varepsilon} \tag{71}\label{eqn:fr:slutsky}
 \end{equation*}
 tende vers l'unité quand le plus petit des nombres $n$ et $m$ tend vers l'infini.
 
@@ -302,13 +301,13 @@ Ainsi l'espace distancié $\Delta$ est complet.
 
 D'autre part, la démonstration précédente fournit un résultat intéressant.
 Nous avons vu plus haut que si une suite d'éléments d'un espace distancié $\frfont{D}$ converge en probabilité, elle vérifie dans $\Delta$ le critère de Cauchy.
-Nous venons de voir aussi que si dans cet espace $\Delta$, on prend la suite des $X_n$, pour cette suite, qu'on suppose convergente en probabilité vers Z, on peut en extraire une suite $\mathcal{S}$ qui converge presque certainement vers un élément Y et Y est aussi limite en probabilité des $X_n$.
+Nous venons de voir aussi que si dans cet espace $\Delta$, on prend la suite des $X_n$, pour cette suite, qu'on suppose convergente en probabilité vers Z, on peut en extraire une suite $\frfont{S}$ qui converge presque certainement vers un élément Y et Y est aussi limite en probabilité des $X_n$.
 
 Dès lors, puisque
 \[
     ([Z], [Y]) \leq ([Z], [X_n]) + ([X_n], [Y]),
 \]
-$([Z], [Y])$ est nul, c'est-à-dire que Y est égal à Z presque certainement et par conséquent la suite $\mathcal{S}$ converge aussi presque certainement vers Z.
+$([Z], [Y])$ est nul, c'est-à-dire que Y est égal à Z presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers Z.
 En résumé~: de toute suite d'éléments aléatoires $X_n$ (dont les positions appartiennent à un espace distancié \textit{complet} $\frfont{D}$) qui converge vers l'élément aléatoire Z en probabilité, \textit{on peut extraire} une suite qui converge presque certainement vers Z.
 
 \begin{fremarque}
@@ -498,7 +497,7 @@ Or, dans ce cas, on a, d'après~\eqref{eqn:fr:unifsummdef},
 \]
 où $Z = (a, b)$ si $(b, X) \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p},
+    \sqrt[k]{\E{U_p(b, Z)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p}, %QC: FRÉCHET TYPO — LHS argument should be (b, X) not (b, Z); compare to unaveraged inequality two lines up.
 \]
 où $\Pi_p$ est la probabilité pour que $(b, X) \geq p$.
 Or on a évidemment
@@ -529,7 +528,7 @@ donc
 \end{equation*}
 Puisque X et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
-    U_p(c, X) = \begin{cases} (c, X)^r & \text{pour } (c, X) > p, \\ 0 & \text{pour } (c, X) \leq p, \end{cases}
+    U_p(c, X) = \begin{cases} (c, X) & \text{pour } (c, X) > p, \\ 0 & \text{pour } (c, X) \leq p, \end{cases} %QC: FRÉCHET TYPO — first branch should be (c, X)^r by analogy with (80) and the later identity W_n^r = (c, X)^r = U_p(c, X).
 \]
 on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p(c, X)} < \eta$ et $\E{U_p(c, X_n)} < \eta$.
 Or on a
@@ -598,7 +597,7 @@ Dans le cas où $r = 2$, on sait que les X et $X_n$ seront aussi également somm
 
 \frchunk{%
 \topic{Convergence légale}\label{sub:legal_convergence}
-Nous dirons que $Y_n$ converge \textit{légalement} vers Y lorsque la loi de probabilité de $Y_n$ converge vers celle de Y ou plus précisément quand la fonction de distribution $p_n(e)$ de $Y_n$ converge vers la fonction de distribution $p(e)$ de Y\footnote{Toutefois nous verrons qu'on est amené naturellement à élargir légèrement cette définition en n'imposant pas la convergence quand $e$ appartient à une certaine catégorie exceptionnelle d'ensembles précisée plus loin, page~\pageref{sub:legal_convergence}, en particulier note~(²).}.
+Nous dirons que $Y_n$ converge \textit{légalement} vers Y lorsque la loi de probabilité de $Y_n$ converge vers celle de Y ou plus précisément quand la fonction de distribution $p_n(e)$ de $Y_n$ converge vers la fonction de distribution $p(e)$ de Y\footnote{Toutefois nous verrons qu'on est amené naturellement à élargir légèrement cette définition en n'imposant pas la convergence quand $e$ appartient à une certaine catégorie exceptionnelle d'ensembles précisée plus loin, page~\pageref{sub:prob_implies_legal}, en particulier note~(²).}.
 
 Déjà, dans le cas des nombres aléatoires, nous avons fait observer\footnote{\textit{Voir} la page~172 de notre livre, R.~T., 1\textsuperscript{er}.} que l'utilité de cette convergence légale consiste à fournir, quand on connaît $p(e)$, une expression asymptotique de $p_n(e)$, mais que pour une épreuve déterminée, elle ne fournit aucun renseignement sur $Y_n$ connaissant Y.
 
@@ -691,7 +690,7 @@ Généralisons cette conclusion comme une définition.
 Dans un espace distancié [où l'on a encore $P(i) \leq P(E) \leq 1 - P(j)$, puisque $i \subset E \subset$ (complémentaire de $j$) $\equiv C(j)$], la fonction $P(h)$ sera dite \textit{continue pour $h = E$} quand $P(i) = P(E) = P\bigl(C(j)\bigr)$\footnote{On peut dire que si $P(i) = P(E)$, $P(h)$ est continue par l'intérieur pour $h = E$ et que si $P\bigl(C(j)\bigr) = P(E)$, $P(h)$ est continue par l'extérieur pour $h = E$, expressions correspondant dans l'exemple traité ci-dessus aux continuités à gauche et à droite de $F(x)$.}.
 Nous aurons alors le résultat suivant:
 
-\textit{Dans tout espace distancié, si l'élément aléatoire $X_n$ converge en probabilité vers X, la fonction de distribution de $X_n$ soit $P_n(h) = \Prob{X_n \in h}$, converge vers la fonction de distribution de X, soit $P(h) = \Prob{X \in h}$, pour tout ensemble E pour lequel $P(h)$ est continu}\footnote{On pourra dire que la convergence en probabilité de $X_n$ vers X entraîne sa convergence légale si l'on élargit la définition de la convergence légale en n'imposant pas la convergence de $P_n(E)$ vers $P(E)$ que pour E tel que $P(h)$ soit continu pour $h = E$.}.
+\textit{Dans tout espace distancié, si l'élément aléatoire $X_n$ converge en probabilité vers X, la fonction de distribution de $X_n$ soit $P_n(h) = \Prob{X_n \in h}$, converge vers la fonction de distribution de X, soit $P(h) = \Prob{X \in h}$, pour tout ensemble E pour lequel $P(h)$ est continu}\footnote{On pourra dire que la convergence en probabilité de $X_n$ vers X entraîne sa convergence légale si l'on élargit la définition de la convergence légale en n'imposant la convergence de $P_n(E)$ vers $P(E)$ que pour E tel que $P(h)$ soit continu pour $h = E$.}.
 
 On sait que, même pour le cas simple où X et $X_n$ sont des nombres, la réciproque n'est pas vraie.
 
@@ -804,7 +803,7 @@ Et $P(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de ce
 Ces préliminaires posés, on a évidemment
 \begin{multline*}
     \Prob{(X, X_n) \leq 2\varepsilon_q} \\
-    \geq \Prob{[X \in U_r^q \text{ et } X_n \in U_r^q] \text{ ou } \ldots \text{ ou } [X \in U_p^q \text{ et } X_n \in U_p^q]}.
+    \geq \Prob{[X \in U_1^q \text{ et } X_n \in U_1^q] \text{ ou } \ldots \text{ ou } [X \in U_r^q \text{ et } X_n \in U_r^q]}.
 \end{multline*}
 Posons $V_1^q = U_1^q$ et, pour $r > 1$,
 \[
@@ -827,7 +826,8 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \varepsilon_q$.
 Par suite, $x$ appartient à $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
-Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitintersect},
+Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitintersect}, %QC: FRÉCHET TYPO — original cites (86) but the limit of a nested-union sequence calls for (84). Faithful to original; EN translator should add an editorial footnote.
+
 \[
     \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
 \]
@@ -918,7 +918,7 @@ pour tout $\omega > 0$.
 
 La condition de Slutsky étant satisfaite, il en résulte que $X_n$ converge en probabilité vers un élément aléatoire X.
 
-Ainsi, nous avons démontré que: \emph{si un élément aléatoire $X_n$ est choisi au hasard dans un espace $\frfont{D}$ distancié, séparable et métriquement complet et si chaque épreuve détermine simultanément $X_1, X_2, \ldots$, la condition nécessaire et suffisante pour que $X_n$ converge en probabilité est qu'il existe une fonction d'ensembles E d'éléments de $\frfont{D}$, soit $\Pi(E)$ qui soit $\geq 0$, additive au sens complet et pour laquelle $\Pi(\frfont{D}) = 1$ et telle que $\Prob{X_n \in E \text{ et } X_m \in E}$ converge vers $\Pi(E)$ quand $\frac{1}{n} + \frac{1}{m} \to 0$ pourvu que $\Pi(h)$ soit continu pour $h = E$}\footnote{On suppose que $\Pi(E)$ est définie sur une famille (additive au sens complet) d'ensembles probabilisables pour tous les $X_n$ et comprenant les sphéroïdes.}.
+Ainsi, nous avons démontré que: \emph{si un élément aléatoire $X_n$ est choisi au hasard dans un espace $\frfont{D}$ distancié, séparable et métriquement complet et si chaque épreuve détermine simultanément $X_1, X_2, \ldots$, la condition nécessaire et suffisante pour que $X_n$ converge en probabilité est qu'il existe une fonction d'ensembles E d'éléments de $\frfont{D}$, soit $\Pi(E)$ qui soit $\geq 0$, additive au sens complet et pour laquelle $\Pi(\frfont{D}) = 1$ et telle que} $\Prob{X_n \in E \text{ et } X_m \in E}$ \emph{converge vers $\Pi(E)$ quand $\frac{1}{n} + \frac{1}{m} \to 0$ pourvu que $\Pi(h)$ soit continu pour $h = E$}\footnote{On suppose que $\Pi(E)$ est définie sur une famille (additive au sens complet) d'ensembles probabilisables pour tous les $X_n$ et comprenant les sphéroïdes.}.
 
 On sait qu'alors, d'après la proposition directe, $\Prob{X_n \in E, X_m \in E}$ tend vers la fonction de distribution $P(E)$ de X (limite en probabilité de $X_n$), si $P(h)$ est continu pour $h = E$.
 Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble E tel que $P(h)$ et $\Pi(h)$ soient continus pour $h = E$ et aussi qu'on peut prendre $P(E)$ pour $\Pi(E)$.
@@ -941,7 +941,7 @@ Mais auparavant, nous allons prouver ce fait, qui, intuitivement, est évident: 
 
 Car soit $\varepsilon > 0$ arbitraire et $E_n$ l'événement consistant en ce que, simultanément
 \[
-    (X, X_n) < \varepsilon, \quad (X, X_{n+1}) < \varepsilon, \quad \ldots
+    (X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \ldots
 \]
 
 Il est clair que $E_1 \subset E_2 \subset E_3 \ldots$.
@@ -1094,7 +1094,7 @@ d'où
 \end{multline*}
 Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
 \[
-    \Prob{\varepsilon_X \leq \varepsilon} < \eta.
+    \Prob{\varepsilon_X < \varepsilon} < \eta.
 \]
 D'autre part, en appelant A l'avant-dernier terme de~\eqref{eqn:fr:phidefbound},
 \begin{align*}
@@ -1165,7 +1165,7 @@ On a donc pour tout entier $\alpha > 0$
 \]
 et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
-    \Gamma_{n,n+r}(\varepsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).
+    \Gamma_{n,n+r}(\varepsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q). %QC: FRÉCHET TYPO — argument should be 2ε_q to match the previous line; sum of Prob(S_k) equals Prob[S_1 ou ... ou S_α] (since S_k disjoint).
 \]
 Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[
@@ -1200,7 +1200,7 @@ Dès lors, comme on l'a vu plus haut, $X_n \to X$ presque certainement.
 Ainsi, quand X et $X_n$ sont choisis au hasard dans un espace distancié \textit{séparable}, la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est que l'égalité~\eqref{eqn:fr:psilimit} [explicitée par~\eqref{eqn:fr:psilimitexplicit}] soit vérifiée \textit{pour tout} ensemble E tel que $P(h)$ soit continu pour $h = E$.
 
 \topic{Condition de convergence presque certaine}
-On a vu que si $X_n$ converge presque certainement: 1° $\Phi_{n,n+r}(E)$ a une limite quand, $n$ croissant indéfiniment, E n'appartient pas à une certaine famille exceptionnelle $\mathcal{G}$; 2° la limite est une fonction $\bar{\omega}(E)$ additive au sens complet, $\geq 0$ et telle que $\bar{\omega}(\frfont{D}) = 1$; 3° on peut prendre pour $\mathcal{G}$ la famille des ensembles E tels que $\bar{\omega}(h)$ ne soit ni défini ni continu pour $h = E$\footnote{On suppose que les ensembles de points de $\frfont{D}$ ne faisant pas partie de $\mathcal{G}$ forment une famille additive au sens complet et comprenant tout sphéroïde de $\frfont{D}$.}.
+On a vu que si $X_n$ converge presque certainement: 1° $\Phi_{n,n+r}(E)$ a une limite quand, $n$ croissant indéfiniment, E n'appartient pas à une certaine famille exceptionnelle $\frfont{G}$; 2° la limite est une fonction $\bar{\omega}(E)$ additive au sens complet, $\geq 0$ et telle que $\bar{\omega}(\frfont{D}) = 1$; 3° on peut prendre pour $\frfont{G}$ la famille des ensembles E tels que $\bar{\omega}(h)$ ne soit ni défini ni continu pour $h = E$\footnote{On suppose que les ensembles de points de $\frfont{D}$ ne faisant pas partie de $\frfont{G}$ forment une famille additive au sens complet et comprenant tout sphéroïde de $\frfont{D}$.}.
 
 Montrons que si $\frfont{D}$ est séparable et complet la réciproque est vraie.
 On a
