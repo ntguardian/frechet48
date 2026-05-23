@@ -228,7 +228,7 @@ Dans un espace distancié $\frfont{D}$, on voit, grâce à l'inégalité triangu
 Mais la réciproque n'est pas vraie.
 On dira qu'un espace distancié est (métriquement) \textit{complet} quand elle est vraie.
 
-Ceci étant, en généralisant la démonstration donnée\footnote{Voir, par exemple, nos \textit{Recherches théoriques modernes sur le Calcul des Probabilités}, Gauthier-Villars, Livre~I, p.~167-169 de la Première édition, 1928. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire.) Nous désignerons dans la suite ce Livre par R.~T., 1\textsuperscript{er}.} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire :
+Ceci étant, en généralisant la démonstration donnée\footnote{Voir \parencite[Livre~I, pp.~167--169]{frechet28}. (La seconde édition, en préparation, ne paraîtra qu'après le présent mémoire.) Nous désignerons dans la suite ce Livre par R.~T., 1\textsuperscript{er}.} quand l'espace distancié est celui des nombres (qui est complet), on pourra généraliser une proposition de Slutsky et dire :
 
 Pour qu'une suite d'éléments aléatoires d'un espace distancié métriquement complet $\frfont{D}$ soit convergente en probabilité, il faut et il suffit que pour tout $\varepsilon > 0$,
 \begin{equation*}
@@ -353,7 +353,7 @@ Quand cette condition est vérifiée, il résulte de l'inégalité de Bienaymé
 que la condition de Slutsky est vérifiée et par suite que, si l'espace $\frfont{D}$ est complet, $Y_n$ converge en probabilité vers un élément aléatoire $Y$.
 Il suffit de prouver que sa convergence vers $Y$ a lieu aussi en m.~o.~$k$.\footnote{Si une suite $V_1, V_2, \ldots$ converge en probabilité vers $V$ ou même presque certainement (voir p.~\pageref{sub:almost_sure_convergence}), vers $V$, elle ne converge pas nécessairement en m.~o.~$k$. On le voit en prenant par exemple pour $V$ un nombre aléatoire fini dans chaque épreuve, mais non borné et même tel que $\E{|V|^k}$ soit infini et $V_n = \frac{V}{n}$.}
 Cette proposition est déjà connue quand les $Y_n$ sont des nombres.
-La démonstration donnée pour ce cas par Paul Lévy\footnote{Voir sa \textit{Théorie de l'addition des variables aléatoires}, Gauthier-Villars, p.~56-57.} peut même, avec des modifications convenables, se prêter à une triple généralisation d'un lemme préalable du même auteur sous la forme suivante.
+La démonstration donnée pour ce cas par Paul Lévy \parencite[pp.~56--57]{levy37} peut même, avec des modifications convenables, se prêter à une triple généralisation d'un lemme préalable du même auteur sous la forme suivante.
 
 \emph{Soient $U_1, U_2, \ldots, U_{p_1}, \ldots$ une suite d'éléments aléatoires convergeant en probabilité vers $U$ et soit $V$ un autre élément aléatoire.
 On a}
@@ -584,7 +584,7 @@ Donc quand $X$ et les $X_n$ sont également sommables en moyenne d'ordre $r$, il
 \papplication[II] Quand $X_n \to X$ en probabilité, que deviennent les positions moyennes $\typpos{X}_n$ et équiprobables $\eqipos{X}_n$, s'il en existe, de $X_n$?
 Et quelles sont leurs relations avec $\typpos{X}$ et $\eqipos{X}$ si celles-ci existent?
 
-On peut donner des exemples dès le cas le plus simple, celui où les $X_n$ et $X$ sont des nombres aléatoires, où $X_n \to X$ en probabilité, où $X_n$ et $X$ ont des moyennes, $\typpos{X}_n$ et $\typpos{X}$ et où $\typpos{X}_n$ a une limite sans que cette limite soit égale à $\typpos{X}$\footnote{\textit{Voir} un exemple dû à Slutsky, p.~176, R.~T., 1\textsuperscript{er}.}.
+On peut donner des exemples dès le cas le plus simple, celui où les $X_n$ et $X$ sont des nombres aléatoires, où $X_n \to X$ en probabilité, où $X_n$ et $X$ ont des moyennes, $\typpos{X}_n$ et $\typpos{X}$ et où $\typpos{X}_n$ a une limite sans que cette limite soit égale à $\typpos{X}$ \parencite[p.~176]{frechet28}.
 
 Mais supposons que $X$ et les $X_n$ soient également bornées ou plus généralement qu'elles soient également sommables en moyenne d'ordre $r$ ($r = 1$ ou 2).
 Dans le premier cas: $r = 1$, on a vu, page~\pageref{sub:dispersion_limit}, que si les positions équiprobables $\eqipos{X}_n$ existent et si l'on peut en extraire une suite $\sigma$ convergente, alors $\eqipos{X}$ existe aussi et $\sigma$ tend vers une position équiprobable de $X$.
@@ -599,12 +599,12 @@ Dans le cas où $r = 2$, on sait que les $X$ et $X_n$ seront aussi également so
 \topic{Convergence légale}\label{sub:legal_convergence}
 Nous dirons que $Y_n$ converge \textit{légalement} vers $Y$ lorsque la loi de probabilité de $Y_n$ converge vers celle de $Y$ ou plus précisément quand la fonction de distribution $p_n(e)$ de $Y_n$ converge vers la fonction de distribution $p(e)$ de $Y$\footnote{Toutefois nous verrons qu'on est amené naturellement à élargir légèrement cette définition en n'imposant pas la convergence quand $e$ appartient à une certaine catégorie exceptionnelle d'ensembles précisée plus loin, page~\pageref{sub:prob_implies_legal}, en particulier note~(²).}.
 
-Déjà, dans le cas des nombres aléatoires, nous avons fait observer\footnote{\textit{Voir} la page~172 de notre livre, R.~T., 1\textsuperscript{er}.} que l'utilité de cette convergence légale consiste à fournir, quand on connaît $p(e)$, une expression asymptotique de $p_n(e)$, mais que pour une épreuve déterminée, elle ne fournit aucun renseignement sur $Y_n$ connaissant $Y$.
+Déjà, dans le cas des nombres aléatoires, nous avons fait observer \parencite[p.~172]{frechet28} que l'utilité de cette convergence légale consiste à fournir, quand on connaît $p(e)$, une expression asymptotique de $p_n(e)$, mais que pour une épreuve déterminée, elle ne fournit aucun renseignement sur $Y_n$ connaissant $Y$.
 
 C'est dans ce sens que l'un des premiers problèmes à résoudre concernant les autres modes de convergence stochastique de $Y_n$ vers $Y$ consiste à chercher si cette convergence entraîne la convergence légale.
 
 \begin{fremarque}
-Il nous sera utile, pour la suite, de rappeler deux formules\footnote{\textit{Voir} leur démonstration à peu près évidente à la page~24 de mon ouvrage R.~T., 1\textsuperscript{er}.}.
+Il nous sera utile, pour la suite, de rappeler deux formules \parencite[p.~24]{frechet28}.
 Observons d'abord que si des événements $E_n$ sont tels que\footnote{La notation $x \in E$ signifie que $x$ est un élément de l'ensemble $E$; la notation $F \subset E$ signifie que l'ensemble $F$ appartient à l'ensemble $E$.}
 \begin{equation*}
     E_1 \subset E_2 \subset \ldots \subset E_n \ldots \tag{83}\label{eqn:fr:nestingunion}
