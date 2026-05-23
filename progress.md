@@ -46,4 +46,4 @@ not in the old `tex/en/` and `tex/fr/` directories.
 9. Digitize Note additionnelle; repeat steps 6–8
 10. Final whole-paper synthesis pass (Opus)
     - Cross-section notation consistency; all references resolve; terminology stable; narrative flow
-    - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Assign (79) to the equation that currently follows (78), renumber all subsequent equations in Ch. II accordingly, and update every `\eqref{}` and `\tag{}` that references the shifted numbers. The first equation to receive a new number (currently labelled (80)) should carry a footnote: *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*
+    - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Change the `\tag{N}` values on all Ch. II equations from (80) onward — shift each down by one. All `\eqref{}` references update automatically since they resolve via labels, not raw numbers. Add a footnote on what is currently eq (80) (the first to be renumbered): *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*
