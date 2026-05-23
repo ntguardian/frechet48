@@ -43,18 +43,19 @@ Section files are named by content, not number (e.g., `TypicalPositions.tex`, no
 
 Per-section loop, repeated for every section of the original:
 
-1. **Digitize → `tex/fr/<Section>.tex`** (Sonnet)
-   Transcribe the French prose and math from `frechet48_original.pdf` into LaTeX. The OCR layer is unreliable for math; read the PDF pages directly. Preserve Fréchet's original notation exactly — no modernization here. One sentence per line.
+1. **Digitize → FR chunks** (Sonnet)
+   Transcribe the French prose and math from `frechet48_original.pdf` into LaTeX. The OCR layer is unreliable for math; read the PDF pages directly. Correct clear Fréchet errors and add French `\footnote{}` noting the original (see style rules). One sentence per line.
 
-2. **Translate → `tex/en/<Section>.tex`** (Sonnet)
-   Translate paragraph by paragraph from the French file. Do not do bulk passes. Apply the notation conventions from `notation.md` and `paperstyle.sty`. One sentence per line.
-   **Do not write `tex/en/<Section>.tex` until `tex/fr/<Section>.tex` contains real content.**
+2. **FR QC + cross-reference pass** (Opus + Haiku)
+   - (Opus) Verify transcribed equations match the original PDF. Flag notation decisions; correct any remaining errors with footnotes.
+   - (Haiku) Replace raw original-paper page numbers that refer to already-translated sections with `\pageref{label}`. Verify all `\eqref{}` labels resolve.
+   **Do not begin translation until the FR is QC-clean.**
 
-3. **Cross-reference pass** (Haiku)
-   Replace any raw original-paper page numbers that refer to already-translated sections with `\pageref{label}`. Verify all `\eqref{}` labels resolve. This is mechanical once the label map is known — delegate to Haiku.
+3. **Translate → EN chunks** (Sonnet)
+   Translate paragraph by paragraph from the French chunks. Do not do bulk passes. Apply notation conventions from `notation.md` and `paperstyle.sty`. One sentence per line.
 
-4. **QC** (Opus)
-   Verify transcribed equations match the original PDF. Check math notation decisions are consistent with `notation.md`. Flag anything that requires a convention decision.
+4. **EN QC** (Opus)
+   Verify the translation is accurate and complete against the FR. Check notation consistency with `notation.md` and existing translated sections. Translate or paraphrase any FR editorial footnotes.
 
 5. **Add wrapper** — create or update `tex/<Section>.tex` and `frechet48.tex`.
 
