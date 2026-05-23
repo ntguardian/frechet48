@@ -261,9 +261,10 @@ Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
 \]
 
 En vertu de l'inégalité de Boole généralisée
-\[
-    \Prob{H_1 \text{ et } H_2 \ldots \text{ et } H_r \ldots} \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
-\]
+\begin{multline*}
+    \Prob{H_1 \text{ et } H_2 \ldots \text{ et } H_r \ldots} \\
+    \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
+\end{multline*}
 où $C(H_r)$ est l'évènement contraire à $H_r$, on aura ici
 \[
     \Prob{e_p} \geq 1 - (\varepsilon_p + \varepsilon_{p+1} + \ldots)
@@ -809,10 +810,10 @@ Posons $V_1^q = U_1^q$ et, pour $r > 1$,
 \[
     V_r^q = U_r^q - (U_1^q + \ldots + U_{r-1}^q).
 \]
-Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints, on pourra écrire l'inégalité précédente sous la forme
+Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = [X \in V_k^q \text{ et } X_n \in V_k^q]$), on pourra écrire l'inégalité précédente sous la forme
 \begin{align*}
     \Prob{(X, X_n) \leq 2\varepsilon_q}
-    &\geq \Prob{[X \in V_1^q \text{ et } X_n \in V_1^q] \text{ ou } \ldots \text{ ou } [X \in V_r^q \text{ et } X_n \in V_r^q]} \\
+    &\geq \Prob{T_1 \text{ ou } \ldots \text{ ou } T_r} \\
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
@@ -820,7 +821,8 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 \begin{align*}
     \liminf_{n \to \infty} \Prob{(X, X_n) \leq 2\varepsilon_q}
     &\geq P(V_1^q) + \ldots + P(V_r^q) \\
-    &= P(V_1^q + \ldots + V_r^q) = P(U_1^q + \ldots + U_r^q).
+    &= P(V_1^q + \ldots + V_r^q) \\
+    &= P(U_1^q + \ldots + U_r^q).
 \end{align*}
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \varepsilon_q$.
@@ -887,12 +889,12 @@ On sait, en effet, déjà dans le cas où $X_n$ est un nombre aléatoire, qu'il 
 
 Pour notre démonstration de la réciproque, nous devrons supposer l'espace $\frfont{D}$ à la fois séparable et complet.
 
-On a, avec les notations précédentes,
-\begin{multline*}
-    \Prob{(X_n, X_m) \leq 2\varepsilon_q} \\
-    \geq \Prob{[X_n \in V_1^q \text{ et } X_m \in V_1^q] \text{ ou } \ldots \text{ ou } [X_n \in V_r^q \text{ et } X_m \in V_r^q]} \\
-    = \Prob{X_n \in V_1^q \text{ et } X_m \in V_1^q} + \ldots + \Prob{X_n \in V_r^q \text{ et } X_m \in V_r^q}. \tag{88}\label{eqn:fr:cauchylegal}
-\end{multline*}
+On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \text{ et } X_m \in V_k^q]$),
+\begin{align*}
+    \Prob{(X_n, X_m) \leq 2\varepsilon_q}
+    &\geq \Prob{S_1 \text{ ou } \ldots \text{ ou } S_r} \\
+    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{88}\label{eqn:fr:cauchylegal}
+\end{align*}
 
 Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectivement, les $V_r^q$ étant définis comme précédemment à partir des $U_r^q$, mais les $U_r^q$ étant définis à partir, non de $P(E)$, mais de la fonction $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (pour les E non exceptionnels).
 Donc, quel que soit $r$,
@@ -1083,9 +1085,10 @@ En désignant encore par $i$ l'intérieur de E et par $\varepsilon_x$ le rayon d
     &\geq \Prob{X \in i, X_n \in S_X, \ldots, X_{n+r} \in S_X},
 \end{align*}
 d'où
-\begin{equation*}
-    P_n(E) \geq \Prob{X \in i} + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phidefbound}
-\end{equation*}
+\begin{multline*}
+    P_n(E) \geq \Prob{X \in i} \\
+    + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phidefbound}
+\end{multline*}
 Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
 \[
     \Prob{\varepsilon_X \leq \varepsilon} < \eta.
@@ -1146,11 +1149,11 @@ Pour démontrer la réciproque, nous allons, comme pour la réciproque de la pag
 
 Ceci étant, avec les notations précédentes, le concours $S_k$ des événements
 \[
-    X \in V_k^q, \quad X_n \in V_k^q, \quad \ldots, \quad X_{n+r} \in V_k^q
+    X \in V_k^q, X_n \in V_k^q, \ldots, X_{n+r} \in V_k^q
 \]
 entraîne le concours de
 \[
-    X \in U_k^q, \quad X_n \in U_k^q, \quad \ldots, \quad X_{n+r} \in U_k^q,
+    X \in U_k^q, X_n \in U_k^q, \ldots, X_{n+r} \in U_k^q,
 \]
 lequel entraîne $\Gamma_{n,n+r}(2\varepsilon_q)$.
 On a donc pour tout entier $\alpha > 0$
@@ -1163,7 +1166,7 @@ et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \]
 Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[
-    P(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \quad \ldots
+    P(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \ldots
 \]
 
 Pour $\omega > 0$ donné, il existe donc $N_k$ tel que pour $n > N_k$
