@@ -497,7 +497,7 @@ Or, dans ce cas, on a, d'après~\eqref{eqn:fr:unifsummdef},
 \]
 où $Z = (a, b)$ si $(b, X) \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, Z)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p}, %QC: FRÉCHET TYPO — LHS argument should be (b, X) not (b, Z); compare to unaveraged inequality two lines up.
+    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p(b, Z)}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
 \]
 où $\Pi_p$ est la probabilité pour que $(b, X) \geq p$.
 Or on a évidemment
@@ -528,7 +528,7 @@ donc
 \end{equation*}
 Puisque X et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
-    U_p(c, X) = \begin{cases} (c, X) & \text{pour } (c, X) > p, \\ 0 & \text{pour } (c, X) \leq p, \end{cases} %QC: FRÉCHET TYPO — first branch should be (c, X)^r by analogy with (80) and the later identity W_n^r = (c, X)^r = U_p(c, X).
+    U_p(c, X) = \begin{cases} (c, X)^r & \text{pour } (c, X) > p, \\ 0 & \text{pour } (c, X) \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $(c, X)$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
 \]
 on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p(c, X)} < \eta$ et $\E{U_p(c, X_n)} < \eta$.
 Or on a
@@ -826,7 +826,7 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \varepsilon_q$.
 Par suite, $x$ appartient à $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
-Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitintersect}, %QC: FRÉCHET TYPO — original cites (86) but the limit of a nested-union sequence calls for (84). Faithful to original; EN translator should add an editorial footnote.
+Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86)~; or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~(84).}
 
 \[
     \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
@@ -1165,7 +1165,7 @@ On a donc pour tout entier $\alpha > 0$
 \]
 et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
-    \Gamma_{n,n+r}(\varepsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q). %QC: FRÉCHET TYPO — argument should be 2ε_q to match the previous line; sum of Prob(S_k) equals Prob[S_1 ou ... ou S_α] (since S_k disjoint).
+    \Gamma_{n,n+r}(2\varepsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\varepsilon_q)$~; d'après la ligne précédente, l'argument devrait être $2\varepsilon_q$.}
 \]
 Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[

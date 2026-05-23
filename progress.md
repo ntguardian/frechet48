@@ -27,7 +27,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 
 - ~~Equations (68), (69) are missing from the early Ch. II digitization~~ (resolved 2026-05-22: inserted with labels eqn:fr:typposdistsplit and eqn:fr:typposdiffvanish)
 - Equation (79) is still missing (between eqs 78 and 80) — no margin number visible in hi-res scan; needs archival check
-- ~~The reference to eq (86) in the Kolmogorov proof may be a typo for (84)~~ (resolved: verified against PDF p. 281; Fréchet does write "(86)"; the typo is in the original — flag for EN translator)
+- ~~Four Fréchet typos corrected in FR digitization (2026-05-23): `U_p(b,Z)` → `U_p(b,X)` (eq 81 context); `(c,X)` → `(c,X)^r` in Application I uniform-summability definition; eq~(86) → eq~(84) in Kolmogorov proof (increasing union, not decreasing intersection); `Γ_{n,n+r}(ε_q)` → `Γ_{n,n+r}(2ε_q)` in convergence presque certaine. Each correction carries a French footnote noting Fréchet's original wording.~~
 - ~~One `\text{Prob}` in a multline display~~ (resolved: replaced with new `\Probbig{}` macro)
 - ⚠️ 7 overfull \hbox warnings around line 921 (italic block with `\Prob{}` inside `\emph{}`) — Opus typography decision pending
 
