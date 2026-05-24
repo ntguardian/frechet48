@@ -97,7 +97,10 @@
    \ifx\@fremarquenum\@empty\@thmhead{Remarque}\else\@thmhead{Remarque~#1}\fi}%
   {\par}
 \newenvironment{fremarques}{\@thmhead{Remarques}} {\par}
-\newenvironment{enremark}  {\@thmhead{Remark}}    {\par}
+\newenvironment{enremark}[1][]%
+  {\def\@enremarknum{#1}%
+   \ifx\@enremarknum\@empty\@thmhead{Remark}\else\@thmhead{Remark~#1}\fi}%
+  {\par}
 \newenvironment{enremarks} {\@thmhead{Remarks}}   {\par}
 % \papplication[I] for labelled applications; \papplication for unlabelled
 \newcommand{\papplication}[1][]{%

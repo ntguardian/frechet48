@@ -12,9 +12,9 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Preface | 215 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Ch. III | 293–? | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Note additionnelle | ?–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ch. III: Random Functions | 293–306 | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Note additionnelle | 306–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 ## Column definitions
 
@@ -36,12 +36,10 @@ not in the old `tex/en/` and `tex/fr/` directories.
 
 ## Next actions (in order)
 
-1. Translate Ch. II into EN (Sonnet, paragraph by paragraph)
-4. EN QC for Ch. II (Opus)
-5. Digitize Ch. III (pp. 293–?)
-6. FR QC + cross-reference pass for Ch. III
-7. Translate Ch. III into EN
-8. EN QC for Ch. III
+1. FR QC + cross-reference pass for Ch. III (Opus math QC + Sonnet cross-refs)
+2. ⛔ Human checkpoint — user reviews FR Ch. III
+3. EN QC for Ch. III (Opus)
+4. ⛔ Human checkpoint — user reviews EN Ch. III
 9. Digitize Note additionnelle; repeat steps 6–8
 10. Final whole-paper synthesis pass (Opus)
     - Cross-section notation consistency; all references resolve; terminology stable; narrative flow

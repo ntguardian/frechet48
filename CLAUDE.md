@@ -46,20 +46,26 @@ Per-section loop, repeated for every section of the original:
 1. **Digitize → FR chunks** (Sonnet)
    Transcribe the French prose and math from `frechet48_original.pdf` into LaTeX. The OCR layer is unreliable for math; read the PDF pages directly. Correct clear Fréchet errors and add French `\footnote{}` noting the original (see style rules). One sentence per line.
 
-2. **FR QC + cross-reference pass** (Opus + Haiku)
+2. **FR QC + cross-reference pass** (Opus + Sonnet)
    - (Opus) Verify transcribed equations match the original PDF. Flag notation decisions; correct any remaining errors with footnotes.
-   - (Haiku) Replace raw original-paper page numbers that refer to already-translated sections with `\pageref{label}`. Verify all `\eqref{}` labels resolve.
+   - (Sonnet) Replace raw original-paper page numbers that refer to already-translated sections with `\pageref{label}`. Verify all `\eqref{}` labels resolve.
    **Do not begin translation until the FR is QC-clean.**
 
-3. **Translate → EN chunks** (Sonnet)
-   Translate paragraph by paragraph from the French chunks. Do not do bulk passes. Apply notation conventions from `notation.md` and `paperstyle.sty`. One sentence per line.
+3. **⛔ Human checkpoint — user reviews completed FR.**
+   Stop and present the FR as ready for review. Do not begin translation until the user explicitly approves.
 
-4. **EN QC** (Opus)
+4. **Translate → EN chunks** (Sonnet)
+   Translate chunk by chunk, writing the file to disk after each chunk. Once all chunks are done, give the complete EN a review pass for consistency and accuracy. Apply notation conventions from `notation.md` and `paperstyle.sty`. One sentence per line.
+
+5. **EN QC** (Opus)
    Verify the translation is accurate and complete against the FR. Check notation consistency with `notation.md` and existing translated sections. Translate or paraphrase any FR editorial footnotes.
 
-5. **Add wrapper** — create or update `tex/<Section>.tex` and `frechet48.tex`.
+6. **⛔ Human checkpoint — user reviews completed EN.**
+   Stop and present the EN as ready for review. Do not begin the next chapter until the user explicitly approves.
 
-6. **Build and commit.**
+7. **Add wrapper** — create or update `tex/<Section>.tex` and `frechet48.tex`.
+
+8. **Build and commit.**
 
 After all sections are done, do a **final whole-paper synthesis pass** (Opus) that checks cross-section notation consistency, all internal references resolve, terminology is stable, and narrative flow is intact. This step is not optional.
 

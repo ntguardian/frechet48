@@ -1,0 +1,22 @@
+%-------------------------------------------------------------------------------
+% RandomFunctions.tex  —  wrapper
+%-------------------------------------------------------------------------------
+
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\documentclass[../frechet48.tex]{subfiles}
+
+\begin{document}
+
+\ifbilingual
+  \begin{paracol}{2}
+    \input{tex/RandomFunctions-content}
+  \end{paracol}
+\else
+  \input{tex/RandomFunctions-content}
+\fi
+
+\ifcsname ifmainfile\endcsname\else\printbibliography\fi
+
+\end{document}
