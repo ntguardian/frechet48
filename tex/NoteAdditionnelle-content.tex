@@ -49,21 +49,19 @@ En particulier, posons
 
 La connaissance de la suite des fonctions $F_n$ est équivalente à celle de la seule fonction F.
 D'une part, on a
-\begin{multline*}
-    F_n(x_1, \ldots, x_n) \\
-        = F(x_1, x_2, \ldots, x_n, +\infty, +\infty, \ldots).
-\end{multline*}
+\begin{align*}
+    F_n(x_1, \ldots, x_n) = F(x_1, x_2, \ldots, x_n, +\infty, +\infty, \ldots).
+\end{align*}
+Et d'autre part, en vertu des définitions de $F_n$ et F et de~\eqref{eqn:fr:limitintersect}, on a
+
+\begin{align*}
+    F(x_1, x_2, \ldots, x_p, x_{p+1}, \ldots) = \lim_{n \to \infty} F_n(x_1, x_2, \ldots, x_n).
+\end{align*}
 }%
 \enchunk{[EN translation pending]}%
 
 % --- Chunk 2: De F_n à F et à G -------------------------------------------
 \frchunk{%
-Et d'autre part, en vertu des définitions de $F_n$ et F et de~\eqref{eqn:fr:limitintersect}, on a
-\begin{multline*}
-    F(x_1, x_2, \ldots, x_p, x_{p+1}, \ldots) \\
-        = \lim_{n \to \infty} F_n(x_1, x_2, \ldots, x_n).
-\end{multline*}
-
 Enfin connaissant les $F_n$, nous pourrons en déduire
 \begin{align*}
     &G(x_1, x_2, \ldots, y_1, y_2, \ldots) \\
@@ -77,7 +75,6 @@ Dès lors, connaissant les $F_n$, nous connaîtrons ainsi la fonction de distrib
 \[
     x_1 \leq X_1 < y_1, \qquad \ldots \qquad x_n \leq X_n < y_n, \qquad \ldots
 \]
-
 Et nous pourrons en déduire au moyen du théorème des probabilités totales la valeur de $p(e)$ pour les ensembles $e$ qui peuvent se déduire de la famille de ces prismatoïdes par une suite dénombrable d'additions ou de soustractions d'ensembles.
 Si, par exemple, l'espace $\frfont{S}$ considéré se réduisait à la ligne droite et par suite $F_n(x_1, x_2, \ldots, x_n)$\footnote{Le texte original porte $F_n(x_1, x_2, \ldots, X_n)$ avec un $X$ majuscule~; il s'agit manifestement d'une coquille, les arguments de $F_n$ étant les variables certaines $x_1, \ldots, x_n$.} à $F(x_1)$, la connaissance de $F(x_1)$ suffirait à connaître $p(e)$ pour tous les ensembles linéaires, $e$, mesurables au sens de Borel.
 }%
@@ -111,7 +108,6 @@ d'où
 \begin{multline*}
     (X, Y) = \max \text{ quand } n \text{ varie de } \left|x_n - y_n\right|.
 \end{multline*}
-
 On a la même égalité que plus haut, mais cette fois, nous savons que les $x_n$ sont les valeurs d'une fonction continue aux points d'abscisse rationnelle et de même pour les $y_n$.
 \end{fremarque}
 }%
