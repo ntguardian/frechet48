@@ -13,7 +13,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Ch. III: Random Functions | 293–306 | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Ch. III: Random Functions | 293–306 | ✅ | ✅* | ✅ | ❌ | ❌ |
 | Note additionnelle | 306–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 ## Column definitions
@@ -34,10 +34,50 @@ not in the old `tex/en/` and `tex/fr/` directories.
 - ~~`\small invalid in math mode` warnings near line 921~~ (resolved: eliminated by Roman-font fix pass)
 - ~~Overflows at lines 1054, 1071, 1077, 1111~~ (resolved per author verification)
 
+## Ch. III FR QC — done 2026-05-24 (`✅*` = QC complete, items flagged for author)
+
+Earlier session wrote FR+EN simultaneously, bypassing the FR checkpoint. EN has been
+stripped back to `[EN translation pending]` stubs. All `digitization_notes.md` items
+resolved and verified against the original PDF (pp. 293–306) with a page-by-page render:
+
+- ~~Missing chapter-opening paragraph~~ (added)
+- ~~Sloppy I–IV list~~ (now `enumerate[label=\Roman*.]`)
+- ~~`1°`/`2°`/`I`/`II`/`I bis` as raw text~~ (new `fredegre` env in `paperstyle.sty`, with `\ref`)
+- ~~Hallucinated `½` in (105)~~ (removed; matches Ch. II distance form)
+- ~~Hard ref `(105)`~~ (now `\eqref`); in-chapter `\eqref` for (101)(102)(103)(105)
+- ~~Bare `|...|`~~ (now `\left|...\right|`); ~~spurious `\cdot` (p.300 multline)~~ (removed)
+- ~~Roman-font `\mathrm{E}`/`\mathrm{P}`/`\mathrm{Z}`~~ (plain italic, matching Ch. II)
+- ~~`\textit`~~ → `\emph`; structural labels → `fredegre`
+- ~~Overlong eqs (106)(112)(114)(116)(537) and union ineq~~ (broken to fit half-column)
+- ~~Wrong inequality p.302: `(X_0^{(n)},ξ)` → `(X_0,X_0^{(n)})`~~ (fixed vs PDF)
+- ~~`\frac` spurious bar in (112)/(114)~~ (now `\substack`)
+- ~~Missing sentence after (115)~~ (added: "C'est une généralisation… page 277")
+- ~~Footnote `(1)` anomaly p.301~~ (editorial FR footnote documenting the duplicate call)
+
+**Flagged for author verification at checkpoint (hard-to-read scans / judgment calls):**
+- (113) set to `(X(t),ξ)` (convergence to ξ) vs (113 bis) `(X(t),X(t_0))` — were identical before
+- (114) — structure rebuilt; relation symbols `< / ≤` hard to read in original
+- p.298 "fonction aléatoire $Z(t)$" — almost certainly a typo for `X(t)`; left as `Z(t)`
+- p.304 inequality "Prob{$X_0 \in E$ et …}" — original glyph may be interior `i`, not `E`
+
+**`\pageref` cross-ref pass — done 2026-05-24.** Each raw page number to a translated
+section was verified against the original PDF and mapped to the FR-side label of the
+matching concept:
+- p. 221 → `sub:statproblaw`; p. 255 → `sub:produit_scalaire` (label newly added in Ch. I)
+- p. 263/264 → `sub:conv_prob_distance`; p. 272 → `sub:equal_summability`
+- p. 277 → `sub:prob_implies_legal`; p. 279/280 → `sub:separable`
+- p. 282 → `sub:condition_prob_conv_xn`; p. 286 → `sub:kolmogorov_formula`
+- p. 287 → `sub:intervention_limite`; p. 288 → `sub:autre_forme`; p. 291/292 → `sub:condition_as_convergence`
+- p. 296 (self-ref) → `par:chIII:mq_bound` (label newly added in Ch. III, chunk 5)
+- Left raw (correctly): p. 317 (Note add., untranslated), p. 235 (external "R.T. I^er"),
+  p. 301 (inside the editorial footnote, describes the *original's* physical layout)
+
+All references resolve (no `??`); build is 88 pages clean.
+
 ## Next actions (in order)
 
-1. FR QC + cross-reference pass for Ch. III (Opus math QC + Sonnet cross-refs)
-2. ⛔ Human checkpoint — user reviews FR Ch. III
+1. ⛔ Human checkpoint — user reviews FR Ch. III (content + flagged items above)
+2. EN translation for Ch. III (Sonnet, FR-only file → chunk by chunk)
 3. EN QC for Ch. III (Opus)
 4. ⛔ Human checkpoint — user reviews EN Ch. III
 9. Digitize Note additionnelle; repeat steps 6–8

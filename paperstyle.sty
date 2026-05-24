@@ -111,3 +111,66 @@
 \newenvironment{frtheoreme}{\@thmhead{Th\'{e}or\`{e}me}}{\par}
 \newenvironment{entheorem} {\@thmhead{Theorem}}   {\par}
 
+% --- Fréchet's numbered paragraphs (degree / Roman-numeral enumerations) ------
+% Fréchet enumerates significant results or cases inside a section as run-in
+% numbered paragraphs: "1°", "2°" (degree style) or "I.", "II.", "I bis."
+% (Roman style). They are prose blocks, not list items, and they are referenced
+% later by name ("De I, on déduit ...").
+%
+% \degsym renders the degree ordinal indicator that follows an Arabic numeral
+% in Fréchet's notation. It is a true superscript "o", which reads correctly in
+% ebgaramond at any size; prefer it over the literal ° glyph so the source is
+% font-independent and the optional argument is plain ASCII.
+%   \degsym  ->  the "°"-style ordinal mark
+\newcommand{\degsym}{\textsuperscript{o}}
+%
+% The \degre / fredegre construct typesets the label and registers it for
+% \label/\ref. Pass the *literal label text* (without the trailing period) as
+% the optional argument; it is reused verbatim both on the page and as the
+% \ref target. The labels are language-agnostic, so the same call works inside
+% \frchunk{} and \enchunk{}.
+%
+%   \begin{fredegre}[1\degsym]
+%   \label{deg:chIII:prob_Gamma}
+%   Si l'on appelle $\Gamma$ ...
+%   \end{fredegre}
+%
+%   \begin{fredegre}[I bis]
+%   \label{deg:chIII:as_cont_I_bis}
+%   Pour que $X(t)$ soit ...
+%   \end{fredegre}
+%
+% Cross-reference (no hyperref needed):  De~\ref{deg:chIII:as_conv_I}, ...
+% -> typesets "De I, ..."   (\ref expands to the label text, not a page number)
+%
+% Referencing mechanism: the hidden counter "degre" exists only so that
+% \refstepcounter resets \@currentlabel and makes the following \label legal.
+% We overwrite \@currentlabel with the label text *before* \label fires, so the
+% .aux entry stores e.g. "I" or "1\degsym" and \ref reproduces it verbatim.
+% This is the standard \newtheorem-without-numbering trick; it relies only on
+% LaTeX's native \label/\ref, so it is independent of hyperref.
+\newcounter{degre@dummy}
+\newcommand{\degre@label}[1]{%
+  \refstepcounter{degre@dummy}%      advance hidden counter (legalises \label)
+  \protected@edef\@currentlabel{#1}% capture the label text for \ref
+}
+% fredegre always carries a label; the optional argument defaults to empty so a
+% bare \begin{fredegre} degrades gracefully (run-in paragraph, no label mark).
+% \hangindent/\hangafter give a ≤1em hanging indent that is safe in the narrow
+% paracol columns (no list environment, which paracol can mishandle at a column
+% break).
+\newenvironment{fredegre}[1][]%
+  {\par\medskip
+   \degre@label{#1}%
+   \hangindent=1em \hangafter=1
+   \noindent
+   \def\degre@arg{#1}%
+   \ifx\degre@arg\@empty\else\textbf{#1.}\hspace{0.5em}\fi
+   \ignorespaces}%
+  {\par\medskip}
+% The labels are language-agnostic, so a single environment serves both columns:
+% use fredegre inside \frchunk{} and \enchunk{} alike. (No endegre alias is
+% provided: an environment whose name begins with "en" + "degre" would force
+% LaTeX to define \endegre, which clashes with the auto-generated end-macro of a
+% hypothetical "degre" environment.)
+
