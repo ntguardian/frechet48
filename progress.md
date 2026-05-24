@@ -13,7 +13,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Introduction | 215–232 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Ch. III: Random Functions | 293–306 | ✅ | ✅* | ✅ | ❌ | ❌ |
+| Ch. III: Random Functions | 293–306 | ✅ | ✅* | ✅ | ✅ | ✅* |
 | Note additionnelle | 306–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 ## Column definitions
@@ -74,13 +74,35 @@ matching concept:
 
 All references resolve (no `??`); build is 88 pages clean.
 
+## Ch. III EN translation + QC — done 2026-05-24
+
+EN translated by a Sonnet agent (delegated), paragraph-by-paragraph within each chunk,
+from the user-approved FR-only file. Opus QC pass performed against the full md-documented
+scope (not just translation accuracy):
+- **Translation:** all 15 chunks faithful and complete vs FR; formal register; one sentence
+  per line; `\emph` (not `\textit`) for emphasis; equations copied verbatim with French
+  inside `\text{}` translated (pour→for, et→and, ou→or). The user's edited (112)/(114)
+  stacked-condition forms were correctly mirrored into EN.
+- **Engineering fixes applied in QC:** EN footnote on (114) pointed at the FR-side label
+  `eqn:fr:chIII:as_conv_II` → corrected to the EN label `eqn:chIII:as_conv_II`. Stale
+  header-comment status refreshed. "introduced on (p…)" → "introduced (p…)".
+- **Notation consistency:** FR "segment" was rendered "interval" in one chunk → unified to
+  "segment" (Ch. I/II house term). "triangular inequality" already matches Ch. II.
+- **Cross-refs:** EN uses EN equation labels for in-chapter `\eqref`, `_en` for headings/
+  fredegre, and reuses FR-side labels for cross-chapter `\pageref` (matches Ch. I/II). Build
+  clean: no undefined / multiply-defined references. Footnote counts match FR per chunk.
+
+**Resolved on author review (2026-05-24):**
+- Bibliographic: footnote "Voir page 235 de R.\,T.~I^{er}" (FR + EN) → `\parencite[p.~235]{frechet28}`
+  in both columns; renders "(Fréchet 1928, p. 235)" via biber. (R.T. 1er = frechet28, per Ch. II.)
+- (113 bis) tag `\tag{113\,\textit{bis}}` → `\tag{$113^{\mathrm{bis}}$}` (superscript), matching
+  Ch. II's `$87^{\mathrm{bis}}$`. Footnote 41 (the (114) editorial note) EN verified faithful.
+
 ## Next actions (in order)
 
-1. ⛔ Human checkpoint — user reviews FR Ch. III (content + flagged items above)
-2. EN translation for Ch. III (Sonnet, FR-only file → chunk by chunk)
-3. EN QC for Ch. III (Opus)
-4. ⛔ Human checkpoint — user reviews EN Ch. III
-9. Digitize Note additionnelle; repeat steps 6–8
-10. Final whole-paper synthesis pass (Opus)
+1. ⛔ Human checkpoint — user reviews EN Ch. III (+ the two flagged items above)
+2. Commit Ch. III EN once approved
+3. Digitize Note additionnelle (pp. 306–329); repeat the full per-chapter workflow
+4. Final whole-paper synthesis pass (Opus)
     - Cross-section notation consistency; all references resolve; terminology stable; narrative flow
     - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Change the `\tag{N}` values on all Ch. II equations from (80) onward — shift each down by one. All `\eqref{}` references update automatically since they resolve via labels, not raw numbers. Add a footnote on what is currently eq (80) (the first to be renumbered): *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*
