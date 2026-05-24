@@ -1,0 +1,22 @@
+%-------------------------------------------------------------------------------
+% NoteAdditionnelle.tex  —  wrapper
+%-------------------------------------------------------------------------------
+
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\documentclass[../frechet48.tex]{subfiles}
+
+\begin{document}
+
+\ifbilingual
+  \begin{paracol}{2}
+    \input{tex/NoteAdditionnelle-content}
+  \end{paracol}
+\else
+  \input{tex/NoteAdditionnelle-content}
+\fi
+
+\ifcsname ifmainfile\endcsname\else\printbibliography\fi
+
+\end{document}

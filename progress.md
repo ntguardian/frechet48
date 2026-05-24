@@ -2,7 +2,10 @@
 
 Tracks per-section completion. Update each column as work is done.
 
-Journal pagination: original paper runs pp. 215–329 (NUMDAM scan).
+Journal pagination: the NUMDAM scan is 97 pages = journal pp. 215–308 of content
+(orig page = PDF page + 213), followed by the Table of Contents on PDF pp. 96–97
+(out of scope). The body therefore ends with the Note additionnelle on journal p. 308;
+the "329" figure in earlier notes/CLAUDE.md is incorrect for this scan.
 
 Note: content lives in `tex/*-content.tex` files (chunked bilingual architecture),
 not in the old `tex/en/` and `tex/fr/` directories.
@@ -14,7 +17,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. III: Random Functions | 293–306 | ✅ | ✅* | ✅ | ✅ | ✅* |
-| Note additionnelle | 306–329 | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Note additionnelle | 306–308 | ✅ | ✅* | ✅* | ❌ | ❌ |
 
 ## Column definitions
 
@@ -98,11 +101,39 @@ scope (not just translation accuracy):
 - (113 bis) tag `\tag{113\,\textit{bis}}` → `\tag{$113^{\mathrm{bis}}$}` (superscript), matching
   Ch. II's `$87^{\mathrm{bis}}$`. Footnote 41 (the (114) editorial note) EN verified faithful.
 
+## Note additionnelle FR digitization + QC — done 2026-05-24
+
+FR transcribed by a Sonnet agent (delegated; PDF pp. 93–95, the "NOTE ADDITIONNELLE"
+heading onward), into `tex/NoteAdditionnelle-content.tex` (+ wrapper + frechet48.tex
+include + section-heading chunk, which I scaffolded). FR-only: all `\enchunk{}` are stubs.
+Opus FR QC against the original PDF caught several math errors the clean build masked:
+- F_n / F: `\leq` → strict `<` (Fréchet's distribution functions use `X_k < x_k`); the F
+  definition had also dropped the `…, X_n < x_n,` term — restored.
+- F = lim F_n: argument `x_n, x_{n+1}` → `x_p, x_{p+1}` (matches original; avoids clash with
+  the limit index n).
+- G and the prismatoid display: right side `\leq y` → `< y` (semi-open `x_k ≤ X_k < y_k`,
+  consistent with "semi-ouverts").
+- "des prismatoïdes" → "des **sortes de** prismatoïdes" (dropped words restored).
+- `F_n(…, X_n)` capital-X typo → `x_n`, with a French footnote per the typo convention.
+Cross-reference pass: `(86)` → `\eqref{eqn:fr:limitintersect}`; "page 224" (the difficulty of
+extending the mean to non-vector spaces) → `\pageref{sub:theoryaverages}` (resolves to p. 8);
+Banach footnote "Pages 187–188 de la Théorie des opérations linéaires…" → `\parencite[pp.~187--188]{banach1932}`
+(new bib entry added to references.bib). Build clean (91 pp.), no undefined refs/citations;
+equations verified to fit the half-width column by page render.
+
+**Flagged for the author (FR checkpoint):**
+- Footnote "Voir note (¹), p. 283": left raw. It annotates "notre première définition de la
+  moyenne", but footnote (1) on orig p. 283 (Ch. II) concerns Π(E), not the mean — the target
+  is unclear, so I did not guess a `\pageref`. Needs your eye.
+- Banach reference kept as a footnote `\footnote{\parencite[…]{banach1932}.}` rather than moved
+  inline (the "footnote-only citation → inline" rule), to avoid the redundant "Banach a montré
+  (Banach 1932)". Say if you'd prefer it inline.
+- "page 224" → `sub:theoryaverages` mapping: confirm it points where you intend.
+
 ## Next actions (in order)
 
-1. ⛔ Human checkpoint — user reviews EN Ch. III (+ the two flagged items above)
-2. Commit Ch. III EN once approved
-3. Digitize Note additionnelle (pp. 306–329); repeat the full per-chapter workflow
-4. Final whole-paper synthesis pass (Opus)
+1. ⛔ Human checkpoint — user reviews FR Note additionnelle (+ flagged items above)
+2. EN translation for the Note additionnelle (Sonnet agent) → Opus EN QC → your EN review
+3. Final whole-paper synthesis pass (Opus)
     - Cross-section notation consistency; all references resolve; terminology stable; narrative flow
     - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Change the `\tag{N}` values on all Ch. II equations from (80) onward — shift each down by one. All `\eqref{}` references update automatically since they resolve via labels, not raw numbers. Add a footnote on what is currently eq (80) (the first to be renumbered): *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*
