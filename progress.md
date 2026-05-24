@@ -121,14 +121,22 @@ Banach footnote "Pages 187–188 de la Théorie des opérations linéaires…" �
 (new bib entry added to references.bib). Build clean (91 pp.), no undefined refs/citations;
 equations verified to fit the half-width column by page render.
 
-**Flagged for the author (FR checkpoint):**
-- Footnote "Voir note (¹), p. 283": left raw. It annotates "notre première définition de la
-  moyenne", but footnote (1) on orig p. 283 (Ch. II) concerns Π(E), not the mean — the target
-  is unclear, so I did not guess a `\pageref`. Needs your eye.
-- Banach reference kept as a footnote `\footnote{\parencite[…]{banach1932}.}` rather than moved
-  inline (the "footnote-only citation → inline" rule), to avoid the redundant "Banach a montré
-  (Banach 1932)". Say if you'd prefer it inline.
-- "page 224" → `sub:theoryaverages` mapping: confirm it points where you intend.
+**Second author-review pass — resolved 2026-05-24 (digitization_notes.md feedback):**
+- Guillemets « … » → `` ``…'' `` (séparable, coordonnées, différence n^ième).
+- Dense sequence `\frfont{N}` → plain italic `N` (matches Ch. II's `$N$`); universal space
+  `\frfont{D}_\omega` → plain italic `$D_\omega$` (both: not script, per the original).
+- Bare prose variables typeset as Roman text → math: `X`, `Y`, `F` wrapped in `$…$` throughout
+  (the QC miss the author flagged). Removed a stray blank line before a display.
+- F-definition realigned (was a right-aligned `multline*` tail) so the wrapped line aligns
+  under `X_1`.
+- Footnote "Voir note (¹), p. 283": kept Fréchet's reference and added an editorial note that
+  the designated note is **not found in the digitized original** — unknown whether scan
+  omission or a typo in the reference (author confirmed it is invisible in the original).
+- Banach reference: kept as a footnote (author indifferent). "page 224" → `sub:theoryaverages`
+  (author cannot verify the French; left to my judgement — it is the mean-extension passage).
+
+Build clean (91 pp.); guillemets, `\frfont{N}`, `\frfont{D}` all eliminated; equations and the
+editorial footnote verified by page render.
 
 ## Next actions (in order)
 

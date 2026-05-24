@@ -19,41 +19,40 @@
 % --- Chunk 1: Coordonnées dans un espace distancié séparable ---------------
 \frchunk{%
 \topic{Coordonnées dans un espace distancié séparable}\label{sub:noteadd:coordonnees}
-Nous avons montré il y a longtemps qu'on peut caractériser tout point d'un espace distancié « séparable » $\frfont{S}$ de la façon suivante.
-$\frfont{S}$ étant séparable, on peut en extraire une suite dénombrable $\frfont{N}$ d'éléments
+Nous avons montré il y a longtemps qu'on peut caractériser tout point d'un espace distancié ``séparable'' $\frfont{S}$ de la façon suivante.
+$\frfont{S}$ étant séparable, on peut en extraire une suite dénombrable $N$ d'éléments
 \[
     a_0,\; a_1,\; a_2,\; \ldots,
 \]
-tels que tout élément de $\frfont{S}$ appartienne à $\frfont{N}$ ou en soit un élément d'accumulation.
-Soit alors X un élément de $\frfont{S}$.
-On pourra appeler « coordonnées » de X relativement à $\frfont{N}$, la suite ordonnée dénombrable des nombres
+tels que tout élément de $\frfont{S}$ appartienne à $N$ ou en soit un élément d'accumulation.
+Soit alors $X$ un élément de $\frfont{S}$.
+On pourra appeler ``coordonnées'' de $X$ relativement à $N$, la suite ordonnée dénombrable des nombres
 \[
     X_k = (X, a_k) - (a_0, a_k) \qquad (k = 1,\, 2,\, \ldots).
 \]
 
-On peut prouver que la distance de X et de Y (de coordonnées $Y_1$, $Y_2$, \ldots) est égale à la borne supérieure des nombres $\left|X_k - Y_k\right|$.
+On peut prouver que la distance de $X$ et de $Y$ (de coordonnées $Y_1$, $Y_2$, \ldots) est égale à la borne supérieure des nombres $\left|X_k - Y_k\right|$.
 
-Quand X est un élément aléatoire choisi au hasard dans $\frfont{S}$, sa loi de probabilité déterminera non seulement la loi de probabilité de chacune de ses coordonnées $X_k$, mais encore la loi de probabilité de toute suite ordonnée d'un nombre fini de ces coordonnées.
+Quand $X$ est un élément aléatoire choisi au hasard dans $\frfont{S}$, sa loi de probabilité déterminera non seulement la loi de probabilité de chacune de ses coordonnées $X_k$, mais encore la loi de probabilité de toute suite ordonnée d'un nombre fini de ces coordonnées.
 
-Il sera souvent plus commode de déterminer la loi de probabilité d'une telle suite que la loi de probabilité de X.
+Il sera souvent plus commode de déterminer la loi de probabilité d'une telle suite que la loi de probabilité de $X$.
 
 En particulier, posons
 \[
     F_n(x_1, x_2, \ldots, x_n) = \Prob{X_1 < x_1, \ldots, X_n < x_n},
 \]
-\begin{multline*}
-    F(x_1, x_2, \ldots, x_n, x_{n+1}, \ldots) \\
-        = \Probbig{X_1 < x_1,\, X_2 < x_2,\, \ldots,\, X_n < x_n, \\
-        X_{n+1} < x_{n+1}, \ldots}.
-\end{multline*}
+\begin{align*}
+    &F(x_1, x_2, \ldots, x_n, x_{n+1}, \ldots) \\
+    &\quad = \text{Prob}\bigl\{X_1 < x_1,\, X_2 < x_2,\, \ldots,\, X_n < x_n, \\
+    &\phantom{\quad = \text{Prob}\bigl\{}X_{n+1} < x_{n+1}, \ldots\bigr\}.
+\end{align*}
 
-La connaissance de la suite des fonctions $F_n$ est équivalente à celle de la seule fonction F.
+La connaissance de la suite des fonctions $F_n$ est équivalente à celle de la seule fonction $F$.
 D'une part, on a
 \begin{align*}
     F_n(x_1, \ldots, x_n) = F(x_1, x_2, \ldots, x_n, +\infty, +\infty, \ldots).
 \end{align*}
-Et d'autre part, en vertu des définitions de $F_n$ et F et de~\eqref{eqn:fr:limitintersect}, on a
-
+Et d'autre part, en vertu des définitions de $F_n$ et $F$ et de~\eqref{eqn:fr:limitintersect}, on a
 \begin{align*}
     F(x_1, x_2, \ldots, x_p, x_{p+1}, \ldots) = \lim_{n \to \infty} F_n(x_1, x_2, \ldots, x_n).
 \end{align*}
@@ -69,9 +68,9 @@ Enfin connaissant les $F_n$, nous pourrons en déduire
         &\quad= \lim_{n \to \infty} \Prob{x_1 \leq X_1 < y_1, \ldots, x_n \leq X_n < y_n} \\
         &\quad= \lim_{n \to \infty} \Delta_n F_n(x_1, \ldots, x_n),
 \end{align*}
-où $\Delta_n$ est la « différence $n^{\text{ième}}$ » de $F_n(x_1, \ldots, x_n)$ quand on donne aux $x_k$ les accroissements $y_k - x_k$.
+où $\Delta_n$ est la ``différence $n^{\text{ième}}$'' de $F_n(x_1, \ldots, x_n)$ quand on donne aux $x_k$ les accroissements $y_k - x_k$.
 
-Dès lors, connaissant les $F_n$, nous connaîtrons ainsi la fonction de distribution $p(e)$ de X pour tous les ensembles $e$ particulièrement simples qui sont des sortes de prismatoïdes semi-ouverts
+Dès lors, connaissant les $F_n$, nous connaîtrons ainsi la fonction de distribution $p(e)$ de $X$ pour tous les ensembles $e$ particulièrement simples qui sont des sortes de prismatoïdes semi-ouverts
 \[
     x_1 \leq X_1 < y_1, \qquad \ldots \qquad x_n \leq X_n < y_n, \qquad \ldots
 \]
@@ -84,18 +83,18 @@ Si, par exemple, l'espace $\frfont{S}$ considéré se réduisait à la ligne dro
 \frchunk{%
 \begin{fremarque}
 Nous avons ramené la connaissance d'une fonction de distribution $p(e)$, étendue à un espace distancié séparable quelconque $\frfont{S}$ (espace appartenant ainsi à une famille d'espaces qui comprend, outre les espaces euclidiens à $n$ dimensions et l'espace de Hilbert, tous les espaces que la pratique a conduit à considérer) à la connaissance d'une suite de fonctions d'un nombre fini croissant de variables.
-Mais la signification géométrique des coordonnées $X_1$, $X_2$, \ldots d'un élément X de $\frfont{S}$ introduites en vue de cette réduction n'est pas très claire.
+Mais la signification géométrique des coordonnées $X_1$, $X_2$, \ldots d'un élément $X$ de $\frfont{S}$ introduites en vue de cette réduction n'est pas très claire.
 On peut utiliser pour y remédier la forme donnée par Urysohn (puis complétée par Banach) à un théorème qui précise le théorème nous servant de point de départ.
-Ce dernier théorème peut s'exprimer en disant qu'il existe un espace distancié $\frfont{D}_\omega$ universel, c'est-à-dire indépendant de $\frfont{S}$, tel que tout espace distancié séparable $\frfont{S}$ soit isométrique à un sous-ensemble $\frfont{S}_1$ de $\frfont{D}_\omega$ (c'est-à-dire qu'il existe une transformation ponctuelle biunivoque et conservant les distances, de $\frfont{S}$ en $\frfont{S}_1$).
-Urysohn a montré qu'on pouvait remplacer $\frfont{D}_\omega$ par un espace universel non seulement distancié, mais lui-même séparable.
+Ce dernier théorème peut s'exprimer en disant qu'il existe un espace distancié $D_\omega$ universel, c'est-à-dire indépendant de $\frfont{S}$, tel que tout espace distancié séparable $\frfont{S}$ soit isométrique à un sous-ensemble $\frfont{S}_1$ de $D_\omega$ (c'est-à-dire qu'il existe une transformation ponctuelle biunivoque et conservant les distances, de $\frfont{S}$ en $\frfont{S}_1$).
+Urysohn a montré qu'on pouvait remplacer $D_\omega$ par un espace universel non seulement distancié, mais lui-même séparable.
 
 Enfin Banach a montré\footnote{\parencite[pp.~187--188]{banach1932}.} qu'on pouvait prendre pour cet espace universel, l'espace $\frfont{C}$ dont chaque élément est une fonction numérique $f(x)$, continue sur $(0, 1)$ et où, par convention, on définit la limite d'une suite d'éléments $f_1$, $f_2$, \ldots, $f_n$, \ldots de $\frfont{C}$ comme la limite uniforme de $f_n(x)$ sur $(0, 1)$.
-Il suffit alors de prendre pour coordonnées $x_1$, $x_2$, \ldots de X de $\frfont{S}$, des coordonnées de la fonction continue $f(x)$ correspondant à X.
+Il suffit alors de prendre pour coordonnées $x_1$, $x_2$, \ldots de $X$ de $\frfont{S}$, des coordonnées de la fonction continue $f(x)$ correspondant à $X$.
 On peut, par exemple, en appelant $r_1$, $r_2$, \ldots la suite des nombres rationnels sur $(0, 1)$, poser
 \[
     x_n = f(r_n).
 \]
-Il est clair que si Y correspond à $g(x)$ et si
+Il est clair que si $Y$ correspond à $g(x)$ et si
 \[
     y_n = g(r_n),
 \]
@@ -117,7 +116,7 @@ On a la même égalité que plus haut, mais cette fois, nous savons que les $x_n
 \frchunk{%
 Les résultats rappelés ci-dessus pourraient être utilisés pour tenter de résoudre la difficulté soulevée page~\pageref{sub:theoryaverages}.
 Nous venons de voir qu'on peut toujours considérer un espace distancié séparable $\frfont{S}$ comme isométrique d'un sous-ensemble $\frfont{S}_1$ d'un espace \emph{vectoriel} distancié.
-Il y aura, sans doute, des cas où en revenant de $\frfont{S}_1$ à $\frfont{S}$, on pourra faire correspondre aux vecteurs de $\frfont{S}_1$ de nouveaux éléments considérés comme vecteurs de $\frfont{S}$ et faire ainsi de $\frfont{S}$ un espace \emph{vectoriel} distancié séparable [de sorte qu'on pourra alors appliquer dans $\frfont{S}$ notre première définition\footnote{Voir note~$({}^1)$, p.~283.} de la moyenne, représentée ainsi par une intégrale].
+Il y aura, sans doute, des cas où en revenant de $\frfont{S}_1$ à $\frfont{S}$, on pourra faire correspondre aux vecteurs de $\frfont{S}_1$ de nouveaux éléments considérés comme vecteurs de $\frfont{S}$ et faire ainsi de $\frfont{S}$ un espace \emph{vectoriel} distancié séparable [de sorte qu'on pourra alors appliquer dans $\frfont{S}$ notre première définition\footnote{\emph{Voir} note~$({}^1)$, p.~283. La note ainsi désignée est introuvable dans l'exemplaire numérisé de l'original~; nous ignorons s'il s'agit d'une omission de la numérisation ou d'une coquille dans le renvoi.} de la moyenne, représentée ainsi par une intégrale].
 Mais il ne sera pas toujours possible de compléter $\frfont{S}$ ainsi.
 (Par exemple, il faut évidemment que $\frfont{S}$ soit d'un seul tenant.)
 Toutefois, il vaudrait la peine de chercher si cela est possible pour les espaces $\frfont{S}$ les plus simples pour lesquels la question se pose.
