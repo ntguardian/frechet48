@@ -17,7 +17,7 @@ not in the old `tex/en/` and `tex/fr/` directories.
 | Ch. I: Typical Positions | 233–258 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. II: Stochastic Convergences | 259–292 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Ch. III: Random Functions | 293–306 | ✅ | ✅* | ✅ | ✅ | ✅* |
-| Note additionnelle | 306–308 | ✅ | ✅* | ✅* | ❌ | ❌ |
+| Note additionnelle | 306–308 | ✅ | ✅* | ✅* | ✅ | ✅* |
 
 ## Column definitions
 
@@ -138,10 +138,23 @@ equations verified to fit the half-width column by page render.
 Build clean (91 pp.); guillemets, `\frfont{N}`, `\frfont{D}` all eliminated; equations and the
 editorial footnote verified by page render.
 
+## Note additionnelle EN translation + QC — done 2026-05-25
+
+EN translated by a Sonnet agent (delegated; paragraph-by-paragraph), then an Opus QC pass:
+- All 5 chunks faithful and complete vs FR; one sentence per line; `\emph` not `\textit`;
+  `` ``…'' `` quotes; equations mirror the FR (unnumbered, no `\tag`); fonts mirror the FR
+  (`\frfont{S}`, `\frfont{C}`; plain `$N$`, `$D_\omega$`); no bare prose variables.
+- Cross-refs: `\eqref{eqn:limitintersect}` (EN-side label for eq. 86), `\pageref{sub:theoryaverages}`
+  (cross-chapter, reused), `\parencite{banach1932}` — all resolve. Footnote counts match (3 each).
+- QC fixes to the EN: "Moreover" → "Lastly" ("Enfin"); "whose each element is" → "each element
+  of which is"; "max as $n$ varies of" → "max over $n$ of"; refreshed the stale header comment.
+- Build clean (91 pp.), no undefined/multiply-defined refs; EN column verified by page render.
+
+**With this, the entire paper (Preface → Note additionnelle) is digitized and translated.**
+
 ## Next actions (in order)
 
-1. ⛔ Human checkpoint — user reviews FR Note additionnelle (+ flagged items above)
-2. EN translation for the Note additionnelle (Sonnet agent) → Opus EN QC → your EN review
-3. Final whole-paper synthesis pass (Opus)
+1. ⛔ Human checkpoint — user reviews EN Note additionnelle
+2. Final whole-paper synthesis pass (Opus)
     - Cross-section notation consistency; all references resolve; terminology stable; narrative flow
     - **Equation renumbering pass:** close the gap left by missing eq (79) in Ch. II. Change the `\tag{N}` values on all Ch. II equations from (80) onward — shift each down by one. All `\eqref{}` references update automatically since they resolve via labels, not raw numbers. Add a footnote on what is currently eq (80) (the first to be renumbered): *Fréchet's original numbering skips (79); we have renumbered from this point to close the gap.*

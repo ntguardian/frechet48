@@ -1,9 +1,8 @@
 %-------------------------------------------------------------------------------
 % NoteAdditionnelle-content.tex  —  Note additionnelle bilingual content
 %
-% STATUS: French digitization in progress. Every \enchunk{} must be the stub
-% [EN translation pending]; no English prose until the user approves the FR
-% at the human checkpoint.
+% STATUS: FR digitized + QC'd + cross-referenced + author-reviewed. EN translated
+% (Sonnet agent) + QC'd (Opus); awaiting the EN human-checkpoint review.
 %
 % Source: original PDF pp. 93–95 (journal pp. 306–308), beginning at the
 % "NOTE ADDITIONNELLE." heading and running to "...pour lesquels la question
@@ -14,7 +13,9 @@
 \frchunk{%
 \section*{Note additionnelle}
 }%
-\enchunk{[EN translation pending]}%
+\enchunk{%
+\section*{Additional Note}\label{sec:noteadd}
+}%
 
 % --- Chunk 1: Coordonnées dans un espace distancié séparable ---------------
 \frchunk{%
@@ -58,7 +59,47 @@ Et d'autre part, en vertu des définitions de $F_n$ et $F$ et de~\eqref{eqn:fr:l
     F(x_1, x_2, \ldots, x_p, x_{p+1}, \ldots) = \lim_{n \to \infty} F_n(x_1, x_2, \ldots, x_n).
 \end{align*}
 }%
-\enchunk{[EN translation pending]}%
+\enchunk{%
+\topic{Coordinates in a separable metric space}\label{sub:noteadd:coordonnees_en}
+We showed long ago that every point of a ``separable'' metric space $\frfont{S}$ can be characterized in the following way.
+Since $\frfont{S}$ is separable, one can extract from it a countable sequence $N$ of elements
+\[
+    a_0,\; a_1,\; a_2,\; \ldots,
+\]
+such that every element of $\frfont{S}$ either belongs to $N$ or is an accumulation point of $N$.
+Let $X$ be an element of $\frfont{S}$.
+One may call the ``coordinates'' of $X$ relative to $N$ the countable ordered sequence of numbers
+\[
+    X_k = (X, a_k) - (a_0, a_k) \qquad (k = 1,\, 2,\, \ldots).
+\]
+
+One can prove that the distance between $X$ and $Y$ (with coordinates $Y_1$, $Y_2$, \ldots) equals the least upper bound of the numbers $\left|X_k - Y_k\right|$.
+
+When $X$ is a random element chosen at random from $\frfont{S}$, its probability law will determine not only the probability law of each of its coordinates $X_k$, but also the probability law of every finite ordered sequence of those coordinates.
+
+It will often be more convenient to determine the probability law of such a sequence than the probability law of $X$ itself.
+
+In particular, let us set
+\[
+    F_n(x_1, x_2, \ldots, x_n) = \Prob{X_1 < x_1, \ldots, X_n < x_n},
+\]
+\begin{align*}
+    &F(x_1, x_2, \ldots, x_n, x_{n+1}, \ldots) \\
+    &\quad = \text{Prob}\bigl\{X_1 < x_1,\, X_2 < x_2,\, \ldots,\, X_n < x_n, \\
+    &\phantom{\quad = \text{Prob}\bigl\{}X_{n+1} < x_{n+1}, \ldots\bigr\}.
+\end{align*}
+
+Knowledge of the sequence of functions $F_n$ is equivalent to knowledge of the single function $F$ alone.
+On the one hand, we have
+\pagebreak[4]
+\begin{align*}
+    F_n(x_1, \ldots, x_n) = F(x_1, x_2, \ldots, x_n, +\infty, +\infty, \ldots).
+\end{align*}
+And on the other hand, by virtue of the definitions of $F_n$ and $F$ and of~\eqref{eqn:limitintersect}, we have
+\begin{align*}
+    F(x_1, x_2, \ldots, x_p, x_{p+1}, \ldots) = \lim_{n \to \infty} F_n(x_1, x_2, \ldots, x_n).
+\end{align*}
+}%
 
 % --- Chunk 2: De F_n à F et à G -------------------------------------------
 \frchunk{%
@@ -78,7 +119,23 @@ Dès lors, connaissant les $F_n$, nous connaîtrons ainsi la fonction de distrib
 Et nous pourrons en déduire au moyen du théorème des probabilités totales la valeur de $p(e)$ pour les ensembles $e$ qui peuvent se déduire de la famille de ces prismatoïdes par une suite dénombrable d'additions ou de soustractions d'ensembles.
 Si, par exemple, l'espace $\frfont{S}$ considéré se réduisait à la ligne droite et par suite $F_n(x_1, x_2, \ldots, x_n)$\footnote{Le texte original porte $F_n(x_1, x_2, \ldots, X_n)$ avec un $X$ majuscule~; il s'agit manifestement d'une coquille, les arguments de $F_n$ étant les variables certaines $x_1, \ldots, x_n$.} à $F(x_1)$, la connaissance de $F(x_1)$ suffirait à connaître $p(e)$ pour tous les ensembles linéaires, $e$, mesurables au sens de Borel.
 }%
-\enchunk{[EN translation pending]}%
+\enchunk{%
+Lastly, knowing the $F_n$, we can deduce from them
+\begin{align*}
+    &G(x_1, x_2, \ldots, y_1, y_2, \ldots) \\
+        &\quad= \Prob{x_1 \leq X_1 < y_1,\, x_2 \leq X_2 < y_2, \ldots} \\
+        &\quad= \lim_{n \to \infty} \Prob{x_1 \leq X_1 < y_1, \ldots, x_n \leq X_n < y_n} \\
+        &\quad= \lim_{n \to \infty} \Delta_n F_n(x_1, \ldots, x_n),
+\end{align*}
+where $\Delta_n$ is the ``$n$th difference'' of $F_n(x_1, \ldots, x_n)$ when the increments $y_k - x_k$ are given to the $x_k$.
+
+Consequently, knowing the $F_n$, we will thereby know the distribution function $p(e)$ of $X$ for all particularly simple sets $e$ that are a kind of semi-open prismatoid
+\[
+    x_1 \leq X_1 < y_1, \qquad \ldots \qquad x_n \leq X_n < y_n, \qquad \ldots
+\]
+And we will be able to deduce from them, by means of the theorem of total probability, the value of $p(e)$ for those sets $e$ that can be derived from this family of prismatoids by a countable sequence of additions or subtractions of sets.
+If, for example, the space $\frfont{S}$ under consideration were to reduce to the straight line, and consequently $F_n(x_1, x_2, \ldots, x_n)$\footnote{Fréchet's original text has $F_n(x_1, x_2, \ldots, X_n)$ with a capital $X$; this is evidently a misprint, since the arguments of $F_n$ are the certain (non-random) variables $x_1, \ldots, x_n$.} to $F(x_1)$, knowledge of $F(x_1)$ would suffice to determine $p(e)$ for all linear sets $e$ measurable in the sense of Borel.
+}%
 
 % --- Chunk 3: Remarque (espace universel D_ω, Urysohn, Banach) ------------
 \frchunk{%
@@ -110,7 +167,35 @@ d'où
 On a la même égalité que plus haut, mais cette fois, nous savons que les $x_n$ sont les valeurs d'une fonction continue aux points d'abscisse rationnelle et de même pour les $y_n$.
 \end{fremarque}
 }%
-\enchunk{[EN translation pending]}%
+\enchunk{%
+\begin{enremark}
+We have reduced knowledge of a distribution function $p(e)$, defined on an arbitrary separable metric space $\frfont{S}$ (a space belonging thus to a family of spaces that includes, besides the $n$-dimensional Euclidean spaces and Hilbert space, all the spaces that practice has led us to consider), to knowledge of a sequence of functions of a finite, increasing number of variables.
+But the geometric meaning of the coordinates $X_1$, $X_2$, \ldots of an element $X$ of $\frfont{S}$ introduced for this reduction is not very clear.
+One can remedy this by using the form given by Urysohn (and then completed by Banach) to a theorem that refines the theorem serving as our point of departure.
+The latter theorem can be expressed by saying that there exists a universal metric space $D_\omega$, that is to say, independent of $\frfont{S}$, such that every separable metric space $\frfont{S}$ is isometric to a subset $\frfont{S}_1$ of $D_\omega$ (meaning that there exists a one-to-one point transformation, preserving distances, from $\frfont{S}$ to $\frfont{S}_1$).
+Urysohn showed that $D_\omega$ could be replaced by a universal space that is not only a metric space, but itself separable.
+
+Finally, Banach showed\footnote{\parencite[pp.~187--188]{banach1932}.} that one could take as this universal space the space $\frfont{C}$ each element of which is a numerical function $f(x)$, continuous on $(0, 1)$, and in which, by convention, the limit of a sequence of elements $f_1$, $f_2$, \ldots, $f_n$, \ldots of $\frfont{C}$ is defined as the uniform limit of $f_n(x)$ on $(0, 1)$.
+It then suffices to take as coordinates $x_1$, $x_2$, \ldots of $X$ in $\frfont{S}$ the coordinates of the continuous function $f(x)$ corresponding to $X$.
+One can, for example, by calling $r_1$, $r_2$, \ldots the sequence of rational numbers on $(0, 1)$, set
+\[
+    x_n = f(r_n).
+\]
+It is clear that if $Y$ corresponds to $g(x)$ and if
+\[
+    y_n = g(r_n),
+\]
+we will have
+\begin{align*}
+    (X, Y) = (f, g) = \max \text{ over } n \text{ of } \left|f(r_n) - g(r_n)\right|;
+\end{align*}
+hence
+\begin{align*}
+    (X, Y) = \max \text{ over } n \text{ of } \left|x_n - y_n\right|.
+\end{align*}
+We have the same equality as above, but this time we know that the $x_n$ are the values of a continuous function at points with rational abscissa, and likewise for the $y_n$.
+\end{enremark}
+}%
 
 % --- Chunk 4: Conclusion (espace vectoriel distancié séparable) ------------
 \frchunk{%
@@ -121,4 +206,11 @@ Mais il ne sera pas toujours possible de compléter $\frfont{S}$ ainsi.
 (Par exemple, il faut évidemment que $\frfont{S}$ soit d'un seul tenant.)
 Toutefois, il vaudrait la peine de chercher si cela est possible pour les espaces $\frfont{S}$ les plus simples pour lesquels la question se pose.
 }%
-\enchunk{[EN translation pending]}%
+\enchunk{%
+The results recalled above could be used to attempt to resolve the difficulty raised on page~\pageref{sub:theoryaverages}.
+We have just seen that one can always consider a separable metric space $\frfont{S}$ as isometric to a subset $\frfont{S}_1$ of a \emph{vector} metric space.
+There will doubtless be cases where, returning from $\frfont{S}_1$ to $\frfont{S}$, one can associate with the vectors of $\frfont{S}_1$ new elements regarded as vectors of $\frfont{S}$, thereby making $\frfont{S}$ a separable \emph{vector} metric space [so that one can then apply in $\frfont{S}$ our first definition\footnote{\emph{See} note~(1), p.~283. The note thus designated cannot be found in the digitized copy of the original; we do not know whether this is an omission in the digitization or a misprint in the reference.} of the mean, represented thereby as an integral].
+But it will not always be possible to extend $\frfont{S}$ in this way.
+(For example, it is obvious that $\frfont{S}$ must be connected.)
+Nevertheless, it would be worth investigating whether this is possible for the simplest spaces $\frfont{S}$ for which the question arises.
+}%
