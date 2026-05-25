@@ -370,18 +370,18 @@ For the preceding considerations to have a solid foundation, they must connect s
 
 \frchunk{%
 \topic{Valeurs équiprobables}
-Nous avons montré ailleurs\footnote{Voir la note~(2), p.~\pageref{sub:auxiliary_definition}.} que si X est un nombre aléatoire, sa valeur équiprobable ou son segment équiprobable au sens des deux formes de la seconde définition des valeurs typiques d'ordres 1 le sont aussi en son sens classique et inversement, autrement dit que les deux définitions sont alors équivalentes.
+Nous avons montré ailleurs \parencite{frechet46} que si X est un nombre aléatoire, sa valeur équiprobable ou son segment équiprobable au sens des deux formes de la seconde définition des valeurs typiques d'ordres 1 le sont aussi en son sens classique et inversement, autrement dit que les deux définitions sont alors équivalentes.
 Elles ne sont, au contraire, équivalentes à la définition auxiliaire que lorsqu'il n'y a qu'une valeur équiprobable.
 Dans le cas où, de plus, l'écart moyen de X est fini (X borné en moyenne), on sait déjà depuis longtemps que la définition d'une valeur équiprobable au sens classique est équivalente à la première de la page~\pageref{sub:first_definition}.
 Donc, dans ce dernier cas, les quatre définitions sont équivalentes.
 }%
 \enchunk{%
-\topic{Equiprobable values} We have shown elsewhere\footnote{See note~(2), p.~\pageref{sub:auxiliary_definition}.} \parencite{frechet46} that if \( X \) is a random number, its equiprobable value or equiprobable segment, in the sense of both forms of the second definition for typical values of order~\( 1 \), is also such in the classical sense, and vice versa — that is, the two definitions are equivalent in this case. They are equivalent to the auxiliary definition, by contrast, only when there is a unique equiprobable value. In the case where, moreover, the mean deviation of \( X \) is finite (\( X \) bounded in mean), the classical definition of an equiprobable value has long been known to be equivalent to the first definition on page~\pageref{sub:first_definition}. In this last case, therefore, the four definitions are equivalent.
+\topic{Equiprobable values} We have shown elsewhere \parencite{frechet46} that if \( X \) is a random number, its equiprobable value or equiprobable segment, in the sense of both forms of the second definition for typical values of order~\( 1 \), is also such in the classical sense, and vice versa — that is, the two definitions are equivalent in this case. They are equivalent to the auxiliary definition, by contrast, only when there is a unique equiprobable value. In the case where, moreover, the mean deviation of \( X \) is finite (\( X \) bounded in mean), the classical definition of an equiprobable value has long been known to be equivalent to the first definition on page~\pageref{sub:first_definition}. In this last case, therefore, the four definitions are equivalent.
 }%
 
 \frchunk{%
 \topic{Valeur moyenne}
-Dans le même cas où X est un nombre aléatoire, nous avons montré que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \Prob{X < x}$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
+Dans le même cas où X est un nombre aléatoire, nous avons montré \parencite{frechet46} que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \Prob{X < x}$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
 
 Quand on ne sait pas s'il existe une position moyenne $\typpos{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, dF(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x)$ existe et soit unique) et alors $\typpos{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\typpos{X}$.
 Mais il ne suffit pas que la valeur principale existe pour que la position moyenne au sens de la seconde définition existe.
@@ -896,7 +896,7 @@ Pour la commodité du calcul (et non pas parce que la définition de la distance
 \end{equation*}
 
 Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~265.}.
-Nous supposerons donc seulement que les fonctions X$(t)$, Y$(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \textit{presque partout}\footnote{C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
+Nous supposerons donc seulement que les fonctions X$(t)$, Y$(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \textit{presque partout}\footnote{\label{fn:fr:chI:mesurenulle}C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
 
 Ceci étant, cherchons la position moyenne de X$(t)$.
 Si X$(t)$ est quadratiquement borné, cette position moyenne $\gamma(t)$ est une fonction, de carré intégrable, telle que $\E{\dist{X}{a}^2}$ soit minimum quand la fonction certaine $a(t)$ est égale à $\gamma(t)$.
@@ -1174,7 +1174,7 @@ For computational convenience (and not because the distance definition we now st
     \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:l2dist}
 \end{equation*}
 If we restricted to continuous functions on \( (\alpha, \beta) \), this distance would yield a space that is not metrically complete.\footnote{See the definition, p.~265.}
-We therefore suppose only that the functions \( X(t) \), \( Y(t) \) are square-integrable on \( (\alpha, \beta) \), with two functions equal \emph{almost everywhere}\footnote{That is, equal except possibly on a set of values of \( t \) of measure zero (a set that can be enclosed in a countable union of intervals whose total length is arbitrarily small).} on \( (\alpha, \beta) \) considered equivalent.
+We therefore suppose only that the functions \( X(t) \), \( Y(t) \) are square-integrable on \( (\alpha, \beta) \), with two functions equal \emph{almost everywhere}\footnote{\label{fn:chI:mesurenulle}That is, equal except possibly on a set of values of \( t \) of measure zero (a set that can be enclosed in a countable union of intervals whose total length is arbitrarily small).} on \( (\alpha, \beta) \) considered equivalent.
 
 Given this, let us find the mean position of \( X(t) \).
 If \( X(t) \) is quadratically bounded, this mean position \( \gamma(t) \) is a square-integrable function such that \( \E{\dist{X}{a}^2} \) is minimized when the certain function \( a(t) \) equals \( \gamma(t) \).
@@ -1316,7 +1316,7 @@ En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a 
 \]
 ce qui exige seulement que Y soit identique à Z, \textit{presque certainement}\footnote{C'est-à-dire, identique, sauf peut-être dans un ensemble d'épreuves dont la probabilité est nulle.}.
 C'est donc seulement en considérant comme équivalentes deux éléments aléatoires de $\frfont{B}_k$ qui coïncident dans toute épreuve, sauf peut-être dans un cas de probabilité nulle, que l'on pourra considérer $\sqrt[k]{\E{\dist{X}{Y}^k}}$ comme une distance et $\frfont{B}_k$ comme un espace distancié.
-Mais c'est là une restriction courante en analyse où, par exemple, l'espace des fonctions de carrés intégrables peut être distancié en considérant comme équivalentes deux fonctions qui ne sont égales qu'en dehors d'un ensemble de mesure nulle [voir note~(2), p.~\pageref{ssub:function_case}].
+Mais c'est là une restriction courante en analyse où, par exemple, l'espace des fonctions de carrés intégrables peut être distancié en considérant comme équivalentes deux fonctions qui ne sont égales qu'en dehors d'un ensemble de mesure nulle [voir la note~\ref{fn:fr:chI:mesurenulle}, p.~\pageref{fn:fr:chI:mesurenulle}].
 }%
 \enchunk{%
 \topic{First spaces of global random elements} The inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} can, among other motivations, lead to the idea of treating random elements as points of a new metric space.
@@ -1353,7 +1353,7 @@ One sees that for this global distance,
 
 As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost certainly}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
 It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
-But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~(2), p.~\pageref{ssub:function_case}].
+But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~\ref{fn:chI:mesurenulle}, p.~\pageref{fn:chI:mesurenulle}].
 }%
 
 \frchunk{%
