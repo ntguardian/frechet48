@@ -28,7 +28,7 @@ In a metric space $\Delta$ of global random elements, we can indeed say that $Y_
 }%
 
 \frchunk{%
-\topic{Limite des dispersions et des positions typiques}\label{sub:dispersion_limit}
+\topic{Limite des dispersions et des positions typiques}
 Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient $D$ et $D_n$ les dispersions de $X$, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
@@ -75,7 +75,7 @@ On aura alors
 Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = D$, c'est-à-dire que $X$ a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de $X$.
 }%
 \enchunk{%
-\topic{Limit of dispersions and typical positions}
+\topic{Limit of dispersions and typical positions}\label{sub:dispersion_limit}
 Suppose that $([X], [X_n]) \to 0$ with $\frac{1}{n}$, and let $D$ and $D_n$ be the dispersions of $X$ and $X_n$ respectively.
 By hypothesis, there exist two certain elements $a_n$, $b_n$ such that
 \[
@@ -188,7 +188,7 @@ The above conclusion is therefore proved only for $k \geq 2$.
 }%
 
 \frchunk{%
-\topic{Convergence en probabilité}\label{sub:convergence_in_probability}
+\topic{Convergence en probabilité}
 Quand $Y_n$ et $Y$ sont choisis au hasard dans un espace distancié $\frfont{D}$, nous dirons que $Y_n \to Y$ en probabilité lorsque pour tout nombre $\varepsilon > 0$, on a
 \[
     \lim_{n \to \infty} \Prob{(Y_n, Y) > \varepsilon} = 0.
@@ -227,7 +227,7 @@ Donc, en utilisant la formule de Boole (rappelée page~\pageref{eqn:fr:limitinte
 Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabilité vers $X_1, \ldots, X_r$, le dernier membre tend vers $1$, donc aussi le premier et par suite $X^{(n)}$ converge en probabilité vers $X$~; en résumé~: \textit{la condition nécessaire et suffisante} pour qu'un point aléatoire $X^{(n)}$ de l'espace euclidien converge en probabilité vers un point aléatoire $X$ est \textit{que chaque coordonnée de $X^{(n)}$ converge en probabilité} vers la coordonnée correspondante de $X$.
 }%
 \enchunk{%
-\topic{Convergence in probability}
+\topic{Convergence in probability}\label{sub:convergence_in_probability}
 When $Y_n$ and $Y$ are chosen at random in a metric space $\frfont{D}$, we say that $Y_n \to Y$ in probability when, for every number $\varepsilon > 0$,
 \[
     \lim_{n \to \infty} \Prob{(Y_n, Y) > \varepsilon} = 0.
@@ -258,7 +258,7 @@ On the other hand, if simultaneously
     \left|X_1 - X_1^{(n)}\right| < \varepsilon, \ldots, \left|X_r - X_r^{(n)}\right| < \varepsilon,
 \]
 then $(X, X^{(n)}) < \varepsilon\sqrt{r}$.
-Therefore, using Boole's formula (recalled on page~\pageref{eqn:fr:limitintersect}), we have
+Therefore, using Boole's formula (recalled on page~\pageref{eqn:limitintersect}), we have
 \begin{multline*}
     \Prob{(X, X^{(n)}) < \varepsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \varepsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \varepsilon} - r + 1.
@@ -267,7 +267,7 @@ Now if $X_1^{(n)}, \ldots, X_r^{(n)}$ tend in probability towards $X_1, \ldots, 
 }%
 
 \frchunk{%
-\topic{La convergence en probabilité définie d'une distance}\label{sub:conv_prob_distance}
+\topic{La convergence en probabilité définie d'une distance}
 On peut montrer qu'on peut attacher à tout couple d'éléments aléatoires $X$, $Y$ d'un espace distancié $\frfont{D}$, une distance $([X], [Y])$ choisie de sorte que la condition nécessaire et suffisante pour que $Y_n \to Y$ en probabilité soit que $([Y_n], [Y]) \to 0$.
 On peut même le faire d'une infinité de façons.
 
@@ -324,7 +324,7 @@ Il suffit, à cet effet, de prendre pour $f$ une fonction telle que
 et de prendre pour $f$-distance de $Y$, $Z$ non pas le nombre $\lambda$ donné par~\eqref{eqn:fr:fecart}, mais la quantité $f(\lambda)$ elle-même.
 }%
 \enchunk{%
-\topic{Convergence in probability defined by a distance}
+\topic{Convergence in probability defined by a distance}\label{sub:conv_prob_distance}
 One can show that it is possible to attach to every pair of random elements $X$, $Y$ in a metric space $\frfont{D}$ a distance $([X], [Y])$ chosen so that the necessary and sufficient condition for $Y_n \to Y$ in probability is that $([Y_n], [Y]) \to 0$.
 This can even be done in infinitely many ways.
 
@@ -845,7 +845,7 @@ Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at rando
 }%
 
 \frchunk{%
-\topic{Égale sommabilité}\label{sub:equal_summability}
+\topic{Égale sommabilité}
 Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet~: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
 \begin{equation*}
     U_n(a, X) = \begin{cases} (a, X)^k & \text{pour } (a, X) \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
@@ -974,7 +974,7 @@ Dans le premier cas: $r = 1$, on a vu, page~\pageref{sub:dispersion_limit}, que 
 Dans le cas où $r = 2$, on sait que les $X$ et $X_n$ seront aussi également sommables d'ordre~1, donc non seulement le résultat précédent s'étend aux positions moyennes, mais il subsiste pour les positions équiprobables.
 }%
 \enchunk{%
-\topic{Equal summability}
+\topic{Equal summability}\label{sub:equal_summability}
 We shall say that random elements $X$ forming a family $\frfont{F}$ are \textit{equally summable}\footnote{We generalize here an expression introduced by Flamant in the study of families of integrals of ordinary functions.} in mean of order $k$ when, for at least one certain element $a$, setting\footnote{From this equation onward our numbering differs by one from Fréchet's original: his text passes from equation~(78) to equation~(80), with no equation~(79). We have renumbered from this point on to close the gap.}
 \begin{equation*}
     U_n(a, X) = \begin{cases} (a, X)^k & \text{for } (a, X) \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
