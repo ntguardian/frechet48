@@ -24,6 +24,7 @@
 \usepackage{paracol}
 \usepackage{multicol}
 \usepackage{scalerel}
+\usepackage{nameref}   % \nameref{} — pull a section's title text for the ToC
 
 % --- Bilingual side-by-side tuning -------------------------------------------
 \setlength{\columnseprule}{0.4pt}      % vertical rule between FR and EN columns
@@ -60,6 +61,18 @@
 \newcommand{\bilingualeq}[1]{%
   \ifbilingual\end{paracol}#1\begin{paracol}{2}\else #1\fi
 }
+
+% --- Table-of-contents entry helpers -----------------------------------------
+% Pull the section's title with \nameref and its page with \pageref, joined by
+% a dotted leader. \tocentrynum prefixes the section number (\ref) for numbered
+% sections; \tocentry omits it (for \section* entries). Used inside the
+% bilingual ToC's \frchunk{}/\enchunk{} so it adapts to mono-/bilingual builds.
+\newcommand{\tocentry}[1]{%
+  \par\noindent\hangindent=1.5em\hangafter=1
+  \nameref{#1}\dotfill\pageref{#1}\par}
+\newcommand{\tocentrynum}[1]{%
+  \par\noindent\hangindent=1.5em\hangafter=1
+  \ref{#1}.\nobreakspace\nameref{#1}\dotfill\pageref{#1}\par}
 
 % --- Subsubsection numbering: Roman numerals (I, II, III, ...) ---------------
 \renewcommand{\thesubsubsection}{\Roman{subsubsection}}

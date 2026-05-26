@@ -15,7 +15,7 @@
 
 % Set \bilingualtrue to display French and English side by side.
 \newif\ifbilingual
-\bilingualfalse
+\bilingualtrue
 
 \ifbilingual
     % Do nothing
@@ -32,6 +32,33 @@
 \mainfiletrue
 
 \maketitle
+
+% --- Bilingual Table of Contents ---------------------------------------------
+% Two columns (French | English) via \frchunk/\enchunk, matching the body and
+% degrading to English-only in non-bilingual mode. Titles are pulled with
+% \nameref (numbers with \ref, pages with \pageref) — none are hand-typed.
+% Bilingual: side-by-side via paracol. Monolingual: \twocolumn is on for the
+% body, so drop to \onecolumn for the ToC (full width) and restore it after.
+\ifbilingual\begin{paracol}{2}\else\onecolumn\fi
+\frchunk{%
+\section*{Table des matières}
+\tocentry{sec:fr:preface}%
+\tocentry{sec:fr:introduction}%
+\tocentrynum{sec:fr:typical_positions}%
+\tocentrynum{sec:fr:stochastic_convergences}%
+\tocentrynum{sec:fr:random_functions}%
+\tocentry{sec:fr:noteadd}%
+}%
+\enchunk{%
+\section*{Table of Contents}\label{sec:toc}
+\tocentry{sec:preface}%
+\tocentry{sec:introduction}%
+\tocentrynum{sec:typical_positions}%
+\tocentrynum{sec:stochastic_convergences}%
+\tocentrynum{sec:chIII:random_functions}%
+\tocentry{sec:noteadd}%
+}%
+\ifbilingual\end{paracol}\clearpage\else\twocolumn\fi
 
 \subfile{./tex/Preface.tex}
 \subfile{./tex/Introduction.tex}
