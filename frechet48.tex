@@ -17,48 +17,77 @@
 \newif\ifbilingual
 \bilingualtrue
 
-\ifbilingual
-    % Do nothing
-\else
-    \twocolumn
-\fi
-
-\title{Random elements of any nature in a metric space}
-\author{Maurice Fr\'{e}chet}
-\date{\today}
+% Monolingual mode uses a two-column body, but the \twocolumn switch is issued
+% *after* the table of contents (see below) so the title and ToC span the full
+% page width on page 1. Bilingual mode stays single-column and uses paracol.
 
 \begin{document}
 \newif\ifmainfile
 \mainfiletrue
 
-\maketitle
-
+\begin{titlepage}
+    \newgeometry{left=1.5cm,right=1.5cm}
+    \vspace*{\fill}
+    \begin{minipage}{0.9\textwidth}
+        \center{\LARGE Les \'el\'ements al\'eatoires de nature quelconque dans un espace distanci\'e}
+        \bigskip
+        \center{\LARGE Random Elements of Any Nature in a Metric Space}
+        \center{\Large Maurice Fr\'{e}chet}
+\bigskip
+\bigskip
+    \end{minipage}
+    
 % --- Bilingual Table of Contents ---------------------------------------------
 % Two columns (French | English) via \frchunk/\enchunk, matching the body and
 % degrading to English-only in non-bilingual mode. Titles are pulled with
 % \nameref (numbers with \ref, pages with \pageref) — none are hand-typed.
-% Bilingual: side-by-side via paracol. Monolingual: \twocolumn is on for the
-% body, so drop to \onecolumn for the ToC (full width) and restore it after.
-\ifbilingual\begin{paracol}{2}\else\onecolumn\fi
-\frchunk{%
-\section*{Table des matières}
-\tocentry{sec:fr:preface}%
-\tocentry{sec:fr:introduction}%
-\tocentrynum{sec:fr:typical_positions}%
-\tocentrynum{sec:fr:stochastic_convergences}%
-\tocentrynum{sec:fr:random_functions}%
-\tocentry{sec:fr:noteadd}%
-}%
-\enchunk{%
-\section*{Table of Contents}\label{sec:toc}
-\tocentry{sec:preface}%
-\tocentry{sec:introduction}%
-\tocentrynum{sec:typical_positions}%
-\tocentrynum{sec:stochastic_convergences}%
-\tocentrynum{sec:chIII:random_functions}%
-\tocentry{sec:noteadd}%
-}%
-\ifbilingual\end{paracol}\clearpage\else\twocolumn\fi
+% Bilingual: side-by-side via paracol. Monolingual: the document is still
+% one-column here, so the ToC renders full width on the title page (the body is
+% switched to \twocolumn immediately after).
+\ifbilingual
+    \begin{paracol}{2}
+\fi
+\center
+\ifbilingual
+\else
+\begin{minipage}{0.7\textwidth}
+\fi
+    \frchunk{%
+    \section*{Table des matières}
+    \tocentry{sec:fr:preface}%
+    \tocentry{sec:fr:introduction}%
+    \tocentrynum{sec:fr:typical_positions}%
+    \tocentrynum{sec:fr:stochastic_convergences}%
+    \tocentrynum{sec:fr:random_functions}%
+    \tocentry{sec:fr:noteadd}%
+    }%
+    \enchunk{%
+    \section*{Table of Contents}\label{sec:toc}
+    \tocentry{sec:preface}%
+    \tocentry{sec:introduction}%
+    \tocentrynum{sec:typical_positions}%
+    \tocentrynum{sec:stochastic_convergences}%
+    \tocentrynum{sec:chIII:random_functions}%
+    \tocentry{sec:noteadd}%
+    }%
+\ifbilingual
+    \end{paracol}
+\else
+    \end{minipage}
+\fi
+
+    \vspace*{\fill}
+    \center{\small \textit{This document was translated and modernised by Curtis Miller using ChatGPT, DeepSeek, and Claude.  }}
+    \center{\small \textit{Page numbers were changed and notation modified for a better presentation.}}
+\end{titlepage}
+% \ifbilingual
+%     \clearpage
+% \fi
+
+\restoregeometry
+% Monolingual: switch the body to two columns now that the full-width title and
+% ToC are placed. Bilingual mode uses paracol per section instead.
+\ifbilingual\else\twocolumn\fi
 
 \subfile{./tex/Preface.tex}
 \subfile{./tex/Introduction.tex}
