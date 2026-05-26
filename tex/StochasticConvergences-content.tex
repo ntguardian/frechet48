@@ -846,13 +846,13 @@ Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at rando
 
 \frchunk{%
 \topic{Égale sommabilité}\label{sub:equal_summability}
-Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose
+Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet~: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} (a, X)^k & \text{pour } (a, X) \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{80}\label{eqn:fr:unifsummdef}
+    U_n(a, X) = \begin{cases} (a, X)^k & \text{pour } (a, X) \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
 \end{equation*}
 $\E{U_n(a, X)}$ converge \textit{également} vers zéro, c'est-à-dire quand, pour tout $\varepsilon > 0$, il existe un nombre $N$ indépendant du choix de l'élément $X$ dans $\frfont{F}$, tel que
 \begin{equation*}
-    \E{U_n(a, X)} < \varepsilon \quad \text{pour } n > N. \tag{81}\label{eqn:fr:unifsummcond}
+    \E{U_n(a, X)} < \varepsilon \quad \text{pour } n > N. \tag{80}\label{eqn:fr:unifsummcond}
 \end{equation*}
 C'est ce qui aura lieu en particulier quand les $X$ de $\frfont{F}$ sont \textit{également} bornés, c'est-à-dire s'il existe un élément certain $b$ et un nombre $H$ tel que $(b, X) < H$ dans toute épreuve et pour tout $X$ de $\frfont{F}$.
 Car alors
@@ -907,7 +907,7 @@ On a
 \]
 donc
 \begin{equation*}
-    \E{(X, X_n)^r} \leq \varepsilon^r + \E{V_n}. \tag{82}\label{eqn:fr:moyrbound}
+    \E{(X, X_n)^r} \leq \varepsilon^r + \E{V_n}. \tag{81}\label{eqn:fr:moyrbound}
 \end{equation*}
 Puisque $X$ et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
@@ -975,13 +975,13 @@ Dans le cas où $r = 2$, on sait que les $X$ et $X_n$ seront aussi également so
 }%
 \enchunk{%
 \topic{Equal summability}
-We shall say that random elements $X$ forming a family $\frfont{F}$ are \textit{equally summable}\footnote{We generalize here an expression introduced by Flamant in the study of families of integrals of ordinary functions.} in mean of order $k$ when, for at least one certain element $a$, setting
+We shall say that random elements $X$ forming a family $\frfont{F}$ are \textit{equally summable}\footnote{We generalize here an expression introduced by Flamant in the study of families of integrals of ordinary functions.} in mean of order $k$ when, for at least one certain element $a$, setting\footnote{From this equation onward our numbering differs by one from Fréchet's original: his text passes from equation~(78) to equation~(80), with no equation~(79). We have renumbered from this point on to close the gap.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} (a, X)^k & \text{for } (a, X) \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{80}\label{eqn:unifsummdef}
+    U_n(a, X) = \begin{cases} (a, X)^k & \text{for } (a, X) \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
 \end{equation*}
 $\E{U_n(a, X)}$ converges \textit{equally} to zero, that is, when for every $\varepsilon > 0$ there exists a number $N$ independent of the choice of $X$ in $\frfont{F}$ such that
 \begin{equation*}
-    \E{U_n(a, X)} < \varepsilon \quad \text{for } n > N. \tag{81}\label{eqn:unifsummcond}
+    \E{U_n(a, X)} < \varepsilon \quad \text{for } n > N. \tag{80}\label{eqn:unifsummcond}
 \end{equation*}
 This holds in particular when the $X$ in $\frfont{F}$ are \textit{equally bounded}, that is, if there exists a certain element $b$ and a number $H$ such that $(b, X) < H$ in every trial and for every $X$ in $\frfont{F}$.
 For then
@@ -1036,7 +1036,7 @@ We have
 \]
 hence
 \begin{equation*}
-    \E{(X, X_n)^r} \leq \varepsilon^r + \E{V_n}. \tag{82}\label{eqn:moyrbound}
+    \E{(X, X_n)^r} \leq \varepsilon^r + \E{V_n}. \tag{81}\label{eqn:moyrbound}
 \end{equation*}
 Since $X$ and the $X_n$ are equally summable, there exists a certain element $c$ such that, setting\footnote{Fréchet's original writes $(c, X)$ for the first branch; this is evidently a misprint, by parallelism with equation~\eqref{eqn:unifsummdef}.}
 \[
@@ -1107,19 +1107,19 @@ C'est dans ce sens que l'un des premiers problèmes à résoudre concernant les 
 Il nous sera utile, pour la suite, de rappeler deux formules \parencite[p.~24]{frechet28}.
 Observons d'abord que si des événements $E_n$ sont tels que\footnote{La notation $x \in E$ signifie que $x$ est un élément de l'ensemble $E$; la notation $F \subset E$ signifie que l'ensemble $F$ appartient à l'ensemble $E$.}
 \begin{equation*}
-    E_1 \subset E_2 \subset \ldots \subset E_n \ldots \tag{83}\label{eqn:fr:nestingunion}
+    E_1 \subset E_2 \subset \ldots \subset E_n \ldots \tag{82}\label{eqn:fr:nestingunion}
 \end{equation*}
 (c'est-à-dire que $E_1$ a pour conséquence $E_2$, etc.), on a
 \begin{equation*}
-    \Prob{E_1 \text{ ou } E_2 \ldots \text{ ou } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{84}\label{eqn:fr:limitunion}
+    \Prob{E_1 \text{ ou } E_2 \ldots \text{ ou } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:fr:limitunion}
 \end{equation*}
 Et si l'on a
 \begin{equation*}
-    F_1 \supset F_2 \supset \ldots \supset F_{n-1} \supset F_n \ldots, \tag{85}\label{eqn:fr:nestingintersect}
+    F_1 \supset F_2 \supset \ldots \supset F_{n-1} \supset F_n \ldots, \tag{84}\label{eqn:fr:nestingintersect}
 \end{equation*}
 on a
 \begin{equation*}
-    \Prob{F_1 \text{ et } F_2 \ldots \text{ et } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{86}\label{eqn:fr:limitintersect}
+    \Prob{F_1 \text{ et } F_2 \ldots \text{ et } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:fr:limitintersect}
 \end{equation*}
 \end{fremarque}
 
@@ -1242,19 +1242,19 @@ It is in this sense that one of the first problems to be solved concerning the o
 It will be useful, for what follows, to recall two formulas \parencite[p.~24]{frechet28}.
 We observe first that if events $E_n$ are such that\footnote{The notation $x \in E$ means that $x$ is an element of the set $E$; the notation $F \subset E$ means that the set $F$ belongs to the set $E$.}
 \begin{equation*}
-    E_1 \subset E_2 \subset \ldots \subset E_n \ldots \tag{83}\label{eqn:nestingunion}
+    E_1 \subset E_2 \subset \ldots \subset E_n \ldots \tag{82}\label{eqn:nestingunion}
 \end{equation*}
 (that is, $E_1$ implies $E_2$, etc.), then
 \begin{equation*}
-    \Prob{E_1 \text{ or } E_2 \ldots \text{ or } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{84}\label{eqn:limitunion}
+    \Prob{E_1 \text{ or } E_2 \ldots \text{ or } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:limitunion}
 \end{equation*}
 And if
 \begin{equation*}
-    F_1 \supset F_2 \supset \ldots \supset F_{n-1} \supset F_n \ldots, \tag{85}\label{eqn:nestingintersect}
+    F_1 \supset F_2 \supset \ldots \supset F_{n-1} \supset F_n \ldots, \tag{84}\label{eqn:nestingintersect}
 \end{equation*}
 then
 \begin{equation*}
-    \Prob{F_1 \text{ and } F_2 \ldots \text{ and } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{86}\label{eqn:limitintersect}
+    \Prob{F_1 \text{ and } F_2 \ldots \text{ and } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:limitintersect}
 \end{equation*}
 \end{enremark}
 
@@ -1399,7 +1399,7 @@ On a donc
 
 Quand on suppose que $P(h)$ est continu pour $h = E$, on en conclut
 \begin{equation*}
-    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{87}\label{eqn:fr:probconvlegal}
+    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:fr:probconvlegal}
 \end{equation*}
 II. Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
 
@@ -1458,7 +1458,7 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \varepsilon_q$.
 Par suite, $x$ appartient à $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
-Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86)~; or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~(84).}
+Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86)~; or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
 
 \[
     \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
@@ -1496,7 +1496,7 @@ Ainsi $P(f_2) = 0$ et par suite $P(h)$ est continu sur $U - U_1$.
 
 En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \textit{distancié séparable}, la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ en \textit{probabilité} est que, pour tout ensemble $E$ pour lequel $P(h)$ est continu, on ait $P(E) = \lim_{n \to \infty} p_n(E, E)$, c'est-à-dire
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{$87^{\mathrm{bis}}$}\label{eqn:fr:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{$86^{\mathrm{bis}}$}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
 
 \topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
@@ -1528,7 +1528,7 @@ On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \tex
 \begin{align*}
     \Prob{(X_n, X_m) \leq 2\varepsilon_q}
     &\geq \Prob{S_1 \text{ ou } \ldots \text{ ou } S_r} \\
-    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{88}\label{eqn:fr:cauchylegal}
+    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
 \end{align*}
 
 Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectivement, les $V_r^q$ étant définis comme précédemment à partir des $U_r^q$, mais les $U_r^q$ étant définis à partir, non de $P(E)$, mais de la fonction $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (pour les $E$ non exceptionnels).
@@ -1588,7 +1588,7 @@ Thus
 
 When $P(h)$ is continuous for $h = E$, one concludes
 \begin{equation*}
-    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{87}\label{eqn:probconvlegal}
+    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:probconvlegal}
 \end{equation*}
 II. To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
 
@@ -1644,7 +1644,7 @@ If we can show that $P(h)$ is continuous for $h$ equal to any one of the $V_r^q$
 The last term tends to $1$ as $r \to \infty$.
 For every element $x$ of $\frfont{D}$, being the limit of a sequence of the $a_k$, there is at least one $a_k$ such that $(x, a_k) \leq \varepsilon_q$.
 Hence $x$ belongs to $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
-This last union is therefore none other than $\frfont{D}$; consequently, by virtue of~\eqref{eqn:limitunion},\footnote{Fréchet's original cites equation~(86); but it is the limit of an increasing sequence of events that is at issue here, which calls for equation~(84).}
+This last union is therefore none other than $\frfont{D}$; consequently, by virtue of~\eqref{eqn:limitunion},\footnote{Fréchet's original cites equation~(86); but it is the limit of an increasing sequence of events that is at issue here, which calls for equation~\eqref{eqn:limitunion}.}
 \[
     \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
 \]
@@ -1681,7 +1681,7 @@ Thus $P(f_2) = 0$, and consequently $P(h)$ is continuous on $U - U_1$.
 
 In summary, if $X$ and $X_n$ are chosen at random in a \textit{separable metric} space, the \textit{necessary and sufficient condition} for $X_n \to X$ in \textit{probability} is that, for every set $E$ for which $P(h)$ is continuous, $P(E) = \lim_{n \to \infty} p_n(E, E)$, that is,
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{$87^{\mathrm{bis}}$}\label{eqn:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{$86^{\mathrm{bis}}$}\label{eqn:probconvlegalbis}
 \end{equation*}
 
 \topic{Condition for probability convergence of $X_n$}\label{sub:condition_prob_conv_xn_en}
@@ -1713,7 +1713,7 @@ We have, with the preceding notation (setting $S_k = [X_n \in V_k^q \text{ and }
 \begin{align*}
     \Prob{(X_n, X_m) \leq 2\varepsilon_q}
     &\geq \Prob{S_1 \text{ or } \ldots \text{ or } S_r} \\
-    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{88}\label{eqn:cauchylegal}
+    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
 \end{align*}
 
 We assume that each of the last terms tends to $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectively, the $V_r^q$ being defined as before from the $U_r^q$, but the $U_r^q$ being defined not from $P(E)$, but from the function $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (for non-exceptional $E$).
@@ -1804,7 +1804,7 @@ On a donc
 \]
 et par suite
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)} \Bigr] \Bigr\}. \tag{89}\label{eqn:fr:kolmogorov}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)} \Bigr] \Bigr\}. \tag{88}\label{eqn:fr:kolmogorov}
 \end{equation*}
 
 Il est parfois plus commode de faire intervenir les événements $H_{n,m}(\varepsilon)$ consistant dans la réalisation simultanée des inégalités $(X_n, X_r) < \varepsilon$ pour $r = n+1, n+2, \ldots, m$.
@@ -1819,7 +1819,7 @@ et, par suite,
 \]
 et
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{89\textit{bis}}\label{eqn:fr:kolmogorovbis}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\textit{bis}}\label{eqn:fr:kolmogorovbis}
 \end{equation*}
 qui, dans le cas des nombres aléatoires, est la forme donnée à sa formule par Kolmogoroff.
 
@@ -1836,13 +1836,13 @@ Par conséquent,
 Donc, quel que soit $\varepsilon$, $\Prob{C(\varepsilon)}$ doit être égal à 1.
 Dès lors on doit avoir simplement
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} = 1 \tag{90}\label{eqn:fr:kolmogorovcond}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} = 1 \tag{89}\label{eqn:fr:kolmogorovcond}
 \end{equation*}
 pour chaque valeur positive de $\varepsilon$.
 
 Inversement, si cette égalité a lieu pour au moins une valeur positive de $\varepsilon$, on aura $\Prob{C(2\varepsilon)} = 1$, d'où
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(2\varepsilon)} = 1. \tag{91}\label{eqn:fr:kolmogorovcondconv}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(2\varepsilon)} = 1. \tag{90}\label{eqn:fr:kolmogorovcondconv}
 \end{equation*}
 
 Ainsi quand les $X_n$ appartiennent à un espace distancié \textit{métriquement complet}, la condition nécessaire et suffisante pour la convergence presque certaine de $X_n$ est (comme l'a observé Kozakiewicz, dans le cas où les $X_n$ sont des nombres), que pour au moins une valeur de $\varepsilon > 0$, on ait~\eqref{eqn:fr:kolmogorovcond}, c'est-à-dire
@@ -1866,20 +1866,20 @@ Alors
 \end{gather*}
 d'où
 \begin{equation*}
-    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{89\textit{ter}}\label{eqn:fr:kolmogorovter}
+    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\textit{ter}}\label{eqn:fr:kolmogorovter}
 \end{equation*}
 
 Quand $X_n \to X$ presque certainement, on a $1 = \Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$.
 Et puisque $\Gamma(\varepsilon)$ ne peut croître quand $\varepsilon$ décroît, on a $\Gamma(\varepsilon) = 1$ pour tout $\varepsilon$.
 Dès lors on doit avoir pour chaque $\varepsilon > 0$,
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) = 1. \tag{92}\label{eqn:fr:aslimcond}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) = 1. \tag{91}\label{eqn:fr:aslimcond}
 \end{equation*}
 Réciproquement si cette égalité a lieu, comme le premier membre est $\Gamma(\varepsilon)$ et que $\Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$, on aura $\Gamma = 1$.
 Ainsi la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est la condition~\eqref{eqn:fr:aslimcond}, \textit{c'est-à-dire},
 \begin{multline*}
     \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \\
-    \ldots, (X, X_m) < \varepsilon} = 1. \tag{93}\label{eqn:fr:aslimcondexplicit}
+    \ldots, (X, X_m) < \varepsilon} = 1. \tag{92}\label{eqn:fr:aslimcondexplicit}
 \end{multline*}
 On observera qu'au contraire de la condition~\eqref{eqn:fr:kolmogorovcondconv}, cette condition vient d'être établie \textit{sans supposer} que soit métriquement complet l'espace distancié où $X$ et les $X_n$ sont choisis au hasard.
 }%
@@ -1946,7 +1946,7 @@ Therefore
 \]
 and consequently
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)} \Bigr] \Bigr\}. \tag{89}\label{eqn:kolmogorov}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\varepsilon)} \Bigr] \Bigr\}. \tag{88}\label{eqn:kolmogorov}
 \end{equation*}
 
 It is sometimes more convenient to use the events $H_{n,m}(\varepsilon)$ consisting in the simultaneous occurrence of the inequalities $(X_n, X_r) < \varepsilon$ for $r = n+1, n+2, \ldots, m$.
@@ -1961,7 +1961,7 @@ and consequently
 \]
 and
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{89\textit{bis}}\label{eqn:kolmogorovbis}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\textit{bis}}\label{eqn:kolmogorovbis}
 \end{equation*}
 which, in the case of random numbers, is the form given to his formula by Kolmogorov.
 
@@ -1978,13 +1978,13 @@ Consequently,
 Therefore, for all $\varepsilon$, $\Prob{C(\varepsilon)}$ must equal $1$.
 Accordingly, one must simply have
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} = 1 \tag{90}\label{eqn:kolmogorovcond}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} = 1 \tag{89}\label{eqn:kolmogorovcond}
 \end{equation*}
 for each positive value of $\varepsilon$.
 
 Conversely, if this equality holds for at least one positive value of $\varepsilon$, one has $\Prob{C(2\varepsilon)} = 1$, whence
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(2\varepsilon)} = 1. \tag{91}\label{eqn:kolmogorovcondconv}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Prob{C(2\varepsilon)} = 1. \tag{90}\label{eqn:kolmogorovcondconv}
 \end{equation*}
 
 Thus when the $X_n$ belong to a \textit{metrically complete} metric space, the necessary and sufficient condition for almost sure convergence of $X_n$ is (as Kozakiewicz observed in the case where the $X_n$ are numbers) that for at least one value $\varepsilon > 0$, equation~\eqref{eqn:kolmogorovcond} holds, that is,
@@ -2008,20 +2008,20 @@ Then
 \end{gather*}
 whence
 \begin{equation*}
-    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{89\textit{ter}}\label{eqn:kolmogorovter}
+    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\textit{ter}}\label{eqn:kolmogorovter}
 \end{equation*}
 
 When $X_n \to X$ almost surely, $1 = \Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$.
 And since $\Gamma(\varepsilon)$ cannot increase as $\varepsilon$ decreases, $\Gamma(\varepsilon) = 1$ for all $\varepsilon$.
 Accordingly, for each $\varepsilon > 0$,
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) = 1. \tag{92}\label{eqn:aslimcond}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) = 1. \tag{91}\label{eqn:aslimcond}
 \end{equation*}
 Conversely, if this equality holds, since the left-hand side is $\Gamma(\varepsilon)$ and $\Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$, one has $\Gamma = 1$.
 Thus the \textit{necessary and sufficient condition} for $X_n \to X$ almost surely is condition~\eqref{eqn:aslimcond}, \textit{that is},
 \begin{multline*}
     \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X, X_n) < \varepsilon, (X, X_{n+1}) < \varepsilon, \\
-    \ldots, (X, X_m) < \varepsilon} = 1. \tag{93}\label{eqn:aslimcondexplicit}
+    \ldots, (X, X_m) < \varepsilon} = 1. \tag{92}\label{eqn:aslimcondexplicit}
 \end{multline*}
 One will observe that, contrary to condition~\eqref{eqn:kolmogorovcondconv}, this condition has just been established \textit{without assuming} that the metric space in which $X$ and the $X_n$ are chosen at random is metrically complete.
 }%
@@ -2030,7 +2030,7 @@ One will observe that, contrary to condition~\eqref{eqn:kolmogorovcondconv}, thi
 \topic{Autre forme de condition}\label{sub:autre_forme}
 Établissons une condition pour la convergence presque certaine de $X_n$ vers $X$, exprimée au moyen d'une fonction certaine analogue à la fonction de distribution, savoir ici
 \begin{equation*}
-    \Phi_{n,n+r}(E) = \Prob{X_n \in E, \ldots, X_{n+r} \in E}. \tag{94}\label{eqn:fr:phidef}
+    \Phi_{n,n+r}(E) = \Prob{X_n \in E, \ldots, X_{n+r} \in E}. \tag{93}\label{eqn:fr:phidef}
 \end{equation*}
 
 En désignant encore par $i$ l'intérieur de $E$ et par $\varepsilon_x$ le rayon d'un sphéroïde $S_x$ ayant pour centre l'élément $x$ de $i$ et appartenant à $E$ et prenant $\varepsilon_x = 1$ quand $x$ n'appartient pas à $i$, on a
@@ -2041,7 +2041,7 @@ En désignant encore par $i$ l'intérieur de $E$ et par $\varepsilon_x$ le rayon
 d'où
 \begin{multline*}
     P_n(E) \geq \Prob{X \in i} \\
-    + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:fr:phidefbound}
+    + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{94}\label{eqn:fr:phidefbound}
 \end{multline*}
 Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\varepsilon > 0$, tel que
 \[
@@ -2054,7 +2054,7 @@ D'autre part, en appelant $A$ l'avant-dernier terme de~\eqref{eqn:fr:phidefbound
 \end{align*}
 et par suite
 \begin{equation*}
-    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{96}\label{eqn:fr:phidefbound2}
+    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{95}\label{eqn:fr:phidefbound2}
 \end{equation*}
 où $\Gamma_{n,n+r}(\varepsilon)$ a la signification donnée page~\pageref{sub:intervention_limite}.
 A cet endroit on a montré que $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon)$ et que si $X_n \to X$ presque certainement, $\Gamma_n(\varepsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > N$), on a
@@ -2065,18 +2065,18 @@ A cet endroit on a montré que $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varep
 
 Si $P(h)$ est continu pour $h = E$, $P_n(E) \to P(E) = P(i)$ et puisque $\eta$ est arbitraire ($> 0$), on en conclut
 \begin{equation*}
-    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:fr:philimit}
+    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{96}\label{eqn:fr:philimit}
 \end{equation*}
 $r$, dans cette relation, étant fixe ou variable avec $n$.
 D'ailleurs, par sa définition même, $\Phi_{n,n+r}(E)$ ne peut croître quand $r$ croît et reste $\geq 0$, donc $\Phi_{n,n+r}(E)$ a une limite quand, $n$ restant fixe, $r \to \infty$.
 On peut donc aussi écrire
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{98}\label{eqn:fr:philimitdouble}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:fr:philimitdouble}
 \end{equation*}
 c'est-à-dire
 \begin{multline*}
     \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \\
-    \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{99}\label{eqn:fr:philimitexplicit}
+    \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{98}\label{eqn:fr:philimitexplicit}
 \end{multline*}
 pourvu que $P(h)$ soit continu pour $h = E$.
 Pour la réciproque il sera plus commode de mettre la condition nécessaire sous une forme un peu différente, qui nécessite un petit changement dans la démonstration.
@@ -2091,12 +2091,12 @@ On a
 et, d'après ce qui précède, le dernier terme est $> P(i) - 2\eta$ pour $n > N$.
 Dès lors, on voit comme plus haut que, si $P(h)$ est continu pour $h = E$, on a
 \begin{equation*}
-    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{100}\label{eqn:fr:psilimit}
+    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:fr:psilimit}
 \end{equation*}
 ou
 \begin{multline*}
     \Prob{X \in E} = \\
-    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{100\textit{bis}}\label{eqn:fr:psilimitexplicit}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\textit{bis}}\label{eqn:fr:psilimitexplicit}
 \end{multline*}
 
 Pour démontrer la réciproque, nous allons, comme pour la réciproque de la page~\pageref{sub:condition_prob_conv_to_X}, nous limiter au cas où l'espace distancié $\frfont{D}$ (où sont pris au hasard $X$ et $X_n$) est aussi \textit{séparable}.
@@ -2161,7 +2161,7 @@ On a
 \end{align*}
 ou avec les notations précédentes,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{100\textit{ter}}\label{eqn:fr:psiboundchain}
+    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\textit{ter}}\label{eqn:fr:psiboundchain}
 \end{equation*}
 
 On a supposé que $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ si $\bar{\omega}(h)$ est continu pour $h = E$, quand $n \to \infty$, de quelque façon que varie $r$ entier $\geq 0$.
@@ -2194,7 +2194,7 @@ Nous nous contentons de le signaler ici, car pour les applications les plus impo
 \topic{Another form of the condition}\label{sub:autre_forme_en}
 Let us establish a condition for almost sure convergence of $X_n$ towards $X$, expressed by means of a certain function analogous to the distribution function, namely
 \begin{equation*}
-    \Phi_{n,n+r}(E) = \Prob{X_n \in E, \ldots, X_{n+r} \in E}. \tag{94}\label{eqn:phidef}
+    \Phi_{n,n+r}(E) = \Prob{X_n \in E, \ldots, X_{n+r} \in E}. \tag{93}\label{eqn:phidef}
 \end{equation*}
 
 Designating again by $i$ the interior of $E$ and by $\varepsilon_x$ the radius of a spheroid $S_x$ centered at the element $x$ of $i$ and belonging to $E$, and taking $\varepsilon_x = 1$ when $x$ does not belong to $i$, we have
@@ -2205,7 +2205,7 @@ Designating again by $i$ the interior of $E$ and by $\varepsilon_x$ the radius o
 whence
 \begin{multline*}
     P_n(E) \geq \Prob{X \in i} \\
-    + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{95}\label{eqn:phidefbound}
+    + \Prob{(X_n, X) < \varepsilon_X, \ldots, (X_{n+r}, X) < \varepsilon_X} - 1. \tag{94}\label{eqn:phidefbound}
 \end{multline*}
 Now as we have seen above on page~\pageref{sub:prob_implies_legal_en}, given $\eta > 0$, there exists a certain number $\varepsilon > 0$ such that
 \[
@@ -2218,7 +2218,7 @@ On the other hand, denoting by $A$ the penultimate term of~\eqref{eqn:phidefboun
 \end{align*}
 and consequently
 \begin{equation*}
-    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{96}\label{eqn:phidefbound2}
+    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\varepsilon) - 1 - \eta \tag{95}\label{eqn:phidefbound2}
 \end{equation*}
 where $\Gamma_{n,n+r}(\varepsilon)$ has the meaning given on page~\pageref{sub:intervention_limite_en}.
 At that point it was shown that $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\varepsilon)$ and that if $X_n \to X$ almost surely, $\Gamma_n(\varepsilon) \to 1$, so that for $n$ large enough and independent of $r$, ($n > N$), we have
@@ -2229,18 +2229,18 @@ At that point it was shown that $\Gamma_{n,n+r}(\varepsilon) \geq \Gamma_n(\vare
 
 If $P(h)$ is continuous for $h = E$, $P_n(E) \to P(E) = P(i)$ and since $\eta$ is arbitrary ($> 0$), one concludes
 \begin{equation*}
-    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:philimit}
+    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{96}\label{eqn:philimit}
 \end{equation*}
 $r$ in this relation being fixed or varying with $n$.
 Moreover, by its very definition, $\Phi_{n,n+r}(E)$ cannot increase as $r$ increases and remains $\geq 0$, so $\Phi_{n,n+r}(E)$ has a limit as $r \to \infty$ with $n$ fixed.
 One can therefore also write
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{98}\label{eqn:philimitdouble}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:philimitdouble}
 \end{equation*}
 that is,
 \begin{multline*}
     \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \\
-    \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{99}\label{eqn:philimitexplicit}
+    \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{98}\label{eqn:philimitexplicit}
 \end{multline*}
 provided $P(h)$ is continuous for $h = E$.
 To prove the converse, it will be more convenient to put the necessary condition in a slightly different form, which requires a small change in the proof.
@@ -2255,12 +2255,12 @@ We have
 and, by what precedes, the last term is $> P(i) - 2\eta$ for $n > N$.
 Accordingly, one sees as above that, if $P(h)$ is continuous for $h = E$,
 \begin{equation*}
-    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{100}\label{eqn:psilimit}
+    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:psilimit}
 \end{equation*}
 or
 \begin{multline*}
     \Prob{X \in E} = \\
-    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{100\textit{bis}}\label{eqn:psilimitexplicit}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\textit{bis}}\label{eqn:psilimitexplicit}
 \end{multline*}
 
 To prove the converse, we shall, as for the converse on page~\pageref{sub:condition_prob_conv_to_X_en}, restrict to the case where the metric space $\frfont{D}$ (in which $X$ and the $X_n$ are chosen at random) is also \textit{separable}.
@@ -2325,7 +2325,7 @@ We have
 \end{align*}
 or, with the preceding notation,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{100\textit{ter}}\label{eqn:psiboundchain}
+    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\textit{ter}}\label{eqn:psiboundchain}
 \end{equation*}
 
 We have assumed that $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ if $\bar{\omega}(h)$ is continuous for $h = E$, as $n \to \infty$, however $r$ varies as a nonneg\-ative integer.
