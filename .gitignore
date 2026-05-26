@@ -23,3 +23,6 @@ frechet48.pdf
 
 # Per-machine Claude Code settings
 .claude/settings.local.json
+
+# Claude saved sessions
+claude_sessions
