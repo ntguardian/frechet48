@@ -15,18 +15,12 @@
 
 % Set \bilingualtrue to display French and English side by side.
 \newif\ifbilingual
-\bilingualtrue
+\bilingualfalse
 
-% In bilingual mode, columns are half-width — shrink math to fit.
 \ifbilingual
-  \everymath{\small}
-  \AtBeginEnvironment{equation}{\small}
-  \AtBeginEnvironment{equation*}{\small}
-  \AtBeginEnvironment{align}{\small}
-  \AtBeginEnvironment{align*}{\small}
-  \AtBeginEnvironment{multline}{\small}
-  \AtBeginEnvironment{multline*}{\small}
-  \AtBeginEnvironment{displaymath}{\small}
+    % Do nothing
+\else
+    \twocolumn
 \fi
 
 \title{Random elements of any nature in a metric space}

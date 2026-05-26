@@ -22,6 +22,7 @@
 \usepackage{probmath}
 \usepackage{enumitem}
 \usepackage{paracol}
+\usepackage{multicol}
 \usepackage{scalerel}
 
 % --- Bilingual side-by-side tuning -------------------------------------------
@@ -30,6 +31,17 @@
 \setlength{\emergencystretch}{5em}     % allow extra glue for narrow columns
 \tolerance=2000
 \hbadness=2000
+
+% Columns are half-width — shrink math to fit.
+% Columns are half-width — shrink math to fit.
+\everymath{\small}
+\AtBeginEnvironment{equation}{\small}
+\AtBeginEnvironment{equation*}{\small}
+\AtBeginEnvironment{align}{\small}
+\AtBeginEnvironment{align*}{\small}
+\AtBeginEnvironment{multline}{\small}
+\AtBeginEnvironment{multline*}{\small}
+\AtBeginEnvironment{displaymath}{\small}
 
 % --- Bilingual content macros ------------------------------------------------
 % Source files use \frchunk{French}\enchunk{English} pairs interleaved with
