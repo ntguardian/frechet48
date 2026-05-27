@@ -1351,7 +1351,7 @@ One sees that for this global distance,
     \end{cases} \tag{51}\label{eqn:globaldistaxioms}
 \end{equation*}
 
-As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost certainly}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
+As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost surely}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
 It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
 But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~\ref{fn:chI:mesurenulle}, p.~\pageref{fn:chI:mesurenulle}].
 }%
@@ -1654,12 +1654,12 @@ therefore
     \E{[\dist{Y}{Z}][\dist{Y}{T}]} = \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}.
 \]
 
-Now, the Schwarz inequality \( \left|\E{UV}\right|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost certainly.
+Now, the Schwarz inequality \( \left|\E{UV}\right|^2 \leq \E{U^2}\E{V^2} \) becomes an equality only when there exist two certain numbers \( \lambda \), \( \mu \) not both zero such that \( \lambda U + \mu V = 0 \) holds almost surely.
 Hence here
 \begin{equation*}
     \lambda\dist{Y}{Z} + \mu\dist{Y}{T} = 0 \tag{59}\label{eqn:linearrelationYZ}
 \end{equation*}
-almost certainly.
+almost surely.
 
 We have thus established a consequence of the symmetric relation
 \begin{equation*}
@@ -1670,9 +1670,9 @@ By the same argument with \( Y \), \( Z \), \( T \) permuted, there also exist c
 \begin{equation*}
     \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:linearrelationZT}
 \end{equation*}
-almost certainly.
+almost surely.
 The event \( E \) consisting of at least one of these relations failing has probability zero.
-Both hold simultaneously almost certainly.
+Both hold simultaneously almost surely.
 
 Equality \eqref{eqn:rhopm1cond} obviously holds when one of the three square roots is zero, a case where a certain pair of elements \( Y \), \( Z \), \( T \) consists of two random elements that, in each trial (except a set of probability zero), occupy the same (random) position in \( \frfont{D} \).
 
@@ -1701,13 +1701,13 @@ Accounting for \eqref{eqn:proportions},
 \begin{equation*}
     \dist{Z}{T} = |\dist{Y}{Z} - \theta\dist{Y}{T}|, \tag{65}\label{eqn:distlinearcond}
 \end{equation*}
-or, almost certainly,
+or, almost surely,
 \begin{equation*}
     \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|, \tag{66}\label{eqn:distlinearcondsign}
 \end{equation*}
 according as \( \varrho = +1 \) or \( -1 \).
 
-Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost certainly with a non-random sign — that is, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then by \eqref{eqn:proportionmeans},
+Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost surely with a non-random sign — that is, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then by \eqref{eqn:proportionmeans},
 \[
     YZ \cdot YT = \frac{\gamma^2 + \delta^2 - 1}{2}\,\E{\dist{Z}{T}^2},
 \]
@@ -1722,7 +1722,7 @@ Accounting for \eqref{eqn:gammadeltarelation},
     = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta,
     \quad\text{hence } |\varrho| = 1.
 \]
-Thus for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost certainly identical to \( T \) (in which case \( \varrho = 1 \)), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost certainly with \( \theta \) a certain number equal to \( \pm 1 \), in which case \( \varrho = \theta \).
+Thus for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost surely identical to \( T \) (in which case \( \varrho = 1 \)), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost surely with \( \theta \) a certain number equal to \( \pm 1 \), in which case \( \varrho = \theta \).
 These two conditions may be expressed in more intuitive geometric language.
 Relation \eqref{eqn:distlinearcondsign} in \( \frfont{D} \) expresses, just as the analogous relation did in \( \frfont{B}_2 \) above, that except in a set of trials of probability zero, in each trial \( Y \), \( Z \), \( T \) are collinear in \( \frfont{D} \).
 One of the equalities \eqref{eqn:proportions} must also hold — the other then follows from \eqref{eqn:gammadeltarelation} once \eqref{eqn:distlinearcond} is imposed.
