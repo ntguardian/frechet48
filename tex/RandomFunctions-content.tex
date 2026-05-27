@@ -52,7 +52,7 @@ Nous dirons alors qu'une fonction aléatoire $X(t)$ tend quand $t \to t_0$, vers
 \begin{enumerate}[label=\Roman*.]
 \item la fonction de distribution $P(E/t)$ de $X(t)$ tend vers celle, $P(E)$ de $X$ quand $t \to t_0$ pourvu que $P(h)$ soit continu pour $h = E$~;
 \item $\E{(X(t), X)^k} \to 0$ quand $t \to t_0$~;
-\item $\Prob{(X(t), X) > \varepsilon}$ tend vers zéro pour chaque valeur de $\varepsilon > 0$, quand $t \to t_0$~;
+\item $\Prob{(X(t), X) > \epsilon}$ tend vers zéro pour chaque valeur de $\epsilon > 0$, quand $t \to t_0$~;
 \item la probabilité que $(X(t), X) \to 0$ quand $t \to t_0$ est égale à l'unité.
 \end{enumerate}
 }%
@@ -66,7 +66,7 @@ We shall then say that a random function $X(t)$ tends, as $t \to t_0$, towards a
 \begin{enumerate}[label=\Roman*.]
 \item the distribution function $P(E/t)$ of $X(t)$ tends to that, $P(E)$, of $X$ as $t \to t_0$, provided that $P(h)$ is continuous at $h = E$;
 \item $\E{(X(t), X)^k} \to 0$ as $t \to t_0$;
-\item $\Prob{(X(t), X) > \varepsilon}$ tends to zero for each value of $\varepsilon > 0$, as $t \to t_0$;
+\item $\Prob{(X(t), X) > \epsilon}$ tends to zero for each value of $\epsilon > 0$, as $t \to t_0$;
 \item the probability that $(X(t), X) \to 0$ as $t \to t_0$ is equal to unity.
 \end{enumerate}
 }%
@@ -199,10 +199,10 @@ C'est ce qui résulte de l'inégalité triangulaire
 déduite de~(9) et où $\xi$ est un élément certain arbitrairement choisi dans $\frfont{D}$.
 
 Remarquons que la borne peut être prise uniformément au sens suivant.
-Prenons $\omega$ tel que pour $|t - t_0| < \omega$, le dernier terme de~\eqref{eqn:fr:chIII:triangle_mok} soit inférieur à un nombre $\varepsilon$ donné $> 0$.
+Prenons $\omega$ tel que pour $|t - t_0| < \omega$, le dernier terme de~\eqref{eqn:fr:chIII:triangle_mok} soit inférieur à un nombre $\epsilon$ donné $> 0$.
 On a donc pour $|t - t_0| < \omega$,
 \[
-    \sqrt[k]{\E{(X(t), \xi)^k}} \leq \sqrt[k]{\E{(X(t_0), \xi)^k}} + \varepsilon = A,
+    \sqrt[k]{\E{(X(t), \xi)^k}} \leq \sqrt[k]{\E{(X(t_0), \xi)^k}} + \epsilon = A,
 \]
 de sorte que le premier membre est non seulement fini mais inférieur à un nombre fixe indépendant de $t$ pour $t$ suffisamment voisine de $t_0$.
 }%
@@ -222,10 +222,10 @@ This follows from the triangular inequality
 deduced from~(9), where $\xi$ is a certain element chosen arbitrarily in $\frfont{D}$.
 
 Let us note that the bound may be taken uniformly in the following sense.
-Choose $\omega$ such that for $|t - t_0| < \omega$, the last term of~\eqref{eqn:chIII:triangle_mok} is less than a given number $\varepsilon > 0$.
+Choose $\omega$ such that for $|t - t_0| < \omega$, the last term of~\eqref{eqn:chIII:triangle_mok} is less than a given number $\epsilon > 0$.
 One then has, for $|t - t_0| < \omega$,
 \[
-    \sqrt[k]{\E{(X(t), \xi)^k}} \leq \sqrt[k]{\E{(X(t_0), \xi)^k}} + \varepsilon = A,
+    \sqrt[k]{\E{(X(t), \xi)^k}} \leq \sqrt[k]{\E{(X(t_0), \xi)^k}} + \epsilon = A,
 \]
 so that the left-hand side is not only finite but less than a fixed number independent of $t$, for $t$ sufficiently close to $t_0$.
 }%
@@ -253,22 +253,22 @@ A chaque épreuve $X(t)$ est défini ainsi~: quand à cette épreuve on a choisi
 Il est clair que cette fonction n'est pour aucune épreuve continue pour toute valeur de $t$ (de~$0$ à~$1$).
 C'est-à-dire que la continuité dans une épreuve, pour toute valeur de $t$ est un événement dont la probabilité non seulement n'est pas égale à~$1$, mais est même nulle.
 Pourtant pour chaque valeur de $t$, $X(t)$ est presque certainement continue.
-En effet, pour les épreuves où le point choisi n'est pas dans le segment $t_0 - \varepsilon$, $t_0 + \varepsilon$, $X(t)$ est dans ce segment égal à zéro et par suite, y est continu.
-La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité est donc $\geq 1 - 2\varepsilon$ pour tout $\varepsilon > 0$~; elle est donc bien égale à~$1$.
+En effet, pour les épreuves où le point choisi n'est pas dans le segment $t_0 - \epsilon$, $t_0 + \epsilon$, $X(t)$ est dans ce segment égal à zéro et par suite, y est continu.
+La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité est donc $\geq 1 - 2\epsilon$ pour tout $\epsilon > 0$~; elle est donc bien égale à~$1$.
 
 Enfin observons aussi que~:
 
 \begin{fredegre}[1\degsym]
 \label{deg:chIII:trial_uniform_cont}
 Dans une épreuve, la continuité d'une fonction aléatoire $X(t)$ (dont les déterminations appartiennent à un espace distancié $\frfont{D}$) définie sur un segment fini $S$, entraîne dans cette épreuve la continuité uniforme.
-Car, dans le cas contraire, il existerait $\varepsilon_0 > 0$, tel que pour tout entier $n$, il existe $t_n$ et $t'_n$ pour lesquels
+Car, dans le cas contraire, il existerait $\epsilon_0 > 0$, tel que pour tout entier $n$, il existe $t_n$ et $t'_n$ pour lesquels
 \[
-    \bigl(X(t_n),\, X(t'_n)\bigr) > \varepsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
+    \bigl(X(t_n),\, X(t'_n)\bigr) > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
 \]
 On pourrait extraire de la suite des $t_n$ une suite $t_{n_p}$ convergente, vers un point $t_0$.
 Alors
 \begin{align*}
-    0 < \varepsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
+    0 < \epsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 Le second membre tendra vers zéro avec $\frac{1}{p}$, d'où la contradiction.
@@ -302,22 +302,22 @@ For each trial, $X(t)$ is defined as follows: when in that trial the point of ab
 It is clear that for no trial is this function continuous for all values of $t$ (from~$0$ to~$1$).
 That is, continuity in a trial for all values of $t$ is an event whose probability is not only not equal to~$1$, but is even zero.
 Yet for each value of $t$, $X(t)$ is almost surely continuous.
-Indeed, for those trials in which the chosen point does not lie in the segment $t_0 - \varepsilon$, $t_0 + \varepsilon$, $X(t)$ equals zero throughout that segment and is therefore continuous there.
-The probability of the event that $X(t)$ is continuous at $t = t_0$ is therefore $\geq 1 - 2\varepsilon$ for every $\varepsilon > 0$; it is indeed equal to~$1$.
+Indeed, for those trials in which the chosen point does not lie in the segment $t_0 - \epsilon$, $t_0 + \epsilon$, $X(t)$ equals zero throughout that segment and is therefore continuous there.
+The probability of the event that $X(t)$ is continuous at $t = t_0$ is therefore $\geq 1 - 2\epsilon$ for every $\epsilon > 0$; it is indeed equal to~$1$.
 
 Finally let us also observe that:
 
 \begin{fredegre}[1\degsym]
 \label{deg:chIII:trial_uniform_cont_en}
 In a trial, the continuity of a random function $X(t)$ (whose values belong to a metric space $\frfont{D}$) defined on a finite segment $S$ implies, in that trial, uniform continuity.
-For otherwise there would exist $\varepsilon_0 > 0$ such that for every integer $n$ there exist $t_n$ and $t'_n$ for which
+For otherwise there would exist $\epsilon_0 > 0$ such that for every integer $n$ there exist $t_n$ and $t'_n$ for which
 \[
-    \bigl(X(t_n),\, X(t'_n)\bigr) > \varepsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
+    \bigl(X(t_n),\, X(t'_n)\bigr) > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
 \]
 From the sequence $t_n$ one could extract a convergent subsequence $t_{n_p}$ converging to some point $t_0$.
 Then
 \begin{align*}
-    0 < \varepsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
+    0 < \epsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 The right-hand side tends to zero with $\frac{1}{p}$, giving the contradiction.
@@ -334,9 +334,9 @@ However, one can retain something of classical uniform continuity, in the form t
 \frchunk{%
 \topic{Continuité stochastique uniforme}\label{sub:chIII:continuite_uniforme}
 Considérons une fonction aléatoire $Z(t)$, telle que pour chaque $t$ l'élément aléatoire global $[X(t)]$ (c'est-à-dire considéré dans l'ensemble des épreuves) appartienne à un espace distancié $\Delta$.
-Nous dirons que la continuité stochastique de $X(t)$ correspondant à la définition de la distance $([X], [Y])$ dans $\Delta$ est uniforme sur un segment $S$, fini ou infini, de valeurs de $t$ si à tout $\omega > 0$ correspond $\varepsilon > 0$, tel que sur $S$
+Nous dirons que la continuité stochastique de $X(t)$ correspondant à la définition de la distance $([X], [Y])$ dans $\Delta$ est uniforme sur un segment $S$, fini ou infini, de valeurs de $t$ si à tout $\omega > 0$ correspond $\epsilon > 0$, tel que sur $S$
 \[
-    |t - t'| < \varepsilon \quad \text{entraîne} \quad ([X(t)],\,[X(t')]) < \omega.
+    |t - t'| < \epsilon \quad \text{entraîne} \quad ([X(t)],\,[X(t')]) < \omega.
 \]
 
 Une fonction aléatoire $X(t)$ continue uniformément en ce sens sur $S$ est évidemment continue (au sens correspondant à $\Delta$) en chaque point $t$ de $S$.
@@ -366,17 +366,17 @@ En prenant en particulier la première, on aura une valeur $\theta > 0$ telle qu
 \]
 d'où
 \begin{equation}
-    \Prob{(X(t), X(t')) > \omega} \leq \omega \quad \text{pour } |t - t'| < \varepsilon. \tag{105}\label{eqn:fr:chIII:uniform_prob}
+    \Prob{(X(t), X(t')) > \omega} \leq \omega \quad \text{pour } |t - t'| < \epsilon. \tag{105}\label{eqn:fr:chIII:uniform_prob}
 \end{equation}
 
-Ainsi, quand $X(t)$ est continu en probabilité en chaque point $t$ de $S$, à tout $\omega > 0$ correspond $\varepsilon$ ($> 0$), \emph{indépendant de $t$ et $t'$}, pour lequel~\eqref{eqn:fr:chIII:uniform_prob} a lieu, la probabilité étant calculée pour $t$ et $t'$ donnés.
+Ainsi, quand $X(t)$ est continu en probabilité en chaque point $t$ de $S$, à tout $\omega > 0$ correspond $\epsilon$ ($> 0$), \emph{indépendant de $t$ et $t'$}, pour lequel~\eqref{eqn:fr:chIII:uniform_prob} a lieu, la probabilité étant calculée pour $t$ et $t'$ donnés.
 }%
 \enchunk{%
 \topic{Uniform stochastic continuity}\label{sub:chIII:continuite_uniforme_en}
 Consider a random function $Z(t)$ such that for each $t$ the global random element $[X(t)]$ (that is, considered over the set of all trials) belongs to a metric space $\Delta$.
-We shall say that the stochastic continuity of $X(t)$ corresponding to the definition of the distance $([X], [Y])$ in $\Delta$ is uniform on a segment $S$, finite or infinite, of values of $t$, if to every $\omega > 0$ there corresponds $\varepsilon > 0$ such that on $S$
+We shall say that the stochastic continuity of $X(t)$ corresponding to the definition of the distance $([X], [Y])$ in $\Delta$ is uniform on a segment $S$, finite or infinite, of values of $t$, if to every $\omega > 0$ there corresponds $\epsilon > 0$ such that on $S$
 \[
-    |t - t'| < \varepsilon \quad \text{implies} \quad ([X(t)],\,[X(t')]) < \omega.
+    |t - t'| < \epsilon \quad \text{implies} \quad ([X(t)],\,[X(t')]) < \omega.
 \]
 
 A random function $X(t)$ that is uniformly continuous in this sense on $S$ is obviously continuous (in the sense corresponding to $\Delta$) at each point $t$ of $S$.
@@ -406,10 +406,10 @@ Taking in particular the first, there will be a value $\theta > 0$ such that
 \]
 whence
 \begin{equation}
-    \Prob{(X(t), X(t')) > \omega} \leq \omega \quad \text{for } |t - t'| < \varepsilon. \tag{105}\label{eqn:chIII:uniform_prob}
+    \Prob{(X(t), X(t')) > \omega} \leq \omega \quad \text{for } |t - t'| < \epsilon. \tag{105}\label{eqn:chIII:uniform_prob}
 \end{equation}
 
-Thus, when $X(t)$ is continuous in probability at each point $t$ of $S$, to every $\omega > 0$ there corresponds $\varepsilon$ ($> 0$), \emph{independent of $t$ and $t'$}, for which~\eqref{eqn:chIII:uniform_prob} holds, the probability being computed for given $t$ and $t'$.
+Thus, when $X(t)$ is continuous in probability at each point $t$ of $S$, to every $\omega > 0$ there corresponds $\epsilon$ ($> 0$), \emph{independent of $t$ and $t'$}, for which~\eqref{eqn:chIII:uniform_prob} holds, the probability being computed for given $t$ and $t'$.
 }%
 
 % --- Chunk 8: Convergence stochastique d'une suite de fonctions -----------
@@ -511,7 +511,7 @@ Cette substitution est non seulement inutile, mais source de complication en ce 
 
 Cependant, non seulement on a le droit de faire cette substitution, mais on peut même l'étendre au cas des éléments aléatoires de nature quelconque en remplaçant le produit moyen par le \emph{produit scalaire moyen} introduit (p.~\pageref{sub:produit_scalaire}),
 \begin{align}
-    \Gamma(t, t_0) &= \xi X \cdot \xi X_0 \notag \\
+    \Gamma(t, t_0) &= \scalprod{\xi X}{\xi X_0} \notag \\
     &= \tfrac{1}{2}\bigl[\E{(\xi, X)^2} + \E{(\xi, X_0)^2} \notag \\
     &\qquad - \E{(X, X_0)^2}\bigr], \tag{106}\label{eqn:fr:chIII:Gamma_def}
 \end{align}
@@ -524,7 +524,7 @@ Or on a vu (p.~\pageref{par:chIII:mq_bound}) qu'alors si $X(t)$ est continu en m
 Supposons donc $X(t)$ borné en moyenne quadratique pour $t$ voisin de $t_0$.
 Alors pour tout élément certain $\xi$ de $\frfont{D}$, le produit scalaire moyen\footnote{Le texte original porte ici un second appel de note identique à celui de la page précédente~; la note correspondante, reproduite ci-dessus, n'est imprimée qu'une seule fois dans l'original, au bas de la page~301.}
 \begin{align*}
-    \Gamma(t_0, t) &= \Gamma(t, t_0) = \xi X(t_0) \cdot \xi X(t) \\
+    \Gamma(t_0, t) &= \Gamma(t, t_0) = \scalprod{\xi X(t_0)}{\xi X(t)} \\
     &= \tfrac{1}{2}\bigl[\E{(\xi, X(t))^2} + \E{(\xi, X(t_0))^2} \\
     &\qquad - \E{(X(t), X(t_0))^2}\bigr]
 \end{align*}
@@ -574,7 +574,7 @@ This substitution is not only unnecessary but a source of complication as regard
 
 However, not only does one have the right to make this substitution, but one can even extend it to the case of random elements of arbitrary nature by replacing the mean product with the \emph{mean scalar product} introduced (p.~\pageref{sub:produit_scalaire}),
 \begin{align}
-    \Gamma(t, t_0) &= \xi X \cdot \xi X_0 \notag \\
+    \Gamma(t, t_0) &= \scalprod{\xi X}{\xi X_0} \notag \\
     &= \tfrac{1}{2}\bigl[\E{(\xi, X)^2} + \E{(\xi, X_0)^2} \notag \\
     &\qquad - \E{(X, X_0)^2}\bigr], \tag{106}\label{eqn:chIII:Gamma_def}
 \end{align}
@@ -587,7 +587,7 @@ Now we have seen (p.~\pageref{par:chIII:mq_bound_en}) that if $X(t)$ is continuo
 Suppose therefore that $X(t)$ is bounded in mean square for $t$ near $t_0$.
 Then for every certain element $\xi$ of $\frfont{D}$, the mean scalar product\footnote{The original text carries here a second footnote call identical to that on the preceding page; the corresponding note, reproduced above, is printed only once in the original, at the foot of page~301.}
 \begin{align*}
-    \Gamma(t_0, t) &= \Gamma(t, t_0) = \xi X(t_0) \cdot \xi X(t) \\
+    \Gamma(t_0, t) &= \Gamma(t, t_0) = \scalprod{\xi X(t_0)}{\xi X(t)} \\
     &= \tfrac{1}{2}\bigl[\E{(\xi, X(t))^2} + \E{(\xi, X(t_0))^2} \\
     &\qquad - \E{(X(t), X(t_0))^2}\bigr]
 \end{align*}
@@ -783,8 +783,8 @@ En employant les mêmes raisonnements qu'aux pages~\pageref{sub:kolmogorov_formu
 \label{deg:chIII:prob_Gamma_conv}
 Si l'on appelle $\Gamma$ la convergence, dans une épreuve, de $X(t)$ vers l'élément $\xi$ de $\frfont{D}$ quand $t \to t_0$ par valeurs quelconques, on a
 \begin{multline}
-    \Prob{\Gamma} = \lim_{\varepsilon \to 0} \lim_{\tau \to 0} \\
-    \Probbig{(X(t), \xi) < \varepsilon \text{ pour } |t - t_0| < \tau}. \tag{111}\label{eqn:fr:chIII:prob_Gamma_as}
+    \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
+    \Probbig{(X(t), \xi) < \epsilon \text{ pour } |t - t_0| < \tau}. \tag{111}\label{eqn:fr:chIII:prob_Gamma_as}
 \end{multline}
 \end{fredegre}
 
@@ -792,8 +792,8 @@ Si l'on appelle $\Gamma$ la convergence, dans une épreuve, de $X(t)$ vers l'él
 \label{deg:chIII:prob_C_conv}
 Si l'on appelle $C$ la convergence dans une épreuve, de $X(t)$ quand $t \to t_0$, on a, quand l'espace $\frfont{D}$ est métriquement \emph{complet},
 \begin{multline}
-    \Prob{C} = \lim_{\varepsilon \to 0} \lim_{\tau \to 0} \\
-    \Probbig{(X(t), X(t')) < \varepsilon \text{ pour } \left\{\substack{|t - t_0| \\ \text{et} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:fr:chIII:prob_C_complete}
+    \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
+    \Probbig{(X(t), X(t')) < \epsilon \text{ pour } \left\{\substack{|t - t_0| \\ \text{et} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:fr:chIII:prob_C_complete}
 \end{multline}
 où $0 < \tau$.
 \end{fredegre}
@@ -804,7 +804,7 @@ Il en résulte par le même raisonnement qu'à la page~\pageref{sub:intervention
 \label{deg:chIII:as_conv_I}
 Pour que $X(t)$ converge \emph{presque certainement} vers $\xi$ de $\frfont{D}$ quand $t \to t_0$, est que
 \begin{equation}
-    \lim_{\tau \to 0} \Probbig{(X(t), \xi) < \varepsilon \text{ pour } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:fr:chIII:as_conv_I}
+    \lim_{\tau \to 0} \Probbig{(X(t), \xi) < \epsilon \text{ pour } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:fr:chIII:as_conv_I}
 \end{equation}
 \end{fredegre}
 
@@ -812,7 +812,7 @@ Pour que $X(t)$ converge \emph{presque certainement} vers $\xi$ de $\frfont{D}$ 
     Pour que $X(t)$ converge presque certainement dans un espace $\frfont{D}$ métriquement \emph{complet}, quand $t \to t_0$ par valeurs distinctes de $t_0$, est que\footnote{\eqref{eqn:fr:chIII:as_conv_II} est difficile à lire dans le document original; elle pourrait donc comporter une erreur de transcription.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
-\Probbig{(X(t), X(t')) < \varepsilon \text{ pour } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:fr:chIII:as_conv_II}
+\Probbig{(X(t), X(t')) < \epsilon \text{ pour } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:fr:chIII:as_conv_II}
 \end{multline}
 \end{fredegre}
 
@@ -820,9 +820,9 @@ De~\ref{deg:chIII:as_conv_I}, on déduit~:
 
 \begin{fredegre}[I bis]
 \label{deg:chIII:as_cont_I_bis}
-Pour que $X(t)$ soit presque certainement continu pour $t = t_0$, il faut et il suffit que, pour tout $\varepsilon > 0$, on ait
+Pour que $X(t)$ soit presque certainement continu pour $t = t_0$, il faut et il suffit que, pour tout $\epsilon > 0$, on ait
 \begin{equation}
-    \lim_{\tau \to 0} \Probbig{(X(t), X(t_0)) < \varepsilon \text{ pour } |t - t_0| < \tau} = 1. \tag{113\,\textit{bis}}\label{eqn:fr:chIII:as_cont_I_bis}
+    \lim_{\tau \to 0} \Probbig{(X(t), X(t_0)) < \epsilon \text{ pour } |t - t_0| < \tau} = 1. \tag{113\,\textit{bis}}\label{eqn:fr:chIII:as_cont_I_bis}
 \end{equation}
 \end{fredegre}
 
@@ -841,12 +841,12 @@ et
 On a
 \begin{align*}
     P(E) &\geq p(E, \omega) \\
-    &\geq \Probbig{X_0 \in E \text{ et } (X(t), X_0) < \varepsilon_{X_0} \text{ pour } |t - t_0| < \omega} \\
-    &\geq \Prob{X_0 \in E \text{ et } \varepsilon < \varepsilon_{X_0}} \\
-    &\quad + \Probbig{(X(t), X_0) < \varepsilon \text{ pour } |t - t_0| < \omega} - 2.
+    &\geq \Probbig{X_0 \in E \text{ et } (X(t), X_0) < \epsilon_{X_0} \text{ pour } |t - t_0| < \omega} \\
+    &\geq \Prob{X_0 \in E \text{ et } \epsilon < \epsilon_{X_0}} \\
+    &\quad + \Probbig{(X(t), X_0) < \epsilon \text{ pour } |t - t_0| < \omega} - 2.
 \end{align*}
 
-On a déjà vu que le second terme du dernier membre $\to 1$ quand $\varepsilon \to 0$ et d'après~\eqref{eqn:fr:chIII:as_cont_I_bis}, le dernier terme, $\varepsilon$ étant fixé, tend vers~$1$ quand $\omega \to 0$.
+On a déjà vu que le second terme du dernier membre $\to 1$ quand $\epsilon \to 0$ et d'après~\eqref{eqn:fr:chIII:as_cont_I_bis}, le dernier terme, $\epsilon$ étant fixé, tend vers~$1$ quand $\omega \to 0$.
 Donc, si $P(h)$ est continu pour $h = E$, on aura
 \begin{equation}
     P(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:fr:chIII:P_limit_p}
@@ -856,9 +856,9 @@ C'est une généralisation du résultat de la page~\pageref{sub:prob_implies_leg
 Pour la réciproque, nous aurons à supposer comme à la page~\pageref{sub:separable} que l'espace $\frfont{D}$ est \emph{séparable}.
 Alors supposons vérifiée~\eqref{eqn:fr:chIII:P_limit_p} quand $P(h)$ est continu pour $h = E$.
 
-En donnant à $\varepsilon_q$, $V_1^q$, $V_2^q$, \ldots les mêmes significations que page~\pageref{sub:separable}, pour le cas où $P(E) = \Prob{X_0 \in E}$, on aura
+En donnant à $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots les mêmes significations que page~\pageref{sub:separable}, pour le cas où $P(E) = \Prob{X_0 \in E}$, on aura
 \begin{align*}
-    1 &\geq \Probbig{(X(t), X_0) \leq 2\varepsilon_q \text{ pour } |t - t_0| < \omega} \\
+    1 &\geq \Probbig{(X(t), X_0) \leq 2\epsilon_q \text{ pour } |t - t_0| < \omega} \\
     &\geq \text{Prob}\bigl\{\{X(t) \in V_1^q \text{ pour } |t - t_0| < \omega\} \text{ ou } \ldots \\
     &\hphantom{{}\geq \text{Prob}\bigl\{}\text{ou } \{X(t) \in V_r^q \text{ pour } |t - t_0| < \omega\}\bigr\} \\
     &\geq \Probbig{X(t) \in V_1^q \text{ pour } |t - t_0| < \omega} + \ldots \\
@@ -873,11 +873,11 @@ On suppose $P(h)$ continu pour $h$ identique à l'un quelconque des $V_i^q$, le 
 quand $\omega \to 0$.
 Comme le dernier terme est pour $r$ assez grand aussi voisin de~$1$ que l'on veut, on voit finalement qu'on a
 \[
-    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq 2\varepsilon_q \text{ pour } |t - t_0| < \omega} = 1,
+    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq 2\epsilon_q \text{ pour } |t - t_0| < \omega} = 1,
 \]
-et en prenant $2\varepsilon_q < \varepsilon$
+et en prenant $2\epsilon_q < \epsilon$
 \[
-    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq \varepsilon \text{ pour } |t - t_0| < \omega} = 1,
+    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq \epsilon \text{ pour } |t - t_0| < \omega} = 1,
 \]
 c'est-à-dire d'après~\eqref{eqn:fr:chIII:as_cont_I_bis} que $X(t)$ est presque certainement continu pour $t = t_0$.
 
@@ -902,8 +902,8 @@ Using the same arguments as on pages~\pageref{sub:kolmogorov_formula_en} to~\pag
 \label{deg:chIII:prob_Gamma_conv_en}
 If $\Gamma$ denotes convergence, in a trial, of $X(t)$ towards the element $\xi$ of $\frfont{D}$ as $t \to t_0$ through arbitrary values, then
 \begin{multline}
-    \Prob{\Gamma} = \lim_{\varepsilon \to 0} \lim_{\tau \to 0} \\
-    \Probbig{(X(t), \xi) < \varepsilon \text{ for } |t - t_0| < \tau}. \tag{111}\label{eqn:chIII:prob_Gamma_as}
+    \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
+    \Probbig{(X(t), \xi) < \epsilon \text{ for } |t - t_0| < \tau}. \tag{111}\label{eqn:chIII:prob_Gamma_as}
 \end{multline}
 \end{fredegre}
 
@@ -911,8 +911,8 @@ If $\Gamma$ denotes convergence, in a trial, of $X(t)$ towards the element $\xi$
 \label{deg:chIII:prob_C_conv_en}
 If $C$ denotes convergence, in a trial, of $X(t)$ as $t \to t_0$, then, when the space $\frfont{D}$ is metrically \emph{complete},
 \begin{multline}
-    \Prob{C} = \lim_{\varepsilon \to 0} \lim_{\tau \to 0} \\
-    \Probbig{(X(t), X(t')) < \varepsilon \text{ for } \left\{\substack{|t - t_0| \\ \text{and} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:chIII:prob_C_complete}
+    \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
+    \Probbig{(X(t), X(t')) < \epsilon \text{ for } \left\{\substack{|t - t_0| \\ \text{and} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:chIII:prob_C_complete}
 \end{multline}
 where $0 < \tau$.
 \end{fredegre}
@@ -923,7 +923,7 @@ It follows, by the same argument as on page~\pageref{sub:intervention_limite_en}
 \label{deg:chIII:as_conv_I_en}
 For $X(t)$ to converge \emph{almost surely} towards $\xi$ in $\frfont{D}$ as $t \to t_0$, is that
 \begin{equation}
-    \lim_{\tau \to 0} \Probbig{(X(t), \xi) < \varepsilon \text{ for } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:chIII:as_conv_I}
+    \lim_{\tau \to 0} \Probbig{(X(t), \xi) < \epsilon \text{ for } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:chIII:as_conv_I}
 \end{equation}
 \end{fredegre}
 
@@ -932,7 +932,7 @@ For $X(t)$ to converge \emph{almost surely} towards $\xi$ in $\frfont{D}$ as $t 
 For $X(t)$ to converge almost surely in a metrically \emph{complete} space $\frfont{D}$, as $t \to t_0$ through values distinct from $t_0$, is that\footnote{\eqref{eqn:chIII:as_conv_II} is difficult to read in the original document and may therefore contain a transcription error.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
-\Probbig{(X(t), X(t')) < \varepsilon \text{ for } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:chIII:as_conv_II}
+\Probbig{(X(t), X(t')) < \epsilon \text{ for } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:chIII:as_conv_II}
 \end{multline}
 \end{fredegre}
 
@@ -940,9 +940,9 @@ From~\ref{deg:chIII:as_conv_I_en}, one deduces:
 
 \begin{fredegre}[I bis]
 \label{deg:chIII:as_cont_I_bis_en}
-For $X(t)$ to be almost surely continuous at $t = t_0$, it is necessary and sufficient that, for every $\varepsilon > 0$,
+For $X(t)$ to be almost surely continuous at $t = t_0$, it is necessary and sufficient that, for every $\epsilon > 0$,
 \begin{equation}
-    \lim_{\tau \to 0} \Probbig{(X(t), X(t_0)) < \varepsilon \text{ for } |t - t_0| < \tau} = 1. \tag{113\,\textit{bis}}\label{eqn:chIII:as_cont_I_bis}
+    \lim_{\tau \to 0} \Probbig{(X(t), X(t_0)) < \epsilon \text{ for } |t - t_0| < \tau} = 1. \tag{113\,\textit{bis}}\label{eqn:chIII:as_cont_I_bis}
 \end{equation}
 \end{fredegre}
 
@@ -961,12 +961,12 @@ Let us study the behavior of $p(E, \omega)$ when $X(t)$ is almost surely continu
 One has
 \begin{align*}
     P(E) &\geq p(E, \omega) \\
-    &\geq \Probbig{X_0 \in E \text{ and } (X(t), X_0) < \varepsilon_{X_0} \text{ for } |t - t_0| < \omega} \\
-    &\geq \Prob{X_0 \in E \text{ and } \varepsilon < \varepsilon_{X_0}} \\
-    &\quad + \Probbig{(X(t), X_0) < \varepsilon \text{ for } |t - t_0| < \omega} - 2.
+    &\geq \Probbig{X_0 \in E \text{ and } (X(t), X_0) < \epsilon_{X_0} \text{ for } |t - t_0| < \omega} \\
+    &\geq \Prob{X_0 \in E \text{ and } \epsilon < \epsilon_{X_0}} \\
+    &\quad + \Probbig{(X(t), X_0) < \epsilon \text{ for } |t - t_0| < \omega} - 2.
 \end{align*}
 
-We have already seen that the second term of the last expression $\to 1$ as $\varepsilon \to 0$, and by~\eqref{eqn:chIII:as_cont_I_bis} the last term, for fixed $\varepsilon$, tends to~$1$ as $\omega \to 0$.
+We have already seen that the second term of the last expression $\to 1$ as $\epsilon \to 0$, and by~\eqref{eqn:chIII:as_cont_I_bis} the last term, for fixed $\epsilon$, tends to~$1$ as $\omega \to 0$.
 Therefore, if $P(h)$ is continuous at $h = E$, one will have
 \begin{equation}
     P(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:chIII:P_limit_p}
@@ -976,9 +976,9 @@ This is a generalization of the result on page~\pageref{sub:prob_implies_legal_e
 For the converse, we shall need to assume, as on page~\pageref{sub:separable_en}, that the space $\frfont{D}$ is \emph{separable}.
 Then suppose that~\eqref{eqn:chIII:P_limit_p} holds whenever $P(h)$ is continuous at $h = E$.
 
-Giving $\varepsilon_q$, $V_1^q$, $V_2^q$, \ldots the same meanings as on page~\pageref{sub:separable_en}, for the case where $P(E) = \Prob{X_0 \in E}$, one will have
+Giving $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots the same meanings as on page~\pageref{sub:separable_en}, for the case where $P(E) = \Prob{X_0 \in E}$, one will have
 \begin{align*}
-    1 &\geq \Probbig{(X(t), X_0) \leq 2\varepsilon_q \text{ for } |t - t_0| < \omega} \\
+    1 &\geq \Probbig{(X(t), X_0) \leq 2\epsilon_q \text{ for } |t - t_0| < \omega} \\
     &\geq \text{Prob}\bigl\{\{X(t) \in V_1^q \text{ for } |t - t_0| < \omega\} \text{ or } \ldots \\
     &\hphantom{{}\geq \text{Prob}\bigl\{}\text{or } \{X(t) \in V_r^q \text{ for } |t - t_0| < \omega\}\bigr\} \\
     &\geq \Probbig{X(t) \in V_1^q \text{ for } |t - t_0| < \omega} + \ldots \\
@@ -993,11 +993,11 @@ Assuming $P(h)$ continuous at $h$ equal to any of the $V_i^q$, the last expressi
 as $\omega \to 0$.
 Since for $r$ large enough this last term is as close to~$1$ as desired, one finally sees that
 \[
-    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq 2\varepsilon_q \text{ for } |t - t_0| < \omega} = 1,
+    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq 2\epsilon_q \text{ for } |t - t_0| < \omega} = 1,
 \]
-and taking $2\varepsilon_q < \varepsilon$
+and taking $2\epsilon_q < \epsilon$
 \[
-    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq \varepsilon \text{ for } |t - t_0| < \omega} = 1,
+    \lim_{\omega \to 0} \Probbig{(X(t), X(t_0)) \leq \epsilon \text{ for } |t - t_0| < \omega} = 1,
 \]
 that is, by~\eqref{eqn:chIII:as_cont_I_bis}, that $X(t)$ is almost surely continuous at $t = t_0$.
 

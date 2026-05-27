@@ -16,7 +16,7 @@ Tracks the implicit notation deltas between Fréchet's 1948 original and the Eng
 | Binomial coefficient | `C_{2r}^{s}` | *Not* modernized to `\binom{2r}{s}`. Use `\binomf{}{}` macro. |
 | Probability of a probabilizable set | `p(e)` | Kept. |
 | Distribution function (real case) | `F(x)` | Standard. |
-| Scalar product of YZ and YT | `YZ \cdot YT` | Math-mode with `\cdot`; *not* `\text{YZ.YT}` or bare `YZ.YT` in prose. |
+| Scalar product of two "vectors" | `\scalprod{YZ}{YT}` → `YZ \cdot YT` | Use the `\scalprod{a}{b}` macro (renders `a \cdot b`); centralizes the notation. *Not* bare `YZ \cdot YT`, `\text{YZ.YT}`, or `YZ.YT`. |
 
 ### Typical positions — two distinct symbols
 
@@ -115,6 +115,8 @@ Baked into `paperstyle.sty` as centralized macros, enabling single-point control
 7. **`\Prob{...}` for probability.** Renders as `\text{Prob}\left\{...\right\}`, matching Fréchet's style.
 8. **Page-reference policy.** `\pageref{}` for self-references; raw page numbers for pointers into the original journal.
 9. **Convergence symbols (Ch. II).** Use the macros from `probmath.sty` (`\asto`, `\pto`, `\dto`) when Chapter II is translated.
+10. **`\scalprod{a}{b}` for the generalized scalar product.** Renders as `a \cdot b`. Centralizes the scalar-product notation (Ch. I global elements: `\scalprod{YZ}{YT}`; Ch. III random functions: `\scalprod{\xi X}{\xi X_0}`) in one place so it can be changed if desired.
+11. **`\epsilon` redefined to `\varepsilon`.** Author input style: write `\epsilon` in the source; `paperstyle.sty` makes it render as `\varepsilon`. The whole paper uses `\epsilon` in the source.
 
 ## Project macros
 
@@ -128,6 +130,8 @@ Defined in `paperstyle.sty`. Centralize notation decisions so changes can be mad
 \newcommand{\typpos}[1]{\overline{#1}}       % Mean position (single overline)
 \newcommand{\eqipos}[1]{...}                 % Equiprobable position (double overline)
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}  % Probability
+\newcommand{\scalprod}[2]{#1 \cdot #2}       % Generalized scalar product a . b
+\renewcommand{\epsilon}{\varepsilon}         % author style: \epsilon -> \varepsilon
 ```
 
 **Usage examples:**
@@ -137,4 +141,5 @@ Defined in `paperstyle.sty`. Centralize notation decisions so changes can be mad
 - Script letters: `\frfont{D}` → 𝒟
 - Mean position: `\typpos{X}` → X̄
 - Equiprobable position: `\eqipos{X}` → X̄̄ (double overline)
-- Scalar product: `YZ \cdot YT`
+- Scalar product: `\scalprod{YZ}{YT}` → YZ · YT
+- Epsilon: write `\epsilon` in source → renders as `\varepsilon` (ε)

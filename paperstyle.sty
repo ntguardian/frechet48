@@ -101,6 +101,13 @@
   \overline{\copy0}%
 }
 
+% Generalized scalar product of two "vectors" (e.g. YZ . YT, or \xi X . \xi X_0).
+% A macro so the notation (currently a \cdot b) can be changed in one place.
+\newcommand{\scalprod}[2]{#1 \cdot #2}
+
+% Author input style: write \epsilon in the source; it renders as \varepsilon.
+\renewcommand{\epsilon}{\varepsilon}
+
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
 
