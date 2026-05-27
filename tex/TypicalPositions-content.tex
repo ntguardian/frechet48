@@ -47,7 +47,10 @@ Soient $a$, $b$ deux éléments certains de $\frfont{D}$ l'un, $a$, qu'on fera v
 Désignons par $X_n^b$ un élément identique à X quand $\dist{b}{X} \leq n$ et à $b$ dans le cas contraire.
 On a
 \begin{equation*}
-    \dist{X_n^b}{a} = \begin{cases} \dist{X}{a} & \text{dans le premier cas,} \\ \dist{a}{b} & \text{dans le second cas.} \end{cases} \tag{20}\label{eqn:fr:truncateddist}
+    \dist{X_n^b}{a} = \begin{cases}
+        \dist{X}{a}, & \dist{b}{X} \leq n, \\
+        \dist{a}{b}, & \dist{b}{X}>n.
+    \end{cases} \tag{20}\label{eqn:fr:truncateddist}
 \end{equation*}
 D'ailleurs dans le premier cas
 \[
@@ -80,8 +83,8 @@ Let \( a \), \( b \) be two certain elements of \( \frfont{D} \), one, \( a \), 
 Let \( X_n^b \) be an element identical to \( X \) when \( \dist{b}{X} \leq n \) and equal to \( b \) in the contrary case.  We have
 \begin{equation*}
     \dist{X_n^b}{a} = \begin{cases}
-        \dist{X}{a} & \text{in the first case,} \\
-        \dist{a}{b} & \text{in the second case.}
+        \dist{X}{a}, & \dist{b}{X} \leq n, \\
+        \dist{a}{b}, & \dist{b}{X}>n.
     \end{cases} \tag{20}\label{eqn:truncateddist}
 \end{equation*}
 Moreover, in the first case,

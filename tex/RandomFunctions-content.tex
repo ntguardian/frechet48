@@ -336,7 +336,7 @@ However, one can retain something of classical uniform continuity, in the form t
 Considérons une fonction aléatoire $Z(t)$, telle que pour chaque $t$ l'élément aléatoire global $\glob{X(t)}$ (c'est-à-dire considéré dans l'ensemble des épreuves) appartienne à un espace distancié $\Delta$.
 Nous dirons que la continuité stochastique de $X(t)$ correspondant à la définition de la distance $\dist{\glob{X}}{\glob{Y}}$ dans $\Delta$ est uniforme sur un segment $S$, fini ou infini, de valeurs de $t$ si à tout $\omega > 0$ correspond $\epsilon > 0$, tel que sur $S$
 \[
-    |t - t'| < \epsilon \quad \text{entraîne} \quad (\glob{X(t)},\,\glob{X(t')}) < \omega.
+    |t - t'| < \epsilon \implies(\glob{X(t)},\,\glob{X(t')}) < \omega.
 \]
 
 Une fonction aléatoire $X(t)$ continue uniformément en ce sens sur $S$ est évidemment continue (au sens correspondant à $\Delta$) en chaque point $t$ de $S$.
@@ -376,7 +376,7 @@ Ainsi, quand $X(t)$ est continu en probabilité en chaque point $t$ de $S$, à t
 Consider a random function $Z(t)$ such that for each $t$ the global random element $\glob{X(t)}$ (that is, considered over the set of all trials) belongs to a metric space $\Delta$.
 We shall say that the stochastic continuity of $X(t)$ corresponding to the definition of the distance $\dist{\glob{X}}{\glob{Y}}$ in $\Delta$ is uniform on a segment $S$, finite or infinite, of values of $t$, if to every $\omega > 0$ there corresponds $\epsilon > 0$ such that on $S$
 \[
-    |t - t'| < \epsilon \quad \text{implies} \quad (\glob{X(t)},\,\glob{X(t')}) < \omega.
+    |t - t'| < \epsilon \implies (\glob{X(t)},\,\glob{X(t')}) < \omega.
 \]
 
 A random function $X(t)$ that is uniformly continuous in this sense on $S$ is obviously continuous (in the sense corresponding to $\Delta$) at each point $t$ of $S$.
@@ -884,10 +884,9 @@ et en prenant $2\epsilon_q < \epsilon$
 c'est-à-dire d'après~\eqref{eqn:fr:chIII:as_cont_I_bis} que $X(t)$ est presque certainement continu pour $t = t_0$.
 
 En résumé, si $X(t)$ est, pour chaque valeur de $t$, choisi au hasard dans un espace distancié séparable $\frfont{D}$ et si dans chaque épreuve $X(t)$ est déterminé pour toutes les valeurs de $t$ appartenant à un voisinage fixe de $t_0$, alors pour que $X(t)$ soit \emph{presque certainement} continu pour $t = t_0$, \emph{il faut et il suffit que l'on ait}
-\begin{multline}
-    \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{X(t) \in E, \\
-    \text{à la fois pour toutes les valeurs de } t \text{ telles que } |t - t_0| < \omega} \tag{116}\label{eqn:fr:chIII:as_cont_summary}
-\end{multline}
+\begin{align*}
+    \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{\bigcap_{t: \left| t - t_0 \right| < \omega }\{X(t) \in E\}} \tag{116}\label{eqn:fr:chIII:as_cont_summary}
+\end{align*}
 pourvu que le premier membre soit une fonction d'ensemble $P(h)$ continue pour $h = E$.
 }%
 \enchunk{%
@@ -1002,10 +1001,9 @@ and taking $2\epsilon_q < \epsilon$
 that is, by~\eqref{eqn:chIII:as_cont_I_bis}, that $X(t)$ is almost surely continuous at $t = t_0$.
 
 In summary, if $X(t)$ is, for each value of $t$, chosen at random in a separable metric space $\frfont{D}$, and if in each trial $X(t)$ is determined for all values of $t$ belonging to a fixed neighborhood of $t_0$, then for $X(t)$ to be \emph{almost surely} continuous at $t = t_0$, \emph{it is necessary and sufficient that}
-\begin{multline}
-    \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{X(t) \in E, \\
-    \text{simultaneously for all values of } t \text{ such that } |t - t_0| < \omega} \tag{116}\label{eqn:chIII:as_cont_summary}
-\end{multline}
+\begin{align*}
+    \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{\bigcap_{t: \left| t - t_0 \right| < \omega }\{X(t) \in E\}} \tag{116}\label{eqn:chIII:as_cont_summary}
+\end{align*}
 provided that the left-hand side is a set function $P(h)$ continuous at $h = E$.
 }%
 
