@@ -1502,7 +1502,7 @@ the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \
 \topic{Cas de $\frfont{B}_2$}
 Considérons le cas particulier où à chaque épreuve Y, Z, T appartiennent à $\frfont{B}_2$.
 Dans ce cas, on peut préciser la signification géométrique de l'égalité $\varrho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \textit{dans l'espace distancié} $\frfont{D}$.
-Quand $\varrho = \theta \equiv \pm 1$, (55) devient
+Quand $\varrho = \theta \equiv \pm 1$, \eqref{eqn:fr:linearitycoeff} devient
 \begin{equation*}
     \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:fr:distexpansion}
 \end{equation*}
@@ -1515,7 +1515,7 @@ Or
 \[
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
+d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~\eqref{eqn:fr:distexpansionbounds} ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{multline*}
     -2\E{\dist{Y}{Z}\dist{Y}{T}}
     \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - \E{\dist{Z}{T}^2} \\
@@ -1636,7 +1636,7 @@ Now
 \[
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-so squaring and taking means,\footnote{Fréchet's original text has $\dist{Y}{Z}\dist{Z}{T}$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $\dist{Z}{T}^2$ yields the product $\dist{Y}{Z}\dist{Y}{T}$.}
+so squaring and taking means,\footnote{Fréchet's original text has $\dist{Y}{Z}\dist{Z}{T}$ in the bracketed product at~\eqref{eqn:distexpansionbounds}; this is evidently a typographical error, since the triangle-inequality expansion of $\dist{Z}{T}^2$ yields the product $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{multline*}
     -2\E{[\dist{Y}{Z}][\dist{Y}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
     - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
