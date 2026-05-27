@@ -166,7 +166,7 @@ in a space $\frfont{B}_k$ of random elements bounded in mean of order $k$.
 
 \medskip\noindent\textbf{Application.} ---
 Suppose we take $([Z], [Y]) = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
-If $Y$ and the $Y_n$ are each bounded in mean of order $k$, and if $Y_n$ has a typical position $\gamma_n$ of order $k$, then by the foregoing, when $Y_n$ converges towards $Y$ in m.o.~$k$ (abbreviating: in mean of order $k$) and if there exists a subsequence $\sigma$ extracted from the $\gamma_n$ that converges: 1° $Y$ will also have at least one typical position of order $k$; 2° the limit of $\sigma$ will be a typical position of order $k$ of $Y$.
+If $Y$ and the $Y_n$ are each bounded in mean of order $k$, and if $Y_n$ has a typical position $\gamma_n$ of order $k$, then by the foregoing, when $Y_n$ converges towards $Y$ in m.\,o.\,$k$ (abbreviating: in mean of order $k$) and if there exists a subsequence $\sigma$ extracted from the $\gamma_n$ that converges: 1° $Y$ will also have at least one typical position of order $k$; 2° the limit of $\sigma$ will be a typical position of order $k$ of $Y$.
 The interest of this application concerns naturally above all the cases $k = 1$ or $2$.
 
 \medskip\noindent\textbf{Cartesian space.} ---
@@ -182,7 +182,7 @@ whence
     &\leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \\
     &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
 \end{align*}
-Therefore the \textit{necessary and sufficient condition} for $Z$ to converge in m.o.~$k$ towards $Y$ is that \textit{each coordinate} of $Z$ converge in m.o.~$k$ towards the corresponding coordinate of $Y$.
+Therefore the \textit{necessary and sufficient condition} for $Z$ to converge in m.\,o.\,$k$ towards $Y$ is that \textit{each coordinate} of $Z$ converge in m.\,o.\,$k$ towards the corresponding coordinate of $Y$.
 However, the second-to-last inequality, being a consequence of~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, is established only for $\frac{k}{2} \geq 1$.
 The above conclusion is therefore proved only for $k \geq 2$.
 }%
@@ -719,7 +719,7 @@ But the converse is not true in general.
 One could show that it holds when the $Y_n$ are \textit{equally bounded}, but we shall prove it below, on page~\pageref{sub:equal_summability}, in the more general case where the $Y_n$ are \textit{equally summable} of order $k$.
 
 \medskip
-\textbf{II.} If $Y_n$ converges in m.o.~$k$ towards $Y$, it follows from inequality~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, or here
+\textbf{II.} If $Y_n$ converges in m.\,o.\,$k$ towards $Y$, it follows from inequality~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, or here
 \[
     \sqrt[k]{\E{(Y_n, Y_p)^k}} \leq \sqrt[k]{\E{(Y_n, Y)^k}} + \sqrt[k]{\E{(Y_p, Y)^k}},
 \]
@@ -731,14 +731,14 @@ or equivalently
 \begin{equation*}
     \lim_{\frac{1}{n}+\frac{1}{p} \to 0} \sqrt[k]{\E{(Y_n, Y_p)^k}} = 0. \tag{74}\label{eqn:cauchymoyk}
 \end{equation*}
-This is a generalization of the Cauchy criterion, a necessary condition for convergence of $Y_n$ in m.o.~$k$.
+This is a generalization of the Cauchy criterion, a necessary condition for convergence of $Y_n$ in m.\,o.\,$k$.
 Let us show that this condition is also sufficient.
 When this condition holds, it follows from the Bienaymé inequality
 \[
     \Prob{(Y_n, Y_m) > \varepsilon} \leq \frac{\E{(Y_n, Y_m)^k}}{\varepsilon^k}
 \]
 that Slutsky's condition is satisfied, and hence that, if $\frfont{D}$ is complete, $Y_n$ converges in probability towards a random element $Y$.
-It remains to prove that its convergence towards $Y$ also holds in m.o.~$k$.\footnote{If a sequence $V_1, V_2, \ldots$ converges in probability towards $V$, or even almost surely (see p.~\pageref{sub:almost_sure_convergence_en}), towards $V$, it does not necessarily converge in m.o.~$k$. This is seen by taking, for example, $V$ to be a random number that is finite in every trial but unbounded, and even such that $\E{|V|^k}$ is infinite, and $V_n = \frac{V}{n}$.}
+It remains to prove that its convergence towards $Y$ also holds in m.\,o.\,$k$.\footnote{If a sequence $V_1, V_2, \ldots$ converges in probability towards $V$, or even almost surely (see p.~\pageref{sub:almost_sure_convergence_en}), towards $V$, it does not necessarily converge in m.\,o.\,$k$. This is seen by taking, for example, $V$ to be a random number that is finite in every trial but unbounded, and even such that $\E{|V|^k}$ is infinite, and $V_n = \frac{V}{n}$.}
 This proposition is already known when the $Y_n$ are numbers.
 The proof given for this case by Paul Lévy \parencite[pp.~56--57]{levy37} can even, with suitable modifications, lend itself to a threefold generalization of a preliminary lemma of the same author, in the following form.
 
@@ -1496,7 +1496,7 @@ Ainsi $P(f_2) = 0$ et par suite $P(h)$ est continu sur $U - U_1$.
 
 En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \textit{distancié séparable}, la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ en \textit{probabilité} est que, pour tout ensemble $E$ pour lequel $P(h)$ est continu, on ait $P(E) = \lim_{n \to \infty} p_n(E, E)$, c'est-à-dire
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{$86^{\mathrm{bis}}$}\label{eqn:fr:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
 
 \topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
@@ -1684,7 +1684,7 @@ Thus $P(f_2) = 0$, and consequently $P(h)$ is continuous on $U - U_1$.
 
 In summary, if $X$ and $X_n$ are chosen at random in a \textit{separable metric} space, the \textit{necessary and sufficient condition} for $X_n \to X$ in \textit{probability} is that, for every set $E$ for which $P(h)$ is continuous, $P(E) = \lim_{n \to \infty} p_n(E, E)$, that is,
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{$86^{\mathrm{bis}}$}\label{eqn:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
 \end{equation*}
 
 \topic{Condition for probability convergence of $X_n$}\label{sub:condition_prob_conv_xn_en}
@@ -1822,7 +1822,7 @@ et, par suite,
 \]
 et
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\textit{bis}}\label{eqn:fr:kolmogorovbis}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\,\textit{bis}}\label{eqn:fr:kolmogorovbis}
 \end{equation*}
 qui, dans le cas des nombres aléatoires, est la forme donnée à sa formule par Kolmogoroff.
 
@@ -1869,7 +1869,7 @@ Alors
 \end{gather*}
 d'où
 \begin{equation*}
-    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\textit{ter}}\label{eqn:fr:kolmogorovter}
+    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\,\textit{ter}}\label{eqn:fr:kolmogorovter}
 \end{equation*}
 
 Quand $X_n \to X$ presque certainement, on a $1 = \Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$.
@@ -1964,7 +1964,7 @@ and consequently
 \]
 and
 \begin{equation*}
-    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\textit{bis}}\label{eqn:kolmogorovbis}
+    \Prob{C} = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{H_{n,m}(\varepsilon)} \Bigr] \Bigr\} \tag{88\,\textit{bis}}\label{eqn:kolmogorovbis}
 \end{equation*}
 which, in the case of random numbers, is the form given to his formula by Kolmogorov.
 
@@ -2011,7 +2011,7 @@ Then
 \end{gather*}
 whence
 \begin{equation*}
-    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\textit{ter}}\label{eqn:kolmogorovter}
+    \Gamma = \lim_{\varepsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Gamma_{n,m}(\varepsilon) \Bigr] \Bigr\}. \tag{88\,\textit{ter}}\label{eqn:kolmogorovter}
 \end{equation*}
 
 When $X_n \to X$ almost surely, $1 = \Gamma = \lim_{\varepsilon \to 0} \Gamma(\varepsilon)$.
@@ -2099,7 +2099,7 @@ Dès lors, on voit comme plus haut que, si $P(h)$ est continu pour $h = E$, on a
 ou
 \begin{multline*}
     \Prob{X \in E} = \\
-    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\textit{bis}}\label{eqn:fr:psilimitexplicit}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\,\textit{bis}}\label{eqn:fr:psilimitexplicit}
 \end{multline*}
 
 Pour démontrer la réciproque, nous allons, comme pour la réciproque de la page~\pageref{sub:condition_prob_conv_to_X}, nous limiter au cas où l'espace distancié $\frfont{D}$ (où sont pris au hasard $X$ et $X_n$) est aussi \textit{séparable}.
@@ -2164,7 +2164,7 @@ On a
 \end{align*}
 ou avec les notations précédentes,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\textit{ter}}\label{eqn:fr:psiboundchain}
+    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:fr:psiboundchain}
 \end{equation*}
 
 On a supposé que $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ si $\bar{\omega}(h)$ est continu pour $h = E$, quand $n \to \infty$, de quelque façon que varie $r$ entier $\geq 0$.
@@ -2263,7 +2263,7 @@ Accordingly, one sees as above that, if $P(h)$ is continuous for $h = E$,
 or
 \begin{multline*}
     \Prob{X \in E} = \\
-    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\textit{bis}}\label{eqn:psilimitexplicit}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Prob{X \in E, X_n \in E, \ldots, X_{n+r} \in E}. \tag{99\,\textit{bis}}\label{eqn:psilimitexplicit}
 \end{multline*}
 
 To prove the converse, we shall, as for the converse on page~\pageref{sub:condition_prob_conv_to_X_en}, restrict to the case where the metric space $\frfont{D}$ (in which $X$ and the $X_n$ are chosen at random) is also \textit{separable}.
@@ -2328,7 +2328,7 @@ We have
 \end{align*}
 or, with the preceding notation,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\textit{ter}}\label{eqn:psiboundchain}
+    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:psiboundchain}
 \end{equation*}
 
 We have assumed that $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ if $\bar{\omega}(h)$ is continuous for $h = E$, as $n \to \infty$, however $r$ varies as a nonneg\-ative integer.
