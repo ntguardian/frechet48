@@ -636,8 +636,10 @@ On a, d'après~\eqref{eqn:fr:triineqrv},
 \]
 d'où
 \begin{align*}
-    \E{\dist{X}{Y}^2} &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} + 2\E{\dist{X}{Z}\dist{Y}{Z}} \\
-                          &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} + 2\sqrt{\E{\dist{X}{Z}^2} \E{\dist{Y}{Z}^2}},
+    \E{\dist{X}{Y}^2} &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} \\
+                      & + 2\E{\dist{X}{Z}\dist{Y}{Z}} \\
+                      &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} \\
+                      & + 2\sqrt{\E{\dist{X}{Z}^2}\E{\dist{Y}{Z}^2}},
 \end{align*}
 en vertu de l'inégalité de Schwarz.
 Par conséquent
@@ -667,10 +669,10 @@ d'où
                            &\leq \sum_s \binomf{2r}{s} \sqrt{\E{T^{2s}} \cdot \E{W^{4r-2s}}}.
 \end{align*}
 Or on sait que
-\[
-    \sqrt[2s]{\E{T^{2s}}} \leq \sqrt[4r]{\E{T^{4r}}} = \alpha, \quad
-    \sqrt[4r-2s]{\E{W^{4r-2s}}} \leq \sqrt[4r]{\E{W^{4r}}} = \beta,
-\]
+\begin{align*}
+    \sqrt[2s]{\E{T^{2s}}} \le \sqrt[4r]{\E{T^{4r}}} &=\alpha, \\
+    \sqrt[4r-2s]{\E{W^{4r-2s}}} \le \sqrt[4r]{\E{W^{4r}}} &=\beta
+\end{align*}
 d'où
 \[
     \E{U^{2r}} \leq \sum_s \binomf{2r}{s} \sqrt{\alpha^{2s} \beta^{4r-2s}} = \sum_s \binomf{2r}{s} \alpha^s \beta^{2r-s} = (\alpha + \beta)^{2r}.
@@ -785,8 +787,10 @@ From \eqref{eqn:triineqrv}, we have
 \]
 hence
 \begin{align*}
-    \E{\dist{X}{Y}^2} &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} + 2\E{\dist{X}{Z}\dist{Y}{Z}} \\
-                     &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} + 2\sqrt{\E{\dist{X}{Z}^2}\E{\dist{Y}{Z}^2}},
+    \E{\dist{X}{Y}^2} &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} \\
+                      & + 2\E{\dist{X}{Z}\dist{Y}{Z}} \\
+                      &\leq \E{\dist{X}{Z}^2} + \E{\dist{Y}{Z}^2} \\
+                      & + 2\sqrt{\E{\dist{X}{Z}^2}\E{\dist{Y}{Z}^2}},
 \end{align*}
 by virtue of Schwarz's inequality.
 Consequently,  
@@ -819,10 +823,10 @@ hence
                      & \le \sum_{s} \binomf{2r}{s}\sqrt{\E{T^{2s}}\E{W^{4r-2s}}} 
 .\end{align*}
 However, it is known that
-\[
-    \sqrt[2s]{\E{T^{2s}}} \le \sqrt[4r]{\E{T^{4r}}} =\alpha,\quad
-    \sqrt[4r-2s]{\E{W^{4r-2s}}} \le \sqrt[4r]{\E{W^{4r}}} =\beta
-\] 
+\begin{align*}
+    \sqrt[2s]{\E{T^{2s}}} \le \sqrt[4r]{\E{T^{4r}}} &=\alpha, \\
+    \sqrt[4r-2s]{\E{W^{4r-2s}}} \le \sqrt[4r]{\E{W^{4r}}} &=\beta
+\end{align*}
 hence
 \[
 \E{U^{2r}}\le \sum_{s} \binomf{2r}{s}\sqrt{\alpha ^{2s}\beta ^{4r-2s}} =\sum_{s}

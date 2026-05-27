@@ -551,14 +551,16 @@ Dès lors
     + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 D'où, en vertu de l'inégalité de Schwarz,
-\[
-    2\left|\Gamma(t, t_0) - \Gamma(t_0, t_0)\right| \leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + \E{\dist{X}{X_0}^2}.
-\]
+\begin{align*}
+    2\left|\Gamma(t, t_0) - \Gamma(t_0, t_0)\right| \leq & 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
+                                                         &+ \E{\dist{X}{X_0}^2}.
+\end{align*}
 Quand $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tend vers zéro et par suite $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ si $X(t_0)$ est borné en m.\,q.
 De même
 \begin{align*}
     2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
-    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
+    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
+    &+ 2\E{\dist{X}{X_0}^2}
 \end{align*}
 et quand $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
 
@@ -614,14 +616,16 @@ Then
     + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 Hence, by Schwarz's inequality,
-\[
-    2\left|\Gamma(t, t_0) - \Gamma(t_0, t_0)\right| \leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + \E{\dist{X}{X_0}^2}.
-\]
+\begin{align*}
+    2\left|\Gamma(t, t_0) - \Gamma(t_0, t_0)\right| \leq & 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
+                                                         &+ \E{\dist{X}{X_0}^2}.
+\end{align*}
 As $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tends to zero and consequently $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ if $X(t_0)$ is bounded in m.\,sq.
 Likewise
 \begin{align*}
     2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
-    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
+    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
+    &+ 2\E{\dist{X}{X_0}^2}
 \end{align*}
 and as $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
 

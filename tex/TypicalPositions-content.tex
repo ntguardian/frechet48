@@ -576,9 +576,12 @@ Soit
 \]
 
 On aura
-\begin{equation*}
-    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| \leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \leq \E{Z_k} = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:fr:coordinatemeanapprox}
-\end{equation*}
+\begin{align*}
+    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| &\leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \\
+                                               &\leq \E{Z_k} = \int_n^{+\infty}
+                                               t \, dg(t).
+                                               \tag{30}\label{eqn:fr:coordinatemeanapprox}
+\end{align*}
 
 Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}}$, est fini.
 Donc le dernier membre de~\eqref{eqn:fr:coordinatemeanapprox} tend vers zéro avec $\frac{1}{n}$.
@@ -699,12 +702,10 @@ Let
 \]
 
 One has
-\begin{equation*}
-    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right|
-    \leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|}
-    \leq \E{Z_k}
-    = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:coordinatemeanapprox}
-\end{equation*}
+\begin{align*}
+    \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| &\leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \\
+                                               &\leq \E{Z_k} = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:coordinatemeanapprox}
+\end{align*}
 
 Since \( \int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
 In the present case, if \( X_k \) has a mean value in our sense, \( \E{Y_k^{n,b}} \to \typpos{X}_k \).
@@ -979,11 +980,11 @@ En effet, divisons $(\alpha, \beta)$ en intervalles de longueurs $< \epsilon$ pa
 \]
 
 On aura d'abord
-\begin{multline*}
+\begin{align*}
     \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
-    \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
-    \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt.
-\end{multline*}
+    & \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
+    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
+\end{align*}
 
 Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
 De plus
@@ -1241,11 +1242,11 @@ To verify (3°) as well, it suffices further to assume that the functions \( x(t
 Indeed, divide \( (\alpha, \beta) \) into subintervals of length \( < \epsilon \) by points \( \alpha_1 = \alpha < \dots < \alpha_r < \dots < \alpha_s = \beta \).
 
 One has
-\[
+\begin{align*}
     \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
-    \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt
-    \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
-\]
+    & \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
+    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
+\end{align*}
 
 So \( \int_{\alpha}^{\beta} X(t) a(t) \, dt \) exists and is a bounded random number with a determined mean.
 Moreover,
@@ -1292,6 +1293,7 @@ L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à consid�
     \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
 \end{equation*}
 
+\ifbilingual\pagebreak[4] \fi
 Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
 \[
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
@@ -1503,9 +1505,11 @@ the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \
 Considérons le cas particulier où à chaque épreuve Y, Z, T appartiennent à $\frfont{B}_2$.
 Dans ce cas, on peut préciser la signification géométrique de l'égalité $\varrho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \textit{dans l'espace distancié} $\frfont{D}$.
 Quand $\varrho = \theta \equiv \pm 1$, (55) devient
-\begin{equation*}
-    \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2} \E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:fr:distexpansion}
-\end{equation*}
+\begin{align*}
+    \E{\dist{Z}{T}^2} = &\E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
+                        &- 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
+                        \tag{56}\label{eqn:fr:distexpansion}
+\end{align*}
 ou
 \begin{equation*}
     \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right|. \tag{57}\label{eqn:fr:distexpansionsqrt}
@@ -1516,11 +1520,12 @@ Or
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
 d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
-\begin{multline*}
-    -2\E{\dist{Y}{Z}\dist{Y}{T}}
-    \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - \E{\dist{Z}{T}^2} \\
-    \leq 2\E{\dist{Y}{Z}\dist{Y}{T}} \tag{58}\label{eqn:fr:distexpansionbounds}
-\end{multline*}
+\begin{align*}
+    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2}
+    - \E{\dist{Z}{T}^2} \\
+                                    &\leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}.
+                                    \tag{58}\label{eqn:fr:distexpansionbounds}
+\end{align*}
 et en combinant~\eqref{eqn:fr:distexpansion} et~\eqref{eqn:fr:distexpansionbounds}
 \begin{multline*}
     -2\E{\dist{Y}{Z}\dist{Y}{T}}
@@ -1569,18 +1574,21 @@ Leur réalisation simultanée a lieu presque certainement.
 L'égalité~\eqref{eqn:fr:rhopm1cond} a lieu évidemment quand une des trois racines carrées est nulle, cas où un couple déterminé des éléments Y, Z, T est formé de deux éléments aléatoires qui, dans chaque épreuve (sauf un cas de probabilité nulle) occupent la même position (aléatoire) dans l'espace distancié $\frfont{D}$.
 
 En dehors de ce cas, les trois racines de~\eqref{eqn:fr:rhopm1cond} sont $\neq 0$ et par suite, comme en vertu de~\eqref{eqn:fr:linearrelationYZ} et~\eqref{eqn:fr:linearrelationZT}, on a
-\[
-    \lambda^2 \E{\dist{Y}{Z}^2} = \mu^2 \E{\dist{Y}{T}^2}, \quad \lambda'^2 \E{\dist{Z}{Y}^2} = \mu'^2 \E{\dist{Z}{T}^2},
-\]
+\begin{align*}
+    \lambda^2\E{\dist{Y}{Z}^2} &= \mu^2\E{\dist{Y}{T}^2}, \\
+    \lambda'^2\E{\dist{Z}{Y}^2} &= \mu'^2\E{\dist{Z}{T}^2},
+\end{align*}
 où les trois moyennes sont maintenant supposées $\neq 0$, les nombres $\lambda$, $\mu$, $\lambda'$, $\mu'$ sont aussi tous $\neq 0$.
 Dès lors les égalités~\eqref{eqn:fr:linearrelationYZ} et~\eqref{eqn:fr:linearrelationZT} peuvent s'écrire sous la forme
 \begin{equation*}
     \dist{Y}{Z} = \gamma(Z, T), \quad \dist{Y}{T} = \delta(Z, T) \quad \text{avec } \gamma > 0, \delta > 0, \tag{62}\label{eqn:fr:proportions}
 \end{equation*}
 d'où
-\begin{equation*}
-    \sqrt{\E{\dist{Y}{Z}^2}} = \gamma\sqrt{\E{\dist{Z}{T}^2}}, \quad \sqrt{\E{\dist{Y}{T}^2}} = \delta\sqrt{\E{\dist{Z}{T}^2}}. \tag{63}\label{eqn:fr:proportionmeans}
-\end{equation*}
+\begin{align*}
+    \sqrt{\E{\dist{Y}{Z}^2}} &= \gamma\sqrt{\E{\dist{Z}{T}^2}}, \\
+    \sqrt{\E{\dist{Y}{T}^2}} &= \delta\sqrt{\E{\dist{Z}{T}^2}}.
+    \tag{63}\label{eqn:fr:proportionmeans}
+\end{align*}
 
 Et en portant dans~\eqref{eqn:fr:distexpansionsqrt}, on aura
 \begin{equation*}
@@ -1624,9 +1632,10 @@ Dans le cas où Y, Z, T seraient des points aléatoires dans un espace $\frfont{
 \topic{Case of \( \frfont{B}_2 \)} Consider the special case where at each trial \( Y \), \( Z \), \( T \) belong to \( \frfont{B}_2 \).
 In this case, one can clarify the geometric meaning of the equality \( \varrho = \pm 1 \), not only in \( \frfont{B}_2 \) but \emph{in the metric space} \( \frfont{D} \).
 When \( \varrho = \theta \equiv \pm 1 \), \eqref{eqn:linearitycoeff} becomes
-\begin{equation*}
-    \E{\dist{Z}{T}^2} = \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:distexpansion}
-\end{equation*}
+\begin{align*}
+    \E{\dist{Z}{T}^2} = &\E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
+                        &- 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:distexpansion}
+\end{align*}
 or
 \begin{equation*}
     \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right|. \tag{57}\label{eqn:distexpansionsqrt}
@@ -1637,10 +1646,11 @@ Now
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
 so squaring and taking means,\footnote{Fréchet's original text has $\dist{Y}{Z}\dist{Z}{T}$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $\dist{Z}{T}^2$ yields the product $\dist{Y}{Z}\dist{Y}{T}$.}
-\begin{multline*}
-    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
-    - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
-\end{multline*}
+\begin{align*}
+    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2}
+    - \E{\dist{Z}{T}^2} \\
+                                    &\leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
+\end{align*}
 Combining \eqref{eqn:distexpansion} and \eqref{eqn:distexpansionbounds},
 \[
     \sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}} \leq \E{[\dist{Y}{Z}][\dist{Y}{T}]}.
@@ -1677,22 +1687,20 @@ Both hold simultaneously almost surely.
 Equality \eqref{eqn:rhopm1cond} obviously holds when one of the three square roots is zero, a case where a certain pair of elements \( Y \), \( Z \), \( T \) consists of two random elements that, in each trial (except a set of probability zero), occupy the same (random) position in \( \frfont{D} \).
 
 Outside this case, the three roots of \eqref{eqn:rhopm1cond} are all \( \neq 0 \) and, by \eqref{eqn:linearrelationYZ} and \eqref{eqn:linearrelationZT},
-\[
-    \lambda^2\E{\dist{Y}{Z}^2} = \mu^2\E{\dist{Y}{T}^2},
-    \quad
-    \lambda'^2\E{\dist{Z}{Y}^2} = \mu'^2\E{\dist{Z}{T}^2},
-\]
+\begin{align*}
+    \lambda^2\E{\dist{Y}{Z}^2} &= \mu^2\E{\dist{Y}{T}^2}, \\
+    \lambda'^2\E{\dist{Z}{Y}^2} &= \mu'^2\E{\dist{Z}{T}^2},
+\end{align*}
 where all three means are \( \neq 0 \), so \( \lambda \), \( \mu \), \( \lambda' \), \( \mu' \) are all \( \neq 0 \).
 Relations \eqref{eqn:linearrelationYZ} and \eqref{eqn:linearrelationZT} may then be written as
 \begin{equation*}
     \dist{Y}{Z} = \gamma\dist{Z}{T}, \quad \dist{Y}{T} = \delta\dist{Z}{T} \quad \text{with } \gamma > 0,\ \delta > 0, \tag{62}\label{eqn:proportions}
 \end{equation*}
 whence
-\begin{equation*}
-    \sqrt{\E{\dist{Y}{Z}^2}} = \gamma\sqrt{\E{\dist{Z}{T}^2}},
-    \quad
-    \sqrt{\E{\dist{Y}{T}^2}} = \delta\sqrt{\E{\dist{Z}{T}^2}}. \tag{63}\label{eqn:proportionmeans}
-\end{equation*}
+\begin{align*}
+    \sqrt{\E{\dist{Y}{Z}^2}} &= \gamma\sqrt{\E{\dist{Z}{T}^2}}, \\
+    \sqrt{\E{\dist{Y}{T}^2}} &= \delta\sqrt{\E{\dist{Z}{T}^2}}. \tag{63}\label{eqn:proportionmeans}
+\end{align*}
 Substituting in \eqref{eqn:distexpansionsqrt},
 \begin{equation*}
     1 = |\gamma - \theta\delta|. \tag{64}\label{eqn:gammadeltarelation}
