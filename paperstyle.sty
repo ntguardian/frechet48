@@ -84,7 +84,7 @@
 
 % --- Fréchet-style notation for this translation ---------------------
 % Change \frfont to \mathfrak to revert to Fréchet's original Fraktur.
-\newcommand{\frfont}[1]{\mathscr{#1}}
+\newcommand{\frfont}[1]{\mathfrak{#1}}
 
 % Override probmath's \E: Fréchet's mean operator is \mathscr{M},
 % applied as a prefix without auto-brackets. Caller writes the
@@ -113,6 +113,9 @@
 
 % Author input style: write \epsilon in the source; it renders as \varepsilon.
 \renewcommand{\epsilon}{\varepsilon}
+% Style: display of limsup and liminf
+\renewcommand{\limsup}{\varlimsup}
+\renewcommand{\liminf}{\varliminf}
 
 % Override probmath's \Prob: Fréchet's probability notation is Prob.{...}
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}
