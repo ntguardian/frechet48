@@ -17,6 +17,7 @@ Tracks the implicit notation deltas between Fréchet's 1948 original and the Eng
 | Probability of a probabilizable set | `p(e)` | Kept. |
 | Distribution function (real case) | `F(x)` | Standard. |
 | Scalar product of two "vectors" | `\scalprod{YZ}{YT}` → `YZ \cdot YT` | Use the `\scalprod{a}{b}` macro (renders `a \cdot b`); centralizes the notation. *Not* bare `YZ \cdot YT`, `\text{YZ.YT}`, or `YZ.YT`. |
+| Global random element | `\glob{X}` → `[X]` | The element viewed *globally* across all trials (in $\frfont{B}_k$/$\Delta$), distinct from `X` (its value in one trial). Use the `\glob{X}` macro; centralizes the bracket convention so it can be modernized. Candidate instances catalogued in `global_element_audit.md`. |
 
 ### Typical positions — two distinct symbols
 
@@ -117,6 +118,7 @@ Baked into `paperstyle.sty` as centralized macros, enabling single-point control
 9. **Convergence symbols (Ch. II).** Use the macros from `probmath.sty` (`\asto`, `\pto`, `\dto`) when Chapter II is translated.
 10. **`\scalprod{a}{b}` for the generalized scalar product.** Renders as `a \cdot b`. Centralizes the scalar-product notation (Ch. I global elements: `\scalprod{YZ}{YT}`; Ch. III random functions: `\scalprod{\xi X}{\xi X_0}`) in one place so it can be changed if desired.
 11. **`\epsilon` redefined to `\varepsilon`.** Author input style: write `\epsilon` in the source; `paperstyle.sty` makes it render as `\varepsilon`. The whole paper uses `\epsilon` in the source.
+12. **`\glob{X}` for the global random element.** Renders as `[X]` (Fréchet's bracket), centralizing the convention so it can be modernized in one place. Candidate instances are catalogued in `global_element_audit.md` for review before the macro is applied across the paper.
 
 ## Project macros
 
@@ -131,6 +133,7 @@ Defined in `paperstyle.sty`. Centralize notation decisions so changes can be mad
 \newcommand{\eqipos}[1]{...}                 % Equiprobable position (double overline)
 \renewcommand{\Prob}[1]{\text{Prob}\left\{#1\right\}}  % Probability
 \newcommand{\scalprod}[2]{#1 \cdot #2}       % Generalized scalar product a . b
+\newcommand{\glob}[1]{[#1]}                  % Global random element [X]
 \renewcommand{\epsilon}{\varepsilon}         % author style: \epsilon -> \varepsilon
 ```
 

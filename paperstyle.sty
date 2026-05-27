@@ -105,6 +105,12 @@
 % A macro so the notation (currently a \cdot b) can be changed in one place.
 \newcommand{\scalprod}[2]{#1 \cdot #2}
 
+% Global random element: the element viewed across all trials (in \frfont{B}_k /
+% \Delta), written [X] by Fréchet and distinct from X (its value in one trial).
+% A macro so this bracket convention can be modernized in one place. Apply per
+% the audit in global_element_audit.md.
+\newcommand{\glob}[1]{[#1]}
+
 % Author input style: write \epsilon in the source; it renders as \varepsilon.
 \renewcommand{\epsilon}{\varepsilon}
 
