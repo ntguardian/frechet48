@@ -14,7 +14,7 @@ Supposons que chaque épreuve d'une certaine catégorie $C$ détermine à la foi
 Nous appellerons \textit{convergence stochastique de $Y_n$ vers $Y$} (dans l'ensemble des épreuves de $C$) tout mode de convergence qui est d'autant moins strict sur un ensemble particulier $e$ d'épreuves que la probabilité qu'une épreuve appartienne à $e$ est plus petite.
 Sous cette désignation intuitive et encore vague, on range un certain nombre de modes de convergence, de définitions très précises et déjà profondément étudiées dans le cas des nombres aléatoires~: les convergences \textit{légale}, \textit{en probabilité}, \textit{en moyenne d'ordre $k$}, (en particulier pour $k = 2$, \textit{en moyenne quadratique}) et \textit{presque certaine}.
 La notion de distance de deux éléments aléatoires \textit{globaux}, introduite page~\pageref{sub:global_elements}, permet de considérer des convergences stochastiques plus variées encore.
-Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que $Y_n$ converge stochastiquement vers $Y$ dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $([Y_n], [Y])$ tend vers zéro avec $\frac{1}{n}$.
+Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que $Y_n$ converge stochastiquement vers $Y$ dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $\dist{[Y_n]}{[Y]}$ tend vers zéro avec $\frac{1}{n}$.
 }%
 \enchunk{%
 \topic{General notion}
@@ -24,31 +24,31 @@ Suppose that each trial of a certain category $C$ simultaneously determines a se
 We shall call \textit{stochastic convergence of $Y_n$ towards $Y$} (over the set of trials of $C$) any mode of convergence that is the less strict on a particular set $e$ of trials the smaller the probability that a trial belongs to $e$.
 Under this intuitive and still vague designation, one groups a number of modes of convergence with very precise definitions that have already been deeply studied in the case of random numbers: \textit{legal} convergence, \textit{convergence in probability}, \textit{convergence in mean of order $k$} (in particular for $k = 2$, \textit{convergence in mean square}), and \textit{almost sure} convergence.
 The notion of distance between two \textit{global} random elements, introduced on page~\pageref{sub:global_elements}, allows us to consider even more varied stochastic convergences.
-In a metric space $\Delta$ of global random elements, we can indeed say that $Y_n$ converges stochastically towards $Y$ in $\Delta$ (that is, in the sense corresponding to the definition adopted for the distance in $\Delta$) if $([Y_n], [Y])$ tends to zero with $\frac{1}{n}$.
+In a metric space $\Delta$ of global random elements, we can indeed say that $Y_n$ converges stochastically towards $Y$ in $\Delta$ (that is, in the sense corresponding to the definition adopted for the distance in $\Delta$) if $\dist{[Y_n]}{[Y]}$ tends to zero with $\frac{1}{n}$.
 }%
 
 \frchunk{%
 \topic{Limite des dispersions et des positions typiques}
-Supposons que $([X], [X_n]) \to 0$ avec $\frac{1}{n}$ et soient $D$ et $D_n$ les dispersions de $X$, $X_n$.
+Supposons que $\dist{[X]}{[X_n]} \to 0$ avec $\frac{1}{n}$ et soient $D$ et $D_n$ les dispersions de $X$, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
-    D \leq ([X], [a_n]) < D + \frac{1}{n},
+    D \leq \dist{[X]}{[a_n]} < D + \frac{1}{n},
 \]
 \[
-    D_n \leq ([X_n], [b_n]) < D_n + \frac{1}{n}.
+    D_n \leq \dist{[X_n]}{[b_n]} < D_n + \frac{1}{n}.
 \]
 
 D'où
 \[
-    D \leq ([X], [b_n]) \leq ([X], [X_n]) + ([X_n], [b_n]) < ([X], [X_n]) + D_n + \frac{1}{n},
+    D \leq \dist{[X]}{[b_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[b_n]} < \dist{[X]}{[X_n]} + D_n + \frac{1}{n},
 \]
 et de même
 \[
-    D_n \leq ([X_n], [a_n]) \leq ([X_n], [X]) + ([X], [a_n]) < ([X], [X_n]) + D + \frac{1}{n}.
+    D_n \leq \dist{[X_n]}{[a_n]} \leq \dist{[X_n]}{[X]} + \dist{[X]}{[a_n]} < \dist{[X]}{[X_n]} + D + \frac{1}{n}.
 \]
 Donc
 \[
-    \left|D - D_n\right| \leq ([X], [X_n]) + \frac{1}{n},
+    \left|D - D_n\right| \leq \dist{[X]}{[X_n]} + \frac{1}{n},
 \]
 ce qui montre que \textit{si $X_n$ converge stochastiquement vers $X$, la dispersion de $X_n$ tend vers celle de $X$} (pourvu que les dispersions et cette convergence stochastique soient relatives à la même définition de la distance des deux éléments globaux).
 Par exemple, si $X_n$ converge en moyenne quadratique vers $X$, l'écart quadratique moyen de $X_n$ tend vers celui de $X$ (que ce dernier soit fini ou non).
@@ -56,46 +56,46 @@ Par exemple, si $X_n$ converge en moyenne quadratique vers $X$, l'écart quadrat
 Supposons maintenant qu'il existe pour chaque $X_n$ au moins une position typique $\hat{X}_n$.
 Alors
 \begin{equation*}
-    D \leq ([X], [\hat{X}_n]) \leq ([X], [X_n]) + ([X_n], [\hat{X}_n]), \tag{68}\label{eqn:fr:typposdistsplit}
+    D \leq \dist{[X]}{[\hat{X}_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[\hat{X}_n]}, \tag{68}\label{eqn:fr:typposdistsplit}
 \end{equation*}
 ou
 \begin{equation*}
-    0 \leq ([X], [\hat{X}_n]) - D \leq ([X], [X_n]) + (D_n - D) \to 0. \tag{69}\label{eqn:fr:typposdiffvanish}
+    0 \leq \dist{[X]}{[\hat{X}_n]} - D \leq \dist{[X]}{[X_n]} + (D_n - D) \to 0. \tag{69}\label{eqn:fr:typposdiffvanish}
 \end{equation*}
 Donc
 \begin{equation*}
-    D = \lim_{n \to \infty} ([X], [\hat{X}_n]). \tag{67}\label{eqn:fr:dispersionlimit}
+    D = \lim_{n \to \infty} \dist{[X]}{[\hat{X}_n]}. \tag{67}\label{eqn:fr:dispersionlimit}
 \end{equation*}
 
 Supposons en outre que les positions typiques $\hat{X}_n$ tendent vers un élément certain $\alpha$\footnote{À dire vrai, nous supposerons ici, ce qui n'a pas encore été fait, qu'il a été donné une définition de la convergence des points certains dans $\Delta$ et que celle-ci est celle qu'on obtient en considérant les points certains comme des éléments globaux particuliers.} ou même plus généralement qu'on puisse extraire de la suite des $\hat{X}_n$ une suite convergente et soit $\alpha$ sa limite.
 On aura alors
 \[
-    \left|([X], [\alpha]) - ([\hat{X}_n], [X])\right| \leq ([\alpha], [\hat{X}_n]).
+    \left|\dist{[X]}{[\alpha]} - \dist{[\hat{X}_n]}{[X]}\right| \leq \dist{[\alpha]}{[\hat{X}_n]}.
 \]
-Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $([X], [\alpha]) = D$, c'est-à-dire que $X$ a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de $X$.
+Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $\dist{[X]}{[\alpha]} = D$, c'est-à-dire que $X$ a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de $X$.
 }%
 \enchunk{%
 \topic{Limit of dispersions and typical positions}\label{sub:dispersion_limit}
-Suppose that $([X], [X_n]) \to 0$ with $\frac{1}{n}$, and let $D$ and $D_n$ be the dispersions of $X$ and $X_n$ respectively.
+Suppose that $\dist{[X]}{[X_n]} \to 0$ with $\frac{1}{n}$, and let $D$ and $D_n$ be the dispersions of $X$ and $X_n$ respectively.
 By hypothesis, there exist two certain elements $a_n$, $b_n$ such that
 \[
-    D \leq ([X], [a_n]) < D + \frac{1}{n},
+    D \leq \dist{[X]}{[a_n]} < D + \frac{1}{n},
 \]
 \[
-    D_n \leq ([X_n], [b_n]) < D_n + \frac{1}{n}.
+    D_n \leq \dist{[X_n]}{[b_n]} < D_n + \frac{1}{n}.
 \]
 
 Hence
 \[
-    D \leq ([X], [b_n]) \leq ([X], [X_n]) + ([X_n], [b_n]) < ([X], [X_n]) + D_n + \frac{1}{n},
+    D \leq \dist{[X]}{[b_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[b_n]} < \dist{[X]}{[X_n]} + D_n + \frac{1}{n},
 \]
 and likewise
 \[
-    D_n \leq ([X_n], [a_n]) \leq ([X_n], [X]) + ([X], [a_n]) < ([X], [X_n]) + D + \frac{1}{n}.
+    D_n \leq \dist{[X_n]}{[a_n]} \leq \dist{[X_n]}{[X]} + \dist{[X]}{[a_n]} < \dist{[X]}{[X_n]} + D + \frac{1}{n}.
 \]
 Therefore
 \[
-    \left|D - D_n\right| \leq ([X], [X_n]) + \frac{1}{n},
+    \left|D - D_n\right| \leq \dist{[X]}{[X_n]} + \frac{1}{n},
 \]
 which shows that \textit{if $X_n$ converges stochastically towards $X$, the dispersion of $X_n$ tends to that of $X$} (provided that the dispersions and this stochastic convergence are both defined relative to the same notion of distance between two global elements).
 For example, if $X_n$ converges in mean square towards $X$, the mean square deviation of $X_n$ tends to that of $X$ (whether the latter is finite or not).
@@ -103,23 +103,23 @@ For example, if $X_n$ converges in mean square towards $X$, the mean square devi
 Now suppose that for each $X_n$ there exists at least one typical position $\hat{X}_n$.
 Then
 \begin{equation*}
-    D \leq ([X], [\hat{X}_n]) \leq ([X], [X_n]) + ([X_n], [\hat{X}_n]), \tag{68}\label{eqn:typposdistsplit}
+    D \leq \dist{[X]}{[\hat{X}_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[\hat{X}_n]}, \tag{68}\label{eqn:typposdistsplit}
 \end{equation*}
 or
 \begin{equation*}
-    0 \leq ([X], [\hat{X}_n]) - D \leq ([X], [X_n]) + (D_n - D) \to 0. \tag{69}\label{eqn:typposdiffvanish}
+    0 \leq \dist{[X]}{[\hat{X}_n]} - D \leq \dist{[X]}{[X_n]} + (D_n - D) \to 0. \tag{69}\label{eqn:typposdiffvanish}
 \end{equation*}
 Therefore
 \begin{equation*}
-    D = \lim_{n \to \infty} ([X], [\hat{X}_n]). \tag{67}\label{eqn:dispersionlimit}
+    D = \lim_{n \to \infty} \dist{[X]}{[\hat{X}_n]}. \tag{67}\label{eqn:dispersionlimit}
 \end{equation*}
 
 Suppose further that the typical positions $\hat{X}_n$ tend to a certain element $\alpha$\footnote{To be precise, we assume here — which has not yet been done — that a definition of convergence for certain points in $\Delta$ has been given, and that it is the one obtained by treating certain points as particular global elements.} or, more generally, that one can extract from the sequence $\hat{X}_n$ a convergent subsequence, and let $\alpha$ be its limit.
 One then has
 \[
-    \left|([X], [\alpha]) - ([\hat{X}_n], [X])\right| \leq ([\alpha], [\hat{X}_n]).
+    \left|\dist{[X]}{[\alpha]} - \dist{[\hat{X}_n]}{[X]}\right| \leq \dist{[\alpha]}{[\hat{X}_n]}.
 \]
-As $n$ grows (taking suitable values if necessary), the last term tends to zero, and it follows from~\eqref{eqn:dispersionlimit} that $([X], [\alpha]) = D$; that is, $X$ has at least one typical position, and the limit $\alpha$ of the typical positions $\hat{X}_n$ of the $X_n$ is a typical position $\hat{X} = \alpha$ of $X$.
+As $n$ grows (taking suitable values if necessary), the last term tends to zero, and it follows from~\eqref{eqn:dispersionlimit} that $\dist{[X]}{[\alpha]} = D$; that is, $X$ has at least one typical position, and the limit $\alpha$ of the typical positions $\hat{X}_n$ of the $X_n$ is a typical position $\hat{X} = \alpha$ of $X$.
 }%
 
 \frchunk{%
@@ -128,12 +128,12 @@ Quand des éléments aléatoires $Y_n$, $Y$ sont choisis au hasard dans un espac
 Il revient au même de dire que $\sqrt[k]{\E{\dist{Y_n}{Y}^k}} \to 0$.
 On a vu que (pour $k \geq 1$) cette racine peut être considérée comme une distance
 \[
-    ([Y_n], [Y]) = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
+    \dist{[Y_n]}{[Y]} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
 \]
 dans un espace $\frfont{B}_k$ d'éléments aléatoires bornés en moyenne d'ordre $k$.
 
 \medskip\noindent\textbf{Application.} ---
-Supposons qu'on prenne $([Z], [Y]) = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
+Supposons qu'on prenne $\dist{[Z]}{[Y]} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
 Si $Y$ et les $Y_n$ sont chacun borné en moyenne d'ordre $k$ et si $Y_n$ a une position typique $\gamma_n$, d'ordre $k$ alors d'après ce qui précède, quand $Y_n$ converge vers $Y$ en m.~o.~$k$ (en abrégé pour~: en moyenne d'ordre $k$) et s'il existe une suite $\sigma$ extraite des $\gamma_n$ qui soit convergente~: 1° $Y$ aura aussi au moins une position typique d'ordre $k$~; 2° la limite de $\sigma$ sera une position typique d'ordre $k$ de $Y$.
 L'intérêt de cette application concerne naturellement surtout les cas où $k = 1$ ou $2$.
 
@@ -141,14 +141,14 @@ L'intérêt de cette application concerne naturellement surtout les cas où $k =
 Soient deux points $Z$, $Y$ de l'espace cartésien à $r$ dimensions~; $Z_1$, \ldots, $Z_r$~; $Y_1$, \ldots, $Y_r$ leurs coordonnées.
 En posant $U_j = (Y_j - Z_j)^2$, on a
 \[
-    (Z, Y)^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
+    \dist{Z}{Y}^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
 \]
 d'où
 \begin{align*}
-    \sqrt[k]{\E{(Y_j, Z_j)^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{(Z, Y)^k}} \\
+    \sqrt[k]{\E{\dist{Y_j}{Z_j}^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{\dist{Z}{Y}^k}} \\
     &= \left[\sqrt[k/2]{\E{(\Sigma U_j)^{k/2}}}\right]^{1/2} \\
     &\leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \\
-    &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
+    &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{\dist{Y_j}{Z_j}^k}}\right)^2}.
 \end{align*}
 Donc la condition \textit{nécessaire et suffisante} pour que $Z$ converge en m.~o.~$k$ vers $Y$ est que \textit{chaque coordonnée} de $Z$ converge en m.~o.~$k$ vers la coordonnée correspondante de $Y$.
 Toutefois, l'avant-dernière inégalité, étant une conséquence de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, n'est établie que pour $\frac{k}{2} \geq 1$.
@@ -160,12 +160,12 @@ When random elements $Y_n$, $Y$ are chosen at random in a metric space $\frfont{
 This is equivalent to saying that $\sqrt[k]{\E{\dist{Y_n}{Y}^k}} \to 0$.
 We have seen that (for $k \geq 1$) this root can be regarded as a distance
 \[
-    ([Y_n], [Y]) = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
+    \dist{[Y_n]}{[Y]} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
 \]
 in a space $\frfont{B}_k$ of random elements bounded in mean of order $k$.
 
 \medskip\noindent\textbf{Application.} ---
-Suppose we take $([Z], [Y]) = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
+Suppose we take $\dist{[Z]}{[Y]} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
 If $Y$ and the $Y_n$ are each bounded in mean of order $k$, and if $Y_n$ has a typical position $\gamma_n$ of order $k$, then by the foregoing, when $Y_n$ converges towards $Y$ in m.\,o.\,$k$ (abbreviating: in mean of order $k$) and if there exists a subsequence $\sigma$ extracted from the $\gamma_n$ that converges: 1° $Y$ will also have at least one typical position of order $k$; 2° the limit of $\sigma$ will be a typical position of order $k$ of $Y$.
 The interest of this application concerns naturally above all the cases $k = 1$ or $2$.
 
@@ -173,14 +173,14 @@ The interest of this application concerns naturally above all the cases $k = 1$ 
 Let $Z$, $Y$ be two points of Cartesian space of $r$ dimensions, with coordinates $Z_1$, \ldots, $Z_r$ and $Y_1$, \ldots, $Y_r$ respectively.
 Setting $U_j = (Y_j - Z_j)^2$, we have
 \[
-    (Z, Y)^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
+    \dist{Z}{Y}^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
 \]
 whence
 \begin{align*}
-    \sqrt[k]{\E{(Y_j, Z_j)^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{(Z, Y)^k}} \\
+    \sqrt[k]{\E{\dist{Y_j}{Z_j}^k}} &= \sqrt[k/2]{\E{U_j^{k/2}}} \leq \sqrt[k]{\E{\dist{Z}{Y}^k}} \\
     &= \left[\sqrt[k/2]{\E{(\Sigma U_j)^{k/2}}}\right]^{1/2} \\
     &\leq \left[\Sigma \sqrt[k/2]{\E{U_j^{k/2}}}\right]^{1/2} \\
-    &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{(Y_j, Z_j)^k}}\right)^2}.
+    &\leq \sqrt{\Sigma \left(\sqrt[k]{\E{\dist{Y_j}{Z_j}^k}}\right)^2}.
 \end{align*}
 Therefore the \textit{necessary and sufficient condition} for $Z$ to converge in m.\,o.\,$k$ towards $Y$ is that \textit{each coordinate} of $Z$ converge in m.\,o.\,$k$ towards the corresponding coordinate of $Y$.
 However, the second-to-last inequality, being a consequence of~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, is established only for $\frac{k}{2} \geq 1$.
@@ -191,13 +191,13 @@ The above conclusion is therefore proved only for $k \geq 2$.
 \topic{Convergence en probabilité}
 Quand $Y_n$ et $Y$ sont choisis au hasard dans un espace distancié $\frfont{D}$, nous dirons que $Y_n \to Y$ en probabilité lorsque pour tout nombre $\epsilon > 0$, on a
 \[
-    \lim_{n \to \infty} \Prob{(Y_n, Y) > \epsilon} = 0.
+    \lim_{n \to \infty} \Prob{\dist{Y_n}{Y} > \epsilon} = 0.
 \]
 
 Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les $Y$ sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive~: la fréquence $f_n$ d'un évènement de probabilité constante $p$ au cours de $n$ épreuves, converge en probabilité vers $p$.
 
 \begin{fremarque}
-Cette définition suppose que l'évènement $(Y_n, Y) > \epsilon$ a une probabilité déterminée.
+Cette définition suppose que l'évènement $\dist{Y_n}{Y} > \epsilon$ a une probabilité déterminée.
 Dans la suite, il sera entendu que tous les évènements dont les probabilités auront été considérées dans les raisonnements sont supposés avoir chacun une probabilité déterminée.
 Nous avons déjà fait observer qu'en pratique tous les évènements qu'on rencontre sont \textit{probabilisables}, de sorte qu'il y aura là une précaution de rigueur sans importance pratique.
 \end{fremarque}
@@ -206,11 +206,11 @@ Nous avons déjà fait observer qu'en pratique tous les évènements qu'on renco
 Cherchons la condition pour la convergence en probabilité du point aléatoire $X^{(n)}$ de coordonnées $X_1^{(n)}$, \ldots, $X_r^{(n)}$ vers le point aléatoire $X$ de coordonnées $X_1$, \ldots, $X_r$.
 On a
 \[
-    \left|X_k - X_k^{(n)}\right| \leq (X, X^{(n)}),
+    \left|X_k - X_k^{(n)}\right| \leq \dist{X}{X^{(n)}},
 \]
 d'où
 \[
-    \Prob{\left|X_k - X_k^{(n)}\right| < \epsilon} \geq \Prob{(X, X^{(n)}) < \epsilon}.
+    \Prob{\left|X_k - X_k^{(n)}\right| < \epsilon} \geq \Prob{\dist{X}{X^{(n)}} < \epsilon}.
 \]
 Donc si $X^{(n)} \to X$ en probabilité, $X_k^{(n)}$ converge en probabilité vers $X_k$, pour $k = 1, \ldots, r$.
 
@@ -218,10 +218,10 @@ D'autre part, si l'on a simultanément
 \[
     \left|X_1 - X_1^{(n)}\right| < \epsilon, \ldots, \left|X_r - X_r^{(n)}\right| < \epsilon,
 \]
-on a $(X, X^{(n)}) < \epsilon\sqrt{r}$.
+on a $\dist{X}{X^{(n)}} < \epsilon\sqrt{r}$.
 Donc, en utilisant la formule de Boole (rappelée page~\pageref{eqn:fr:limitintersect}), on a
 \begin{multline*}
-    \Prob{(X, X^{(n)}) < \epsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \epsilon} + \ldots \\
+    \Prob{\dist{X}{X^{(n)}} < \epsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \epsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \epsilon} - r + 1.
 \end{multline*}
 Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabilité vers $X_1, \ldots, X_r$, le dernier membre tend vers $1$, donc aussi le premier et par suite $X^{(n)}$ converge en probabilité vers $X$~; en résumé~: \textit{la condition nécessaire et suffisante} pour qu'un point aléatoire $X^{(n)}$ de l'espace euclidien converge en probabilité vers un point aléatoire $X$ est \textit{que chaque coordonnée de $X^{(n)}$ converge en probabilité} vers la coordonnée correspondante de $X$.
@@ -230,13 +230,13 @@ Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabili
 \topic{Convergence in probability}\label{sub:convergence_in_probability}
 When $Y_n$ and $Y$ are chosen at random in a metric space $\frfont{D}$, we say that $Y_n \to Y$ in probability when, for every number $\epsilon > 0$,
 \[
-    \lim_{n \to \infty} \Prob{(Y_n, Y) > \epsilon} = 0.
+    \lim_{n \to \infty} \Prob{\dist{Y_n}{Y} > \epsilon} = 0.
 \]
 
 This mode of convergence was introduced in the case where $Y_n$ and $Y$ are numbers, in order to generalize Bernoulli's theorem, which, by its means, can be stated more intuitively: the frequency $f_n$ of an event with constant probability $p$ in the course of $n$ trials converges in probability towards $p$.
 
 \begin{enremark}
-This definition supposes that the event $(Y_n, Y) > \epsilon$ has a determinate probability.
+This definition supposes that the event $\dist{Y_n}{Y} > \epsilon$ has a determinate probability.
 In what follows, it will be understood that all events whose probabilities appear in the arguments are assumed to each have a determinate probability.
 We have already observed that in practice all events one encounters are \textit{probabilizable}, so that this is a precaution of rigour without practical importance.
 \end{enremark}
@@ -245,11 +245,11 @@ We have already observed that in practice all events one encounters are \textit{
 Let us find the condition for convergence in probability of the random point $X^{(n)}$ with coordinates $X_1^{(n)}$, \ldots, $X_r^{(n)}$ towards the random point $X$ with coordinates $X_1$, \ldots, $X_r$.
 We have
 \[
-    \left|X_k - X_k^{(n)}\right| \leq (X, X^{(n)}),
+    \left|X_k - X_k^{(n)}\right| \leq \dist{X}{X^{(n)}},
 \]
 whence
 \[
-    \Prob{\left|X_k - X_k^{(n)}\right| < \epsilon} \geq \Prob{(X, X^{(n)}) < \epsilon}.
+    \Prob{\left|X_k - X_k^{(n)}\right| < \epsilon} \geq \Prob{\dist{X}{X^{(n)}} < \epsilon}.
 \]
 Thus if $X^{(n)} \to X$ in probability, then $X_k^{(n)}$ converges in probability towards $X_k$, for $k = 1, \ldots, r$.
 
@@ -257,10 +257,10 @@ On the other hand, if simultaneously
 \[
     \left|X_1 - X_1^{(n)}\right| < \epsilon, \ldots, \left|X_r - X_r^{(n)}\right| < \epsilon,
 \]
-then $(X, X^{(n)}) < \epsilon\sqrt{r}$.
+then $\dist{X}{X^{(n)}} < \epsilon\sqrt{r}$.
 Therefore, using Boole's formula (recalled on page~\pageref{eqn:limitintersect}), we have
 \begin{multline*}
-    \Prob{(X, X^{(n)}) < \epsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \epsilon} + \ldots \\
+    \Prob{\dist{X}{X^{(n)}} < \epsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \epsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \epsilon} - r + 1.
 \end{multline*}
 Now if $X_1^{(n)}, \ldots, X_r^{(n)}$ tend in probability towards $X_1, \ldots, X_r$ respectively, the last member tends to $1$, hence so does the first, and consequently $X^{(n)}$ converges in probability towards $X$; in summary: \textit{the necessary and sufficient condition} for a random point $X^{(n)}$ in Euclidean space to converge in probability towards a random point $X$ is \textit{that each coordinate of $X^{(n)}$ converge in probability} towards the corresponding coordinate of $X$.
@@ -268,20 +268,20 @@ Now if $X_1^{(n)}, \ldots, X_r^{(n)}$ tend in probability towards $X_1, \ldots, 
 
 \frchunk{%
 \topic{La convergence en probabilité définie d'une distance}
-On peut montrer qu'on peut attacher à tout couple d'éléments aléatoires $X$, $Y$ d'un espace distancié $\frfont{D}$, une distance $([X], [Y])$ choisie de sorte que la condition nécessaire et suffisante pour que $Y_n \to Y$ en probabilité soit que $([Y_n], [Y]) \to 0$.
+On peut montrer qu'on peut attacher à tout couple d'éléments aléatoires $X$, $Y$ d'un espace distancié $\frfont{D}$, une distance $\dist{[X]}{[Y]}$ choisie de sorte que la condition nécessaire et suffisante pour que $Y_n \to Y$ en probabilité soit que $\dist{[Y_n]}{[Y]} \to 0$.
 On peut même le faire d'une infinité de façons.
 
 On peut d'abord généraliser une définition que nous avons donnée en 1930 pour le cas des nombres aléatoires.
-On prendra pour $([X], [Y])$ la borne inférieure, quand le nombre certain positif $\epsilon$ varie, de la somme
+On prendra pour $\dist{[X]}{[Y]}$ la borne inférieure, quand le nombre certain positif $\epsilon$ varie, de la somme
 \[
-    \epsilon + \Prob{(X, Y) \geq \epsilon}.
+    \epsilon + \Prob{\dist{X}{Y} \geq \epsilon}.
 \]
 
 J'avais fait observer que si cette définition atteignait le but principal, qui était d'établir la \textit{possibilité} de définir la convergence en probabilité au moyen d'une distance, néanmoins, cette définition faisait intervenir la somme de deux quantités de dimensions différentes et qu'il serait au moins plus esthétique d'éviter cette rencontre.
 Ky Fan a montré qu'on pouvait le faire en faisant intervenir au lieu d'une somme, un quotient~: pour lequel cette disparité de dimension n'a pas les mêmes inconvénients.
-En étendant sa définition des nombres aléatoires aux éléments aléatoires, $([X], [Y])$ se trouve défini comme la borne inférieure des valeurs de $\epsilon$ ($> 0$), telle que
+En étendant sa définition des nombres aléatoires aux éléments aléatoires, $\dist{[X]}{[Y]}$ se trouve défini comme la borne inférieure des valeurs de $\epsilon$ ($> 0$), telle que
 \[
-    \frac{\Prob{(X, Y) > \epsilon}}{\epsilon} < 1.
+    \frac{\Prob{\dist{X}{Y} > \epsilon}}{\epsilon} < 1.
 \]
 
 Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans le cas des nombres aléatoires)~: 1° qu'elle fournit une distance~; 2° que la condition nécessaire et suffisante pour que la distance ainsi définie de $[Y_n]$ et de $[Y]$ tende vers zéro est que $Y_n$ converge vers $Y$ en probabilité.
@@ -289,34 +289,34 @@ Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans
 Enfin, on peut aussi étendre aux éléments aléatoires une famille de définitions (correspondant aux différentes fonctions $f$ employées) que j'avais données pour les nombres aléatoires.
 On appellera $f$-\textit{écart} de $Z$ et de $Y$, la quantité $\lambda \geq 0$ qui vérifie la relation
 \begin{equation*}
-    f(\lambda) = \E{f\bigl((Z, Y)\bigr)}, \tag{70}\label{eqn:fr:fecart}
+    f(\lambda) = \E{f\bigl(\dist{Z}{Y}\bigr)}, \tag{70}\label{eqn:fr:fecart}
 \end{equation*}
 où $f(x)$ est une fonction $\geq 0$, continue, croissante, définie pour $x \geq 0$, avec $f(0) = 0$.
 
 Quand $f(x) \equiv x$, $\lambda$ est l'écart moyen de $Z$ et de $Y$~; quand $f(x) \equiv x^2$, $\lambda$ est leur écart quadratique moyen.
 Mais il peut arriver que ces quantités soient infinies.
-Il y a, au contraire, deux cas importants où $\lambda$ est nécessairement fini, d'abord le cas où, dans toute épreuve, $(Z, Y)$ est fini, ce qui a lieu en particulier quand il existe au moins un point certain $c$ tel que les écarts $(c, Z)$ et $(c, Y)$ soient bornés dans la catégorie d'épreuves envisagée.
+Il y a, au contraire, deux cas importants où $\lambda$ est nécessairement fini, d'abord le cas où, dans toute épreuve, $\dist{Z}{Y}$ est fini, ce qui a lieu en particulier quand il existe au moins un point certain $c$ tel que les écarts $\dist{c}{Z}$ et $\dist{c}{Y}$ soient bornés dans la catégorie d'épreuves envisagée.
 Alors $\lambda$ est fini pour chaque fonction $f$.
 Le second cas est celui où $f(x)$ est borné quand $x$ varie.
 
 Dans ce cas, on a, d'après l'inégalité généralisée de Bienaymé,
 \[
-    \Prob{f\bigl((Y_n, Y)\bigr) \geq f(\epsilon)} \leq \frac{f(\lambda_n)}{f(\epsilon)},
+    \Prob{f\bigl(\dist{Y_n}{Y}\bigr) \geq f(\epsilon)} \leq \frac{f(\lambda_n)}{f(\epsilon)},
 \]
 ou
 \[
-    \Prob{(Y_n, Y) \geq \epsilon} \leq \frac{f(\lambda_n)}{f(\epsilon)},
+    \Prob{\dist{Y_n}{Y} \geq \epsilon} \leq \frac{f(\lambda_n)}{f(\epsilon)},
 \]
 où $\lambda_n$ est le $f$-écart de $Y_n$ et de $Y$.
 
 On voit alors que si $\lambda_n \to 0$, $Y_n \to Y$ en probabilité.
 Inversement, si $Y_n \to Y$ en probabilité, en appelant $M$ la borne supérieure de $f(x)$, on voit que pour $n$ assez grand, on aura
 \[
-    f(\lambda_n) = \E{f\bigl((Y_n, Y)\bigr)} < f(\epsilon) + \epsilon,
+    f(\lambda_n) = \E{f\bigl(\dist{Y_n}{Y}\bigr)} < f(\epsilon) + \epsilon,
 \]
 c'est-à-dire que $f(\lambda_n)$ et par suite $\lambda_n$ tendent vers zéro avec $\frac{1}{n}$.
 Ainsi la condition nécessaire et suffisante pour que le $f$-écart de $Y_n$ et $Y$ tende vers zéro avec $\frac{1}{n}$ est une condition indépendante de la forme de la fonction $f(\lambda)$ (pourvu qu'elle possède les propriétés admises plus haut) et cette condition c'est que $Y_n \to Y$ en probabilité.
-De même que nous l'avons montré dans le cas des nombres aléatoires, on peut même énoncer la même propriété pour une $f$-distance si l'on renonce à cette condition pourtant bien naturelle que, dans le cas de deux éléments aléatoires $Y$, $Z$ dont la distance $(Y, Z)$ reste constante et égale à $\alpha$, la $f$-distance soit égale à $\alpha$.
+De même que nous l'avons montré dans le cas des nombres aléatoires, on peut même énoncer la même propriété pour une $f$-distance si l'on renonce à cette condition pourtant bien naturelle que, dans le cas de deux éléments aléatoires $Y$, $Z$ dont la distance $\dist{Y}{Z}$ reste constante et égale à $\alpha$, la $f$-distance soit égale à $\alpha$.
 Il suffit, à cet effet, de prendre pour $f$ une fonction telle que
 \[
     f(\lambda + \mu) \leq f(\lambda) + f(\mu)
@@ -325,20 +325,20 @@ et de prendre pour $f$-distance de $Y$, $Z$ non pas le nombre $\lambda$ donné p
 }%
 \enchunk{%
 \topic{Convergence in probability defined by a distance}\label{sub:conv_prob_distance}
-One can show that it is possible to attach to every pair of random elements $X$, $Y$ in a metric space $\frfont{D}$ a distance $([X], [Y])$ chosen so that the necessary and sufficient condition for $Y_n \to Y$ in probability is that $([Y_n], [Y]) \to 0$.
+One can show that it is possible to attach to every pair of random elements $X$, $Y$ in a metric space $\frfont{D}$ a distance $\dist{[X]}{[Y]}$ chosen so that the necessary and sufficient condition for $Y_n \to Y$ in probability is that $\dist{[Y_n]}{[Y]} \to 0$.
 This can even be done in infinitely many ways.
 
 One may first generalize a definition we gave in 1930 for the case of random numbers.
-We take $([X], [Y])$ to be the infimum, as the positive certain number $\epsilon$ varies, of the sum
+We take $\dist{[X]}{[Y]}$ to be the infimum, as the positive certain number $\epsilon$ varies, of the sum
 \[
-    \epsilon + \Prob{(X, Y) \geq \epsilon}.
+    \epsilon + \Prob{\dist{X}{Y} \geq \epsilon}.
 \]
 
 We had observed that while this definition achieves the principal aim — establishing the \textit{possibility} of defining convergence in probability by means of a distance — it involves the sum of two quantities of different dimensions, and that it would be at least more aesthetically pleasing to avoid this.
 Ky Fan showed that this can be done by using a quotient rather than a sum, for which this dimensional disparity does not present the same drawbacks.
-Extending his definition from random numbers to random elements, $([X], [Y])$ is defined as the infimum of the values of $\epsilon$ ($> 0$) such that
+Extending his definition from random numbers to random elements, $\dist{[X]}{[Y]}$ is defined as the infimum of the values of $\epsilon$ ($> 0$) such that
 \[
-    \frac{\Prob{(X, Y) > \epsilon}}{\epsilon} < 1.
+    \frac{\Prob{\dist{X}{Y} > \epsilon}}{\epsilon} < 1.
 \]
 
 For each of these two definitions, one can show (exactly as in the case of random numbers): 1° that it yields a distance; 2° that the necessary and sufficient condition for the distance so defined between $[Y_n]$ and $[Y]$ to tend to zero is that $Y_n$ converge towards $Y$ in probability.
@@ -346,34 +346,34 @@ For each of these two definitions, one can show (exactly as in the case of rando
 Finally, one can also extend to random elements a family of definitions (corresponding to different functions $f$ employed) that we had given for random numbers.
 We call the $f$-\textit{deviation} of $Z$ and $Y$ the quantity $\lambda \geq 0$ satisfying
 \begin{equation*}
-    f(\lambda) = \E{f\bigl((Z, Y)\bigr)}, \tag{70}\label{eqn:fecart}
+    f(\lambda) = \E{f\bigl(\dist{Z}{Y}\bigr)}, \tag{70}\label{eqn:fecart}
 \end{equation*}
 where $f(x)$ is a function $\geq 0$, continuous, increasing, defined for $x \geq 0$, with $f(0) = 0$.
 
 When $f(x) \equiv x$, $\lambda$ is the mean deviation of $Z$ and $Y$; when $f(x) \equiv x^2$, $\lambda$ is their mean square deviation.
 But it may happen that these quantities are infinite.
-There are, on the contrary, two important cases where $\lambda$ is necessarily finite: first, the case where in every trial $(Z, Y)$ is finite, which holds in particular when there exists at least one certain point $c$ such that the deviations $(c, Z)$ and $(c, Y)$ are bounded over the category of trials under consideration.
+There are, on the contrary, two important cases where $\lambda$ is necessarily finite: first, the case where in every trial $\dist{Z}{Y}$ is finite, which holds in particular when there exists at least one certain point $c$ such that the deviations $\dist{c}{Z}$ and $\dist{c}{Y}$ are bounded over the category of trials under consideration.
 In that case $\lambda$ is finite for every function $f$.
 The second case is that where $f(x)$ is bounded as $x$ varies.
 
 In this case, by the generalized Bienaymé inequality,
 \[
-    \Prob{f\bigl((Y_n, Y)\bigr) \geq f(\epsilon)} \leq \frac{f(\lambda_n)}{f(\epsilon)},
+    \Prob{f\bigl(\dist{Y_n}{Y}\bigr) \geq f(\epsilon)} \leq \frac{f(\lambda_n)}{f(\epsilon)},
 \]
 or
 \[
-    \Prob{(Y_n, Y) \geq \epsilon} \leq \frac{f(\lambda_n)}{f(\epsilon)},
+    \Prob{\dist{Y_n}{Y} \geq \epsilon} \leq \frac{f(\lambda_n)}{f(\epsilon)},
 \]
 where $\lambda_n$ is the $f$-deviation of $Y_n$ and $Y$.
 
 One sees then that if $\lambda_n \to 0$, then $Y_n \to Y$ in probability.
 Conversely, if $Y_n \to Y$ in probability, letting $M$ be the upper bound of $f(x)$, one sees that for $n$ large enough,
 \[
-    f(\lambda_n) = \E{f\bigl((Y_n, Y)\bigr)} < f(\epsilon) + \epsilon,
+    f(\lambda_n) = \E{f\bigl(\dist{Y_n}{Y}\bigr)} < f(\epsilon) + \epsilon,
 \]
 that is, $f(\lambda_n)$ and hence $\lambda_n$ tend to zero with $\frac{1}{n}$.
 Thus the necessary and sufficient condition for the $f$-deviation of $Y_n$ and $Y$ to tend to zero with $\frac{1}{n}$ is a condition independent of the form of the function $f(\lambda)$ (provided it possesses the properties assumed above), and this condition is that $Y_n \to Y$ in probability.
-Just as we showed in the case of random numbers, the same property can be stated for an $f$-distance if one abandons the otherwise quite natural condition that, for two random elements $Y$, $Z$ whose distance $(Y, Z)$ remains constant and equal to $\alpha$, the $f$-distance equals $\alpha$.
+Just as we showed in the case of random numbers, the same property can be stated for an $f$-distance if one abandons the otherwise quite natural condition that, for two random elements $Y$, $Z$ whose distance $\dist{Y}{Z}$ remains constant and equal to $\alpha$, the $f$-distance equals $\alpha$.
 It suffices for this purpose to take $f$ to be a function such that
 \[
     f(\lambda + \mu) \leq f(\lambda) + f(\mu)
@@ -397,7 +397,7 @@ Ceci étant, en généralisant la démonstration donnée\footnote{Voir \parencit
 
 Pour qu'une suite d'éléments aléatoires d'un espace distancié métriquement complet $\frfont{D}$ soit convergente en probabilité, il faut et il suffit que pour tout $\epsilon > 0$,
 \begin{equation*}
-    \Prob{(X_m, X_n) < \epsilon} \tag{71}\label{eqn:fr:slutsky}
+    \Prob{\dist{X_m}{X_n} < \epsilon} \tag{71}\label{eqn:fr:slutsky}
 \end{equation*}
 tende vers l'unité quand le plus petit des nombres $n$ et $m$ tend vers l'infini.
 
@@ -419,7 +419,7 @@ This being so, by generalizing the proof given\footnote{See \parencite[Livre~I, 
 
 For a sequence of random elements in a metrically complete metric space $\frfont{D}$ to converge in probability, it is necessary and sufficient that for every $\epsilon > 0$,
 \begin{equation*}
-    \Prob{(X_m, X_n) < \epsilon} \tag{71}\label{eqn:slutsky}
+    \Prob{\dist{X_m}{X_n} < \epsilon} \tag{71}\label{eqn:slutsky}
 \end{equation*}
 tends to unity as the smaller of $n$ and $m$ tends to infinity.
 
@@ -428,18 +428,18 @@ One can express this proposition in a different form and prove it indirectly by 
 
 \frchunk{%
 \topic{Condition de convergence en probabilité}\label{sub:condition_conv_prob}
-Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $[X]$, est un élément aléatoire dont les positions appartiennent à un espace distancié $\frfont{D}$ \textit{complet} et où la distance est définie, comme plus haut, par $([X], [Y])$ = borne inférieure quand $\epsilon$ positif varie de $\left\{\epsilon + \Prob{(X, Y) > \epsilon}\right\}$.
+Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $[X]$, est un élément aléatoire dont les positions appartiennent à un espace distancié $\frfont{D}$ \textit{complet} et où la distance est définie, comme plus haut, par $\dist{[X]}{[Y]}$ = borne inférieure quand $\epsilon$ positif varie de $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
 
 \emph{Cet espace $\Delta$ est métriquement complet.}
 Soit, en effet, une suite d'éléments aléatoires \textit{globaux} $[X_n]$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \epsilon_p$ une série convergente de nombres $> 0$.
 Il existe un nombre $N_p$, tel que
 \begin{equation*}
-    ([X_n], [X_m]) \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
+    \dist{[X_n]}{[X_m]} \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
 \end{equation*}
 
 Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
 \[
-    \left\{\Prob{(X_n, X_m) \leq \epsilon_p}\right\} \geq 1 - \epsilon_p.
+    \left\{\Prob{\dist{X_n}{X_m} \leq \epsilon_p}\right\} \geq 1 - \epsilon_p.
 \]
 
 En vertu de l'inégalité de Boole généralisée
@@ -453,9 +453,9 @@ où $C(H_r)$ est l'évènement contraire à $H_r$, on aura ici
 \]
 en désignant par $e_p$ la réalisation simultanée des évènements
 \[
-    (X_{N_p}, X_{N_{p+1}}) \leq \epsilon_p, \quad (X_{N_{p+1}}, X_{N_{p+2}}) \leq \epsilon_{p+1}, \quad \ldots
+    \dist{X_{N_p}}{X_{N_{p+1}}} \leq \epsilon_p, \quad \dist{X_{N_{p+1}}}{X_{N_{p+2}}} \leq \epsilon_{p+1}, \quad \ldots
 \]
-qui entraîne $(X_{N_{p+r}}, X_{N_{p+q}}) < \omega_{p+h}$ quels que soient $r$ et $q$ supérieurs à $h$ en posant
+qui entraîne $\dist{X_{N_{p+r}}}{X_{N_{p+q}}} < \omega_{p+h}$ quels que soient $r$ et $q$ supérieurs à $h$ en posant
 \[
     \omega_p = \epsilon_p + \epsilon_{p+1} + \ldots
 \]
@@ -465,21 +465,21 @@ Ainsi, on voit d'abord qu'on peut extraire de la suite des $X_n$, une suite $Y_1
 Soit $Y$ un élément aléatoire identique à la limite des $Y_p$ quand les $Y_p$ convergent et prenant une position arbitrairement choisie dans le cas contraire.
 On a, quand $e_p$ a lieu,
 \[
-    (X_{N_p}, Y) \leq (X_{N_p}, X_{N_{p+q}}) + (X_{N_{p+q}}, Y) < \omega_p + (X_{N_{p+q}}, Y)
+    \dist{X_{N_p}}{Y} \leq \dist{X_{N_p}}{X_{N_{p+q}}} + \dist{X_{N_{p+q}}}{Y} < \omega_p + \dist{X_{N_{p+q}}}{Y}
 \]
 d'où, quand $q \to \infty$,
 \[
-    (X_{N_p}, Y) \leq \omega_p.
+    \dist{X_{N_p}}{Y} \leq \omega_p.
 \]
 Or on a vu que la probabilité de $e_p$ est $\geq 1 - \omega_p$~; on a donc
 \begin{equation*}
-    ([X_{N_p}], [Y]) \leq \omega_p + \Prob{(X_{N_p}, Y) > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:fr:deltabound}
+    \dist{[X_{N_p}]}{[Y]} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:fr:deltabound}
 \end{equation*}
 Et par suite, on a pour $n > N_p$, d'après~\eqref{eqn:fr:cauchyprob} et~\eqref{eqn:fr:deltabound},
 \[
-    ([X_n], [Y]) \leq ([X_n], [X_{N_p}]) + ([X_{N_p}], [Y]) \leq 3\omega_p.
+    \dist{[X_n]}{[Y]} \leq \dist{[X_n]}{[X_{N_p}]} + \dist{[X_{N_p}]}{[Y]} \leq 3\omega_p.
 \]
-Donc $([X_n], [Y])$ tend vers zéro avec $\frac{1}{n}$, $X_n$ converge en probabilité vers $Y$.
+Donc $\dist{[X_n]}{[Y]}$ tend vers zéro avec $\frac{1}{n}$, $X_n$ converge en probabilité vers $Y$.
 Ainsi l'espace distancié $\Delta$ est complet.
 
 D'autre part, la démonstration précédente fournit un résultat intéressant.
@@ -488,9 +488,9 @@ Nous venons de voir aussi que si dans cet espace $\Delta$, on prend la suite des
 
 Dès lors, puisque
 \[
-    ([Z], [Y]) \leq ([Z], [X_n]) + ([X_n], [Y]),
+    \dist{[Z]}{[Y]} \leq \dist{[Z]}{[X_n]} + \dist{[X_n]}{[Y]},
 \]
-$([Z], [Y])$ est nul, c'est-à-dire que $Y$ est égal à $Z$ presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers $Z$.
+$\dist{[Z]}{[Y]}$ est nul, c'est-à-dire que $Y$ est égal à $Z$ presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers $Z$.
 En résumé~: de toute suite d'éléments aléatoires $X_n$ (dont les positions appartiennent à un espace distancié \textit{complet} $\frfont{D}$) qui converge vers l'élément aléatoire $Z$ en probabilité, \textit{on peut extraire} une suite qui converge presque certainement vers $Z$.
 
 \begin{fremarque}
@@ -501,18 +501,18 @@ Or, on vient de démontrer qu'alors $X_n$ converge en probabilité.
 }%
 \enchunk{%
 \topic{Condition for convergence in probability}
-Consider the metric space $\Delta$ where each \textit{global} element $[X]$ is a random element whose positions belong to a \textit{complete} metric space $\frfont{D}$, and where the distance is defined, as above, by $([X], [Y])$ = infimum, as positive $\epsilon$ varies, of $\left\{\epsilon + \Prob{(X, Y) > \epsilon}\right\}$.
+Consider the metric space $\Delta$ where each \textit{global} element $[X]$ is a random element whose positions belong to a \textit{complete} metric space $\frfont{D}$, and where the distance is defined, as above, by $\dist{[X]}{[Y]}$ = infimum, as positive $\epsilon$ varies, of $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
 
 \emph{This space $\Delta$ is metrically complete.}
 Indeed, let $[X_n]$ be a sequence of \textit{global} random elements of $\Delta$ satisfying the generalized Cauchy criterion, and let $\Sigma_p \epsilon_p$ be a convergent series of positive numbers.
 There exists a number $N_p$ such that
 \begin{equation*}
-    ([X_n], [X_m]) \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
+    \dist{[X_n]}{[X_m]} \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
 \end{equation*}
 
 And consequently one sees easily that for these values of $n$, $m$,
 \[
-    \left\{\Prob{(X_n, X_m) \leq \epsilon_p}\right\} \geq 1 - \epsilon_p.
+    \left\{\Prob{\dist{X_n}{X_m} \leq \epsilon_p}\right\} \geq 1 - \epsilon_p.
 \]
 
 By virtue of the generalized Boole inequality
@@ -526,9 +526,9 @@ where $C(H_r)$ is the event complementary to $H_r$, we have here
 \]
 denoting by $e_p$ the simultaneous occurrence of the events
 \[
-    (X_{N_p}, X_{N_{p+1}}) \leq \epsilon_p, \quad (X_{N_{p+1}}, X_{N_{p+2}}) \leq \epsilon_{p+1}, \quad \ldots
+    \dist{X_{N_p}}{X_{N_{p+1}}} \leq \epsilon_p, \quad \dist{X_{N_{p+1}}}{X_{N_{p+2}}} \leq \epsilon_{p+1}, \quad \ldots
 \]
-which entails $(X_{N_{p+r}}, X_{N_{p+q}}) < \omega_{p+h}$ for all $r$ and $q$ greater than $h$, setting
+which entails $\dist{X_{N_{p+r}}}{X_{N_{p+q}}} < \omega_{p+h}$ for all $r$ and $q$ greater than $h$, setting
 \[
     \omega_p = \epsilon_p + \epsilon_{p+1} + \ldots
 \]
@@ -538,21 +538,21 @@ Thus, one sees first that one can extract from the sequence $X_n$ a subsequence 
 Let $Y$ be a random element identical to the limit of the $Y_p$ when the $Y_p$ converge, and taking an arbitrarily chosen position otherwise.
 When $e_p$ occurs,
 \[
-    (X_{N_p}, Y) \leq (X_{N_p}, X_{N_{p+q}}) + (X_{N_{p+q}}, Y) < \omega_p + (X_{N_{p+q}}, Y)
+    \dist{X_{N_p}}{Y} \leq \dist{X_{N_p}}{X_{N_{p+q}}} + \dist{X_{N_{p+q}}}{Y} < \omega_p + \dist{X_{N_{p+q}}}{Y}
 \]
 whence, as $q \to \infty$,
 \[
-    (X_{N_p}, Y) \leq \omega_p.
+    \dist{X_{N_p}}{Y} \leq \omega_p.
 \]
 Now we have seen that the probability of $e_p$ is $\geq 1 - \omega_p$; thus
 \begin{equation*}
-    ([X_{N_p}], [Y]) \leq \omega_p + \Prob{(X_{N_p}, Y) > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:deltabound}
+    \dist{[X_{N_p}]}{[Y]} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:deltabound}
 \end{equation*}
 And consequently, for $n > N_p$, by~\eqref{eqn:cauchyprob} and~\eqref{eqn:deltabound},
 \[
-    ([X_n], [Y]) \leq ([X_n], [X_{N_p}]) + ([X_{N_p}], [Y]) \leq 3\omega_p.
+    \dist{[X_n]}{[Y]} \leq \dist{[X_n]}{[X_{N_p}]} + \dist{[X_{N_p}]}{[Y]} \leq 3\omega_p.
 \]
-Therefore $([X_n], [Y])$ tends to zero with $\frac{1}{n}$, and $X_n$ converges in probability towards $Y$.
+Therefore $\dist{[X_n]}{[Y]}$ tends to zero with $\frac{1}{n}$, and $X_n$ converges in probability towards $Y$.
 Thus the metric space $\Delta$ is complete.
 
 On the other hand, the preceding proof yields an interesting result.
@@ -561,9 +561,9 @@ We have just seen also that if, in this space $\Delta$, we take the sequence $X_
 
 Therefore, since
 \[
-    ([Z], [Y]) \leq ([Z], [X_n]) + ([X_n], [Y]),
+    \dist{[Z]}{[Y]} \leq \dist{[Z]}{[X_n]} + \dist{[X_n]}{[Y]},
 \]
-$([Z], [Y])$ is zero, that is, $Y$ equals $Z$ almost surely, and consequently the subsequence $\frfont{S}$ also converges almost surely towards $Z$.
+$\dist{[Z]}{[Y]}$ is zero, that is, $Y$ equals $Z$ almost surely, and consequently the subsequence $\frfont{S}$ also converges almost surely towards $Z$.
 In summary: from any sequence of random elements $X_n$ (whose positions belong to a \textit{complete} metric space $\frfont{D}$) that converges in probability towards the random element $Z$, \textit{one can extract} a subsequence that converges almost surely towards $Z$.
 
 \begin{enremark}
@@ -577,7 +577,7 @@ Now we have just shown that $X_n$ then converges in probability.
 \topic{Condition de convergence en moyenne d'ordre $k$}\label{sub:condition_conv_mean_k}
 \textbf{I.} Il résulte de l'inégalité généralisée de Bienaymé
 \[
-    \Prob{(Y_n, Y) > \epsilon} \leq \frac{\E{(Y_n, Y)^k}}{\epsilon^k}
+    \Prob{\dist{Y_n}{Y} > \epsilon} \leq \frac{\E{\dist{Y_n}{Y}^k}}{\epsilon^k}
 \]
 que si une suite d'éléments aléatoires $Y_n$ converge vers $Y$ en moyenne d'ordre $k$, cette suite converge aussi en probabilité.
 Mais la réciproque n'est pas vraie en général.
@@ -586,21 +586,21 @@ On pourrait démontrer qu'elle est vraie quand les $Y_n$ sont \textit{également
 \medskip
 \textbf{II.} Si $Y_n$ converge en m.~o.~$k$ vers $Y$, il résulte de l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} ou ici
 \[
-    \sqrt[k]{\E{(Y_n, Y_p)^k}} \leq \sqrt[k]{\E{(Y_n, Y)^k}} + \sqrt[k]{\E{(Y_p, Y)^k}},
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} \leq \sqrt[k]{\E{\dist{Y_n}{Y}^k}} + \sqrt[k]{\E{\dist{Y_p}{Y}^k}},
 \]
 qu'à tout nombre $\omega > 0$, correspond $N$ tel que
 \[
-    \sqrt[k]{\E{(Y_n, Y_p)^k}} < \omega \quad \text{pour } n > N \text{ et } p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{pour } n > N \text{ et } p > N,
 \]
 ou encore que
 \begin{equation*}
-    \lim_{\frac{1}{n}+\frac{1}{p} \to 0} \sqrt[k]{\E{(Y_n, Y_p)^k}} = 0. \tag{74}\label{eqn:fr:cauchymoyk}
+    \lim_{\frac{1}{n}+\frac{1}{p} \to 0} \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} = 0. \tag{74}\label{eqn:fr:cauchymoyk}
 \end{equation*}
 C'est une généralisation du critère de Cauchy, condition nécessaire pour la convergence de $Y_n$ en m.~o.~$k$.
 Montrons que cette condition est aussi suffisante.
 Quand cette condition est vérifiée, il résulte de l'inégalité de Bienaymé
 \[
-    \Prob{(Y_n, Y_m) > \epsilon} \leq \frac{\E{(Y_n, Y_m)^k}}{\epsilon^k}
+    \Prob{\dist{Y_n}{Y_m} > \epsilon} \leq \frac{\E{\dist{Y_n}{Y_m}^k}}{\epsilon^k}
 \]
 que la condition de Slutsky est vérifiée et par suite que, si l'espace $\frfont{D}$ est complet, $Y_n$ converge en probabilité vers un élément aléatoire $Y$.
 Il suffit de prouver que sa convergence vers $Y$ a lieu aussi en m.~o.~$k$.\footnote{Si une suite $V_1, V_2, \ldots$ converge en probabilité vers $V$ ou même presque certainement (voir p.~\pageref{sub:almost_sure_convergence}), vers $V$, elle ne converge pas nécessairement en m.~o.~$k$. On le voit en prenant par exemple pour $V$ un nombre aléatoire fini dans chaque épreuve, mais non borné et même tel que $\E{|V|^k}$ soit infini et $V_n = \frac{V}{n}$.}
@@ -610,49 +610,49 @@ La démonstration donnée pour ce cas par Paul Lévy \parencite[pp.~56--57]{levy
 \emph{Soient $U_1, U_2, \ldots, U_{p_1}, \ldots$ une suite d'éléments aléatoires convergeant en probabilité vers $U$ et soit $V$ un autre élément aléatoire.
 On a}
 \begin{equation*}
-    \E{(U, V)^k} \leq \liminf_{p \to \infty} \E{(U_p, V)^k} \tag{75}\label{eqn:fr:liminf}
+    \E{\dist{U}{V}^k} \leq \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \tag{75}\label{eqn:fr:liminf}
 \end{equation*}
 (que les moyennes qui figurent dans cette inégalité soient finies ou non).
 En effet, par définition, dans les deux cas, on a
 \[
-    \E{(U, V)^k} = \int_0^{+\infty} z^k \, dF(z),
+    \E{\dist{U}{V}^k} = \int_0^{+\infty} z^k \, dF(z),
 \]
-où $F(z) = \Prob{(U, V) \leq z}$.
+où $F(z) = \Prob{\dist{U}{V} \leq z}$.
 
-Si $\omega$ est un nombre positif arbitraire et si $\E{(U, V)^k}$, fini ou non, est supérieur à $A$, on pourra trouver $M$ tel que
+Si $\omega$ est un nombre positif arbitraire et si $\E{\dist{U}{V}^k}$, fini ou non, est supérieur à $A$, on pourra trouver $M$ tel que
 \[
     \int_0^M z^k \, dF(z) > A - \omega,
 \]
 c'est-à-dire
 \begin{equation*}
-    \E{(U', V)^k} > A - \omega, \tag{76}\label{eqn:fr:uprimediff}
+    \E{\dist{U'}{V}^k} > A - \omega, \tag{76}\label{eqn:fr:uprimediff}
 \end{equation*}
 où
 \[
-    U' \begin{cases} \equiv U & \text{pour } (U, V) \leq M, \\ \equiv V & \text{pour } (U, V) > M. \end{cases}
+    U' \begin{cases} \equiv U & \text{pour } \dist{U}{V} \leq M, \\ \equiv V & \text{pour } \dist{U}{V} > M. \end{cases}
 \]
 
 Soient $\epsilon$, $\epsilon'$ deux nombres positifs arbitraires.
 On peut aussi prendre un nombre $q$ tel que
 \begin{equation*}
-    \Prob{(U_p, U) > \epsilon} < \epsilon' \quad \text{pour } p > q. \tag{77}\label{eqn:fr:probbound}
+    \Prob{\dist{U_p}{U} > \epsilon} < \epsilon' \quad \text{pour } p > q. \tag{77}\label{eqn:fr:probbound}
 \end{equation*}
 D'autre part, on a
 \begin{equation*}
-    (U_p, V_p) \leq \epsilon \tag{78}\label{eqn:fr:vptrick}
+    \dist{U_p}{V_p} \leq \epsilon \tag{78}\label{eqn:fr:vptrick}
 \end{equation*}
 dans toute épreuve, si l'on prend
 \[
-    V_p \begin{cases} \equiv U & \text{pour } (U_p, U) \leq \epsilon, \\ \equiv U_p & \text{pour } (U_p, U) > \epsilon. \end{cases}
+    V_p \begin{cases} \equiv U & \text{pour } \dist{U_p}{U} \leq \epsilon, \\ \equiv U_p & \text{pour } \dist{U_p}{U} > \epsilon. \end{cases}
 \]
-En comparant $(V_p, V)$ à $(U', V)$ on voit qu'on a $(V_p, V) \geq (U', V)$, sauf peut-être quand se produit le concours $C$ des événements
+En comparant $\dist{V_p}{V}$ à $\dist{U'}{V}$ on voit qu'on a $\dist{V_p}{V} \geq \dist{U'}{V}$, sauf peut-être quand se produit le concours $C$ des événements
 \[
-    (U, V) \leq M, \quad (U_p, U) > \epsilon.
+    \dist{U}{V} \leq M, \quad \dist{U_p}{U} > \epsilon.
 \]
-La probabilité de $C$ est $< \epsilon'$ d'après~\eqref{eqn:fr:probbound} et quand $C$ se produit, on a $(U', V) = (U, V) \leq M$.
+La probabilité de $C$ est $< \epsilon'$ d'après~\eqref{eqn:fr:probbound} et quand $C$ se produit, on a $\dist{U'}{V} = \dist{U}{V} \leq M$.
 Posons
 \[
-    N = (U', V), \quad N_p = (V_p, V),
+    N = \dist{U'}{V}, \quad N_p = \dist{V_p}{V},
 \]
 et
 \[
@@ -660,59 +660,59 @@ et
 \]
 sauf quand $C$ se produit, cas où nous poserons
 \[
-    N = 0 = N_p, \quad P = (U', V) \quad \text{et} \quad P_p = (V_p, V).
+    N = 0 = N_p, \quad P = \dist{U'}{V} \quad \text{et} \quad P_p = \dist{V_p}{V}.
 \]
 
-On aura $(U', V) = P$ ou $N$ et $(V_p, V) = P_p$ ou $N_p$ suivant que $C$ a lieu ou non.
+On aura $\dist{U'}{V} = P$ ou $N$ et $\dist{V_p}{V} = P_p$ ou $N_p$ suivant que $C$ a lieu ou non.
 De plus, $N_p \geq N$ et $P \leq M$.
 D'où
 \[
-    \E{(V_p, V)^k} = \E{N_p^k} + \E{P_p^k} \geq \E{N^k}
+    \E{\dist{V_p}{V}^k} = \E{N_p^k} + \E{P_p^k} \geq \E{N^k}
 \]
 et par suite,
 \begin{multline*}
-    A - \omega < \E{(U', V)^k} = \E{N^k} + \E{P^k} \\
-    \leq \E{N^k} + M^k \epsilon' \leq \E{(V_p, V)^k} + M^k \epsilon'.
+    A - \omega < \E{\dist{U'}{V}^k} = \E{N^k} + \E{P^k} \\
+    \leq \E{N^k} + M^k \epsilon' \leq \E{\dist{V_p}{V}^k} + M^k \epsilon'.
 \end{multline*}
 D'où
 \[
-    \E{(V_p, V)^k} > A - \omega - M^k \epsilon'.
+    \E{\dist{V_p}{V}^k} > A - \omega - M^k \epsilon'.
 \]
-$\epsilon'$ étant pris arbitrairement, on peut le prendre tel que $M^k \epsilon' < \omega$, d'où $\E{(V_p, V)^k} > A - 2\omega$.
+$\epsilon'$ étant pris arbitrairement, on peut le prendre tel que $M^k \epsilon' < \omega$, d'où $\E{\dist{V_p}{V}^k} > A - 2\omega$.
 Mais d'après~\eqref{eqn:fr:vptrick} et~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, on a
 \[
-    \sqrt[k]{\E{(U_p, V)^k}} \geq \sqrt[k]{\E{(V_p, V)^k}} - \epsilon > \sqrt[k]{A - 2\omega} - \epsilon
+    \sqrt[k]{\E{\dist{U_p}{V}^k}} \geq \sqrt[k]{\E{\dist{V_p}{V}^k}} - \epsilon > \sqrt[k]{A - 2\omega} - \epsilon
 \]
 pour $p > q$, d'où
 \[
-    \liminf_{p \to \infty} \E{(U_p, V)^k} \geq \left[\sqrt[k]{A - 2\omega} - \epsilon\right]^k
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq \left[\sqrt[k]{A - 2\omega} - \epsilon\right]^k
 \]
 et ceci pour des $\omega$ et $\epsilon$ positifs aussi petits que l'on veut, donc
 \[
-    \liminf_{p \to \infty} \E{(U_p, V)^k} \geq A \quad \text{pour tout } A < \E{(U, V)^k}.
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \text{pour tout } A < \E{\dist{U}{V}^k}.
 \]
 D'où résulte enfin~\eqref{eqn:fr:liminf}.
 Le lemme de Paul Lévy est ainsi étendu au cas plus général où, d'une part, on ne suppose pas que les $U$, $V$, $U_p$ sont des nombres, où d'autre part on ne suppose pas vérifiée par les $U_p$, la condition de Cauchy qui intervient dans son raisonnement, où enfin $k$ n'est plus supposé égal à 2 mais simplement $\geq 1$.
 Appliquons l'inégalité~\eqref{eqn:fr:liminf} en prenant $V = Y_n$, $U_p = Y_p$, $U = Y$,
 on aura, pour $n$ fixe,
 \[
-    \E{(Y, Y_n)^k} \leq \liminf_{p \to \infty} \E{(Y_p, Y_n)^k}.
+    \E{\dist{Y}{Y_n}^k} \leq \liminf_{p \to \infty} \E{\dist{Y_p}{Y_n}^k}.
 \]
 Or, si la condition~\eqref{eqn:fr:cauchymoyk} est vérifiée, à tout $\eta > 0$, correspond $\theta > 0$, tel que
 \[
-    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{entraîne} \quad \E{(Y_p, Y_n)^k} < \eta.
+    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{entraîne} \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
 \]
 Pour $n > \frac{2}{\theta}$, cette condition sera remplie quel que soit $p > \frac{2}{\theta}$, donc finalement
 \[
-    \E{(Y, Y_n)^k} \leq \eta \quad \text{pour } n > \frac{2}{\theta}.
+    \E{\dist{Y}{Y_n}^k} \leq \eta \quad \text{pour } n > \frac{2}{\theta}.
 \]
-Ainsi, quand l'espace distancié $\frfont{D}$ (où à chaque épreuve sont choisis au hasard les $Y_n$) est métriquement complet, l'espace distancié $\frfont{B}_k$ où la distance de deux éléments aléatoires globaux $[X]$, $[Y]$ est prise égale à $\sqrt[k]{\E{(X, Y)^k}}$, est aussi métriquement complet.
+Ainsi, quand l'espace distancié $\frfont{D}$ (où à chaque épreuve sont choisis au hasard les $Y_n$) est métriquement complet, l'espace distancié $\frfont{B}_k$ où la distance de deux éléments aléatoires globaux $[X]$, $[Y]$ est prise égale à $\sqrt[k]{\E{\dist{X}{Y}^k}}$, est aussi métriquement complet.
 }%
 \enchunk{%
 \topic{Condition for convergence in mean of order \( k \)}
 \textbf{I.} From the generalized Bienaymé inequality
 \[
-    \Prob{(Y_n, Y) > \epsilon} \leq \frac{\E{(Y_n, Y)^k}}{\epsilon^k}
+    \Prob{\dist{Y_n}{Y} > \epsilon} \leq \frac{\E{\dist{Y_n}{Y}^k}}{\epsilon^k}
 \]
 it follows that if a sequence of random elements $Y_n$ converges towards $Y$ in mean of order $k$, the sequence also converges in probability.
 But the converse is not true in general.
@@ -721,21 +721,21 @@ One could show that it holds when the $Y_n$ are \textit{equally bounded}, but we
 \medskip
 \textbf{II.} If $Y_n$ converges in m.\,o.\,$k$ towards $Y$, it follows from inequality~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, or here
 \[
-    \sqrt[k]{\E{(Y_n, Y_p)^k}} \leq \sqrt[k]{\E{(Y_n, Y)^k}} + \sqrt[k]{\E{(Y_p, Y)^k}},
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} \leq \sqrt[k]{\E{\dist{Y_n}{Y}^k}} + \sqrt[k]{\E{\dist{Y_p}{Y}^k}},
 \]
 that for every $\omega > 0$ there exists $N$ such that
 \[
-    \sqrt[k]{\E{(Y_n, Y_p)^k}} < \omega \quad \text{for } n > N \text{ and } p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{for } n > N \text{ and } p > N,
 \]
 or equivalently
 \begin{equation*}
-    \lim_{\frac{1}{n}+\frac{1}{p} \to 0} \sqrt[k]{\E{(Y_n, Y_p)^k}} = 0. \tag{74}\label{eqn:cauchymoyk}
+    \lim_{\frac{1}{n}+\frac{1}{p} \to 0} \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} = 0. \tag{74}\label{eqn:cauchymoyk}
 \end{equation*}
 This is a generalization of the Cauchy criterion, a necessary condition for convergence of $Y_n$ in m.\,o.\,$k$.
 Let us show that this condition is also sufficient.
 When this condition holds, it follows from the Bienaymé inequality
 \[
-    \Prob{(Y_n, Y_m) > \epsilon} \leq \frac{\E{(Y_n, Y_m)^k}}{\epsilon^k}
+    \Prob{\dist{Y_n}{Y_m} > \epsilon} \leq \frac{\E{\dist{Y_n}{Y_m}^k}}{\epsilon^k}
 \]
 that Slutsky's condition is satisfied, and hence that, if $\frfont{D}$ is complete, $Y_n$ converges in probability towards a random element $Y$.
 It remains to prove that its convergence towards $Y$ also holds in m.\,o.\,$k$.\footnote{If a sequence $V_1, V_2, \ldots$ converges in probability towards $V$, or even almost surely (see p.~\pageref{sub:almost_sure_convergence_en}), towards $V$, it does not necessarily converge in m.\,o.\,$k$. This is seen by taking, for example, $V$ to be a random number that is finite in every trial but unbounded, and even such that $\E{|V|^k}$ is infinite, and $V_n = \frac{V}{n}$.}
@@ -745,49 +745,49 @@ The proof given for this case by Paul Lévy \parencite[pp.~56--57]{levy37} can e
 \emph{Let $U_1, U_2, \ldots, U_{p_1}, \ldots$ be a sequence of random elements converging in probability towards $U$, and let $V$ be another random element.
 One has}
 \begin{equation*}
-    \E{(U, V)^k} \leq \liminf_{p \to \infty} \E{(U_p, V)^k} \tag{75}\label{eqn:liminf}
+    \E{\dist{U}{V}^k} \leq \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \tag{75}\label{eqn:liminf}
 \end{equation*}
 (whether the means appearing in this inequality are finite or not).
 Indeed, by definition, in both cases,
 \[
-    \E{(U, V)^k} = \int_0^{+\infty} z^k \, dF(z),
+    \E{\dist{U}{V}^k} = \int_0^{+\infty} z^k \, dF(z),
 \]
-where $F(z) = \Prob{(U, V) \leq z}$.
+where $F(z) = \Prob{\dist{U}{V} \leq z}$.
 
-If $\omega$ is an arbitrary positive number and if $\E{(U, V)^k}$, finite or not, is greater than $A$, one can find $M$ such that
+If $\omega$ is an arbitrary positive number and if $\E{\dist{U}{V}^k}$, finite or not, is greater than $A$, one can find $M$ such that
 \[
     \int_0^M z^k \, dF(z) > A - \omega,
 \]
 that is,
 \begin{equation*}
-    \E{(U', V)^k} > A - \omega, \tag{76}\label{eqn:uprimediff}
+    \E{\dist{U'}{V}^k} > A - \omega, \tag{76}\label{eqn:uprimediff}
 \end{equation*}
 where
 \[
-    U' \begin{cases} \equiv U & \text{for } (U, V) \leq M, \\ \equiv V & \text{for } (U, V) > M. \end{cases}
+    U' \begin{cases} \equiv U & \text{for } \dist{U}{V} \leq M, \\ \equiv V & \text{for } \dist{U}{V} > M. \end{cases}
 \]
 
 Let $\epsilon$, $\epsilon'$ be two arbitrary positive numbers.
 One can also choose $q$ such that
 \begin{equation*}
-    \Prob{(U_p, U) > \epsilon} < \epsilon' \quad \text{for } p > q. \tag{77}\label{eqn:probbound}
+    \Prob{\dist{U_p}{U} > \epsilon} < \epsilon' \quad \text{for } p > q. \tag{77}\label{eqn:probbound}
 \end{equation*}
 Moreover,
 \begin{equation*}
-    (U_p, V_p) \leq \epsilon \tag{78}\label{eqn:vptrick}
+    \dist{U_p}{V_p} \leq \epsilon \tag{78}\label{eqn:vptrick}
 \end{equation*}
 in every trial, if one takes
 \[
-    V_p \begin{cases} \equiv U & \text{for } (U_p, U) \leq \epsilon, \\ \equiv U_p & \text{for } (U_p, U) > \epsilon. \end{cases}
+    V_p \begin{cases} \equiv U & \text{for } \dist{U_p}{U} \leq \epsilon, \\ \equiv U_p & \text{for } \dist{U_p}{U} > \epsilon. \end{cases}
 \]
-Comparing $(V_p, V)$ with $(U', V)$, one sees that $(V_p, V) \geq (U', V)$, except perhaps when the simultaneous occurrence $C$ of the events
+Comparing $\dist{V_p}{V}$ with $\dist{U'}{V}$, one sees that $\dist{V_p}{V} \geq \dist{U'}{V}$, except perhaps when the simultaneous occurrence $C$ of the events
 \[
-    (U, V) \leq M, \quad (U_p, U) > \epsilon.
+    \dist{U}{V} \leq M, \quad \dist{U_p}{U} > \epsilon.
 \]
-The probability of $C$ is $< \epsilon'$ by~\eqref{eqn:probbound}, and when $C$ occurs, $(U', V) = (U, V) \leq M$.
+The probability of $C$ is $< \epsilon'$ by~\eqref{eqn:probbound}, and when $C$ occurs, $\dist{U'}{V} = \dist{U}{V} \leq M$.
 Set
 \[
-    N = (U', V), \quad N_p = (V_p, V),
+    N = \dist{U'}{V}, \quad N_p = \dist{V_p}{V},
 \]
 and
 \[
@@ -795,73 +795,73 @@ and
 \]
 except when $C$ occurs, in which case we set
 \[
-    N = 0 = N_p, \quad P = (U', V) \quad \text{and} \quad P_p = (V_p, V).
+    N = 0 = N_p, \quad P = \dist{U'}{V} \quad \text{and} \quad P_p = \dist{V_p}{V}.
 \]
 
-We have $(U', V) = P$ or $N$, and $(V_p, V) = P_p$ or $N_p$, according as $C$ occurs or not.
+We have $\dist{U'}{V} = P$ or $N$, and $\dist{V_p}{V} = P_p$ or $N_p$, according as $C$ occurs or not.
 Moreover $N_p \geq N$ and $P \leq M$.
 Hence
 \[
-    \E{(V_p, V)^k} = \E{N_p^k} + \E{P_p^k} \geq \E{N^k}
+    \E{\dist{V_p}{V}^k} = \E{N_p^k} + \E{P_p^k} \geq \E{N^k}
 \]
 and consequently,
 \begin{multline*}
-    A - \omega < \E{(U', V)^k} = \E{N^k} + \E{P^k} \\
-    \leq \E{N^k} + M^k \epsilon' \leq \E{(V_p, V)^k} + M^k \epsilon'.
+    A - \omega < \E{\dist{U'}{V}^k} = \E{N^k} + \E{P^k} \\
+    \leq \E{N^k} + M^k \epsilon' \leq \E{\dist{V_p}{V}^k} + M^k \epsilon'.
 \end{multline*}
 Hence
 \[
-    \E{(V_p, V)^k} > A - \omega - M^k \epsilon'.
+    \E{\dist{V_p}{V}^k} > A - \omega - M^k \epsilon'.
 \]
-Since $\epsilon'$ is arbitrary, we may take it so that $M^k \epsilon' < \omega$, giving $\E{(V_p, V)^k} > A - 2\omega$.
+Since $\epsilon'$ is arbitrary, we may take it so that $M^k \epsilon' < \omega$, giving $\E{\dist{V_p}{V}^k} > A - 2\omega$.
 But by~\eqref{eqn:vptrick} and~\eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{(U_p, V)^k}} \geq \sqrt[k]{\E{(V_p, V)^k}} - \epsilon > \sqrt[k]{A - 2\omega} - \epsilon
+    \sqrt[k]{\E{\dist{U_p}{V}^k}} \geq \sqrt[k]{\E{\dist{V_p}{V}^k}} - \epsilon > \sqrt[k]{A - 2\omega} - \epsilon
 \]
 for $p > q$, whence
 \[
-    \liminf_{p \to \infty} \E{(U_p, V)^k} \geq \left[\sqrt[k]{A - 2\omega} - \epsilon\right]^k
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq \left[\sqrt[k]{A - 2\omega} - \epsilon\right]^k
 \]
 and this for $\omega$ and $\epsilon$ positive and as small as one wishes, therefore
 \[
-    \liminf_{p \to \infty} \E{(U_p, V)^k} \geq A \quad \text{for all } A < \E{(U, V)^k}.
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \text{for all } A < \E{\dist{U}{V}^k}.
 \]
 From which~\eqref{eqn:liminf} finally follows.
 Paul Lévy's lemma is thus extended to the more general case where, on one hand, $U$, $V$, $U_p$ are not assumed to be numbers; on the other hand, the Cauchy condition appearing in his argument is not assumed to hold for the $U_p$; and finally, $k$ is no longer assumed equal to $2$ but simply $\geq 1$.
 Applying inequality~\eqref{eqn:liminf} with $V = Y_n$, $U_p = Y_p$, $U = Y$,
 one has, for fixed $n$,
 \[
-    \E{(Y, Y_n)^k} \leq \liminf_{p \to \infty} \E{(Y_p, Y_n)^k}.
+    \E{\dist{Y}{Y_n}^k} \leq \liminf_{p \to \infty} \E{\dist{Y_p}{Y_n}^k}.
 \]
 Now, if condition~\eqref{eqn:cauchymoyk} holds, for every $\eta > 0$ there exists $\theta > 0$ such that
 \[
-    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{implies} \quad \E{(Y_p, Y_n)^k} < \eta.
+    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{implies} \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
 \]
 For $n > \frac{2}{\theta}$, this condition is satisfied for every $p > \frac{2}{\theta}$, and thus finally
 \[
-    \E{(Y, Y_n)^k} \leq \eta \quad \text{for } n > \frac{2}{\theta}.
+    \E{\dist{Y}{Y_n}^k} \leq \eta \quad \text{for } n > \frac{2}{\theta}.
 \]
-Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at random in each trial) is metrically complete, the metric space $\frfont{B}_k$ — where the distance between two global random elements $[X]$, $[Y]$ is taken equal to $\sqrt[k]{\E{(X, Y)^k}}$ — is also metrically complete.
+Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at random in each trial) is metrically complete, the metric space $\frfont{B}_k$ — where the distance between two global random elements $[X]$, $[Y]$ is taken equal to $\sqrt[k]{\E{\dist{X}{Y}^k}}$ — is also metrically complete.
 }%
 
 \frchunk{%
 \topic{Égale sommabilité}
 Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet~: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} (a, X)^k & \text{pour } (a, X) \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
+    U_n(a, X) = \begin{cases} \dist{a}{X}^k & \text{pour } \dist{a}{X} \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
 \end{equation*}
 $\E{U_n(a, X)}$ converge \textit{également} vers zéro, c'est-à-dire quand, pour tout $\epsilon > 0$, il existe un nombre $N$ indépendant du choix de l'élément $X$ dans $\frfont{F}$, tel que
 \begin{equation*}
     \E{U_n(a, X)} < \epsilon \quad \text{pour } n > N. \tag{80}\label{eqn:fr:unifsummcond}
 \end{equation*}
-C'est ce qui aura lieu en particulier quand les $X$ de $\frfont{F}$ sont \textit{également} bornés, c'est-à-dire s'il existe un élément certain $b$ et un nombre $H$ tel que $(b, X) < H$ dans toute épreuve et pour tout $X$ de $\frfont{F}$.
+C'est ce qui aura lieu en particulier quand les $X$ de $\frfont{F}$ sont \textit{également} bornés, c'est-à-dire s'il existe un élément certain $b$ et un nombre $H$ tel que $\dist{b}{X} < H$ dans toute épreuve et pour tout $X$ de $\frfont{F}$.
 Car alors
 \[
-    (a, X) < (a, b) + H
+    \dist{a}{X} < \dist{a}{b} + H
 \]
-et pour $n > (a, b) + H$, on aura
+et pour $n > \dist{a}{b} + H$, on aura
 \[
-    (a, X) < n, \quad \text{d'où} \quad U_n(a, X) = 0
+    \dist{a}{X} < n, \quad \text{d'où} \quad U_n(a, X) = 0
 \]
 et
 \[
@@ -870,48 +870,48 @@ et
 D'ailleurs, s'il existe un élément certain $a$ de $\frfont{D}$ jouissant de la propriété~\eqref{eqn:fr:unifsummcond}, tout autre élément $b$ de $\frfont{D}$ jouira de la même propriété.
 En effet, on a
 \[
-    (b, X) \leq (a, X) + (a, b).
+    \dist{b}{X} \leq \dist{a}{X} + \dist{a}{b}.
 \]
-Si donc $(b, X) \geq p$, on aura $(a, X) \geq n$ en prenant $p - (a, b) \geq n$.
+Si donc $\dist{b}{X} \geq p$, on aura $\dist{a}{X} \geq n$ en prenant $p - \dist{a}{b} \geq n$.
 
 Or, dans ce cas, on a, d'après~\eqref{eqn:fr:unifsummdef},
 \[
     \sqrt[k]{U_p(b, X)} \leq \sqrt[k]{U_n(a, X)} + Z,
 \]
-où $Z = (a, b)$ si $(b, X) \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
+où $Z = \dist{a}{b}$ si $\dist{b}{X} \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p(b, Z)}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
+    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p(b, Z)}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
 \]
-où $\Pi_p$ est la probabilité pour que $(b, X) \geq p$.
+où $\Pi_p$ est la probabilité pour que $\dist{b}{X} \geq p$.
 Or on a évidemment
 \[
     \E{U_n(a, X)} \geq n^k \Pi_p,
 \]
 d'où
 \begin{align*}
-    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{(a, b)}{n} \right] \\
-    &< \sqrt[k]{\epsilon} \left[ 1 + \frac{(a, b)}{2N} \right]
+    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
+    &< \sqrt[k]{\epsilon} \left[ 1 + \frac{\dist{a}{b}}{2N} \right]
 \end{align*}
-pour $p \geq (a, b) + 2N$, en prenant $n = 2N$.
+pour $p \geq \dist{a}{b} + 2N$, en prenant $n = 2N$.
 On voit qu'en prenant $\epsilon$ assez petit, le premier membre sera aussi petit que l'on veut pour $p$ assez grand: $b$ peut jouer le rôle de $a$.
 
 \papplication[I] Supposons que $X_n \to X$ en probabilité et que $X$ et $X_n$ soient également sommables en moyenne d'ordre $r$.
-Il s'agit de montrer que $\E{(X, X_n)^r} \to 0$.
+Il s'agit de montrer que $\E{\dist{X}{X_n}^r} \to 0$.
 Soit
 \[
-    \epsilon > 0 \quad \text{et} \quad V_n = \begin{cases} (X, X_n)^r & \text{pour } (X, X_n) > \epsilon, \\ 0 & \text{pour } (X, X_n) \leq \epsilon. \end{cases}
+    \epsilon > 0 \quad \text{et} \quad V_n = \begin{cases} \dist{X}{X_n}^r & \text{pour } \dist{X}{X_n} > \epsilon, \\ 0 & \text{pour } \dist{X}{X_n} \leq \epsilon. \end{cases}
 \]
 On a
 \[
-    0 \leq (X, X_n)^r - V_n \leq \epsilon^r,
+    0 \leq \dist{X}{X_n}^r - V_n \leq \epsilon^r,
 \]
 donc
 \begin{equation*}
-    \E{(X, X_n)^r} \leq \epsilon^r + \E{V_n}. \tag{81}\label{eqn:fr:moyrbound}
+    \E{\dist{X}{X_n}^r} \leq \epsilon^r + \E{V_n}. \tag{81}\label{eqn:fr:moyrbound}
 \end{equation*}
 Puisque $X$ et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
-    U_p(c, X) = \begin{cases} (c, X)^r & \text{pour } (c, X) > p, \\ 0 & \text{pour } (c, X) \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $(c, X)$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
+    U_p(c, X) = \begin{cases} \dist{c}{X}^r & \text{pour } \dist{c}{X} > p, \\ 0 & \text{pour } \dist{c}{X} \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $\dist{c}{X}$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
 \]
 on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p(c, X)} < \eta$ et $\E{U_p(c, X_n)} < \eta$.
 Or on a
@@ -920,46 +920,46 @@ Or on a
 \]
 où
 \begin{align*}
-    &\text{quand } (X, X_n) > \epsilon, \quad \text{on prend } W_n = (c, X), \quad T_n = (c, X_n), \\
-    &\text{quand } (X, X_n) \leq \epsilon, \quad W_n = 0, \quad T_n = 0.
+    &\text{quand } \dist{X}{X_n} > \epsilon, \quad \text{on prend } W_n = \dist{c}{X}, \quad T_n = \dist{c}{X_n}, \\
+    &\text{quand } \dist{X}{X_n} \leq \epsilon, \quad W_n = 0, \quad T_n = 0.
 \end{align*}
 Donc
 \[
     \sqrt[r]{\E{V_n}} \leq \sqrt[r]{\E{(W_n)^r}} + \sqrt[r]{\E{(T_n)^r}}.
 \]
-Or quand $(X, X_n) \leq \epsilon$, on a
+Or quand $\dist{X}{X_n} \leq \epsilon$, on a
 \[
     W_n = 0;
 \]
-quand $(X, X_n) > \epsilon$, on a
+quand $\dist{X}{X_n} > \epsilon$, on a
 \[
-    W_n = (c, X);
+    W_n = \dist{c}{X};
 \]
 alors, ou bien
 \[
-    (c, X) \leq p \quad \text{et} \quad W_n^r \leq p^r,
+    \dist{c}{X} \leq p \quad \text{et} \quad W_n^r \leq p^r,
 \]
 ou bien
 \[
-    (c, X) > p \quad \text{et} \quad W_n^r = (c, X)^r = U_p(c, X).
+    \dist{c}{X} > p \quad \text{et} \quad W_n^r = \dist{c}{X}^r = U_p(c, X).
 \]
 Donc
 \begin{align*}
-    \E{(W_n)^r} &\leq p^r \Prob{(X, X_n) > \epsilon} + \E{U_p(c, X)} \\
-    &\leq p^r \Prob{(X, X_n) > \epsilon} + \eta.
+    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p(c, X)} \\
+    &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \eta.
 \end{align*}
 Soit $\omega > 0$.
-Pour $n$ assez grand, $n > N$, $\Prob{(X, X_n) > \epsilon} < \omega$, d'où
+Pour $n$ assez grand, $n > N$, $\Prob{\dist{X}{X_n} > \epsilon} < \omega$, d'où
 \[
     \E{(W_n)^r} \leq p^r \omega + \eta < 2\eta \quad \text{pour } n > N,
 \]
 où, $\eta$ étant arbitraire, $p$ est alors choisi et où l'on a pris $\omega < \frac{\eta}{p^r}$.
 Donc $\E{(W_n)^r} \to 0$.
 On montrerait de même que $\E{(T_n)^r} \to 0$, donc aussi $\E{V_n}$.
-En prenant $n$ assez grand, $n > N'$, on aura $\E{V_n} < \epsilon^r$, d'où, par~\eqref{eqn:fr:moyrbound}, $\E{(X, X_n)^r} < 2\epsilon^r$.
+En prenant $n$ assez grand, $n > N'$, on aura $\E{V_n} < \epsilon^r$, d'où, par~\eqref{eqn:fr:moyrbound}, $\E{\dist{X}{X_n}^r} < 2\epsilon^r$.
 Finalement
 \[
-    \E{(X, X_n)^r} \to 0 \quad \text{quand } n \to \infty.
+    \E{\dist{X}{X_n}^r} \to 0 \quad \text{quand } n \to \infty.
 \]
 
 Donc quand $X$ et les $X_n$ sont également sommables en moyenne d'ordre $r$, il y a équivalence entre la convergence en probabilité et la convergence en moyenne d'ordre $r$.
@@ -977,20 +977,20 @@ Dans le cas où $r = 2$, on sait que les $X$ et $X_n$ seront aussi également so
 \topic{Equal summability}\label{sub:equal_summability}
 We shall say that random elements $X$ forming a family $\frfont{F}$ are \textit{equally summable}\footnote{We generalize here an expression introduced by Flamant in the study of families of integrals of ordinary functions.} in mean of order $k$ when, for at least one certain element $a$, setting\footnote{From this equation onward our numbering differs by one from Fréchet's original: his text passes from equation~(78) to equation~(80), with no equation~(79). We have renumbered from this point on to close the gap.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} (a, X)^k & \text{for } (a, X) \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
+    U_n(a, X) = \begin{cases} \dist{a}{X}^k & \text{for } \dist{a}{X} \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
 \end{equation*}
 $\E{U_n(a, X)}$ converges \textit{equally} to zero, that is, when for every $\epsilon > 0$ there exists a number $N$ independent of the choice of $X$ in $\frfont{F}$ such that
 \begin{equation*}
     \E{U_n(a, X)} < \epsilon \quad \text{for } n > N. \tag{80}\label{eqn:unifsummcond}
 \end{equation*}
-This holds in particular when the $X$ in $\frfont{F}$ are \textit{equally bounded}, that is, if there exists a certain element $b$ and a number $H$ such that $(b, X) < H$ in every trial and for every $X$ in $\frfont{F}$.
+This holds in particular when the $X$ in $\frfont{F}$ are \textit{equally bounded}, that is, if there exists a certain element $b$ and a number $H$ such that $\dist{b}{X} < H$ in every trial and for every $X$ in $\frfont{F}$.
 For then
 \[
-    (a, X) < (a, b) + H
+    \dist{a}{X} < \dist{a}{b} + H
 \]
-and for $n > (a, b) + H$,
+and for $n > \dist{a}{b} + H$,
 \[
-    (a, X) < n, \quad \text{whence} \quad U_n(a, X) = 0
+    \dist{a}{X} < n, \quad \text{whence} \quad U_n(a, X) = 0
 \]
 and
 \[
@@ -999,48 +999,48 @@ and
 Moreover, if there exists a certain element $a$ of $\frfont{D}$ enjoying property~\eqref{eqn:unifsummcond}, every other element $b$ of $\frfont{D}$ enjoys the same property.
 Indeed,
 \[
-    (b, X) \leq (a, X) + (a, b).
+    \dist{b}{X} \leq \dist{a}{X} + \dist{a}{b}.
 \]
-So if $(b, X) \geq p$, then $(a, X) \geq n$ on taking $p - (a, b) \geq n$.
+So if $\dist{b}{X} \geq p$, then $\dist{a}{X} \geq n$ on taking $p - \dist{a}{b} \geq n$.
 
 In that case, by~\eqref{eqn:unifsummdef},
 \[
     \sqrt[k]{U_p(b, X)} \leq \sqrt[k]{U_n(a, X)} + Z,
 \]
-where $Z = (a, b)$ if $(b, X) \geq p$ and $Z = 0$ otherwise; whence, by~\eqref{eqn:rvrootsquaremeandistineqgeneralk},
+where $Z = \dist{a}{b}$ if $\dist{b}{X} \geq p$ and $Z = 0$ otherwise; whence, by~\eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + (a, b) \sqrt[k]{\Pi_p},\footnote{Fréchet's original writes $\sqrt[k]{U_p(b, Z)}$; this is evidently a misprint, since $Z$ is defined in the preceding sentence as a numerical auxiliary, not as the random element $X$.}
+    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Fréchet's original writes $\sqrt[k]{U_p(b, Z)}$; this is evidently a misprint, since $Z$ is defined in the preceding sentence as a numerical auxiliary, not as the random element $X$.}
 \]
-where $\Pi_p$ is the probability that $(b, X) \geq p$.
+where $\Pi_p$ is the probability that $\dist{b}{X} \geq p$.
 Now we evidently have
 \[
     \E{U_n(a, X)} \geq n^k \Pi_p,
 \]
 whence
 \begin{align*}
-    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{(a, b)}{n} \right] \\
-    &< \sqrt[k]{\epsilon} \left[ 1 + \frac{(a, b)}{2N} \right]
+    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
+    &< \sqrt[k]{\epsilon} \left[ 1 + \frac{\dist{a}{b}}{2N} \right]
 \end{align*}
-for $p \geq (a, b) + 2N$, taking $n = 2N$.
+for $p \geq \dist{a}{b} + 2N$, taking $n = 2N$.
 One sees that by taking $\epsilon$ small enough, the left-hand side can be made as small as desired for $p$ large enough: $b$ can play the role of $a$.
 
 \papplication[I] Suppose that $X_n \to X$ in probability and that $X$ and the $X_n$ are equally summable in mean of order $r$.
-The task is to show that $\E{(X, X_n)^r} \to 0$.
+The task is to show that $\E{\dist{X}{X_n}^r} \to 0$.
 Let
 \[
-    \epsilon > 0 \quad \text{and} \quad V_n = \begin{cases} (X, X_n)^r & \text{for } (X, X_n) > \epsilon, \\ 0 & \text{for } (X, X_n) \leq \epsilon. \end{cases}
+    \epsilon > 0 \quad \text{and} \quad V_n = \begin{cases} \dist{X}{X_n}^r & \text{for } \dist{X}{X_n} > \epsilon, \\ 0 & \text{for } \dist{X}{X_n} \leq \epsilon. \end{cases}
 \]
 We have
 \[
-    0 \leq (X, X_n)^r - V_n \leq \epsilon^r,
+    0 \leq \dist{X}{X_n}^r - V_n \leq \epsilon^r,
 \]
 hence
 \begin{equation*}
-    \E{(X, X_n)^r} \leq \epsilon^r + \E{V_n}. \tag{81}\label{eqn:moyrbound}
+    \E{\dist{X}{X_n}^r} \leq \epsilon^r + \E{V_n}. \tag{81}\label{eqn:moyrbound}
 \end{equation*}
-Since $X$ and the $X_n$ are equally summable, there exists a certain element $c$ such that, setting\footnote{Fréchet's original writes $(c, X)$ for the first branch; this is evidently a misprint, by parallelism with equation~\eqref{eqn:unifsummdef}.}
+Since $X$ and the $X_n$ are equally summable, there exists a certain element $c$ such that, setting\footnote{Fréchet's original writes $\dist{c}{X}$ for the first branch; this is evidently a misprint, by parallelism with equation~\eqref{eqn:unifsummdef}.}
 \[
-    U_p(c, X) = \begin{cases} (c, X)^r & \text{for } (c, X) > p, \\ 0 & \text{for } (c, X) \leq p, \end{cases}
+    U_p(c, X) = \begin{cases} \dist{c}{X}^r & \text{for } \dist{c}{X} > p, \\ 0 & \text{for } \dist{c}{X} \leq p, \end{cases}
 \]
 one can, for every $\eta > 0$, choose $p$ so that $\E{U_p(c, X)} < \eta$ and $\E{U_p(c, X_n)} < \eta$.
 Now we have
@@ -1049,38 +1049,38 @@ Now we have
 \]
 where
 \begin{align*}
-    &\text{when } (X, X_n) > \epsilon, \quad W_n = (c, X), \quad T_n = (c, X_n), \\
-    &\text{when } (X, X_n) \leq \epsilon, \quad W_n = 0, \quad T_n = 0.
+    &\text{when } \dist{X}{X_n} > \epsilon, \quad W_n = \dist{c}{X}, \quad T_n = \dist{c}{X_n}, \\
+    &\text{when } \dist{X}{X_n} \leq \epsilon, \quad W_n = 0, \quad T_n = 0.
 \end{align*}
 Therefore
 \[
     \sqrt[r]{\E{V_n}} \leq \sqrt[r]{\E{(W_n)^r}} + \sqrt[r]{\E{(T_n)^r}}.
 \]
-Now when $(X, X_n) \leq \epsilon$, $W_n = 0$; when $(X, X_n) > \epsilon$, $W_n = (c, X)$; then either
+Now when $\dist{X}{X_n} \leq \epsilon$, $W_n = 0$; when $\dist{X}{X_n} > \epsilon$, $W_n = \dist{c}{X}$; then either
 \[
-    (c, X) \leq p \quad \text{and} \quad W_n^r \leq p^r,
+    \dist{c}{X} \leq p \quad \text{and} \quad W_n^r \leq p^r,
 \]
 or
 \[
-    (c, X) > p \quad \text{and} \quad W_n^r = (c, X)^r = U_p(c, X).
+    \dist{c}{X} > p \quad \text{and} \quad W_n^r = \dist{c}{X}^r = U_p(c, X).
 \]
 Therefore
 \begin{align*}
-    \E{(W_n)^r} &\leq p^r \Prob{(X, X_n) > \epsilon} + \E{U_p(c, X)} \\
-    &\leq p^r \Prob{(X, X_n) > \epsilon} + \eta.
+    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p(c, X)} \\
+    &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \eta.
 \end{align*}
 Let $\omega > 0$.
-For $n$ large enough, $n > N$, $\Prob{(X, X_n) > \epsilon} < \omega$, whence
+For $n$ large enough, $n > N$, $\Prob{\dist{X}{X_n} > \epsilon} < \omega$, whence
 \[
     \E{(W_n)^r} \leq p^r \omega + \eta < 2\eta \quad \text{for } n > N,
 \]
 where $p$ is then chosen and we have taken $\omega < \frac{\eta}{p^r}$.
 Thus $\E{(W_n)^r} \to 0$.
 One shows similarly that $\E{(T_n)^r} \to 0$, and hence also $\E{V_n}$.
-Taking $n$ large enough, $n > N'$, we have $\E{V_n} < \epsilon^r$, whence by~\eqref{eqn:moyrbound}, $\E{(X, X_n)^r} < 2\epsilon^r$.
+Taking $n$ large enough, $n > N'$, we have $\E{V_n} < \epsilon^r$, whence by~\eqref{eqn:moyrbound}, $\E{\dist{X}{X_n}^r} < 2\epsilon^r$.
 Finally,
 \[
-    \E{(X, X_n)^r} \to 0 \quad \text{as } n \to \infty.
+    \E{\dist{X}{X_n}^r} \to 0 \quad \text{as } n \to \infty.
 \]
 
 Thus when $X$ and the $X_n$ are equally summable in mean of order $r$, convergence in probability and convergence in mean of order $r$ are equivalent.
@@ -1143,9 +1143,9 @@ D'où, en supposant $\epsilon_x = 1$ quand $x$ n'appartient pas à $i$,
 Or soit $\epsilon$ positif arbitraire.
 On a
 \begin{align*}
-    \Prob{X_n \in S_X} &= \Prob{(X, X_n) < \epsilon_X} \\
-    &\geq \Prob{(X, X_n) < \epsilon \text{ et } \epsilon_X > \epsilon} \\
-    &\geq \Prob{(X, X_n) < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
+    \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon \text{ et } \epsilon_X > \epsilon} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 Il est clair que $\Prob{\epsilon_X > \epsilon}$ ne décroît pas quand $\epsilon$ décroît et, en vertu de~\eqref{eqn:fr:limitunion}, converge vers $\Prob{\epsilon_X > 0} = 1$.
 Dès lors, pour $\eta$ positif arbitraire donné, il existe une valeur $\epsilon_0$ de $\epsilon$ telle que
@@ -1154,11 +1154,11 @@ Dès lors, pour $\eta$ positif arbitraire donné, il existe une valeur $\epsilon
 \]
 d'où
 \[
-    \Prob{X_n \in S_X} > \Prob{(X, X_n) < \epsilon_0} - \eta.
+    \Prob{X_n \in S_X} > \Prob{\dist{X}{X_n} < \epsilon_0} - \eta.
 \]
 On peut enfin, $\epsilon_0$, $\eta$ étant fixés, prendre $p$, tel que
 \[
-    \Prob{(X, X_n) < \epsilon_0} > 1 - \eta \quad \text{pour } n > p.
+    \Prob{\dist{X}{X_n} < \epsilon_0} > 1 - \eta \quad \text{pour } n > p.
 \]
 D'où
 \[
@@ -1207,13 +1207,13 @@ On a
 \]
 donc l'un au moins des nombres $P(A)$, $P(B)$ n'est pas nul.
 Supposons $P(B) > 0$; prenons alors $X_n = X$ quand $X$ n'appartient pas à $B$; quand $X$ appartient à $B$, comme il y a au moins un point $y$ de $E$ à distance de $X$ inférieure à $\frac{1}{n}$, on peut prendre $X_n$ dans l'ensemble des points tels que $y$.
-Ainsi, que $X$ appartienne à $B$ ou non, on a $(X, X_n) < \frac{1}{n}$.
-Donc $\Prob{(X, X_n) < \frac{1}{n}} = 1$ et $X_n$ converge en probabilité vers $X$.
+Ainsi, que $X$ appartienne à $B$ ou non, on a $\dist{X}{X_n} < \frac{1}{n}$.
+Donc $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ et $X_n$ converge en probabilité vers $X$.
 Or la probabilité pour que $X_n$ appartienne à $E$ est égale à $P(E) + P(B)$, donc $P_n(E) - P(E) = P(B) \neq 0$, de sorte que $P_n(E)$ ne converge pas vers $P(E)$.
 
 Lorsque $P(B) = 0$, on a $P(A) = P(f) > 0$.
 Prenons alors $X_n = X$ quand $X$ n'appartient pas à $A$; quand $X$ appartient à $A$, on peut prendre et l'on prend pour $X_n$ un point de l'ensemble $C(E)$ complémentaire de $E$, à distance de $X$ inférieure à $\frac{1}{n}$.
-Alors on a toujours $(X_n, X) < \frac{1}{n}$, donc $X_n$ converge en probabilité vers $X$.
+Alors on a toujours $\dist{X_n}{X} < \frac{1}{n}$, donc $X_n$ converge en probabilité vers $X$.
 D'autre part
 \[
     P_n\bigl(C(E)\bigr) = P(A) + P\bigl(C(E)\bigr) \quad \text{ou} \quad 1 - P_n(E) = P(A) + 1 - P(E),
@@ -1278,9 +1278,9 @@ Hence, setting $\epsilon_x = 1$ when $x$ does not belong to $i$,
 Now let $\epsilon$ be an arbitrary positive number.
 We have
 \begin{align*}
-    \Prob{X_n \in S_X} &= \Prob{(X, X_n) < \epsilon_X} \\
-    &\geq \Prob{(X, X_n) < \epsilon \text{ and } \epsilon_X > \epsilon} \\
-    &\geq \Prob{(X, X_n) < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
+    \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon \text{ and } \epsilon_X > \epsilon} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 It is clear that $\Prob{\epsilon_X > \epsilon}$ does not decrease as $\epsilon$ decreases and, by virtue of~\eqref{eqn:limitunion}, converges towards $\Prob{\epsilon_X > 0} = 1$.
 Therefore, for every given positive $\eta$, there exists a value $\epsilon_0$ of $\epsilon$ such that
@@ -1289,11 +1289,11 @@ Therefore, for every given positive $\eta$, there exists a value $\epsilon_0$ of
 \]
 whence
 \[
-    \Prob{X_n \in S_X} > \Prob{(X, X_n) < \epsilon_0} - \eta.
+    \Prob{X_n \in S_X} > \Prob{\dist{X}{X_n} < \epsilon_0} - \eta.
 \]
 Finally, $\epsilon_0$ and $\eta$ being fixed, one can choose $p$ such that
 \[
-    \Prob{(X, X_n) < \epsilon_0} > 1 - \eta \quad \text{for } n > p.
+    \Prob{\dist{X}{X_n} < \epsilon_0} > 1 - \eta \quad \text{for } n > p.
 \]
 Hence
 \[
@@ -1342,13 +1342,13 @@ We have
 \]
 so at least one of $P(A)$, $P(B)$ is nonzero.
 Suppose $P(B) > 0$; take then $X_n = X$ when $X$ does not belong to $B$; when $X$ belongs to $B$, since there is at least one point $y$ of $E$ at distance less than $\frac{1}{n}$ from $X$, one can take $X_n$ in the set of such points $y$.
-Thus, whether $X$ belongs to $B$ or not, $(X, X_n) < \frac{1}{n}$.
-Therefore $\Prob{(X, X_n) < \frac{1}{n}} = 1$ and $X_n$ converges in probability towards $X$.
+Thus, whether $X$ belongs to $B$ or not, $\dist{X}{X_n} < \frac{1}{n}$.
+Therefore $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ and $X_n$ converges in probability towards $X$.
 Yet the probability that $X_n$ belongs to $E$ equals $P(E) + P(B)$, so $P_n(E) - P(E) = P(B) \neq 0$, and $P_n(E)$ does not converge towards $P(E)$.
 
 When $P(B) = 0$, we have $P(A) = P(f) > 0$.
 Take then $X_n = X$ when $X$ does not belong to $A$; when $X$ belongs to $A$, take $X_n$ to be a point of the complement $C(E)$ of $E$, at distance less than $\frac{1}{n}$ from $X$.
-Then always $(X_n, X) < \frac{1}{n}$, so $X_n$ converges in probability towards $X$.
+Then always $\dist{X_n}{X} < \frac{1}{n}$, so $X_n$ converges in probability towards $X$.
 Moreover
 \[
     P_n\bigl(C(E)\bigr) = P(A) + P\bigl(C(E)\bigr) \quad \text{or} \quad 1 - P_n(E) = P(A) + 1 - P(E),
@@ -1377,12 +1377,12 @@ La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E
 I. On a, avec les notations précédentes,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ et } X \in i} \\
-              &\geq \Prob{(X, X_n) < \epsilon_X \text{ et } X \in i} \\
-              &\geq \Prob{(X, X_n) < \epsilon_X} + P(i) - 1.
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ et } X \in i} \\
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 Quand $X_n \to X$ en probabilité, on voit comme plus haut que, pour $\eta$ arbitraire $> 0$, il existe $q$ indépendant de $X$ et tel que
 \[
-    \Prob{(X, X_n) < \epsilon_X} > 1 - 2\eta \quad \text{pour } n > q.
+    \Prob{\dist{X}{X_n} < \epsilon_X} > 1 - 2\eta \quad \text{pour } n > q.
 \]
 Donc
 \[
@@ -1433,7 +1433,7 @@ Dès lors, quel que soit $q$, il y a au moins un nombre $\epsilon_q$ différent 
 Et $P(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de centre $a_r$, de rayon $\epsilon_q$.
 Ces préliminaires posés, on a évidemment
 \begin{multline*}
-    \Prob{(X, X_n) \leq 2\epsilon_q} \\
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
     \geq \Probbig{[X \in U_1^q \text{ et } X_n \in U_1^q] \text{ ou } \ldots \\
     \text{ou } [X \in U_r^q \text{ et } X_n \in U_r^q]}.
 \end{multline*}
@@ -1443,14 +1443,14 @@ Posons $V_1^q = U_1^q$ et, pour $r > 1$,
 \]
 Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = [X \in V_k^q \text{ et } X_n \in V_k^q]$), on pourra écrire l'inégalité précédente sous la forme
 \begin{align*}
-    \Prob{(X, X_n) \leq 2\epsilon_q}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq \Prob{T_1 \text{ ou } \ldots \text{ ou } T_r} \\
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
 Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des $V_r^q$, nous aurons, d'après l'hypothèse à la base de l'énoncé de la réciproque,
 \begin{align*}
-    \liminf_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q}
+    \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq P(V_1^q) + \ldots + P(V_r^q) \\
     &= P(V_1^q + \ldots + V_r^q) \\
     &= P(U_1^q + \ldots + U_r^q).
@@ -1465,21 +1465,21 @@ Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en ver
 \]
 On a donc
 \begin{align*}
-    1 &\geq \limsup_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} \\
-      &\geq \liminf_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} \geq 1.
+    1 &\geq \limsup_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
+      &\geq \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \geq 1.
 \end{align*}
 Donc
 \[
-    \lim_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} = 1.
+    \lim_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} = 1.
 \]
 Pour $\omega > 0$ quelconque, il existe un $\epsilon_q < \frac{\omega}{2}$.
 Donc
 \[
-    \Prob{(X, X_n) < \omega} \geq \Prob{(X, X_n) \leq 2\epsilon_q}.
+    \Prob{\dist{X}{X_n} < \omega} \geq \Prob{\dist{X}{X_n} \leq 2\epsilon_q}.
 \]
 Finalement, pour tout $\omega > 0$,
 \[
-    \lim_{n \to \infty} \Prob{(X, X_n) < \omega} = 1,
+    \lim_{n \to \infty} \Prob{\dist{X}{X_n} < \omega} = 1,
 \]
 c'est-à-dire que $X_n \to X$ en probabilité.
 
@@ -1506,8 +1506,8 @@ On a d'abord
 \begin{align*}
     \Prob{X_n \in E} &\geq \Prob{X_n \in E, X_m \in E} \\
     &\geq \Prob{X_n \in i, X_m \in E} \\
-    &\geq \Prob{X_n \in i, (X_n, X_m) < \epsilon_{X_n}} \\
-    &\geq \Prob{X_n \in i} + \Prob{(X_n, X_m) < \epsilon} \\
+    &\geq \Prob{X_n \in i, \dist{X_n}{X_m} < \epsilon_{X_n}} \\
+    &\geq \Prob{X_n \in i} + \Prob{\dist{X_n}{X_m} < \epsilon} \\
     &\phantom{{}\geq{}} + \Prob{\epsilon < \epsilon_{X_n}} - 2.
 \end{align*}
 Or si $X_n$ converge en probabilité vers $X$ et si $P(h)$ est continu pour $h = E$, le premier membre et les trois premiers termes du dernier tendent respectivement vers $P(E)$, $P(E)$, 1, 1, quand $\frac{1}{n} + \frac{1}{m} \to 0$.
@@ -1526,7 +1526,7 @@ Pour notre démonstration de la réciproque, nous devrons supposer l'espace $\fr
 
 On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \text{ et } X_m \in V_k^q]$),
 \begin{align*}
-    \Prob{(X_n, X_m) \leq 2\epsilon_q}
+    \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
     &\geq \Prob{S_1 \text{ ou } \ldots \text{ ou } S_r} \\
     &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
 \end{align*}
@@ -1535,16 +1535,16 @@ Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\
 Donc, quel que soit $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
-      &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) \leq 2\epsilon_q} \\
+      &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} \\
       &\geq \Pi(U_1^q + \ldots + U_r^q).
 \end{align*}
 Et comme le dernier terme tend vers $\Pi(\frfont{D}) = 1$, quand $r \to \infty$, on voit qu'on a
 \[
-    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) \leq 2\epsilon_q} = 1
+    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} = 1
 \]
 pour toute valeur de $q$ et, par suite,
 \[
-    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) < \omega} = 1
+    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} < \omega} = 1
 \]
 pour tout $\omega > 0$.
 
@@ -1569,12 +1569,12 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 I. We have, with the preceding notation,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ and } X \in i} \\
-              &\geq \Prob{(X, X_n) < \epsilon_X \text{ and } X \in i} \\
-              &\geq \Prob{(X, X_n) < \epsilon_X} + P(i) - 1.
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ and } X \in i} \\
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 When $X_n \to X$ in probability, one sees as above that for arbitrary $\eta > 0$ there exists $q$ independent of $X$ such that
 \[
-    \Prob{(X, X_n) < \epsilon_X} > 1 - 2\eta \quad \text{for } n > q.
+    \Prob{\dist{X}{X_n} < \epsilon_X} > 1 - 2\eta \quad \text{for } n > q.
 \]
 Therefore
 \[
@@ -1622,7 +1622,7 @@ Therefore, for every $q$, there is at least one number $\epsilon_q$ different fr
 And $P(h)$ will be continuous when taking for $h$ each of the spheroids $U_r^q$ centered at $a_r$ with radius $\epsilon_q$.
 With these preliminaries, we evidently have
 \begin{multline*}
-    \Prob{(X, X_n) \leq 2\epsilon_q} \\
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
     \geq \Probbig{[X \in U_1^q \text{ and } X_n \in U_1^q] \text{ or } \ldots \\
     \text{or } [X \in U_r^q \text{ and } X_n \in U_r^q]}.
 \end{multline*}
@@ -1632,14 +1632,14 @@ Set $V_1^q = U_1^q$ and, for $r > 1$,
 \]
 The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = [X \in V_k^q \text{ and } X_n \in V_k^q]$), the preceding inequality can be written
 \begin{align*}
-    \Prob{(X, X_n) \leq 2\epsilon_q}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq \Prob{T_1 \text{ or } \ldots \text{ or } T_r} \\
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
 If we can show that $P(h)$ is continuous for $h$ equal to any one of the $V_r^q$, then by the hypothesis underlying the statement of the converse,
 \begin{align*}
-    \liminf_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q}
+    \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq P(V_1^q) + \ldots + P(V_r^q) \\
     &= P(V_1^q + \ldots + V_r^q) \\
     &= P(U_1^q + \ldots + U_r^q).
@@ -1653,21 +1653,21 @@ This last union is therefore none other than $\frfont{D}$; consequently, by virt
 \]
 Therefore
 \begin{align*}
-    1 &\geq \limsup_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} \\
-      &\geq \liminf_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} \geq 1.
+    1 &\geq \limsup_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
+      &\geq \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \geq 1.
 \end{align*}
 Hence
 \[
-    \lim_{n \to \infty} \Prob{(X, X_n) \leq 2\epsilon_q} = 1.
+    \lim_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q} = 1.
 \]
 For any $\omega > 0$, there exists $\epsilon_q < \frac{\omega}{2}$.
 Therefore
 \[
-    \Prob{(X, X_n) < \omega} \geq \Prob{(X, X_n) \leq 2\epsilon_q}.
+    \Prob{\dist{X}{X_n} < \omega} \geq \Prob{\dist{X}{X_n} \leq 2\epsilon_q}.
 \]
 Finally, for every $\omega > 0$,
 \[
-    \lim_{n \to \infty} \Prob{(X, X_n) < \omega} = 1,
+    \lim_{n \to \infty} \Prob{\dist{X}{X_n} < \omega} = 1,
 \]
 that is, $X_n \to X$ in probability.
 
@@ -1694,8 +1694,8 @@ We have first
 \begin{align*}
     \Prob{X_n \in E} &\geq \Prob{X_n \in E, X_m \in E} \\
     &\geq \Prob{X_n \in i, X_m \in E} \\
-    &\geq \Prob{X_n \in i, (X_n, X_m) < \epsilon_{X_n}} \\
-    &\geq \Prob{X_n \in i} + \Prob{(X_n, X_m) < \epsilon} \\
+    &\geq \Prob{X_n \in i, \dist{X_n}{X_m} < \epsilon_{X_n}} \\
+    &\geq \Prob{X_n \in i} + \Prob{\dist{X_n}{X_m} < \epsilon} \\
     &\phantom{{}\geq{}} + \Prob{\epsilon < \epsilon_{X_n}} - 2.
 \end{align*}
 Now if $X_n$ converges in probability towards $X$ and if $P(h)$ is continuous for $h = E$, the first member and the first three terms of the last tend respectively to $P(E)$, $P(E)$, $1$, $1$, as $\frac{1}{n} + \frac{1}{m} \to 0$.
@@ -1714,7 +1714,7 @@ For our proof of the converse, we shall need to assume $\frfont{D}$ to be both s
 
 We have, with the preceding notation (setting $S_k = [X_n \in V_k^q \text{ and } X_m \in V_k^q]$),
 \begin{align*}
-    \Prob{(X_n, X_m) \leq 2\epsilon_q}
+    \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
     &\geq \Prob{S_1 \text{ or } \ldots \text{ or } S_r} \\
     &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
 \end{align*}
@@ -1723,16 +1723,16 @@ We assume that each of the last terms tends to $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)
 Therefore, for every $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
-      &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) \leq 2\epsilon_q} \\
+      &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} \\
       &\geq \Pi(U_1^q + \ldots + U_r^q).
 \end{align*}
 And since the last term tends to $\Pi(\frfont{D}) = 1$ as $r \to \infty$, one sees that
 \[
-    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) \leq 2\epsilon_q} = 1
+    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} = 1
 \]
 for every value of $q$, and consequently
 \[
-    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{(X_n, X_m) < \omega} = 1
+    \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} < \omega} = 1
 \]
 for every $\omega > 0$.
 
@@ -1757,7 +1757,7 @@ Mais auparavant, nous allons prouver ce fait, qui, intuitivement, est évident: 
 
 Car soit $\epsilon > 0$ arbitraire et $E_n$ l'événement consistant en ce que, simultanément
 \[
-    (X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \ldots
+    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots
 \]
 
 Il est clair que $E_1 \subset E_2 \subset E_3 \ldots$.
@@ -1769,11 +1769,11 @@ D'où, par~\eqref{eqn:fr:limitunion},
 
 Si donc $X_n \to X$ presque certainement, on a $\lim_{n \to \infty} \Prob{E_n} = 1$ et comme
 \[
-    \Prob{E_n} \leq \Prob{(X_n, X) < \epsilon} \leq 1,
+    \Prob{E_n} \leq \Prob{\dist{X_n}{X} < \epsilon} \leq 1,
 \]
 on a bien, pour chaque $\epsilon > 0$,
 \[
-    \lim_{n \to \infty} \Prob{(X_n, X) < \epsilon} = 1.
+    \lim_{n \to \infty} \Prob{\dist{X_n}{X} < \epsilon} = 1.
 \]
 
 D'ailleurs, on sait bien que la convergence en probabilité n'entraîne pas inversement la convergence presque certaine.
@@ -1787,7 +1787,7 @@ Dès lors, la condition nécessaire et suffisante pour que $X^{(n)} \to X$ presq
 
 \topic{Formule de Kolmogoroff généralisée}\label{sub:kolmogorov_formula}
 Chaque épreuve déterminant encore à la fois $X_1, X_2, \ldots$, dans un espace distancié $\frfont{D}$, soit $C$ l'événement consistant dans la convergence de cette série.
-Pour calculer la probabilité de $C$, appelons $C(\epsilon)$ l'événement consistant en ce qu'il existe un entier $n$ tel que $(X_q, X_m) < \epsilon$ pour $q$ et $m > n$.
+Pour calculer la probabilité de $C$, appelons $C(\epsilon)$ l'événement consistant en ce qu'il existe un entier $n$ tel que $\dist{X_q}{X_m} < \epsilon$ pour $q$ et $m > n$.
 
 \textit{Si} l'espace distancié $\frfont{D}$ où se meuvent les $X_i$ est \textit{métriquement complet}, $C$ est le concours des $C(\epsilon)$ où $\epsilon$ prend toutes les valeurs positives.
 Il est clair que si $\epsilon > \epsilon'$, on a $C(\epsilon') \subset C(\epsilon)$ et alors, d'après~\eqref{eqn:fr:limitintersect},
@@ -1800,7 +1800,7 @@ Puisque $C_n(\epsilon) \subset C_{n+1}(\epsilon)$, on a, d'après~\eqref{eqn:fr:
 \[
     \Prob{C(\epsilon)} = \lim_{n \to \infty} \Prob{C_n(\epsilon)}.
 \]
-De même, $C_n(\epsilon)$ est le concours de $C_{n,n+1}(\epsilon), C_{n,n+2}(\epsilon), \ldots, C_{n,m}(\epsilon), \ldots$, où $C_{n,m}(\epsilon)$ est l'événement consistant dans la réalisation des inégalités $(X_q, X_r) < \epsilon$ où $q, r$ prennent indépendamment les valeurs $n, n+1, \ldots, m$.
+De même, $C_n(\epsilon)$ est le concours de $C_{n,n+1}(\epsilon), C_{n,n+2}(\epsilon), \ldots, C_{n,m}(\epsilon), \ldots$, où $C_{n,m}(\epsilon)$ est l'événement consistant dans la réalisation des inégalités $\dist{X_q}{X_r} < \epsilon$ où $q, r$ prennent indépendamment les valeurs $n, n+1, \ldots, m$.
 On a donc
 \[
     \Prob{C_n(\epsilon)} = \lim_{m \to \infty} \Prob{C_{n,m}(\epsilon)}
@@ -1810,7 +1810,7 @@ et par suite
     \Prob{C} = \lim_{\epsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\epsilon)} \Bigr] \Bigr\}. \tag{88}\label{eqn:fr:kolmogorov}
 \end{equation*}
 
-Il est parfois plus commode de faire intervenir les événements $H_{n,m}(\epsilon)$ consistant dans la réalisation simultanée des inégalités $(X_n, X_r) < \epsilon$ pour $r = n+1, n+2, \ldots, m$.
+Il est parfois plus commode de faire intervenir les événements $H_{n,m}(\epsilon)$ consistant dans la réalisation simultanée des inégalités $\dist{X_n}{X_r} < \epsilon$ pour $r = n+1, n+2, \ldots, m$.
 On a évidemment $C_{n,m}(\epsilon) \subset H_{n,m}(\epsilon) \subset C_{n,m}(2\epsilon)$.
 Donc
 \[
@@ -1850,17 +1850,17 @@ Inversement, si cette égalité a lieu pour au moins une valeur positive de $\ep
 
 Ainsi quand les $X_n$ appartiennent à un espace distancié \textit{métriquement complet}, la condition nécessaire et suffisante pour la convergence presque certaine de $X_n$ est (comme l'a observé Kozakiewicz, dans le cas où les $X_n$ sont des nombres), que pour au moins une valeur de $\epsilon > 0$, on ait~\eqref{eqn:fr:kolmogorovcond}, c'est-à-dire
 \begin{multline*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X_n, X_{n+1}) < \epsilon, (X_n, X_{n+2}) < \epsilon, \\
-    \ldots, (X_n, X_{n+m}) < \epsilon} = 1.
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{\dist{X_n}{X_{n+1}} < \epsilon, \dist{X_n}{X_{n+2}} < \epsilon, \\
+    \ldots, \dist{X_n}{X_{n+m}} < \epsilon} = 1.
 \end{multline*}
 
 \topic{Intervention de la limite}\label{sub:intervention_limite}
 La condition précédente est commode en ce qu'elle n'exige pas la connaissance de la limite presque certaine de $X_n$.
 Mais pour la même raison, on peut et l'on doit lui en préférer une autre quand on veut que cette limite soit un élément aléatoire déterminé $X$.
-A cet effet, il suffit de reprendre le raisonnement précédent en substituant aux distances $(X_n, X_q)$ les distances $(X, X_n)$.
-Appelons $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ les probabilités respectives: pour que $X_n \to X$; pour qu'il existe un entier $n$, tel que $(X, X_q) < \epsilon$ pour $q > n$; pour que ces inégalités aient lieu, $n$ étant donné, enfin pour que simultanément
+A cet effet, il suffit de reprendre le raisonnement précédent en substituant aux distances $\dist{X_n}{X_q}$ les distances $\dist{X}{X_n}$.
+Appelons $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ les probabilités respectives: pour que $X_n \to X$; pour qu'il existe un entier $n$, tel que $\dist{X}{X_q} < \epsilon$ pour $q > n$; pour que ces inégalités aient lieu, $n$ étant donné, enfin pour que simultanément
 \[
-    (X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \ldots, (X, X_m) < \epsilon.
+    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots, \dist{X}{X_m} < \epsilon.
 \]
 Alors
 \begin{gather*}
@@ -1881,8 +1881,8 @@ Dès lors on doit avoir pour chaque $\epsilon > 0$,
 Réciproquement si cette égalité a lieu, comme le premier membre est $\Gamma(\epsilon)$ et que $\Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon)$, on aura $\Gamma = 1$.
 Ainsi la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est la condition~\eqref{eqn:fr:aslimcond}, \textit{c'est-à-dire},
 \begin{multline*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \\
-    \ldots, (X, X_m) < \epsilon} = 1. \tag{92}\label{eqn:fr:aslimcondexplicit}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{\dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \\
+    \ldots, \dist{X}{X_m} < \epsilon} = 1. \tag{92}\label{eqn:fr:aslimcondexplicit}
 \end{multline*}
 On observera qu'au contraire de la condition~\eqref{eqn:fr:kolmogorovcondconv}, cette condition vient d'être établie \textit{sans supposer} que soit métriquement complet l'espace distancié où $X$ et les $X_n$ sont choisis au hasard.
 }%
@@ -1899,7 +1899,7 @@ But first, let us prove this fact, which intuitively is obvious: if $X_n \to X$ 
 
 For let $\epsilon > 0$ be arbitrary and $E_n$ the event consisting in the simultaneous occurrence of
 \[
-    (X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \ldots
+    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots
 \]
 
 It is clear that $E_1 \subset E_2 \subset E_3 \ldots$.
@@ -1911,11 +1911,11 @@ Hence, by~\eqref{eqn:limitunion},
 
 If $X_n \to X$ almost surely, then $\lim_{n \to \infty} \Prob{E_n} = 1$ and since
 \[
-    \Prob{E_n} \leq \Prob{(X_n, X) < \epsilon} \leq 1,
+    \Prob{E_n} \leq \Prob{\dist{X_n}{X} < \epsilon} \leq 1,
 \]
 we have, for each $\epsilon > 0$,
 \[
-    \lim_{n \to \infty} \Prob{(X_n, X) < \epsilon} = 1.
+    \lim_{n \to \infty} \Prob{\dist{X_n}{X} < \epsilon} = 1.
 \]
 
 Moreover, it is well known that convergence in probability does not imply almost sure convergence.
@@ -1929,7 +1929,7 @@ Therefore, the necessary and sufficient condition for $X^{(n)} \to X$ almost sur
 
 \topic{Generalized Kolmogorov formula}\label{sub:kolmogorov_formula_en}
 Each trial again simultaneously determining $X_1, X_2, \ldots$ in a metric space $\frfont{D}$, let $C$ be the event consisting in the convergence of this sequence.
-To compute the probability of $C$, let us call $C(\epsilon)$ the event consisting in the existence of an integer $n$ such that $(X_q, X_m) < \epsilon$ for $q$ and $m > n$.
+To compute the probability of $C$, let us call $C(\epsilon)$ the event consisting in the existence of an integer $n$ such that $\dist{X_q}{X_m} < \epsilon$ for $q$ and $m > n$.
 
 \textit{If} the metric space $\frfont{D}$ in which the $X_i$ move is \textit{metrically complete}, $C$ is the simultaneous occurrence of the $C(\epsilon)$ as $\epsilon$ takes all positive values.
 It is clear that if $\epsilon > \epsilon'$, then $C(\epsilon') \subset C(\epsilon)$ and then, by~\eqref{eqn:limitintersect},
@@ -1942,7 +1942,7 @@ Since $C_n(\epsilon) \subset C_{n+1}(\epsilon)$, we have, by~\eqref{eqn:limituni
 \[
     \Prob{C(\epsilon)} = \lim_{n \to \infty} \Prob{C_n(\epsilon)}.
 \]
-Similarly, $C_n(\epsilon)$ is the simultaneous occurrence of $C_{n,n+1}(\epsilon), C_{n,n+2}(\epsilon), \ldots, C_{n,m}(\epsilon), \ldots$, where $C_{n,m}(\epsilon)$ is the event consisting in the occurrence of the inequalities $(X_q, X_r) < \epsilon$ where $q, r$ independently take the values $n, n+1, \ldots, m$.
+Similarly, $C_n(\epsilon)$ is the simultaneous occurrence of $C_{n,n+1}(\epsilon), C_{n,n+2}(\epsilon), \ldots, C_{n,m}(\epsilon), \ldots$, where $C_{n,m}(\epsilon)$ is the event consisting in the occurrence of the inequalities $\dist{X_q}{X_r} < \epsilon$ where $q, r$ independently take the values $n, n+1, \ldots, m$.
 Therefore
 \[
     \Prob{C_n(\epsilon)} = \lim_{m \to \infty} \Prob{C_{n,m}(\epsilon)}
@@ -1952,7 +1952,7 @@ and consequently
     \Prob{C} = \lim_{\epsilon \to 0} \Bigl\{ \lim_{n \to \infty} \Bigl[ \lim_{m \to \infty} \Prob{C_{n,m}(\epsilon)} \Bigr] \Bigr\}. \tag{88}\label{eqn:kolmogorov}
 \end{equation*}
 
-It is sometimes more convenient to use the events $H_{n,m}(\epsilon)$ consisting in the simultaneous occurrence of the inequalities $(X_n, X_r) < \epsilon$ for $r = n+1, n+2, \ldots, m$.
+It is sometimes more convenient to use the events $H_{n,m}(\epsilon)$ consisting in the simultaneous occurrence of the inequalities $\dist{X_n}{X_r} < \epsilon$ for $r = n+1, n+2, \ldots, m$.
 Evidently $C_{n,m}(\epsilon) \subset H_{n,m}(\epsilon) \subset C_{n,m}(2\epsilon)$.
 Therefore
 \[
@@ -1992,17 +1992,17 @@ Conversely, if this equality holds for at least one positive value of $\epsilon$
 
 Thus when the $X_n$ belong to a \textit{metrically complete} metric space, the necessary and sufficient condition for almost sure convergence of $X_n$ is (as Kozakiewicz observed in the case where the $X_n$ are numbers) that for at least one value $\epsilon > 0$, equation~\eqref{eqn:kolmogorovcond} holds, that is,
 \begin{multline*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X_n, X_{n+1}) < \epsilon, (X_n, X_{n+2}) < \epsilon, \\
-    \ldots, (X_n, X_{n+m}) < \epsilon} = 1.
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{\dist{X_n}{X_{n+1}} < \epsilon, \dist{X_n}{X_{n+2}} < \epsilon, \\
+    \ldots, \dist{X_n}{X_{n+m}} < \epsilon} = 1.
 \end{multline*}
 
 \topic{Intervention of the limit}\label{sub:intervention_limite_en}
 The preceding condition is convenient in that it does not require knowledge of the almost sure limit of $X_n$.
 But for the same reason, one can and should prefer another condition when one wants this limit to be a specific random element $X$.
-To this end, it suffices to take up the preceding argument again, replacing the distances $(X_n, X_q)$ with the distances $(X, X_n)$.
-Let us denote by $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ the respective probabilities: that $X_n \to X$; that there exists an integer $n$ such that $(X, X_q) < \epsilon$ for $q > n$; that these inequalities hold, $n$ being given; and finally that simultaneously
+To this end, it suffices to take up the preceding argument again, replacing the distances $\dist{X_n}{X_q}$ with the distances $\dist{X}{X_n}$.
+Let us denote by $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ the respective probabilities: that $X_n \to X$; that there exists an integer $n$ such that $\dist{X}{X_q} < \epsilon$ for $q > n$; that these inequalities hold, $n$ being given; and finally that simultaneously
 \[
-    (X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \ldots, (X, X_m) < \epsilon.
+    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots, \dist{X}{X_m} < \epsilon.
 \]
 Then
 \begin{gather*}
@@ -2023,8 +2023,8 @@ Accordingly, for each $\epsilon > 0$,
 Conversely, if this equality holds, since the left-hand side is $\Gamma(\epsilon)$ and $\Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon)$, one has $\Gamma = 1$.
 Thus the \textit{necessary and sufficient condition} for $X_n \to X$ almost surely is condition~\eqref{eqn:aslimcond}, \textit{that is},
 \begin{multline*}
-    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{(X, X_n) < \epsilon, (X, X_{n+1}) < \epsilon, \\
-    \ldots, (X, X_m) < \epsilon} = 1. \tag{92}\label{eqn:aslimcondexplicit}
+    \lim_{n \to \infty} \lim_{m \to \infty} \Probbig{\dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \\
+    \ldots, \dist{X}{X_m} < \epsilon} = 1. \tag{92}\label{eqn:aslimcondexplicit}
 \end{multline*}
 One will observe that, contrary to condition~\eqref{eqn:kolmogorovcondconv}, this condition has just been established \textit{without assuming} that the metric space in which $X$ and the $X_n$ are chosen at random is metrically complete.
 }%
@@ -2044,7 +2044,7 @@ En désignant encore par $i$ l'intérieur de $E$ et par $\epsilon_x$ le rayon d'
 d'où
 \begin{multline*}
     P_n(E) \geq \Prob{X \in i} \\
-    + \Prob{(X_n, X) < \epsilon_X, \ldots, (X_{n+r}, X) < \epsilon_X} - 1. \tag{94}\label{eqn:fr:phidefbound}
+    + \Prob{\dist{X_n}{X} < \epsilon_X, \ldots, \dist{X_{n+r}}{X} < \epsilon_X} - 1. \tag{94}\label{eqn:fr:phidefbound}
 \end{multline*}
 Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\epsilon > 0$, tel que
 \[
@@ -2052,7 +2052,7 @@ Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donn�
 \]
 D'autre part, en appelant $A$ l'avant-dernier terme de~\eqref{eqn:fr:phidefbound},
 \begin{align*}
-    A &\geq \Prob{\epsilon_X \geq \epsilon, (X_n, X) < \epsilon, \ldots, (X_{n+r}, X) < \epsilon} \\
+    A &\geq \Prob{\epsilon_X \geq \epsilon, \dist{X_n}{X} < \epsilon, \ldots, \dist{X_{n+r}}{X} < \epsilon} \\
     &\geq \Prob{\epsilon_X \geq \epsilon} + \Gamma_{n,n+r}(\epsilon) - 1 \geq \Gamma_{n,n+r}(\epsilon) - \eta
 \end{align*}
 et par suite
@@ -2208,7 +2208,7 @@ Designating again by $i$ the interior of $E$ and by $\epsilon_x$ the radius of a
 whence
 \begin{multline*}
     P_n(E) \geq \Prob{X \in i} \\
-    + \Prob{(X_n, X) < \epsilon_X, \ldots, (X_{n+r}, X) < \epsilon_X} - 1. \tag{94}\label{eqn:phidefbound}
+    + \Prob{\dist{X_n}{X} < \epsilon_X, \ldots, \dist{X_{n+r}}{X} < \epsilon_X} - 1. \tag{94}\label{eqn:phidefbound}
 \end{multline*}
 Now as we have seen above on page~\pageref{sub:prob_implies_legal_en}, given $\eta > 0$, there exists a certain number $\epsilon > 0$ such that
 \[
@@ -2216,7 +2216,7 @@ Now as we have seen above on page~\pageref{sub:prob_implies_legal_en}, given $\e
 \]
 On the other hand, denoting by $A$ the penultimate term of~\eqref{eqn:phidefbound},
 \begin{align*}
-    A &\geq \Prob{\epsilon_X \geq \epsilon, (X_n, X) < \epsilon, \ldots, (X_{n+r}, X) < \epsilon} \\
+    A &\geq \Prob{\epsilon_X \geq \epsilon, \dist{X_n}{X} < \epsilon, \ldots, \dist{X_{n+r}}{X} < \epsilon} \\
     &\geq \Prob{\epsilon_X \geq \epsilon} + \Gamma_{n,n+r}(\epsilon) - 1 \geq \Gamma_{n,n+r}(\epsilon) - \eta
 \end{align*}
 and consequently

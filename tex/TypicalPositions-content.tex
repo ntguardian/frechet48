@@ -44,22 +44,22 @@ Nous adopterons la suivante.
 Pour l'énoncer nous ferons intervenir un élément arbitraire $b$ de $\frfont{D}$ dont l'introduction paraît compliquer les choses, mais est due à ce qu'il n'y a, pour un espace distancié quelconque, aucun élément privilégié ne jouant le rôle du zéro.
 
 Soient $a$, $b$ deux éléments certains de $\frfont{D}$ l'un, $a$, qu'on fera varier, l'autre, $b$, fixe.
-Désignons par $X_n^b$ un élément identique à X quand $(b, X) \leq n$ et à $b$ dans le cas contraire.
+Désignons par $X_n^b$ un élément identique à X quand $\dist{b}{X} \leq n$ et à $b$ dans le cas contraire.
 On a
 \begin{equation*}
-    (X_n^b, a) = \begin{cases} (X, a) & \text{dans le premier cas,} \\ (a, b) & \text{dans le second cas.} \end{cases} \tag{20}\label{eqn:fr:truncateddist}
+    \dist{X_n^b}{a} = \begin{cases} \dist{X}{a} & \text{dans le premier cas,} \\ \dist{a}{b} & \text{dans le second cas.} \end{cases} \tag{20}\label{eqn:fr:truncateddist}
 \end{equation*}
 D'ailleurs dans le premier cas
 \[
-    (X, a) \leq (X, b) + (a, b) \leq n + (a, b).
+    \dist{X}{a} \leq \dist{X}{b} + \dist{a}{b} \leq n + \dist{a}{b}.
 \]
 Donc, dans toute épreuve, on a
 \[
-    (X_n^b, a) \leq n + (a, b),
+    \dist{X_n^b}{a} \leq n + \dist{a}{b},
 \]
 d'où
 \begin{equation*}
-    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + (a, b). \tag{21}\label{eqn:fr:truncatedmeanbound}
+    \sqrt[k]{\E{\dist{X_n^b}{a}^k}} \leq n + \dist{a}{b}. \tag{21}\label{eqn:fr:truncatedmeanbound}
 \end{equation*}
 Ainsi l'écart moyen d'ordre $k$ de $X_n^b$ avec $a$
 \[
@@ -122,7 +122,7 @@ Car, on a
 \end{multline*}
 en vertu de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
 
-Or si $g(x)$ est la fonction de répartition de la variable aléatoire $(X, b)^k$, puisque $(X, X_n^b) = 0$ si $(X, b)^k < n^k$ et $(X, X_n^b)^k = (X, b)^k$ dans le cas contraire, on a
+Or si $g(x)$ est la fonction de répartition de la variable aléatoire $\dist{X}{b}^k$, puisque $\dist{X}{X_n^b} = 0$ si $\dist{X}{b}^k < n^k$ et $\dist{X}{X_n^b}^k = \dist{X}{b}^k$ dans le cas contraire, on a
 \[
     \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, dg(x),
 \]
@@ -234,7 +234,7 @@ In particular, they are empty at the same time.
 
 La meilleure manière d'étendre la première définition au cas où X n'est pas borné en moyenne d'ordre $k$ serait sans doute de définir un nouvel écart moyen de deux éléments aléatoires X, Y tel qu'il reste fini non seulement quand l'écart moyen d'ordre $k$ est fini, mais encore dans certains cas plus généraux et d'appliquer la première définition à cet écart.
 Si l'on prend pour Y un élément certain $a$ de $\frfont{D}$, le nouvel écart de X et de $a$ serait une fonction $h(a)$ de X et une position typique de X serait un élément certain $\gamma$ tel que $h(\gamma)$ soit le minimum de $h(a)$.
-Pour que $h(a)$ ait bien le caractère d'un écart il faudrait qu'il se réduise à $(c, a)$ dans le cas particulier où X se réduit à un élément certain, $c$, de $\frfont{D}$.
+Pour que $h(a)$ ait bien le caractère d'un écart il faudrait qu'il se réduise à $\dist{c}{a}$ dans le cas particulier où X se réduit à un élément certain, $c$, de $\frfont{D}$.
 Pour généraliser la première définition, il faudrait choisir cet écart de sorte que dans le cas où X est borné en moyenne d'ordre $k$, les deux définitions coïncident.
 Il serait intéressant de chercher un tel écart ou simplement de chercher s'il est possible qu'il existe un tel écart.
 
@@ -359,7 +359,7 @@ Even if \( X \) has at least one typical position in the sense of the auxiliary 
 \frchunk{%
 \subsubsection{Cas où X est un nombre}
 
-Pour que les considérations précédentes aient une base solide, il faut qu'elles se raccordent de façon satisfaisante dans le cas où X est un nombre aléatoire [et bien entendu en prenant dans ce cas $(X, Y) = |X - Y|$] avec la théorie classique des nombres aléatoires.
+Pour que les considérations précédentes aient une base solide, il faut qu'elles se raccordent de façon satisfaisante dans le cas où X est un nombre aléatoire [et bien entendu en prenant dans ce cas $\dist{X}{Y} = |X - Y|$] avec la théorie classique des nombres aléatoires.
 }%
 \enchunk{%
 \subsubsection{Case where \( X \) is a number}%
@@ -501,7 +501,7 @@ Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_
 
 Un point aléatoire X de l'espace cartésien à $r$ dimensions est défini par ses $r$ coordonnées $X_1, \ldots, X_r$~; avec des notations évidentes, la distance y est définie par
 \[
-    (X, Y) = \sqrt{[X_1 - Y_1]^2 + \ldots + [X_r - Y_r]^2}.
+    \dist{X}{Y} = \sqrt{[X_1 - Y_1]^2 + \ldots + [X_r - Y_r]^2}.
 \]
 
 \medskip\noindent\textbf{1. Position moyenne.} ---
@@ -546,33 +546,33 @@ Et réciproquement si ces dernières limites existent et sont indépendantes de 
 
 Notons qu'ici $b$ est un point et non un nombre, de sorte qu'on ne peut encore dire que ces limites sont $\E{X_1}, \ldots, \E{X_r}$.
 
-La définition de $X_1^{n,b}$, qui fait intervenir aussi les valeurs de $X_2, \ldots, X_n$ par la considération de $(b, X)$, est complexe.
+La définition de $X_1^{n,b}$, qui fait intervenir aussi les valeurs de $X_2, \ldots, X_n$ par la considération de $\dist{b}{X}$, est complexe.
 Pour simplifier, considérons le nombre aléatoire $Y_k^{n,b}$ égal à $X_k$ quand $|X_k - b_k| \leq n$ et à $b_k$ dans le cas contraire\footnote{C'est $Y_k^{n,b}$ et non $X_k^{n,b}$, que la définition de la page~\pageref{sub:second_definition} ferait intervenir pour la détermination de $\typpos{X}_k$.}.
 Alors $|X_k^{n,b} - Y_k^{n,b}|$ ne sera différent de zéro que si l'on a à la fois
 \[
-    \left|X_k - b_k\right| \leq n, \quad (b, X) > n,
+    \left|X_k - b_k\right| \leq n, \quad \dist{b}{X} > n,
 \]
 ou à la fois
 \[
-    n < \left|X_k - b_k\right| \quad \text{et} \quad (b, X) \leq n.
+    n < \left|X_k - b_k\right| \quad \text{et} \quad \dist{b}{X} \leq n.
 \]
 
-Le dernier cas ne peut se présenter puisque $|X_k - b_k| \leq (b, X)$.
+Le dernier cas ne peut se présenter puisque $|X_k - b_k| \leq \dist{b}{X}$.
 On voit alors qu'on a
 \[
     \left|X_k^{n,b} - Y_k^{n,b}\right| \leq Z_k,
 \]
-où $Z_k$ n'est différent de zéro que si $(b, X) > n$, cas où l'on peut le prendre égal à $(b, X)$.
+où $Z_k$ n'est différent de zéro que si $\dist{b}{X} > n$, cas où l'on peut le prendre égal à $\dist{b}{X}$.
 
 Or supposons que $X_1, \ldots, X_r$ aient chacun une moyenne $\typpos{X}_1, \ldots, \typpos{X}_r$ au sens classique.
 Alors $|X_1|, \ldots, |X_r|$ ou aussi $|X_1 - b_1|, \ldots, |X_r - b_r|$ auront aussi une moyenne finie et par suite aussi, aura une moyenne finie la quantité
 \[
-    (b, X) \leq |X_1 - b_1| + \ldots + |X_r - b_r|.
+    \dist{b}{X} \leq |X_1 - b_1| + \ldots + |X_r - b_r|.
 \]
 
 Soit
 \[
-    g(t) = \Prob{(b, X) < t}.
+    g(t) = \Prob{\dist{b}{X} < t}.
 \]
 
 On aura
@@ -602,17 +602,17 @@ Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un
 En effet, notons d'abord que $\varphi(a)$ est continu.
 Cela résulte de ce que d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}
 \[
-    \left|\varphi(a) - \varphi(b)\right| \leq (a, b).
+    \left|\varphi(a) - \varphi(b)\right| \leq \dist{a}{b}.
 \]
 
 Mais on a de même
 \[
-    \left|(a, b) - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \varphi(a) \geq (a, b) - \varphi(b).
+    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \varphi(a) \geq \dist{a}{b} - \varphi(b).
 \]
 
 Si donc, on prend $a$ assez loin pour que
 \[
-    (a, b) \geq 2\varphi(b),
+    \dist{a}{b} \geq 2\varphi(b),
 \]
 on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si S est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans S seulement.
 Or une fonction qui comme $\varphi(a)$ est continue dans la sphère S y atteint certainement son minimum dans S (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
@@ -892,7 +892,7 @@ Donc
 \medskip\noindent\textbf{2. Cas des fonctions de carré intégrable.} ---
 Pour la commodité du calcul (et non pas parce que la définition de la distance de deux fonctions que nous allons étudier maintenant est meilleure en soi), nous prendrons comme on le fait souvent pour distance de deux fonctions X$(t)$, Y$(t)$ définies sur un segment $(\alpha, \beta)$, l'expression
 \begin{equation*}
-    (X, Y) = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:fr:l2dist}
+    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:fr:l2dist}
 \end{equation*}
 
 Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~265.}.
@@ -1289,7 +1289,7 @@ Mais on peut à leur tour envisager ces fonctions comme points d'un certain espa
 Dans le cas particulier où Y, Z, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\frfont{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$~; ils appartiennent à un sous-espace $\frfont{B}_k$ de $\Delta$.
 L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à considérer à son tour $\frfont{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments Y, Z (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
 \begin{equation*}
-    ([Y], [Z]) = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
+    \dist{[Y]}{[Z]} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
 \end{equation*}
 
 Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
@@ -1297,20 +1297,20 @@ Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 ou, dans $\frfont{B}_k$, le second membre est fini par hypothèse.
-Notons en passant, la différence des notations $(Y, Z)$ qui représente la distance des déterminations prises dans $\frfont{D}$ par Y et Z dans \textit{une} épreuve et $([Y], [Z])$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
+Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par Y et Z dans \textit{une} épreuve et $\dist{[Y]}{[Z]}$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
 (Nous dirons que $[Y]$, $[Z]$ représentent les \textit{éléments aléatoires globaux}.)
 La première est une distance dans l'espace $\frfont{D}$, la seconde dans l'espace $\frfont{B}_k$.
 
 On voit qu'on a, pour cette distance globale,
 \begin{equation*}
     \begin{cases}
-        ([Y], [Z]) = ([Z], [Y]) \geq 0, \\
-        ([Y], [Y]) = 0, \\
-        ([Y], [Z]) \leq ([Y], [T]) + ([T], [Z]).
+        \dist{[Y]}{[Z]} = \dist{[Z]}{[Y]} \geq 0, \\
+        \dist{[Y]}{[Y]} = 0, \\
+        \dist{[Y]}{[Z]} \leq \dist{[Y]}{[T]} + \dist{[T]}{[Z]}.
     \end{cases} \tag{51}\label{eqn:fr:globaldistaxioms}
 \end{equation*}
 
-En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a $0 = ([Y], [Z])$, on a
+En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a $0 = \dist{[Y]}{[Z]}$, on a
 \[
     \E{\dist{Y}{Z}^k} = 0,
 \]
@@ -1330,7 +1330,7 @@ These functions can in turn be viewed as points of a certain functional space, a
 In the particular case where \( Y \), \( Z \), \dots are random elements that in every trial are drawn at random from a metric space \( \frfont{D} \), one can distinguish among the elements of \( \Delta \) those that are bounded in mean of order \( k \); they belong to a subspace \( \frfont{B}_k \) of \( \Delta \).
 Inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} leads one to regard \( \frfont{B}_k \) in turn as a metric space, by adopting as distance between two elements \( Y \), \( Z \) (considered \emph{globally} across all trials) the expression
 \begin{equation*}
-    ([Y], [Z]) = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:globaldist}
+    \dist{[Y]}{[Z]} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:globaldist}
 \end{equation*}
 
 This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \), \dots to be constant — that is, a certain element \( a \) — one has for \( k \geq 1 \),
@@ -1338,20 +1338,20 @@ This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 and in \( \frfont{B}_k \) the right-hand side is finite by hypothesis.
-Note the distinction between \( \dist{Y}{Z} \), which is the distance between the values taken in \( \frfont{D} \) by \( Y \) and \( Z \) in \emph{one} trial, and \( ([Y],[Z]) \), which is the distance between two \emph{functions} \( Y = g(R) \), \( Z = h(R) \), i.e., between two random elements considered \emph{globally} across all trials.
+Note the distinction between \( \dist{Y}{Z} \), which is the distance between the values taken in \( \frfont{D} \) by \( Y \) and \( Z \) in \emph{one} trial, and \( \dist{[Y]}{[Z]} \), which is the distance between two \emph{functions} \( Y = g(R) \), \( Z = h(R) \), i.e., between two random elements considered \emph{globally} across all trials.
 (We say that \( [Y] \), \( [Z] \) represent the \emph{global random elements}.)
 The former is a distance in \( \frfont{D} \), the latter in \( \frfont{B}_k \).
 
 One sees that for this global distance,
 \begin{equation*}
     \begin{cases}
-        ([Y],[Z]) = ([Z],[Y]) \geq 0, \\
-        ([Y],[Y]) = 0, \\
-        ([Y],[Z]) \leq ([Y],[T]) + ([T],[Z]).
+        \dist{[Y]}{[Z]} = \dist{[Z]}{[Y]} \geq 0, \\
+        \dist{[Y]}{[Y]} = 0, \\
+        \dist{[Y]}{[Z]} \leq \dist{[Y]}{[T]} + \dist{[T]}{[Z]}.
     \end{cases} \tag{51}\label{eqn:globaldistaxioms}
 \end{equation*}
 
-As for the converse of \eqref{eqn:globaldistaxioms}, if \( ([Y],[Z]) = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost surely}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
+As for the converse of \eqref{eqn:globaldistaxioms}, if \( \dist{[Y]}{[Z]} = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost surely}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
 It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
 But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~\ref{fn:chI:mesurenulle}, p.~\pageref{fn:chI:mesurenulle}].
 }%
@@ -1377,9 +1377,9 @@ Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait pre
 
 Quand il s'agira d'éléments aléatoires, il sera en général préférable de donner une définition de la distance, où intervient le hasard et où l'on tient moins compte des ensembles d'épreuves dont la probabilité est plus petite.
 
-C'est par exemple ce qui a lieu dans $\frfont{B}_k$ où si par exemple $(X, Y)$ n'a que deux valeurs $\alpha$, $\beta$ prises avec les probabilités $p$, $q$, on a
+C'est par exemple ce qui a lieu dans $\frfont{B}_k$ où si par exemple $\dist{X}{Y}$ n'a que deux valeurs $\alpha$, $\beta$ prises avec les probabilités $p$, $q$, on a
 \[
-    ([X], [Y]) = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
+    \dist{[X]}{[Y]} = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
 \]
 
 On voit que si $q$ est petit le premier membre dépendra surtout de $\alpha$ et peu de $\beta$.
@@ -1404,7 +1404,7 @@ Given this, it may be possible to define a distance between two elements of \( \
 For example, if the functions \( g \), \( h \), \dots are numerical, one could take as the distance between two elements \( Y = g(R) \), \( Z = h(R) \) the maximum of \( |g(R) - h(R)| \) as \( R \) varies over \( \frfont{E} \).
 
 When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
-This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( ([X],[Y]) = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).
+This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( \dist{[X]}{[Y]} = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).
 
 It is the general hypothesis, of which this example is a special case, that we will adopt in what follows.
 }%
@@ -1416,7 +1416,7 @@ On peut établir une inégalité qui nous sera utile par la suite.
 Soient Y, Z, T trois points d'un espace distancié $\Delta$ d'éléments aléatoires globaux.
 En posant
 \[
-    a = ([Y], [Z]), \quad b = ([Y], [T]), \quad c = ([Z], [T]),
+    a = \dist{[Y]}{[Z]}, \quad b = \dist{[Y]}{[T]}, \quad c = \dist{[Z]}{[T]},
 \]
 on pourra considérer $a$, $b$, $c$ comme les côtés d'un triangle.
 Dans ce triangle, on a
@@ -1427,7 +1427,7 @@ en appelant $\varphi$ l'angle des côtés $a$, $b$.
 L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
 Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par $\scalprod{YZ}{YT}$ la quantité
 \[
-    \scalprod{YZ}{YT} = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2},
+    \scalprod{YZ}{YT} = \frac{\dist{[Y]}{[Z]}^2 + \dist{[Y]}{[T]}^2 - \dist{[Z]}{[T]}^2}{2},
 \]
 où le second membre a un sens et une valeur indépendants de l'interprétation géométrique précédente.
 
@@ -1442,7 +1442,7 @@ D'après~\eqref{eqn:fr:scalarproductlaw}, on a
 c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.]
 On a donc l'inégalité que nous voulions établir
 \begin{equation*}
-    \left|\scalprod{YZ}{ZT}\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:fr:scalarproductbound}
+    \left|\scalprod{YZ}{ZT}\right| \leq \dist{[Y]}{[Z]}\dist{[Y]}{[T]}. \tag{53}\label{eqn:fr:scalarproductbound}
 \end{equation*}
 }%
 \enchunk{%
@@ -1451,7 +1451,7 @@ On a donc l'inégalité que nous voulions établir
 Let \( Y \), \( Z \), \( T \) be three points of a metric space \( \Delta \) of global random elements.
 Setting
 \[
-    a = ([Y],[Z]), \quad b = ([Y],[T]), \quad c = ([Z],[T]),
+    a = \dist{[Y]}{[Z]}, \quad b = \dist{[Y]}{[T]}, \quad c = \dist{[Z]}{[T]},
 \]
 one may regard \( a \), \( b \), \( c \) as the sides of a triangle.
 In this triangle,
@@ -1462,7 +1462,7 @@ where \( \varphi \) is the angle between sides \( a \) and \( b \).
 The expression \( ab\cos\varphi \) is the scalar product of sides \( a \) and \( b \).
 We may therefore call the quantity
 \[
-    \scalprod{YZ}{YT} = \frac{([Y],[Z])^2 + ([Y],[T])^2 - ([Z],[T])^2}{2}
+    \scalprod{YZ}{YT} = \frac{\dist{[Y]}{[Z]}^2 + \dist{[Y]}{[T]}^2 - \dist{[Z]}{[T]}^2}{2}
 \]
 the \emph{generalized scalar product} of \( YZ \) and \( YT \), where the right-hand side has a meaning and value independent of the preceding geometric interpretation.
 
@@ -1478,7 +1478,7 @@ From \eqref{eqn:scalarproductlaw},
 i.e., if the triangle is degenerate (the three vertices are collinear).]
 Hence the inequality we wished to establish:
 \begin{equation*}
-    \left|\scalprod{YZ}{ZT}\right| \leq ([Y],[Z])([Y],[T]). \tag{53}\label{eqn:scalarproductbound}
+    \left|\scalprod{YZ}{ZT}\right| \leq \dist{[Y]}{[Z]}\dist{[Y]}{[T]}. \tag{53}\label{eqn:scalarproductbound}
 \end{equation*}
 }%
 
@@ -1486,14 +1486,14 @@ Hence the inequality we wished to establish:
 \topic{Coefficient de linéarité}
 On pourra donc appeler le rapport
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{([Y],[Z])([Y],[T])}, \tag{55}\label{eqn:fr:linearitycoeff}
+    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{[Y]}{[Z]}\dist{[Y]}{[T]}}, \tag{55}\label{eqn:fr:linearitycoeff}
 \end{equation*}
 coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des éléments aléatoires globaux.
 }%
 \enchunk{%
 \topic{Linearity coefficient} One may call the ratio
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{([Y],[Z])([Y],[T])} \tag{55}\label{eqn:linearitycoeff}
+    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{[Y]}{[Z]}\dist{[Y]}{[T]}} \tag{55}\label{eqn:linearitycoeff}
 \end{equation*}
 the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \) in the space of global random elements.
 }%
@@ -1513,9 +1513,9 @@ ou
 
 Or
 \[
-    \left|(Y, Z) - (Y, T)\right| \leq (Z, T) \leq (Y, Z) + (Y, T),
+    \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $(Y, Z)(Z, T)$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $(Z, T)^2$ par l'inégalité triangulaire faisant apparaître le produit $(Y, Z)(Y, T)$.}
+d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~(58) ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{multline*}
     -2\E{\dist{Y}{Z}\dist{Y}{T}}
     \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} - \E{\dist{Z}{T}^2} \\
@@ -1560,7 +1560,7 @@ Nous venons d'établir une conséquence de la relation symétrique
 condition non seulement nécessaire mais aussi suffisante pour que $\varrho = \pm 1$.
 On verrait de la même façon, en permutant Y, Z, T, qu'il existe aussi des nombres certains $\lambda'$, $\mu'$ non tous deux nuls tels que
 \begin{equation*}
-    \lambda'(Z, Y) + \mu'(Z, T) = 0 \tag{61}\label{eqn:fr:linearrelationZT}
+    \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:fr:linearrelationZT}
 \end{equation*}
 presque certainement.
 L'évènement E consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
@@ -1575,7 +1575,7 @@ En dehors de ce cas, les trois racines de~\eqref{eqn:fr:rhopm1cond} sont $\neq 0
 où les trois moyennes sont maintenant supposées $\neq 0$, les nombres $\lambda$, $\mu$, $\lambda'$, $\mu'$ sont aussi tous $\neq 0$.
 Dès lors les égalités~\eqref{eqn:fr:linearrelationYZ} et~\eqref{eqn:fr:linearrelationZT} peuvent s'écrire sous la forme
 \begin{equation*}
-    (Y, Z) = \gamma(Z, T), \quad (Y, T) = \delta(Z, T) \quad \text{avec } \gamma > 0, \delta > 0, \tag{62}\label{eqn:fr:proportions}
+    \dist{Y}{Z} = \gamma(Z, T), \quad \dist{Y}{T} = \delta(Z, T) \quad \text{avec } \gamma > 0, \delta > 0, \tag{62}\label{eqn:fr:proportions}
 \end{equation*}
 d'où
 \begin{equation*}
@@ -1589,11 +1589,11 @@ Et en portant dans~\eqref{eqn:fr:distexpansionsqrt}, on aura
 
 D'où en tenant compte de~\eqref{eqn:fr:proportions}
 \begin{equation*}
-    (Z, T) = |(Y, Z) - \theta(Y, T)|, \tag{65}\label{eqn:fr:distlinearcond}
+    \dist{Z}{T} = |\dist{Y}{Z} - \theta(Y, T)|, \tag{65}\label{eqn:fr:distlinearcond}
 \end{equation*}
 ou, presque certainement
 \begin{equation*}
-    (Z, T) = |(Y, Z) \mp (Y, T)|, \tag{66}\label{eqn:fr:distlinearcondsign}
+    \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|, \tag{66}\label{eqn:fr:distlinearcondsign}
 \end{equation*}
 suivant que $\varrho = +1$ ou $-1$.
 
@@ -1636,7 +1636,7 @@ Now
 \[
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-so squaring and taking means,\footnote{Fréchet's original text has $(Y, Z)(Z, T)$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $(Z, T)^2$ yields the product $(Y, Z)(Y, T)$.}
+so squaring and taking means,\footnote{Fréchet's original text has $\dist{Y}{Z}\dist{Z}{T}$ in the bracketed product at~(58); this is evidently a typographical error, since the triangle-inequality expansion of $\dist{Z}{T}^2$ yields the product $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{multline*}
     -2\E{[\dist{Y}{Z}][\dist{Y}{T}]} \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
     - \E{\dist{Z}{T}^2} \leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
@@ -1734,11 +1734,11 @@ In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frf
 
 \frchunk{%
 \topic{Nouvelle généralisation des positions typiques d'un élément aléatoire}
-Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\hat{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $([Y], [a])$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\hat{Y}$.
+Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\hat{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $\dist{[Y]}{[a]}$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\hat{Y}$.
 Il n'est certain, ni qu'un tel élément $\hat{Y}$ existe, ni qu'il soit unique.
-Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $([Y], [a])$ quand $a$ varie dans $\Delta$.
+Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $\dist{[Y]}{[a]}$ quand $a$ varie dans $\Delta$.
 }%
 \enchunk{%
-\topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \hat{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( ([Y],[a]) \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \hat{Y} \).
-Whether or not such \( \hat{Y} \) exists, we will call the \emph{dispersion} of \( Y \) (relative to the definition of distance adopted in \( \Delta \)) the lower bound (\( \geq 0 \)), which always exists, of \( ([Y],[a]) \) as \( a \) varies in \( \Delta \).
+\topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \hat{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( \dist{[Y]}{[a]} \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \hat{Y} \).
+Whether or not such \( \hat{Y} \) exists, we will call the \emph{dispersion} of \( Y \) (relative to the definition of distance adopted in \( \Delta \)) the lower bound (\( \geq 0 \)), which always exists, of \( \dist{[Y]}{[a]} \) as \( a \) varies in \( \Delta \).
 }%

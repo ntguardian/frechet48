@@ -29,7 +29,7 @@ tels que tout élément de $\frfont{S}$ appartienne à $N$ ou en soit un éléme
 Soit alors $X$ un élément de $\frfont{S}$.
 On pourra appeler ``coordonnées'' de $X$ relativement à $N$, la suite ordonnée dénombrable des nombres
 \[
-    X_k = (X, a_k) - (a_0, a_k) \qquad (k = 1,\, 2,\, \ldots).
+    X_k = \dist{X}{a_k} - \dist{a_0}{a_k} \qquad (k = 1,\, 2,\, \ldots).
 \]
 
 On peut prouver que la distance de $X$ et de $Y$ (de coordonnées $Y_1$, $Y_2$, \ldots) est égale à la borne supérieure des nombres $\left|X_k - Y_k\right|$.
@@ -69,7 +69,7 @@ such that every element of $\frfont{S}$ either belongs to $N$ or is an accumulat
 Let $X$ be an element of $\frfont{S}$.
 One may call the ``coordinates'' of $X$ relative to $N$ the countable ordered sequence of numbers
 \[
-    X_k = (X, a_k) - (a_0, a_k) \qquad (k = 1,\, 2,\, \ldots).
+    X_k = \dist{X}{a_k} - \dist{a_0}{a_k} \qquad (k = 1,\, 2,\, \ldots).
 \]
 
 One can prove that the distance between $X$ and $Y$ (with coordinates $Y_1$, $Y_2$, \ldots) equals the least upper bound of the numbers $\left|X_k - Y_k\right|$.
@@ -159,11 +159,11 @@ Il est clair que si $Y$ correspond à $g(x)$ et si
 \]
 on aura
 \begin{align*}
-    (X, Y) = (f, g) = \max \text{ quand } n \text{ varie de } \left|f(r_n) - g(r_n)\right|;
+    \dist{X}{Y} = (f, g) = \max \text{ quand } n \text{ varie de } \left|f(r_n) - g(r_n)\right|;
 \end{align*}
 d'où
 \begin{align*}
-    (X, Y) = \max \text{ quand } n \text{ varie de } \left|x_n - y_n\right|.
+    \dist{X}{Y} = \max \text{ quand } n \text{ varie de } \left|x_n - y_n\right|.
 \end{align*}
 On a la même égalité que plus haut, mais cette fois, nous savons que les $x_n$ sont les valeurs d'une fonction continue aux points d'abscisse rationnelle et de même pour les $y_n$.
 \end{fremarque}
@@ -188,11 +188,11 @@ It is clear that if $Y$ corresponds to $g(x)$ and if
 \]
 we will have
 \begin{align*}
-    (X, Y) = (f, g) = \max \text{ over } n \text{ of } \left|f(r_n) - g(r_n)\right|;
+    \dist{X}{Y} = (f, g) = \max \text{ over } n \text{ of } \left|f(r_n) - g(r_n)\right|;
 \end{align*}
 hence
 \begin{align*}
-    (X, Y) = \max \text{ over } n \text{ of } \left|x_n - y_n\right|.
+    \dist{X}{Y} = \max \text{ over } n \text{ of } \left|x_n - y_n\right|.
 \end{align*}
 We have the same equality as above, but this time we know that the $x_n$ are the values of a continuous function at points with rational abscissa, and likewise for the $y_n$.
 \end{enremark}
