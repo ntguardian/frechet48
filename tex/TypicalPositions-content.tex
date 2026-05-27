@@ -745,7 +745,7 @@ There is therefore at least one certain point, namely \( \gamma^{(k)} \), that i
 
 \topic{Deux notations}
 Lorsque les éléments aléatoires sont pris dans une famille $\frfont{F}$ de fonctions numériques $x(t)$ d'une variable numérique $t$ $(\alpha \leq t \leq \beta)$, on a à distinguer deux sortes de notations.
-On peut désigner par $\typpos{X(t)}$ la valeur moyenne du nombre aléatoire X$(t)$ pour $t$ donné et par $[\typpos{X(t)}]$ la position moyenne de l'élément aléatoire $[X(t)]$ défini par la correspondance entre l'ensemble des valeurs de $t$ et l'ensemble des valeurs de X$(t)$ (Pour abréger, nous supprimerons souvent les crochets).
+On peut désigner par $\typpos{X(t)}$ la valeur moyenne du nombre aléatoire X$(t)$ pour $t$ donné et par $\glob{\typpos{X(t)}}$ la position moyenne de l'élément aléatoire $\glob{X(t)}$ défini par la correspondance entre l'ensemble des valeurs de $t$ et l'ensemble des valeurs de X$(t)$ (Pour abréger, nous supprimerons souvent les crochets).
 
 Dans la littérature actuelle, on considère comme évident que la définition de la position moyenne de X$(t)$ doit être la suivante~: c'est la fonction égale pour chaque valeur de $t$ à la valeur moyenne $\typpos{X(t)}$ du nombre X$(t)$.
 Mais il n'y a aucune raison pour qu'il en soit nécessairement ainsi.
@@ -923,10 +923,10 @@ Alors
 où $m$ est indépendant de $a(t)$.
 Le minimum de $\E{\dist{X}{a}^2}$ a lieu pour $a(t) = \overline{X}(t)$.
 Ainsi $\overline{X}(t)$ est une position moyenne de la \textit{fonction} X$(t)$ et (puisque l'on est convenu de considérer deux fonctions égales presque partout comme équivalentes), c'est la seule position moyenne.
-Si l'on représente la position moyenne de la fonction X$(t)$ par $[\typpos{X(t)}]$ pour bien marquer que chaque épreuve consiste à choisir au hasard la fonction X$(t)$ toute entière et non successivement ses valeurs, $[\typpos{X(t)}]$ et $\overline{X}(t)$ ont des origines et des significations différentes.
+Si l'on représente la position moyenne de la fonction X$(t)$ par $\glob{\typpos{X(t)}}$ pour bien marquer que chaque épreuve consiste à choisir au hasard la fonction X$(t)$ toute entière et non successivement ses valeurs, $\glob{\typpos{X(t)}}$ et $\overline{X}(t)$ ont des origines et des significations différentes.
 Ici, et essentiellement parce que nous avons pris pour définition de la distance, l'expression~\eqref{eqn:fr:l2dist}, ces deux notions se trouvent coïncider et l'on a
 \begin{equation*}
-    [\typpos{X(t)}] = \overline{X}(t), \tag{39}\label{eqn:fr:l2meancoincide}
+    \glob{\typpos{X(t)}} = \overline{X}(t), \tag{39}\label{eqn:fr:l2meancoincide}
 \end{equation*}
 c'est-à-dire que ces deux fonctions sont égales presque partout.
 
@@ -989,7 +989,7 @@ Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoir
 De plus
 \begin{multline*}
     \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
-    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
+    = \left|\int_{\alpha}^{\beta} \glob{X(t) - Z(t)} a(t) \, dt\right| \\
     \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
     \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
 \end{multline*}
@@ -1008,19 +1008,19 @@ Donc le second membre, étant borné dans l'ensemble des épreuves, a une moyenn
 où $\theta$ est un nombre certain en module $\leq 1$.
 On peut donc écrire
 \begin{equation*}
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| < \omega M. \tag{41}\label{eqn:fr:riemannmean}
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, dt\right| < \omega M. \tag{41}\label{eqn:fr:riemannmean}
 \end{equation*}
 
 D'autre part, puisque $|X(t)| < K$, X$(t)$ a une moyenne déterminée $\overline{X}(t)$ qui est une fonction de $t$ bornée donc intégrable et même de carré intégrable.
 Par suite, on peut écrire
 \begin{multline*}
-    \left|\int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} [\E{X(\alpha_r)}] a(t) \, dt\right| \\
+    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} \glob{\E{X(\alpha_r)}} a(t) \, dt\right| \\
     = \left|\int_{\alpha}^{\beta} \E{\left(X(t) - Z(t)\right)} a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:fr:riemannmean2}
 \end{multline*}
 
 D'où, en combinant les deux inégalités~\eqref{eqn:fr:riemannmean}, \eqref{eqn:fr:riemannmean2}
 \[
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt\right| \leq 2\omega M.
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt\right| \leq 2\omega M.
 \]
 Ceci ayant lieu pour tout $\omega > 0$, l'égalité constituant la condition 3° se trouve établie.
 
@@ -1038,7 +1038,7 @@ Nous signalerons seulement qu'on y arriverait en utilisant une indication de Kol
 
 \topic{Two notations}
 When the random elements are taken from a family \( \frfont{F} \) of numerical functions \( x(t) \) of a numerical variable \( t \) (\( \alpha \leq t \leq \beta \)), two kinds of notation must be distinguished.
-One may denote by \( \typpos{X(t)} \) the mean value of the random number \( X(t) \) for a given \( t \), and by \( [\typpos{X(t)}] \) the mean position of the random element \( [X(t)] \) defined by the correspondence between the set of values of \( t \) and the set of values of \( X(t) \) (we will often suppress the brackets for brevity).
+One may denote by \( \typpos{X(t)} \) the mean value of the random number \( X(t) \) for a given \( t \), and by \( \glob{\typpos{X(t)}} \) the mean position of the random element \( \glob{X(t)} \) defined by the correspondence between the set of values of \( t \) and the set of values of \( X(t) \) (we will often suppress the brackets for brevity).
 
 In the current literature, it is taken as evident that the definition of the mean position of \( X(t) \) must be the following: it is the function equal for each value of \( t \) to the mean value \( \typpos{X(t)} \) of the number \( X(t) \).
 But there is no reason why this must necessarily be so.
@@ -1201,10 +1201,10 @@ Then
 where \( m \) is independent of \( a(t) \).
 The minimum of \( \E{\dist{X}{a}^2} \) occurs for \( a(t) = \overline{X}(t) \).
 Thus \( \overline{X}(t) \) is the mean position of the \emph{function} \( X(t) \) and (since two functions equal almost everywhere are considered equivalent) it is the unique mean position.
-If one denotes the mean position of the function \( X(t) \) by \( [\typpos{X(t)}] \) to emphasize that each trial consists of choosing the entire function \( X(t) \) at random rather than successively its values, \( [\typpos{X(t)}] \) and \( \overline{X}(t) \) have different origins and meanings.
+If one denotes the mean position of the function \( X(t) \) by \( \glob{\typpos{X(t)}} \) to emphasize that each trial consists of choosing the entire function \( X(t) \) at random rather than successively its values, \( \glob{\typpos{X(t)}} \) and \( \overline{X}(t) \) have different origins and meanings.
 Here, and essentially because we took \eqref{eqn:l2dist} as the definition of distance, these two notions coincide, and one has
 \begin{equation*}
-    [\typpos{X(t)}] = \overline{X}(t), \tag{39}\label{eqn:l2meancoincide}
+    \glob{\typpos{X(t)}} = \overline{X}(t), \tag{39}\label{eqn:l2meancoincide}
 \end{equation*}
 meaning these two functions are equal almost everywhere.
 
@@ -1250,20 +1250,20 @@ One has
 So \( \int_{\alpha}^{\beta} X(t) a(t) \, dt \) exists and is a bounded random number with a determined mean.
 Moreover,
 \begin{equation*}
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M, \tag{41}\label{eqn:riemannmean}
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, dt\right| \leq \omega M, \tag{41}\label{eqn:riemannmean}
 \end{equation*}
 where \( Z(t) = X(\alpha_r) \) on \( (\alpha_r, \alpha_{r+1}) \) and \( M \) is independent of \( X \), by the same Schwarz estimate.
 And since \( |X(t)| < K \), \( X(t) \) has a bounded mean \( \overline{X}(t) \), giving
 \begin{equation*}
-    \left|\int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt - \int_{\alpha}^{\beta} [\E{Z(t)}] a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:riemannmean2}
+    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:riemannmean2}
 \end{equation*}
 Combining \eqref{eqn:riemannmean} and \eqref{eqn:riemannmean2},
 \[
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} [\E{X(t)}] a(t) \, dt\right| \leq 2\omega M.
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt\right| \leq 2\omega M.
 \]
 Since this holds for all \( \omega > 0 \), condition (3°) is established.
 
-Having established the relation \( [\typpos{X(t)}] = \overline{X}(t) \) for every family \( \frfont{F} \) of square-integrable random functions satisfying (1°), (2°), (3°), we see that elementary arguments suffice to show that \( \frfont{F} \) can be taken to be either of the two important particular families just considered.
+Having established the relation \( \glob{\typpos{X(t)}} = \overline{X}(t) \) for every family \( \frfont{F} \) of square-integrable random functions satisfying (1°), (2°), (3°), we see that elementary arguments suffice to show that \( \frfont{F} \) can be taken to be either of the two important particular families just considered.
 Since our aim here is only to give an example of application of our general theory, we will not seek to determine the most general \( \frfont{F} \) satisfying (1°), (2°), (3°) — a question that would require more delicate arguments.
 We note only that one would reach it by using an indication of Kolmogoroff given in an analogous case, consisting in extending to the present case the theorems of Fubini and Tonelli cited in nos.~5 and~6, on page~262 of the work \emph{Théorie de l'intégrale}, by Saks.
 }%
@@ -1289,7 +1289,7 @@ Mais on peut à leur tour envisager ces fonctions comme points d'un certain espa
 Dans le cas particulier où Y, Z, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\frfont{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$~; ils appartiennent à un sous-espace $\frfont{B}_k$ de $\Delta$.
 L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à considérer à son tour $\frfont{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments Y, Z (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
 \begin{equation*}
-    \dist{[Y]}{[Z]} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
+    \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
 \end{equation*}
 
 Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
@@ -1297,20 +1297,20 @@ Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 ou, dans $\frfont{B}_k$, le second membre est fini par hypothèse.
-Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par Y et Z dans \textit{une} épreuve et $\dist{[Y]}{[Z]}$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
-(Nous dirons que $[Y]$, $[Z]$ représentent les \textit{éléments aléatoires globaux}.)
+Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par Y et Z dans \textit{une} épreuve et $\dist{\glob{Y}}{\glob{Z}}$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
+(Nous dirons que $\glob{Y}$, $\glob{Z}$ représentent les \textit{éléments aléatoires globaux}.)
 La première est une distance dans l'espace $\frfont{D}$, la seconde dans l'espace $\frfont{B}_k$.
 
 On voit qu'on a, pour cette distance globale,
 \begin{equation*}
     \begin{cases}
-        \dist{[Y]}{[Z]} = \dist{[Z]}{[Y]} \geq 0, \\
-        \dist{[Y]}{[Y]} = 0, \\
-        \dist{[Y]}{[Z]} \leq \dist{[Y]}{[T]} + \dist{[T]}{[Z]}.
+        \dist{\glob{Y}}{\glob{Z}} = \dist{\glob{Z}}{\glob{Y}} \geq 0, \\
+        \dist{\glob{Y}}{\glob{Y}} = 0, \\
+        \dist{\glob{Y}}{\glob{Z}} \leq \dist{\glob{Y}}{\glob{T}} + \dist{\glob{T}}{\glob{Z}}.
     \end{cases} \tag{51}\label{eqn:fr:globaldistaxioms}
 \end{equation*}
 
-En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a $0 = \dist{[Y]}{[Z]}$, on a
+En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a $0 = \dist{\glob{Y}}{\glob{Z}}$, on a
 \[
     \E{\dist{Y}{Z}^k} = 0,
 \]
@@ -1330,7 +1330,7 @@ These functions can in turn be viewed as points of a certain functional space, a
 In the particular case where \( Y \), \( Z \), \dots are random elements that in every trial are drawn at random from a metric space \( \frfont{D} \), one can distinguish among the elements of \( \Delta \) those that are bounded in mean of order \( k \); they belong to a subspace \( \frfont{B}_k \) of \( \Delta \).
 Inequality \eqref{eqn:rvrootsquaremeandistineqgeneralk} leads one to regard \( \frfont{B}_k \) in turn as a metric space, by adopting as distance between two elements \( Y \), \( Z \) (considered \emph{globally} across all trials) the expression
 \begin{equation*}
-    \dist{[Y]}{[Z]} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:globaldist}
+    \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:globaldist}
 \end{equation*}
 
 This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \), \dots to be constant — that is, a certain element \( a \) — one has for \( k \geq 1 \),
@@ -1338,20 +1338,20 @@ This quantity is finite since, taking one of the functions \( g(R) \), \( h(R) \
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 and in \( \frfont{B}_k \) the right-hand side is finite by hypothesis.
-Note the distinction between \( \dist{Y}{Z} \), which is the distance between the values taken in \( \frfont{D} \) by \( Y \) and \( Z \) in \emph{one} trial, and \( \dist{[Y]}{[Z]} \), which is the distance between two \emph{functions} \( Y = g(R) \), \( Z = h(R) \), i.e., between two random elements considered \emph{globally} across all trials.
-(We say that \( [Y] \), \( [Z] \) represent the \emph{global random elements}.)
+Note the distinction between \( \dist{Y}{Z} \), which is the distance between the values taken in \( \frfont{D} \) by \( Y \) and \( Z \) in \emph{one} trial, and \( \dist{\glob{Y}}{\glob{Z}} \), which is the distance between two \emph{functions} \( Y = g(R) \), \( Z = h(R) \), i.e., between two random elements considered \emph{globally} across all trials.
+(We say that \( \glob{Y} \), \( \glob{Z} \) represent the \emph{global random elements}.)
 The former is a distance in \( \frfont{D} \), the latter in \( \frfont{B}_k \).
 
 One sees that for this global distance,
 \begin{equation*}
     \begin{cases}
-        \dist{[Y]}{[Z]} = \dist{[Z]}{[Y]} \geq 0, \\
-        \dist{[Y]}{[Y]} = 0, \\
-        \dist{[Y]}{[Z]} \leq \dist{[Y]}{[T]} + \dist{[T]}{[Z]}.
+        \dist{\glob{Y}}{\glob{Z}} = \dist{\glob{Z}}{\glob{Y}} \geq 0, \\
+        \dist{\glob{Y}}{\glob{Y}} = 0, \\
+        \dist{\glob{Y}}{\glob{Z}} \leq \dist{\glob{Y}}{\glob{T}} + \dist{\glob{T}}{\glob{Z}}.
     \end{cases} \tag{51}\label{eqn:globaldistaxioms}
 \end{equation*}
 
-As for the converse of \eqref{eqn:globaldistaxioms}, if \( \dist{[Y]}{[Z]} = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost surely}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
+As for the converse of \eqref{eqn:globaldistaxioms}, if \( \dist{\glob{Y}}{\glob{Z}} = 0 \), then \( \E{\dist{Y}{Z}^k} = 0 \), which requires only that \( Y \) be identical to \( Z \) \emph{almost surely}.\footnote{That is, identical except possibly in a set of trials of probability zero.}
 It is therefore only by regarding two elements of \( \frfont{B}_k \) that coincide in every trial, except possibly in a set of probability zero, as equivalent that one can regard \( \sqrt[k]{\E{\dist{X}{Y}^k}} \) as a distance and \( \frfont{B}_k \) as a metric space.
 But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero [see note~\ref{fn:chI:mesurenulle}, p.~\pageref{fn:chI:mesurenulle}].
 }%
@@ -1379,7 +1379,7 @@ Quand il s'agira d'éléments aléatoires, il sera en général préférable de 
 
 C'est par exemple ce qui a lieu dans $\frfont{B}_k$ où si par exemple $\dist{X}{Y}$ n'a que deux valeurs $\alpha$, $\beta$ prises avec les probabilités $p$, $q$, on a
 \[
-    \dist{[X]}{[Y]} = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
+    \dist{\glob{X}}{\glob{Y}} = \sqrt[k]{p\,\alpha^k + q\,\beta^k}.
 \]
 
 On voit que si $q$ est petit le premier membre dépendra surtout de $\alpha$ et peu de $\beta$.
@@ -1404,7 +1404,7 @@ Given this, it may be possible to define a distance between two elements of \( \
 For example, if the functions \( g \), \( h \), \dots are numerical, one could take as the distance between two elements \( Y = g(R) \), \( Z = h(R) \) the maximum of \( |g(R) - h(R)| \) as \( R \) varies over \( \frfont{E} \).
 
 When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
-This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( \dist{[X]}{[Y]} = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).
+This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( \dist{\glob{X}}{\glob{Y}} = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).
 
 It is the general hypothesis, of which this example is a special case, that we will adopt in what follows.
 }%
@@ -1416,7 +1416,7 @@ On peut établir une inégalité qui nous sera utile par la suite.
 Soient Y, Z, T trois points d'un espace distancié $\Delta$ d'éléments aléatoires globaux.
 En posant
 \[
-    a = \dist{[Y]}{[Z]}, \quad b = \dist{[Y]}{[T]}, \quad c = \dist{[Z]}{[T]},
+    a = \dist{\glob{Y}}{\glob{Z}}, \quad b = \dist{\glob{Y}}{\glob{T}}, \quad c = \dist{\glob{Z}}{\glob{T}},
 \]
 on pourra considérer $a$, $b$, $c$ comme les côtés d'un triangle.
 Dans ce triangle, on a
@@ -1427,7 +1427,7 @@ en appelant $\varphi$ l'angle des côtés $a$, $b$.
 L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
 Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par $\scalprod{YZ}{YT}$ la quantité
 \[
-    \scalprod{YZ}{YT} = \frac{\dist{[Y]}{[Z]}^2 + \dist{[Y]}{[T]}^2 - \dist{[Z]}{[T]}^2}{2},
+    \scalprod{YZ}{YT} = \frac{\dist{\glob{Y}}{\glob{Z}}^2 + \dist{\glob{Y}}{\glob{T}}^2 - \dist{\glob{Z}}{\glob{T}}^2}{2},
 \]
 où le second membre a un sens et une valeur indépendants de l'interprétation géométrique précédente.
 
@@ -1442,7 +1442,7 @@ D'après~\eqref{eqn:fr:scalarproductlaw}, on a
 c'est-à-dire si le triangle est aplati, cas où ses trois sommets sont alignés.]
 On a donc l'inégalité que nous voulions établir
 \begin{equation*}
-    \left|\scalprod{YZ}{ZT}\right| \leq \dist{[Y]}{[Z]}\dist{[Y]}{[T]}. \tag{53}\label{eqn:fr:scalarproductbound}
+    \left|\scalprod{YZ}{ZT}\right| \leq \dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}. \tag{53}\label{eqn:fr:scalarproductbound}
 \end{equation*}
 }%
 \enchunk{%
@@ -1451,7 +1451,7 @@ On a donc l'inégalité que nous voulions établir
 Let \( Y \), \( Z \), \( T \) be three points of a metric space \( \Delta \) of global random elements.
 Setting
 \[
-    a = \dist{[Y]}{[Z]}, \quad b = \dist{[Y]}{[T]}, \quad c = \dist{[Z]}{[T]},
+    a = \dist{\glob{Y}}{\glob{Z}}, \quad b = \dist{\glob{Y}}{\glob{T}}, \quad c = \dist{\glob{Z}}{\glob{T}},
 \]
 one may regard \( a \), \( b \), \( c \) as the sides of a triangle.
 In this triangle,
@@ -1462,7 +1462,7 @@ where \( \varphi \) is the angle between sides \( a \) and \( b \).
 The expression \( ab\cos\varphi \) is the scalar product of sides \( a \) and \( b \).
 We may therefore call the quantity
 \[
-    \scalprod{YZ}{YT} = \frac{\dist{[Y]}{[Z]}^2 + \dist{[Y]}{[T]}^2 - \dist{[Z]}{[T]}^2}{2}
+    \scalprod{YZ}{YT} = \frac{\dist{\glob{Y}}{\glob{Z}}^2 + \dist{\glob{Y}}{\glob{T}}^2 - \dist{\glob{Z}}{\glob{T}}^2}{2}
 \]
 the \emph{generalized scalar product} of \( YZ \) and \( YT \), where the right-hand side has a meaning and value independent of the preceding geometric interpretation.
 
@@ -1478,7 +1478,7 @@ From \eqref{eqn:scalarproductlaw},
 i.e., if the triangle is degenerate (the three vertices are collinear).]
 Hence the inequality we wished to establish:
 \begin{equation*}
-    \left|\scalprod{YZ}{ZT}\right| \leq \dist{[Y]}{[Z]}\dist{[Y]}{[T]}. \tag{53}\label{eqn:scalarproductbound}
+    \left|\scalprod{YZ}{ZT}\right| \leq \dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}. \tag{53}\label{eqn:scalarproductbound}
 \end{equation*}
 }%
 
@@ -1486,14 +1486,14 @@ Hence the inequality we wished to establish:
 \topic{Coefficient de linéarité}
 On pourra donc appeler le rapport
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{[Y]}{[Z]}\dist{[Y]}{[T]}}, \tag{55}\label{eqn:fr:linearitycoeff}
+    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}}, \tag{55}\label{eqn:fr:linearitycoeff}
 \end{equation*}
 coefficient d'alignement ou de linéarité de Y, Z, T dans l'espace des éléments aléatoires globaux.
 }%
 \enchunk{%
 \topic{Linearity coefficient} One may call the ratio
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{[Y]}{[Z]}\dist{[Y]}{[T]}} \tag{55}\label{eqn:linearitycoeff}
+    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}} \tag{55}\label{eqn:linearitycoeff}
 \end{equation*}
 the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \) in the space of global random elements.
 }%
@@ -1734,11 +1734,11 @@ In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frf
 
 \frchunk{%
 \topic{Nouvelle généralisation des positions typiques d'un élément aléatoire}
-Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\hat{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $\dist{[Y]}{[a]}$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\hat{Y}$.
+Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons Y, de ces éléments aléatoires, a une position typique $\hat{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $\dist{\glob{Y}}{\glob{a}}$ de Y à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\hat{Y}$.
 Il n'est certain, ni qu'un tel élément $\hat{Y}$ existe, ni qu'il soit unique.
-Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $\dist{[Y]}{[a]}$ quand $a$ varie dans $\Delta$.
+Qu'il existe ou non, on appellera \textit{dispersion} de Y (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $\dist{\glob{Y}}{\glob{a}}$ quand $a$ varie dans $\Delta$.
 }%
 \enchunk{%
-\topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \hat{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( \dist{[Y]}{[a]} \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \hat{Y} \).
-Whether or not such \( \hat{Y} \) exists, we will call the \emph{dispersion} of \( Y \) (relative to the definition of distance adopted in \( \Delta \)) the lower bound (\( \geq 0 \)), which always exists, of \( \dist{[Y]}{[a]} \) as \( a \) varies in \( \Delta \).
+\topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \hat{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( \dist{\glob{Y}}{\glob{a}} \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \hat{Y} \).
+Whether or not such \( \hat{Y} \) exists, we will call the \emph{dispersion} of \( Y \) (relative to the definition of distance adopted in \( \Delta \)) the lower bound (\( \geq 0 \)), which always exists, of \( \dist{\glob{Y}}{\glob{a}} \) as \( a \) varies in \( \Delta \).
 }%

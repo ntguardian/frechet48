@@ -14,7 +14,7 @@ Supposons que chaque épreuve d'une certaine catégorie $C$ détermine à la foi
 Nous appellerons \textit{convergence stochastique de $Y_n$ vers $Y$} (dans l'ensemble des épreuves de $C$) tout mode de convergence qui est d'autant moins strict sur un ensemble particulier $e$ d'épreuves que la probabilité qu'une épreuve appartienne à $e$ est plus petite.
 Sous cette désignation intuitive et encore vague, on range un certain nombre de modes de convergence, de définitions très précises et déjà profondément étudiées dans le cas des nombres aléatoires~: les convergences \textit{légale}, \textit{en probabilité}, \textit{en moyenne d'ordre $k$}, (en particulier pour $k = 2$, \textit{en moyenne quadratique}) et \textit{presque certaine}.
 La notion de distance de deux éléments aléatoires \textit{globaux}, introduite page~\pageref{sub:global_elements}, permet de considérer des convergences stochastiques plus variées encore.
-Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que $Y_n$ converge stochastiquement vers $Y$ dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $\dist{[Y_n]}{[Y]}$ tend vers zéro avec $\frac{1}{n}$.
+Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que $Y_n$ converge stochastiquement vers $Y$ dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $\dist{\glob{Y_n}}{\glob{Y}}$ tend vers zéro avec $\frac{1}{n}$.
 }%
 \enchunk{%
 \topic{General notion}
@@ -24,31 +24,31 @@ Suppose that each trial of a certain category $C$ simultaneously determines a se
 We shall call \textit{stochastic convergence of $Y_n$ towards $Y$} (over the set of trials of $C$) any mode of convergence that is the less strict on a particular set $e$ of trials the smaller the probability that a trial belongs to $e$.
 Under this intuitive and still vague designation, one groups a number of modes of convergence with very precise definitions that have already been deeply studied in the case of random numbers: \textit{legal} convergence, \textit{convergence in probability}, \textit{convergence in mean of order $k$} (in particular for $k = 2$, \textit{convergence in mean square}), and \textit{almost sure} convergence.
 The notion of distance between two \textit{global} random elements, introduced on page~\pageref{sub:global_elements}, allows us to consider even more varied stochastic convergences.
-In a metric space $\Delta$ of global random elements, we can indeed say that $Y_n$ converges stochastically towards $Y$ in $\Delta$ (that is, in the sense corresponding to the definition adopted for the distance in $\Delta$) if $\dist{[Y_n]}{[Y]}$ tends to zero with $\frac{1}{n}$.
+In a metric space $\Delta$ of global random elements, we can indeed say that $Y_n$ converges stochastically towards $Y$ in $\Delta$ (that is, in the sense corresponding to the definition adopted for the distance in $\Delta$) if $\dist{\glob{Y_n}}{\glob{Y}}$ tends to zero with $\frac{1}{n}$.
 }%
 
 \frchunk{%
 \topic{Limite des dispersions et des positions typiques}
-Supposons que $\dist{[X]}{[X_n]} \to 0$ avec $\frac{1}{n}$ et soient $D$ et $D_n$ les dispersions de $X$, $X_n$.
+Supposons que $\dist{\glob{X}}{\glob{X_n}} \to 0$ avec $\frac{1}{n}$ et soient $D$ et $D_n$ les dispersions de $X$, $X_n$.
 Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \[
-    D \leq \dist{[X]}{[a_n]} < D + \frac{1}{n},
+    D \leq \dist{\glob{X}}{\glob{a_n}} < D + \frac{1}{n},
 \]
 \[
-    D_n \leq \dist{[X_n]}{[b_n]} < D_n + \frac{1}{n}.
+    D_n \leq \dist{\glob{X_n}}{\glob{b_n}} < D_n + \frac{1}{n}.
 \]
 
 D'où
 \[
-    D \leq \dist{[X]}{[b_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[b_n]} < \dist{[X]}{[X_n]} + D_n + \frac{1}{n},
+    D \leq \dist{\glob{X}}{\glob{b_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} < \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
 \]
 et de même
 \[
-    D_n \leq \dist{[X_n]}{[a_n]} \leq \dist{[X_n]}{[X]} + \dist{[X]}{[a_n]} < \dist{[X]}{[X_n]} + D + \frac{1}{n}.
+    D_n \leq \dist{\glob{X_n}}{\glob{a_n}} \leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} < \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
 \]
 Donc
 \[
-    \left|D - D_n\right| \leq \dist{[X]}{[X_n]} + \frac{1}{n},
+    \left|D - D_n\right| \leq \dist{\glob{X}}{\glob{X_n}} + \frac{1}{n},
 \]
 ce qui montre que \textit{si $X_n$ converge stochastiquement vers $X$, la dispersion de $X_n$ tend vers celle de $X$} (pourvu que les dispersions et cette convergence stochastique soient relatives à la même définition de la distance des deux éléments globaux).
 Par exemple, si $X_n$ converge en moyenne quadratique vers $X$, l'écart quadratique moyen de $X_n$ tend vers celui de $X$ (que ce dernier soit fini ou non).
@@ -56,46 +56,46 @@ Par exemple, si $X_n$ converge en moyenne quadratique vers $X$, l'écart quadrat
 Supposons maintenant qu'il existe pour chaque $X_n$ au moins une position typique $\hat{X}_n$.
 Alors
 \begin{equation*}
-    D \leq \dist{[X]}{[\hat{X}_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[\hat{X}_n]}, \tag{68}\label{eqn:fr:typposdistsplit}
+    D \leq \dist{\glob{X}}{\glob{\hat{X}_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{\hat{X}_n}}, \tag{68}\label{eqn:fr:typposdistsplit}
 \end{equation*}
 ou
 \begin{equation*}
-    0 \leq \dist{[X]}{[\hat{X}_n]} - D \leq \dist{[X]}{[X_n]} + (D_n - D) \to 0. \tag{69}\label{eqn:fr:typposdiffvanish}
+    0 \leq \dist{\glob{X}}{\glob{\hat{X}_n}} - D \leq \dist{\glob{X}}{\glob{X_n}} + (D_n - D) \to 0. \tag{69}\label{eqn:fr:typposdiffvanish}
 \end{equation*}
 Donc
 \begin{equation*}
-    D = \lim_{n \to \infty} \dist{[X]}{[\hat{X}_n]}. \tag{67}\label{eqn:fr:dispersionlimit}
+    D = \lim_{n \to \infty} \dist{\glob{X}}{\glob{\hat{X}_n}}. \tag{67}\label{eqn:fr:dispersionlimit}
 \end{equation*}
 
 Supposons en outre que les positions typiques $\hat{X}_n$ tendent vers un élément certain $\alpha$\footnote{À dire vrai, nous supposerons ici, ce qui n'a pas encore été fait, qu'il a été donné une définition de la convergence des points certains dans $\Delta$ et que celle-ci est celle qu'on obtient en considérant les points certains comme des éléments globaux particuliers.} ou même plus généralement qu'on puisse extraire de la suite des $\hat{X}_n$ une suite convergente et soit $\alpha$ sa limite.
 On aura alors
 \[
-    \left|\dist{[X]}{[\alpha]} - \dist{[\hat{X}_n]}{[X]}\right| \leq \dist{[\alpha]}{[\hat{X}_n]}.
+    \left|\dist{\glob{X}}{\glob{\alpha}} - \dist{\glob{\hat{X}_n}}{\glob{X}}\right| \leq \dist{\glob{\alpha}}{\glob{\hat{X}_n}}.
 \]
-Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $\dist{[X]}{[\alpha]} = D$, c'est-à-dire que $X$ a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de $X$.
+Alors en faisant croître $n$ (au besoin par valeurs convenables), le dernier terme tendra vers zéro et il en résultera d'après~\eqref{eqn:fr:dispersionlimit} que $\dist{\glob{X}}{\glob{\alpha}} = D$, c'est-à-dire que $X$ a au moins une position typique et que la limite $\alpha$ des positions typiques $\hat{X}_n$ des $X_n$ est une position typique $\hat{X} = \alpha$ de $X$.
 }%
 \enchunk{%
 \topic{Limit of dispersions and typical positions}\label{sub:dispersion_limit}
-Suppose that $\dist{[X]}{[X_n]} \to 0$ with $\frac{1}{n}$, and let $D$ and $D_n$ be the dispersions of $X$ and $X_n$ respectively.
+Suppose that $\dist{\glob{X}}{\glob{X_n}} \to 0$ with $\frac{1}{n}$, and let $D$ and $D_n$ be the dispersions of $X$ and $X_n$ respectively.
 By hypothesis, there exist two certain elements $a_n$, $b_n$ such that
 \[
-    D \leq \dist{[X]}{[a_n]} < D + \frac{1}{n},
+    D \leq \dist{\glob{X}}{\glob{a_n}} < D + \frac{1}{n},
 \]
 \[
-    D_n \leq \dist{[X_n]}{[b_n]} < D_n + \frac{1}{n}.
+    D_n \leq \dist{\glob{X_n}}{\glob{b_n}} < D_n + \frac{1}{n}.
 \]
 
 Hence
 \[
-    D \leq \dist{[X]}{[b_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[b_n]} < \dist{[X]}{[X_n]} + D_n + \frac{1}{n},
+    D \leq \dist{\glob{X}}{\glob{b_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} < \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
 \]
 and likewise
 \[
-    D_n \leq \dist{[X_n]}{[a_n]} \leq \dist{[X_n]}{[X]} + \dist{[X]}{[a_n]} < \dist{[X]}{[X_n]} + D + \frac{1}{n}.
+    D_n \leq \dist{\glob{X_n}}{\glob{a_n}} \leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} < \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
 \]
 Therefore
 \[
-    \left|D - D_n\right| \leq \dist{[X]}{[X_n]} + \frac{1}{n},
+    \left|D - D_n\right| \leq \dist{\glob{X}}{\glob{X_n}} + \frac{1}{n},
 \]
 which shows that \textit{if $X_n$ converges stochastically towards $X$, the dispersion of $X_n$ tends to that of $X$} (provided that the dispersions and this stochastic convergence are both defined relative to the same notion of distance between two global elements).
 For example, if $X_n$ converges in mean square towards $X$, the mean square deviation of $X_n$ tends to that of $X$ (whether the latter is finite or not).
@@ -103,23 +103,23 @@ For example, if $X_n$ converges in mean square towards $X$, the mean square devi
 Now suppose that for each $X_n$ there exists at least one typical position $\hat{X}_n$.
 Then
 \begin{equation*}
-    D \leq \dist{[X]}{[\hat{X}_n]} \leq \dist{[X]}{[X_n]} + \dist{[X_n]}{[\hat{X}_n]}, \tag{68}\label{eqn:typposdistsplit}
+    D \leq \dist{\glob{X}}{\glob{\hat{X}_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{\hat{X}_n}}, \tag{68}\label{eqn:typposdistsplit}
 \end{equation*}
 or
 \begin{equation*}
-    0 \leq \dist{[X]}{[\hat{X}_n]} - D \leq \dist{[X]}{[X_n]} + (D_n - D) \to 0. \tag{69}\label{eqn:typposdiffvanish}
+    0 \leq \dist{\glob{X}}{\glob{\hat{X}_n}} - D \leq \dist{\glob{X}}{\glob{X_n}} + (D_n - D) \to 0. \tag{69}\label{eqn:typposdiffvanish}
 \end{equation*}
 Therefore
 \begin{equation*}
-    D = \lim_{n \to \infty} \dist{[X]}{[\hat{X}_n]}. \tag{67}\label{eqn:dispersionlimit}
+    D = \lim_{n \to \infty} \dist{\glob{X}}{\glob{\hat{X}_n}}. \tag{67}\label{eqn:dispersionlimit}
 \end{equation*}
 
 Suppose further that the typical positions $\hat{X}_n$ tend to a certain element $\alpha$\footnote{To be precise, we assume here — which has not yet been done — that a definition of convergence for certain points in $\Delta$ has been given, and that it is the one obtained by treating certain points as particular global elements.} or, more generally, that one can extract from the sequence $\hat{X}_n$ a convergent subsequence, and let $\alpha$ be its limit.
 One then has
 \[
-    \left|\dist{[X]}{[\alpha]} - \dist{[\hat{X}_n]}{[X]}\right| \leq \dist{[\alpha]}{[\hat{X}_n]}.
+    \left|\dist{\glob{X}}{\glob{\alpha}} - \dist{\glob{\hat{X}_n}}{\glob{X}}\right| \leq \dist{\glob{\alpha}}{\glob{\hat{X}_n}}.
 \]
-As $n$ grows (taking suitable values if necessary), the last term tends to zero, and it follows from~\eqref{eqn:dispersionlimit} that $\dist{[X]}{[\alpha]} = D$; that is, $X$ has at least one typical position, and the limit $\alpha$ of the typical positions $\hat{X}_n$ of the $X_n$ is a typical position $\hat{X} = \alpha$ of $X$.
+As $n$ grows (taking suitable values if necessary), the last term tends to zero, and it follows from~\eqref{eqn:dispersionlimit} that $\dist{\glob{X}}{\glob{\alpha}} = D$; that is, $X$ has at least one typical position, and the limit $\alpha$ of the typical positions $\hat{X}_n$ of the $X_n$ is a typical position $\hat{X} = \alpha$ of $X$.
 }%
 
 \frchunk{%
@@ -128,12 +128,12 @@ Quand des éléments aléatoires $Y_n$, $Y$ sont choisis au hasard dans un espac
 Il revient au même de dire que $\sqrt[k]{\E{\dist{Y_n}{Y}^k}} \to 0$.
 On a vu que (pour $k \geq 1$) cette racine peut être considérée comme une distance
 \[
-    \dist{[Y_n]}{[Y]} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
+    \dist{\glob{Y_n}}{\glob{Y}} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
 \]
 dans un espace $\frfont{B}_k$ d'éléments aléatoires bornés en moyenne d'ordre $k$.
 
 \medskip\noindent\textbf{Application.} ---
-Supposons qu'on prenne $\dist{[Z]}{[Y]} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
+Supposons qu'on prenne $\dist{\glob{Z}}{\glob{Y}} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
 Si $Y$ et les $Y_n$ sont chacun borné en moyenne d'ordre $k$ et si $Y_n$ a une position typique $\gamma_n$, d'ordre $k$ alors d'après ce qui précède, quand $Y_n$ converge vers $Y$ en m.~o.~$k$ (en abrégé pour~: en moyenne d'ordre $k$) et s'il existe une suite $\sigma$ extraite des $\gamma_n$ qui soit convergente~: 1° $Y$ aura aussi au moins une position typique d'ordre $k$~; 2° la limite de $\sigma$ sera une position typique d'ordre $k$ de $Y$.
 L'intérêt de cette application concerne naturellement surtout les cas où $k = 1$ ou $2$.
 
@@ -160,12 +160,12 @@ When random elements $Y_n$, $Y$ are chosen at random in a metric space $\frfont{
 This is equivalent to saying that $\sqrt[k]{\E{\dist{Y_n}{Y}^k}} \to 0$.
 We have seen that (for $k \geq 1$) this root can be regarded as a distance
 \[
-    \dist{[Y_n]}{[Y]} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
+    \dist{\glob{Y_n}}{\glob{Y}} = \sqrt[k]{\E{\dist{Y_n}{Y}^k}},
 \]
 in a space $\frfont{B}_k$ of random elements bounded in mean of order $k$.
 
 \medskip\noindent\textbf{Application.} ---
-Suppose we take $\dist{[Z]}{[Y]} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
+Suppose we take $\dist{\glob{Z}}{\glob{Y}} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
 If $Y$ and the $Y_n$ are each bounded in mean of order $k$, and if $Y_n$ has a typical position $\gamma_n$ of order $k$, then by the foregoing, when $Y_n$ converges towards $Y$ in m.\,o.\,$k$ (abbreviating: in mean of order $k$) and if there exists a subsequence $\sigma$ extracted from the $\gamma_n$ that converges: 1° $Y$ will also have at least one typical position of order $k$; 2° the limit of $\sigma$ will be a typical position of order $k$ of $Y$.
 The interest of this application concerns naturally above all the cases $k = 1$ or $2$.
 
@@ -268,23 +268,23 @@ Now if $X_1^{(n)}, \ldots, X_r^{(n)}$ tend in probability towards $X_1, \ldots, 
 
 \frchunk{%
 \topic{La convergence en probabilité définie d'une distance}
-On peut montrer qu'on peut attacher à tout couple d'éléments aléatoires $X$, $Y$ d'un espace distancié $\frfont{D}$, une distance $\dist{[X]}{[Y]}$ choisie de sorte que la condition nécessaire et suffisante pour que $Y_n \to Y$ en probabilité soit que $\dist{[Y_n]}{[Y]} \to 0$.
+On peut montrer qu'on peut attacher à tout couple d'éléments aléatoires $X$, $Y$ d'un espace distancié $\frfont{D}$, une distance $\dist{\glob{X}}{\glob{Y}}$ choisie de sorte que la condition nécessaire et suffisante pour que $Y_n \to Y$ en probabilité soit que $\dist{\glob{Y_n}}{\glob{Y}} \to 0$.
 On peut même le faire d'une infinité de façons.
 
 On peut d'abord généraliser une définition que nous avons donnée en 1930 pour le cas des nombres aléatoires.
-On prendra pour $\dist{[X]}{[Y]}$ la borne inférieure, quand le nombre certain positif $\epsilon$ varie, de la somme
+On prendra pour $\dist{\glob{X}}{\glob{Y}}$ la borne inférieure, quand le nombre certain positif $\epsilon$ varie, de la somme
 \[
     \epsilon + \Prob{\dist{X}{Y} \geq \epsilon}.
 \]
 
 J'avais fait observer que si cette définition atteignait le but principal, qui était d'établir la \textit{possibilité} de définir la convergence en probabilité au moyen d'une distance, néanmoins, cette définition faisait intervenir la somme de deux quantités de dimensions différentes et qu'il serait au moins plus esthétique d'éviter cette rencontre.
 Ky Fan a montré qu'on pouvait le faire en faisant intervenir au lieu d'une somme, un quotient~: pour lequel cette disparité de dimension n'a pas les mêmes inconvénients.
-En étendant sa définition des nombres aléatoires aux éléments aléatoires, $\dist{[X]}{[Y]}$ se trouve défini comme la borne inférieure des valeurs de $\epsilon$ ($> 0$), telle que
+En étendant sa définition des nombres aléatoires aux éléments aléatoires, $\dist{\glob{X}}{\glob{Y}}$ se trouve défini comme la borne inférieure des valeurs de $\epsilon$ ($> 0$), telle que
 \[
     \frac{\Prob{\dist{X}{Y} > \epsilon}}{\epsilon} < 1.
 \]
 
-Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans le cas des nombres aléatoires)~: 1° qu'elle fournit une distance~; 2° que la condition nécessaire et suffisante pour que la distance ainsi définie de $[Y_n]$ et de $[Y]$ tende vers zéro est que $Y_n$ converge vers $Y$ en probabilité.
+Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans le cas des nombres aléatoires)~: 1° qu'elle fournit une distance~; 2° que la condition nécessaire et suffisante pour que la distance ainsi définie de $\glob{Y_n}$ et de $\glob{Y}$ tende vers zéro est que $Y_n$ converge vers $Y$ en probabilité.
 
 Enfin, on peut aussi étendre aux éléments aléatoires une famille de définitions (correspondant aux différentes fonctions $f$ employées) que j'avais données pour les nombres aléatoires.
 On appellera $f$-\textit{écart} de $Z$ et de $Y$, la quantité $\lambda \geq 0$ qui vérifie la relation
@@ -325,23 +325,23 @@ et de prendre pour $f$-distance de $Y$, $Z$ non pas le nombre $\lambda$ donné p
 }%
 \enchunk{%
 \topic{Convergence in probability defined by a distance}\label{sub:conv_prob_distance}
-One can show that it is possible to attach to every pair of random elements $X$, $Y$ in a metric space $\frfont{D}$ a distance $\dist{[X]}{[Y]}$ chosen so that the necessary and sufficient condition for $Y_n \to Y$ in probability is that $\dist{[Y_n]}{[Y]} \to 0$.
+One can show that it is possible to attach to every pair of random elements $X$, $Y$ in a metric space $\frfont{D}$ a distance $\dist{\glob{X}}{\glob{Y}}$ chosen so that the necessary and sufficient condition for $Y_n \to Y$ in probability is that $\dist{\glob{Y_n}}{\glob{Y}} \to 0$.
 This can even be done in infinitely many ways.
 
 One may first generalize a definition we gave in 1930 for the case of random numbers.
-We take $\dist{[X]}{[Y]}$ to be the infimum, as the positive certain number $\epsilon$ varies, of the sum
+We take $\dist{\glob{X}}{\glob{Y}}$ to be the infimum, as the positive certain number $\epsilon$ varies, of the sum
 \[
     \epsilon + \Prob{\dist{X}{Y} \geq \epsilon}.
 \]
 
 We had observed that while this definition achieves the principal aim — establishing the \textit{possibility} of defining convergence in probability by means of a distance — it involves the sum of two quantities of different dimensions, and that it would be at least more aesthetically pleasing to avoid this.
 Ky Fan showed that this can be done by using a quotient rather than a sum, for which this dimensional disparity does not present the same drawbacks.
-Extending his definition from random numbers to random elements, $\dist{[X]}{[Y]}$ is defined as the infimum of the values of $\epsilon$ ($> 0$) such that
+Extending his definition from random numbers to random elements, $\dist{\glob{X}}{\glob{Y}}$ is defined as the infimum of the values of $\epsilon$ ($> 0$) such that
 \[
     \frac{\Prob{\dist{X}{Y} > \epsilon}}{\epsilon} < 1.
 \]
 
-For each of these two definitions, one can show (exactly as in the case of random numbers): 1° that it yields a distance; 2° that the necessary and sufficient condition for the distance so defined between $[Y_n]$ and $[Y]$ to tend to zero is that $Y_n$ converge towards $Y$ in probability.
+For each of these two definitions, one can show (exactly as in the case of random numbers): 1° that it yields a distance; 2° that the necessary and sufficient condition for the distance so defined between $\glob{Y_n}$ and $\glob{Y}$ to tend to zero is that $Y_n$ converge towards $Y$ in probability.
 
 Finally, one can also extend to random elements a family of definitions (corresponding to different functions $f$ employed) that we had given for random numbers.
 We call the $f$-\textit{deviation} of $Z$ and $Y$ the quantity $\lambda \geq 0$ satisfying
@@ -428,13 +428,13 @@ One can express this proposition in a different form and prove it indirectly by 
 
 \frchunk{%
 \topic{Condition de convergence en probabilité}\label{sub:condition_conv_prob}
-Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $[X]$, est un élément aléatoire dont les positions appartiennent à un espace distancié $\frfont{D}$ \textit{complet} et où la distance est définie, comme plus haut, par $\dist{[X]}{[Y]}$ = borne inférieure quand $\epsilon$ positif varie de $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
+Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $\glob{X}$, est un élément aléatoire dont les positions appartiennent à un espace distancié $\frfont{D}$ \textit{complet} et où la distance est définie, comme plus haut, par $\dist{\glob{X}}{\glob{Y}}$ = borne inférieure quand $\epsilon$ positif varie de $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
 
 \emph{Cet espace $\Delta$ est métriquement complet.}
-Soit, en effet, une suite d'éléments aléatoires \textit{globaux} $[X_n]$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \epsilon_p$ une série convergente de nombres $> 0$.
+Soit, en effet, une suite d'éléments aléatoires \textit{globaux} $\glob{X_n}$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \epsilon_p$ une série convergente de nombres $> 0$.
 Il existe un nombre $N_p$, tel que
 \begin{equation*}
-    \dist{[X_n]}{[X_m]} \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
 \end{equation*}
 
 Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
@@ -473,13 +473,13 @@ d'où, quand $q \to \infty$,
 \]
 Or on a vu que la probabilité de $e_p$ est $\geq 1 - \omega_p$~; on a donc
 \begin{equation*}
-    \dist{[X_{N_p}]}{[Y]} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:fr:deltabound}
+    \dist{\glob{X_{N_p}}}{\glob{Y}} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:fr:deltabound}
 \end{equation*}
 Et par suite, on a pour $n > N_p$, d'après~\eqref{eqn:fr:cauchyprob} et~\eqref{eqn:fr:deltabound},
 \[
-    \dist{[X_n]}{[Y]} \leq \dist{[X_n]}{[X_{N_p}]} + \dist{[X_{N_p}]}{[Y]} \leq 3\omega_p.
+    \dist{\glob{X_n}}{\glob{Y}} \leq \dist{\glob{X_n}}{\glob{X_{N_p}}} + \dist{\glob{X_{N_p}}}{\glob{Y}} \leq 3\omega_p.
 \]
-Donc $\dist{[X_n]}{[Y]}$ tend vers zéro avec $\frac{1}{n}$, $X_n$ converge en probabilité vers $Y$.
+Donc $\dist{\glob{X_n}}{\glob{Y}}$ tend vers zéro avec $\frac{1}{n}$, $X_n$ converge en probabilité vers $Y$.
 Ainsi l'espace distancié $\Delta$ est complet.
 
 D'autre part, la démonstration précédente fournit un résultat intéressant.
@@ -488,9 +488,9 @@ Nous venons de voir aussi que si dans cet espace $\Delta$, on prend la suite des
 
 Dès lors, puisque
 \[
-    \dist{[Z]}{[Y]} \leq \dist{[Z]}{[X_n]} + \dist{[X_n]}{[Y]},
+    \dist{\glob{Z}}{\glob{Y}} \leq \dist{\glob{Z}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{Y}},
 \]
-$\dist{[Z]}{[Y]}$ est nul, c'est-à-dire que $Y$ est égal à $Z$ presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers $Z$.
+$\dist{\glob{Z}}{\glob{Y}}$ est nul, c'est-à-dire que $Y$ est égal à $Z$ presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers $Z$.
 En résumé~: de toute suite d'éléments aléatoires $X_n$ (dont les positions appartiennent à un espace distancié \textit{complet} $\frfont{D}$) qui converge vers l'élément aléatoire $Z$ en probabilité, \textit{on peut extraire} une suite qui converge presque certainement vers $Z$.
 
 \begin{fremarque}
@@ -501,13 +501,13 @@ Or, on vient de démontrer qu'alors $X_n$ converge en probabilité.
 }%
 \enchunk{%
 \topic{Condition for convergence in probability}
-Consider the metric space $\Delta$ where each \textit{global} element $[X]$ is a random element whose positions belong to a \textit{complete} metric space $\frfont{D}$, and where the distance is defined, as above, by $\dist{[X]}{[Y]}$ = infimum, as positive $\epsilon$ varies, of $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
+Consider the metric space $\Delta$ where each \textit{global} element $\glob{X}$ is a random element whose positions belong to a \textit{complete} metric space $\frfont{D}$, and where the distance is defined, as above, by $\dist{\glob{X}}{\glob{Y}}$ = infimum, as positive $\epsilon$ varies, of $\left\{\epsilon + \Prob{\dist{X}{Y} > \epsilon}\right\}$.
 
 \emph{This space $\Delta$ is metrically complete.}
-Indeed, let $[X_n]$ be a sequence of \textit{global} random elements of $\Delta$ satisfying the generalized Cauchy criterion, and let $\Sigma_p \epsilon_p$ be a convergent series of positive numbers.
+Indeed, let $\glob{X_n}$ be a sequence of \textit{global} random elements of $\Delta$ satisfying the generalized Cauchy criterion, and let $\Sigma_p \epsilon_p$ be a convergent series of positive numbers.
 There exists a number $N_p$ such that
 \begin{equation*}
-    \dist{[X_n]}{[X_m]} \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
 \end{equation*}
 
 And consequently one sees easily that for these values of $n$, $m$,
@@ -546,13 +546,13 @@ whence, as $q \to \infty$,
 \]
 Now we have seen that the probability of $e_p$ is $\geq 1 - \omega_p$; thus
 \begin{equation*}
-    \dist{[X_{N_p}]}{[Y]} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:deltabound}
+    \dist{\glob{X_{N_p}}}{\glob{Y}} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:deltabound}
 \end{equation*}
 And consequently, for $n > N_p$, by~\eqref{eqn:cauchyprob} and~\eqref{eqn:deltabound},
 \[
-    \dist{[X_n]}{[Y]} \leq \dist{[X_n]}{[X_{N_p}]} + \dist{[X_{N_p}]}{[Y]} \leq 3\omega_p.
+    \dist{\glob{X_n}}{\glob{Y}} \leq \dist{\glob{X_n}}{\glob{X_{N_p}}} + \dist{\glob{X_{N_p}}}{\glob{Y}} \leq 3\omega_p.
 \]
-Therefore $\dist{[X_n]}{[Y]}$ tends to zero with $\frac{1}{n}$, and $X_n$ converges in probability towards $Y$.
+Therefore $\dist{\glob{X_n}}{\glob{Y}}$ tends to zero with $\frac{1}{n}$, and $X_n$ converges in probability towards $Y$.
 Thus the metric space $\Delta$ is complete.
 
 On the other hand, the preceding proof yields an interesting result.
@@ -561,9 +561,9 @@ We have just seen also that if, in this space $\Delta$, we take the sequence $X_
 
 Therefore, since
 \[
-    \dist{[Z]}{[Y]} \leq \dist{[Z]}{[X_n]} + \dist{[X_n]}{[Y]},
+    \dist{\glob{Z}}{\glob{Y}} \leq \dist{\glob{Z}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{Y}},
 \]
-$\dist{[Z]}{[Y]}$ is zero, that is, $Y$ equals $Z$ almost surely, and consequently the subsequence $\frfont{S}$ also converges almost surely towards $Z$.
+$\dist{\glob{Z}}{\glob{Y}}$ is zero, that is, $Y$ equals $Z$ almost surely, and consequently the subsequence $\frfont{S}$ also converges almost surely towards $Z$.
 In summary: from any sequence of random elements $X_n$ (whose positions belong to a \textit{complete} metric space $\frfont{D}$) that converges in probability towards the random element $Z$, \textit{one can extract} a subsequence that converges almost surely towards $Z$.
 
 \begin{enremark}
@@ -706,7 +706,7 @@ Pour $n > \frac{2}{\theta}$, cette condition sera remplie quel que soit $p > \fr
 \[
     \E{\dist{Y}{Y_n}^k} \leq \eta \quad \text{pour } n > \frac{2}{\theta}.
 \]
-Ainsi, quand l'espace distancié $\frfont{D}$ (où à chaque épreuve sont choisis au hasard les $Y_n$) est métriquement complet, l'espace distancié $\frfont{B}_k$ où la distance de deux éléments aléatoires globaux $[X]$, $[Y]$ est prise égale à $\sqrt[k]{\E{\dist{X}{Y}^k}}$, est aussi métriquement complet.
+Ainsi, quand l'espace distancié $\frfont{D}$ (où à chaque épreuve sont choisis au hasard les $Y_n$) est métriquement complet, l'espace distancié $\frfont{B}_k$ où la distance de deux éléments aléatoires globaux $\glob{X}$, $\glob{Y}$ est prise égale à $\sqrt[k]{\E{\dist{X}{Y}^k}}$, est aussi métriquement complet.
 }%
 \enchunk{%
 \topic{Condition for convergence in mean of order \( k \)}
@@ -841,7 +841,7 @@ For $n > \frac{2}{\theta}$, this condition is satisfied for every $p > \frac{2}{
 \[
     \E{\dist{Y}{Y_n}^k} \leq \eta \quad \text{for } n > \frac{2}{\theta}.
 \]
-Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at random in each trial) is metrically complete, the metric space $\frfont{B}_k$ — where the distance between two global random elements $[X]$, $[Y]$ is taken equal to $\sqrt[k]{\E{\dist{X}{Y}^k}}$ — is also metrically complete.
+Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at random in each trial) is metrically complete, the metric space $\frfont{B}_k$ — where the distance between two global random elements $\glob{X}$, $\glob{Y}$ is taken equal to $\sqrt[k]{\E{\dist{X}{Y}^k}}$ — is also metrically complete.
 }%
 
 \frchunk{%
@@ -1781,7 +1781,7 @@ Et même, on peut citer des cas où $X_n \to X$ en probabilité alors que $X_n$ 
 
 \topic{Cas de l'espace cartésien}\label{sub:cartesian_case}
 Quand l'espace distancié est un espace cartésien à un nombre entier $r$ de dimensions, $X^{(n)}$ a $r$ coordonnées $X_1^{(n)}, \ldots, X_r^{(n)}$.
-Si l'on prend, comme plus haut, avec des notations évidentes $[X, X^{(n)}] = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \textit{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
+Si l'on prend, comme plus haut, avec des notations évidentes $\glob{X, X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \textit{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
 
 Dès lors, la condition nécessaire et suffisante pour que $X^{(n)} \to X$ presque certainement est que \textit{chacune des coordonnées} de $X^{(n)}$ converge presque certainement vers la coordonnée correspondante de $X$.
 
@@ -1923,7 +1923,7 @@ And one can even cite cases where $X_n \to X$ in probability while $X_n$ does no
 
 \topic{The Cartesian case}\label{sub:cartesian_case_as_en}
 When the metric space is a Cartesian space of $r$ integer dimensions, $X^{(n)}$ has $r$ coordinates $X_1^{(n)}, \ldots, X_r^{(n)}$.
-If one takes, as above, with obvious notation $[X, X^{(n)}] = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \textit{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
+If one takes, as above, with obvious notation $\glob{X, X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \textit{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
 
 Therefore, the necessary and sufficient condition for $X^{(n)} \to X$ almost surely is that \textit{each of the coordinates} of $X^{(n)}$ converges almost surely towards the corresponding coordinate of $X$.
 
