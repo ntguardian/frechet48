@@ -541,14 +541,14 @@ D'après cette formule, si $\Gamma(t, t')$ est une fonction de $t$, $t'$ continu
 
 Inversement, si $X(t)$ est continue en m.\,q. pour $t = t_0$, alors écrivant pour abréger $X$, $X_0$ pour $X(t)$, $X(t_0)$, posons
 \[
-    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta(X, X_0).
+    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta\dist{X}{X_0}.
 \]
 
 En vertu de l'inégalité triangulaire, on pourra supposer $\left|\Theta\right| \leq 1$.
 Dès lors
 \begin{multline*}
-    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta(X_0, \xi)\dist{X}{X_0}} \\
-    + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
+    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} \\
+    + \E{\Theta^2\dist{X}{X_0}^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 D'où, en vertu de l'inégalité de Schwarz,
 \[
@@ -557,7 +557,7 @@ D'où, en vertu de l'inégalité de Schwarz,
 Quand $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tend vers zéro et par suite $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ si $X(t_0)$ est borné en m.\,q.
 De même
 \begin{align*}
-    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
+    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} + \E{\Theta^2\dist{X}{X_0}^2}\bigr| \\
     &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
 \end{align*}
 et quand $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
@@ -604,14 +604,14 @@ From this formula, if $\Gamma(t, t')$ is a function of $t$, $t'$ continuous at $
 
 Conversely, if $X(t)$ is continuous in m.\,sq.\ at $t = t_0$, then writing for brevity $X$, $X_0$ for $X(t)$, $X(t_0)$, set
 \[
-    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta(X, X_0).
+    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta\dist{X}{X_0}.
 \]
 
 By virtue of the triangular inequality, one may assume $\left|\Theta\right| \leq 1$.
 Then
 \begin{multline*}
-    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta(X_0, \xi)\dist{X}{X_0}} \\
-    + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
+    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} \\
+    + \E{\Theta^2\dist{X}{X_0}^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 Hence, by Schwarz's inequality,
 \[
@@ -620,7 +620,7 @@ Hence, by Schwarz's inequality,
 As $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tends to zero and consequently $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ if $X(t_0)$ is bounded in m.\,sq.
 Likewise
 \begin{align*}
-    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
+    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} + \E{\Theta^2\dist{X}{X_0}^2}\bigr| \\
     &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
 \end{align*}
 and as $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
@@ -652,16 +652,16 @@ avec
 \end{align*}
 On a
 \begin{align*}
-    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n(X_0, X_0^{(n)}), \\
-    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n(X, X^{(n)}), \\
+    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n\dist{X_0}{X_0^{(n)}}, \\
+    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n\dist{X}{X^{(n)}}, \\
     \dist{X^{(n)}}{X_0^{(n)}} &= \dist{X}{X_0} - \Omega_n\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr],
 \end{align*}
 avec $|\Theta_n| \leq 1$, $|\Theta'_n| \leq 1$, $|\Omega_n| \leq 1$.
 D'où
 \begin{align*}
-    U^{(n)} &= 2\Theta_n(X, X^{(n)})\dist{X}{\xi} + \Theta_n^2(X, X^{(n)})^2 \\
-            &\quad + 2\Theta'_n(X_0, X_0^{(n)})\dist{X_0}{\xi} + \Theta_n'^2(X_0, X_0^{(n)})^2 \\
-            &\quad + 2\Omega_n(X, X_0)\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
+    U^{(n)} &= 2\Theta_n\dist{X}{X^{(n)}}\dist{X}{\xi} + \Theta_n^2\dist{X}{X^{(n)}}^2 \\
+            &\quad + 2\Theta'_n\dist{X_0}{X_0^{(n)}}\dist{X_0}{\xi} + \Theta_n'^2\dist{X_0}{X_0^{(n)}}^2 \\
+            &\quad + 2\Omega_n\dist{X}{X_0}\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
             &\quad - \Omega_n^2\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr]^2.
 \end{align*}
 Par suite
@@ -697,16 +697,16 @@ with
 \end{align*}
 One has
 \begin{align*}
-    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n(X_0, X_0^{(n)}), \\
-    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n(X, X^{(n)}), \\
+    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n\dist{X_0}{X_0^{(n)}}, \\
+    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n\dist{X}{X^{(n)}}, \\
     \dist{X^{(n)}}{X_0^{(n)}} &= \dist{X}{X_0} - \Omega_n\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr],
 \end{align*}
 with $|\Theta_n| \leq 1$, $|\Theta'_n| \leq 1$, $|\Omega_n| \leq 1$.
 Hence
 \begin{align*}
-    U^{(n)} &= 2\Theta_n(X, X^{(n)})\dist{X}{\xi} + \Theta_n^2(X, X^{(n)})^2 \\
-            &\quad + 2\Theta'_n(X_0, X_0^{(n)})\dist{X_0}{\xi} + \Theta_n'^2(X_0, X_0^{(n)})^2 \\
-            &\quad + 2\Omega_n(X, X_0)\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
+    U^{(n)} &= 2\Theta_n\dist{X}{X^{(n)}}\dist{X}{\xi} + \Theta_n^2\dist{X}{X^{(n)}}^2 \\
+            &\quad + 2\Theta'_n\dist{X_0}{X_0^{(n)}}\dist{X_0}{\xi} + \Theta_n'^2\dist{X_0}{X_0^{(n)}}^2 \\
+            &\quad + 2\Omega_n\dist{X}{X_0}\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
             &\quad - \Omega_n^2\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr]^2.
 \end{align*}
 Consequently
