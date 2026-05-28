@@ -16,6 +16,10 @@
 # Compiled output (the original PDF is the source material and is tracked)
 frechet48.pdf
 
+# Python (QC tooling)
+__pycache__/
+*.pyc
+
 # Editor / OS
 *.swp
 *~

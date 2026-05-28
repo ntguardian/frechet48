@@ -35,6 +35,17 @@ def check1_hard_refs():
                 out.append((os.path.basename(p), i, m.group(0), ln.strip()[:95]))
     return out
 
+# Raw page numbers that legitimately stay raw (not dead internal cross-refs):
+#   - "Saks": p. 262 of Saks's book "Théorie de l'intégrale" (an external work)
+#   - "in the original"/"dans l'original": editorial footnote describing the
+#     original document's physical layout (p. 301)
+#   - "introuvable"/"cannot be found": Fréchet's ref to a note (p. 283) absent
+#     from the digitized scan, reproduced verbatim
+WL2 = ['Saks', "dans l'original", 'in the original', 'introuvable', 'cannot be found']
+# This paper's content spans journal pp. 215-308; a page number outside that
+# range cannot be an internal cross-reference (e.g. p. 512 of frechet44, p. 317).
+PAGE_LO, PAGE_HI = 215, 308
+
 def check2_page_numbers():
     out = []
     pat = re.compile(r'(pages?|pp?\.)~?\s*(\d+)', re.IGNORECASE)
@@ -42,9 +53,13 @@ def check2_page_numbers():
         for i, ln in enumerate(lines(p), 1):
             if ln.lstrip().startswith('%'):                    # comment
                 continue
+            if any(w in ln for w in WL2):                      # external work / original-doc layout
+                continue
             # remove \parencite[...]/\cite[...] optional args (citation locators are legit raw)
             stripped = re.sub(r'\\(parencite|cite|footcite)\[[^\]]*\]', '', ln)
             for m in pat.finditer(stripped):
+                if not (PAGE_LO <= int(m.group(2)) <= PAGE_HI):  # outside content -> external
+                    continue
                 out.append((os.path.basename(p), i, m.group(0), ln.strip()[:95]))
     return out
 
@@ -56,12 +71,14 @@ def norm(s):
     s = re.sub(r'\\(left|right|bigl|bigr|Bigl|Bigr|biggl|biggr|big|Big|bigg|Bigg)\b', '', s)
     s = s.replace(r'\(', '').replace(r'\)', '')
     s = re.sub(r'\\[,;:!]', '', s)
+    s = s.replace('\\\\', '')                      # LaTeX line break (before control-space, else \\ \dist mangles)
+    s = s.replace('\\ ', '')                       # forced inter-word space
     s = re.sub(r'\\q?quad', '', s)
-    s = s.replace('\\\\', '')
     s = re.sub(r'\\(leq|le)\b', 'LEQ', s);  s = re.sub(r'\\(geq|ge)\b', 'GEQ', s)
     s = re.sub(r'\\(ldots|dots|dotsc|cdots|dotsb)\b', 'D', s)
     s = re.sub(r'\\notag\b', '', s)
     s = re.sub(r'[{}~\s]', '', s)
+    s = re.sub(r'[.,;]+$', '', s)                  # trailing punctuation (sentence flow)
     return s
 
 def tagged_blocks(text):
@@ -99,17 +116,30 @@ def check3_fr_en_math():
         for t in only_en: out.append((os.path.basename(p), t+' (EN-only tag)', '-', enb[t][0]))
     return out
 
+DISPLAY_ENVS = 'equation|align|multline|gather|flalign|eqnarray|cases|split|array'
+def blank_display_math(text):
+    """Blank out display-math regions (\\[..\\], \\begin{env}..\\end{env}) while
+    preserving line count, so the prose-variable scan can stay line-addressed."""
+    def repl(m): return re.sub(r'[^\n]', '', m.group(0))   # keep only newlines
+    text = re.sub(r'\\\[.*?\\\]', repl, text, flags=re.DOTALL)
+    text = re.sub(r'\\begin\{(' + DISPLAY_ENVS + r')\*?\}.*?\\end\{\1\*?\}',
+                  repl, text, flags=re.DOTALL)
+    return text
+
 def check4_unwrapped_math():
     out = []
     tok = re.compile(r'(?<![A-Za-z])([XYZTUVW])(_\{?\w+\}?)?(?![A-Za-z])')
     for p in CONTENT:
-        for i, ln in enumerate(lines(p), 1):
+        text = blank_display_math('\n'.join(lines(p)))
+        for i, ln in enumerate(text.split('\n'), 1):
             if ln.lstrip().startswith('%'): continue
             prose = re.sub(r'\$[^$]*\$', '', ln)               # inline $...$
             prose = re.sub(r'\\\((.*?)\\\)', '', prose)         # \( ... \)
             prose = re.sub(r'\\[A-Za-z@]+\s*(\{[^{}]*\})?', '', prose)  # control words + 1 arg
             prose = re.sub(r'\\[,;:!]', '', prose)
             for m in tok.finditer(prose):
+                if re.search(r'R\.\s*~?\s*$', prose[:m.start()]):   # "R.~T." book abbreviation
+                    continue
                 out.append((os.path.basename(p), i, m.group(0), ln.strip()[:95]))
     return out
 
