@@ -614,8 +614,8 @@ Si donc, on prend $a$ assez loin pour que
 \[
     \dist{a}{b} \geq 2\varphi(b),
 \]
-on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si S est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans S seulement.
-Or une fonction qui comme $\varphi(a)$ est continue dans la sphère S y atteint certainement son minimum dans S (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
+on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si $S$ est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans $S$ seulement.
+Or une fonction qui comme $\varphi(a)$ est continue dans la sphère $S$ y atteint certainement son minimum dans $S$ (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
 Il y a bien au moins un point certain, à savoir $\gamma^{(k)}$ qui est position moyenne d'ordre $k$ de $X$.
 }%
 \enchunk{%
@@ -775,7 +775,7 @@ on aura en posant $b(t) = a(t) - x_1(t)$
 \end{align*}
 
 Cherchons si $\varphi(a)$ atteint sa borne inférieure.
-On a en appelant $m$ et M le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
+On a en appelant $m$ et $M$ le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
 \[
     \text{Max}|x(t) - b(t)| \geq \text{Max}[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
 \]
@@ -966,7 +966,7 @@ Ainsi les points 1°, 2° et 3° sont vérifiés au moins quand $X(t)$ appartien
 
 Indiquons encore un autre cas où l'on démontre facilement que les conditions 1°, 2°, 3° sont vérifiées.
 
-Il suffit évidemment pour vérifier 1° et 2° de supposer que $X(t)$ est choisi au hasard dans un champ $\frfont{F}$ de fonctions $x(t)$ continues également bornées (c'est-à-dire telles qu'il existe un nombre certain K indépendant de $t$ pour toutes les fonctions de $\frfont{F}$, tel que $|x(t)| < K$).
+Il suffit évidemment pour vérifier 1° et 2° de supposer que $X(t)$ est choisi au hasard dans un champ $\frfont{F}$ de fonctions $x(t)$ continues également bornées (c'est-à-dire telles qu'il existe un nombre certain $K$ indépendant de $t$ pour toutes les fonctions de $\frfont{F}$, tel que $|x(t)| < K$).
 Pour vérifier de plus 3°, il nous suffira de supposer en outre que les fonctions $x(t)$ de $\frfont{F}$ sont également continues (c'est-à-dire telles que pour tout $\omega > 0$, il existe $\epsilon > 0$, indépendant de $x(t)$, pour lequel
 \[
     |x(t) - x(t')| < \omega \quad \text{quand} \quad |t - t'| < \epsilon).
@@ -993,13 +993,13 @@ De plus
     \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
 \end{multline*}
 
-où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où M est un nombre indépendant de $X$.
+où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où $M$ est un nombre indépendant de $X$.
 Ainsi
 \[
     \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r X(\alpha_r) + \theta\omega M,
 \]
 où les $\lambda_r = \int_{\alpha_r}^{\alpha_{r+1}} a(t) \, dt$ sont indépendants de $X$ et où $\theta$ est un nombre aléatoire, en valeur absolue $\leq 1$.
-Les $X(\alpha_r)$ sont en valeur absolue, inférieurs à K.
+Les $X(\alpha_r)$ sont en valeur absolue, inférieurs à $K$.
 Donc le second membre, étant borné dans l'ensemble des épreuves, a une moyenne déterminée et par suite aussi le premier membre et l'on a
 \[
     \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \sum_r \lambda_r \E{X(\alpha_r)} + \theta\omega M,
@@ -1280,9 +1280,9 @@ We note only that one would reach it by using an indication of Kolmogoroff given
 \topic{Premiers espaces d'éléments aléatoires globaux}
 L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} peut, parmi d'autres motifs, conduire à l'idée de considérer des éléments aléatoires comme points d'un nouvel espace distancié.
 
-Quand chaque épreuve (d'une certaine catégorie C d'épreuves) détermine par son résultat R certains éléments $Y$, $Z$, \ldots, on peut considérer ceux-ci comme des fonctions de R
+Quand chaque épreuve (d'une certaine catégorie $C$ d'épreuves) détermine par son résultat $R$ certains éléments $Y$, $Z$, \ldots, on peut considérer ceux-ci comme des fonctions de $R$
 \[
-    Y = g(\text{R}), \quad Z = h(\text{R}), \ldots
+    Y = g(R), \quad Z = h(R), \ldots
 \]
 Mais on peut à leur tour envisager ces fonctions comme points d'un certain espace fonctionnel et par suite $Y$, $Z$, \ldots comme éléments d'un certain espace $\Delta$ correspondant.
 
@@ -1292,12 +1292,12 @@ L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à consid�
     \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
 \end{equation*}
 
-Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(\text{R})$, $h(\text{R})$, \ldots une fonction indépendante de R, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
+Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(R)$, $h(R)$, \ldots une fonction indépendante de $R$, c'est-à-dire un élément certain $a$, on aura pour $k \geq 1$,
 \[
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 ou, dans $\frfont{B}_k$, le second membre est fini par hypothèse.
-Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par $Y$ et $Z$ dans \textit{une} épreuve et $\dist{\glob{Y}}{\glob{Z}}$ qui représente la distance de deux \textit{fonctions} $Y = g(\text{R})$, $Z = h(\text{R})$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
+Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par $Y$ et $Z$ dans \textit{une} épreuve et $\dist{\glob{Y}}{\glob{Z}}$ qui représente la distance de deux \textit{fonctions} $Y = g(R)$, $Z = h(R)$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
 (Nous dirons que $\glob{Y}$, $\glob{Z}$ représentent les \textit{éléments aléatoires globaux}.)
 La première est une distance dans l'espace $\frfont{D}$, la seconde dans l'espace $\frfont{B}_k$.
 
@@ -1363,17 +1363,17 @@ Mais nous verrons plus loin, page~\pageref{sub:conv_prob_distance}, qu'il est pa
 Celles-ci seront définies en supposant encore que les éléments aléatoires considérés sont pris au hasard à chaque épreuve dans un espace distancié déterminé $\frfont{D}$.
 
 Mais ce dernier point n'est pas essentiel.
-Supposons donc que l'on considère un ensemble d'éléments aléatoires $Y$, $Z$, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière C d'épreuves et fonctions~: $Y = g(\text{R})$, $Z = h(\text{R})$, \ldots du résultat R de cette épreuve, fonction étant ici prise au sens général de transformation~: R, $Y$, $Z$, \ldots peuvent n'être pas des nombres.
+Supposons donc que l'on considère un ensemble d'éléments aléatoires $Y$, $Z$, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière $C$ d'épreuves et fonctions~: $Y = g(R)$, $Z = h(R)$, \ldots du résultat $R$ de cette épreuve, fonction étant ici prise au sens général de transformation~: $R$, $Y$, $Z$, \ldots peuvent n'être pas des nombres.
 Nous pouvons considérer $Y$, $Z$, \ldots comme appartenant à deux sortes d'espaces.
 L'un est un espace $\frfont{E}$, où sont pris au hasard à chaque épreuve, les déterminations correspondantes de $Y$, $Z$, \ldots
 L'autre, $\Delta$, est un espace dont les éléments sont en fait des \textit{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux $Y$, $Z$, \ldots, pris chacun dans l'ensemble des épreuves.
 
-Par exemple, on choisit au hasard un individu R dans une population donnée~; $Y$, $Z$, $T$, $U$, $V$, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
+Par exemple, on choisit au hasard un individu $R$ dans une population donnée~; $Y$, $Z$, $T$, $U$, $V$, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
 Les trois premiers sont des éléments pris à chaque épreuve dans l'espace des nombres réels.
 Mais on peut considérer aussi l'espace $\Delta$ dont les éléments sont.
-L'un le poids aléatoire de R, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
+L'un le poids aléatoire de $R$, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
 Ceci étant, il se pourra qu'on puisse définir \textit{dans} $\Delta$ une distance de deux éléments et ceci de façon à répondre à notre intuition de la distance.
-Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait prendre comme distance de deux éléments $Y = g(\text{R})$, $Z = h(\text{R})$, le maximum de $|g(\text{R}) - h(\text{R})|$ quand R varie sur $\frfont{E}$ (sans qu'il soit nécessaire que R soit un nombre).
+Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait prendre comme distance de deux éléments $Y = g(R)$, $Z = h(R)$, le maximum de $|g(R) - h(R)|$ quand $R$ varie sur $\frfont{E}$ (sans qu'il soit nécessaire que $R$ soit un nombre).
 
 Quand il s'agira d'éléments aléatoires, il sera en général préférable de donner une définition de la distance, où intervient le hasard et où l'on tient moins compte des ensembles d'épreuves dont la probabilité est plus petite.
 
@@ -1563,7 +1563,7 @@ On verrait de la même façon, en permutant $Y$, $Z$, $T$, qu'il existe aussi de
     \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:fr:linearrelationZT}
 \end{equation*}
 presque certainement.
-L'évènement E consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
+L'évènement $E$ consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
 Leur réalisation simultanée a lieu presque certainement.
 
 L'égalité~\eqref{eqn:fr:rhopm1cond} a lieu évidemment quand une des trois racines carrées est nulle, cas où un couple déterminé des éléments $Y$, $Z$, $T$ est formé de deux éléments aléatoires qui, dans chaque épreuve (sauf un cas de probabilité nulle) occupent la même position (aléatoire) dans l'espace distancié $\frfont{D}$.
