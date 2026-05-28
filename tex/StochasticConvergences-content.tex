@@ -1374,7 +1374,8 @@ La convergence en probabilité de $X_n$ vers $X$ est une propriété qui, en pri
 La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E, E)$.
 
 \topic{Condition de convergence en probabilité de $X_n$ vers X}\label{sub:condition_prob_conv_to_X}
-I. On a, avec les notations précédentes,
+\begin{enumerate}[label=\Roman*.]
+\item On a, avec les notations précédentes,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ et } X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ et } X \in i} \\
@@ -1401,7 +1402,7 @@ Quand on suppose que $P(h)$ est continu pour $h = E$, on en conclut
 \begin{equation*}
     \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:fr:probconvlegal}
 \end{equation*}
-II. Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
+\item Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
 
 Nous nous limiterons au cas où l'espace distancié $\frfont{D}$ est \textit{séparable}\label{sub:separable}, c'est-à-dire où il existe une suite $N$ dénombrable d'éléments $a_1$, $a_2$, \ldots, $a_r$, \ldots, de $\frfont{D}$ tel que tout élément $x$ de $\frfont{D}$ soit limite d'une suite $a_{n_1}$, $a_{n_2}$, \ldots, d'éléments, distincts ou non, convenablement extraite de la suite $N$.
 La plupart des espaces distanciés importants (mais non tous) sont séparables et en particulier l'espace des nombres réels.
@@ -1498,6 +1499,7 @@ En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \textit{distanci
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
+\end{enumerate}
 
 \topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
 Les raisonnements précédents s'adaptent facilement au cas où l'on ne considère que la suite des $X_n$ sans faire intervenir leur limite éventuelle $X$.
@@ -1566,7 +1568,8 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 \pagebreak[4]
 \fi
 \topic{Condition for probability convergence of $X_n$ towards $X$}\label{sub:condition_prob_conv_to_X_en}
-I. We have, with the preceding notation,
+\begin{enumerate}[label=\Roman*.]
+\item We have, with the preceding notation,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ and } X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ and } X \in i} \\
@@ -1593,7 +1596,7 @@ When $P(h)$ is continuous for $h = E$, one concludes
 \begin{equation*}
     \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:probconvlegal}
 \end{equation*}
-II. To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
+\item To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
 
 We shall restrict to the case where the metric space $\frfont{D}$ is \textit{separable}\label{sub:separable_en}, that is, where there exists a countable sequence $N$ of elements $a_1$, $a_2$, \ldots, $a_r$, \ldots of $\frfont{D}$ such that every element $x$ of $\frfont{D}$ is the limit of a sequence $a_{n_1}$, $a_{n_2}$, \ldots of elements, distinct or not, suitably extracted from $N$.
 Most important metric spaces (but not all) are separable, and in particular the space of real numbers.
@@ -1686,6 +1689,7 @@ In summary, if $X$ and $X_n$ are chosen at random in a \textit{separable metric}
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
 \end{equation*}
+\end{enumerate}
 
 \topic{Condition for probability convergence of $X_n$}\label{sub:condition_prob_conv_xn_en}
 The preceding arguments adapt easily to the case where one considers only the sequence $X_n$ without involving their eventual limit $X$.

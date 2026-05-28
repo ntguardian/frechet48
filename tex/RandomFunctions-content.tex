@@ -258,8 +258,8 @@ La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité 
 
 Enfin observons aussi que~:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:trial_uniform_cont}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:trial_uniform_cont}
 Dans une épreuve, la continuité d'une fonction aléatoire $X(t)$ (dont les déterminations appartiennent à un espace distancié $\frfont{D}$) définie sur un segment fini $S$, entraîne dans cette épreuve la continuité uniforme.
 Car, dans le cas contraire, il existerait $\epsilon_0 > 0$, tel que pour tout entier $n$, il existe $t_n$ et $t'_n$ pour lesquels
 \[
@@ -272,13 +272,10 @@ Alors
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 Le second membre tendra vers zéro avec $\frac{1}{p}$, d'où la contradiction.
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:stoch_not_uniform}
+\item\label{deg:chIII:stoch_not_uniform}
 La continuité stochastique en chaque point n'entraînera pas la continuité uniforme dans chaque épreuve, puisqu'elle n'entraîne même pas (dans chaque épreuve) la continuité en chaque point.
 Cependant, on peut garder quelque chose de la continuité uniforme classique, sous la forme qui suit.
-\end{fredegre}
+\end{enumerate}
 }%
 \enchunk{%
 \topic{Relations between stochastic continuities and ordinary continuity}\label{sub:chIII:relations_continuites_en}
@@ -307,8 +304,8 @@ The probability of the event that $X(t)$ is continuous at $t = t_0$ is therefore
 
 Finally let us also observe that:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:trial_uniform_cont_en}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:trial_uniform_cont_en}
 In a trial, the continuity of a random function $X(t)$ (whose values belong to a metric space $\frfont{D}$) defined on a finite segment $S$ implies, in that trial, uniform continuity.
 For otherwise there would exist $\epsilon_0 > 0$ such that for every integer $n$ there exist $t_n$ and $t'_n$ for which
 \[
@@ -321,13 +318,10 @@ Then
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 The right-hand side tends to zero with $\frac{1}{p}$, giving the contradiction.
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:stoch_not_uniform_en}
+\item\label{deg:chIII:stoch_not_uniform_en}
 Stochastic continuity at each point does not imply uniform continuity in each trial, since it does not even imply (in each trial) continuity at each point.
 However, one can retain something of classical uniform continuity, in the form that follows.
-\end{fredegre}
+\end{enumerate}
 }%
 
 % --- Chunk 7: Continuité stochastique uniforme ----------------------------
@@ -779,42 +773,36 @@ Nous allons auparavant donner une formule analogue à la formule de Kolmogoroff,
 
 En employant les mêmes raisonnements qu'aux pages~\pageref{sub:kolmogorov_formula} à~\pageref{sub:condition_as_convergence}, on verra facilement que~:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:prob_Gamma_conv}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:prob_Gamma_conv}
 Si l'on appelle $\Gamma$ la convergence, dans une épreuve, de $X(t)$ vers l'élément $\xi$ de $\frfont{D}$ quand $t \to t_0$ par valeurs quelconques, on a
 \begin{multline}
     \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
     \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ pour } |t - t_0| < \tau}. \tag{111}\label{eqn:fr:chIII:prob_Gamma_as}
 \end{multline}
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:prob_C_conv}
+\item\label{deg:chIII:prob_C_conv}
 Si l'on appelle $C$ la convergence dans une épreuve, de $X(t)$ quand $t \to t_0$, on a, quand l'espace $\frfont{D}$ est métriquement \emph{complet},
 \begin{multline}
     \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
     \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ pour } \left\{\substack{|t - t_0| \\ \text{et} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:fr:chIII:prob_C_complete}
 \end{multline}
 où $0 < \tau$.
-\end{fredegre}
+\end{enumerate}
 
 Il en résulte par le même raisonnement qu'à la page~\pageref{sub:intervention_limite}, que la \emph{condition nécessaire et suffisante}~:
 
-\begin{fredegre}[I]
-\label{deg:chIII:as_conv_I}
+\begin{enumerate}[wide, label=\textbf{\Roman*.}, ref=\Roman*]
+\item\label{deg:chIII:as_conv_I}
 Pour que $X(t)$ converge \emph{presque certainement} vers $\xi$ de $\frfont{D}$ quand $t \to t_0$, est que
 \begin{equation}
     \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ pour } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:fr:chIII:as_conv_I}
 \end{equation}
-\end{fredegre}
-
-\begin{fredegre}[II]
-    Pour que $X(t)$ converge presque certainement dans un espace $\frfont{D}$ métriquement \emph{complet}, quand $t \to t_0$ par valeurs distinctes de $t_0$, est que\footnote{\eqref{eqn:fr:chIII:as_conv_II} est difficile à lire dans le document original; elle pourrait donc comporter une erreur de transcription.}
+\item Pour que $X(t)$ converge presque certainement dans un espace $\frfont{D}$ métriquement \emph{complet}, quand $t \to t_0$ par valeurs distinctes de $t_0$, est que\footnote{\eqref{eqn:fr:chIII:as_conv_II} est difficile à lire dans le document original; elle pourrait donc comporter une erreur de transcription.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
 \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ pour } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:fr:chIII:as_conv_II}
 \end{multline}
-\end{fredegre}
+\end{enumerate}
 
 De~\ref{deg:chIII:as_conv_I}, on déduit~:
 
@@ -898,43 +886,36 @@ We shall first give a formula analogous to Kolmogoroff's formula, passing from d
 
 Using the same arguments as on pages~\pageref{sub:kolmogorov_formula_en} to~\pageref{sub:condition_as_convergence_en}, one will easily see that:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:prob_Gamma_conv_en}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:prob_Gamma_conv_en}
 If $\Gamma$ denotes convergence, in a trial, of $X(t)$ towards the element $\xi$ of $\frfont{D}$ as $t \to t_0$ through arbitrary values, then
 \begin{multline}
     \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
     \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ for } |t - t_0| < \tau}. \tag{111}\label{eqn:chIII:prob_Gamma_as}
 \end{multline}
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:prob_C_conv_en}
+\item\label{deg:chIII:prob_C_conv_en}
 If $C$ denotes convergence, in a trial, of $X(t)$ as $t \to t_0$, then, when the space $\frfont{D}$ is metrically \emph{complete},
 \begin{multline}
     \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \\
     \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ for } \left\{\substack{|t - t_0| \\ \text{and} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:chIII:prob_C_complete}
 \end{multline}
 where $0 < \tau$.
-\end{fredegre}
+\end{enumerate}
 
 It follows, by the same argument as on page~\pageref{sub:intervention_limite_en}, that \emph{the necessary and sufficient condition}:
 
-\begin{fredegre}[I]
-\label{deg:chIII:as_conv_I_en}
+\begin{enumerate}[wide, label=\textbf{\Roman*.}, ref=\Roman*]
+\item\label{deg:chIII:as_conv_I_en}
 For $X(t)$ to converge \emph{almost surely} towards $\xi$ in $\frfont{D}$ as $t \to t_0$, is that
 \begin{equation}
     \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ for } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:chIII:as_conv_I}
 \end{equation}
-\end{fredegre}
-
-\begin{fredegre}[II]
-\label{deg:chIII:as_conv_II_en}
-For $X(t)$ to converge almost surely in a metrically \emph{complete} space $\frfont{D}$, as $t \to t_0$ through values distinct from $t_0$, is that\footnote{\eqref{eqn:chIII:as_conv_II} is difficult to read in the original document and may therefore contain a transcription error.}
+\item\label{deg:chIII:as_conv_II_en} For $X(t)$ to converge almost surely in a metrically \emph{complete} space $\frfont{D}$, as $t \to t_0$ through values distinct from $t_0$, is that\footnote{\eqref{eqn:chIII:as_conv_II} is difficult to read in the original document and may therefore contain a transcription error.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
 \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ for } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:chIII:as_conv_II}
 \end{multline}
-\end{fredegre}
+\end{enumerate}
 
 From~\ref{deg:chIII:as_conv_I_en}, one deduces:
 

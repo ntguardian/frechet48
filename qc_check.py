@@ -143,6 +143,22 @@ def check4_unwrapped_math():
                 out.append((os.path.basename(p), i, m.group(0), ln.strip()[:95]))
     return out
 
+def check5_literal_enum():
+    """Enumeration numerals written as raw text at the start of a line
+    (e.g. "I.", "II.", "1\\degsym") instead of via fredegre / enumerate / a
+    sectioning command.  Roman labels inside \\begin{fredegre}[I] or \\item[I]
+    sit in brackets, not at line start, so they are not flagged."""
+    out = []
+    rom = re.compile(r'^\s*(XIII|XII|XI|VIII|VII|VI|IV|IX|III|II|I|V|X)\.\s')
+    deg = re.compile(r'^\s*\d+\s*(°|\\degsym|\\textsuperscript\{o\})')
+    for p in CONTENT:
+        for i, ln in enumerate(lines(p), 1):
+            if ln.lstrip().startswith('%'):
+                continue
+            if rom.match(ln) or deg.match(ln):
+                out.append((os.path.basename(p), i, ln.strip()[:80]))
+    return out
+
 def banner(t): print('\n'+'='*74+'\n'+t+'\n'+'='*74)
 banner('CHECK 1  Hard equation references  (literal (N) -> should be \\eqref)')
 a=check1_hard_refs()
@@ -160,3 +176,7 @@ banner('CHECK 4  Unwrapped math variables in prose')
 d=check4_unwrapped_math()
 for f,i,r,c in d: print(f'  {f}:{i}  {r:8s} | {c}')
 print(f'  ==> {len(d)} finding(s)')
+banner('CHECK 5  Literal enumeration numerals  (I. / II. / 1\\degsym -> fredegre/enumerate)')
+e=check5_literal_enum()
+for f,i,c in e: print(f'  {f}:{i}  | {c}')
+print(f'  ==> {len(e)} finding(s)')
