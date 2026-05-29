@@ -441,10 +441,9 @@ Dans la suite, nous supposerons toujours que les éléments aléatoires $X$, $Y$
 
 Dès lors, si nous pouvons continuer à dire, quand $\dist{a}{b}$ est un écart que si $\E{\dist{X}{a}}$ atteint son minimum en un élément certain $a = c$ de $\frfont{E}$, $c$ est une position typique de $X$, c'est seulement \textit{quand la notation $\dist{a}{b}$ représente une distance}, dans un espace distancié $\frfont{D}$ que nous dirons~:
 
-\begin{enumerate}[label=\textnormal{\Roman*.}]
-    \item S'il existe un élément certain $\eqipos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}}$ atteigne pour $a \equiv \eqipos{X}$ un minimum fini, $\eqipos{X}$ est une position équiprobable de $X$.
-    \item S'il existe un élément certain $\typpos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}^2}$ atteigne pour $a \equiv \typpos{X}$ un minimum fini, $\typpos{X}$ est une position moyenne de $X$.
-\end{enumerate}
+\resetconds
+\rcond S'il existe un élément certain $\eqipos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}}$ atteigne pour $a \equiv \eqipos{X}$ un minimum fini, $\eqipos{X}$ est une position équiprobable de $X$.
+\rcond S'il existe un élément certain $\typpos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}^2}$ atteigne pour $a \equiv \typpos{X}$ un minimum fini, $\typpos{X}$ est une position moyenne de $X$.
 
 Rien n'indique dans ces définitions que s'il existe une position moyenne, il n'en existe qu'une seule, bien qu'il en soit ainsi quand $X$ est un nombre aléatoire.
 Cela ne doit pas nous surprendre puisque, même dans ce cas simple, la définition analogue d'une valeur équiprobable peut, comme on sait, nous donner une infinité de valeurs équiprobables prises arbitrairement dans un segment probable.
@@ -474,10 +473,9 @@ In what follows, we will always assume that the random elements \( X, Y, \dots \
 
 Henceforth, if we can continue to say, when \( \dist{a}{b} \) is a deviation, that if \( \E{\dist{X}{a}} \) reaches its minimum at a certain element \( a = c \) of \( \frfont{E} \), then \( c \) is a typical position of \( X \), it is only when the notation \( \dist{a}{b} \) represents a distance in a metric space \(\frfont{D}\) that we will say:
 
-\begin{enumerate}[label=\textnormal{\Roman*.}]
-\item If there exists a certain element \( \eqipos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}} \) reaches a finite minimum for \( a = \eqipos{X} \), then \( \eqipos{X} \) is an equiprobable position of \( X \).
-\item If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}^2} \) reaches a finite minimum for \( a = \typpos{X} \), then \( \typpos{X} \) is a mean position of \( X \).
-\end{enumerate}
+\resetconds
+\rcond If there exists a certain element \( \eqipos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}} \) reaches a finite minimum for \( a = \eqipos{X} \), then \( \eqipos{X} \) is an equiprobable position of \( X \).
+\rcond If there exists a certain element \( \typpos{X} \) of \( \frfont{D} \) such that \( \E{\dist{X}{a}^2} \) reaches a finite minimum for \( a = \typpos{X} \), then \( \typpos{X} \) is a mean position of \( X \).
 
 Nothing in these definitions indicates that if a mean position exists, there is only one, although this is the case when \( X \) is a random number.
 This should not surprise us since, even in this simple case, the analogous definition of an equiprobable value can, as is known, give us an infinite number of equiprobable values taken arbitrarily within a probable interval.
@@ -742,8 +740,8 @@ d'où, en divisant par le facteur commun du second membre\footnote{Si ce facteur
 Elle est d'ailleurs évidente pour $k = 1$.
 
 \begin{fremarques}
-\begin{enumerate}[label=\Roman*.]
-\item L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
+\resetconds
+\rcond L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
 \[
     \E{|VW|} \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[h]{\E{|W|^h}},
 \]
@@ -754,7 +752,7 @@ Quand $V$, $W$ sont des nombres aléatoires prenant respectivement avec des prob
     \left|\sum_{r=1}^n a_r b_r\right| \leq \sqrt[k]{\sum_{r=1}^n |a_r|^k} \cdot \sqrt[h]{\sum_{r=1}^n |b_r|^h}.
 \]
 
-\item Dans ce qui suit, nous avons démontré un certain nombre de propriétés relatives à \textit{l'ordre $k$} en supposant implicitement $k \geq 1$ et faisant usage de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
+\rcond Dans ce qui suit, nous avons démontré un certain nombre de propriétés relatives à \textit{l'ordre $k$} en supposant implicitement $k \geq 1$ et faisant usage de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
 Beaucoup de ces propriétés pourraient être étendues au cas où $0 < k < 1$ en utilisant une formule à laquelle nous n'avons pensé qu'après envoi de notre manuscrit, à savoir
 \begin{equation*}
     \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k} \quad \text{pour } 0 < k \leq 1. \tag{9\,\textit{bis}}\label{eqn:fr:momentineqsmallk}
@@ -764,7 +762,6 @@ Cette dernière relation se déduit immédiatement de l'inégalité facile à pr
     |a + b|^k \leq |a|^k + |b|^k \quad \text{pour } 0 < k \leq 1,
 \]
 quels que soient les nombres $a$ et $b$.
-\end{enumerate}
 \end{fremarques}
 }%
 \enchunk{%
@@ -914,8 +911,8 @@ whence, dividing by the common factor of the right-hand side,\footnote{If this c
 It is moreover obvious for \( k = 1 \).
 
 \begin{enremarks}
-\begin{enumerate}[label=\Roman*.]
-\item Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
+\resetconds
+\rcond Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
 \[
     \E{|VW|} \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
     \sqrt[h]{\E{\left|W\right|^h}},
@@ -927,7 +924,7 @@ When \( V \) and \( W \) are random numbers taking, with equal probabilities, th
     \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \cdot
     \sqrt[h]{\sum_{r=1}^{n} \left|b_r\right|^h}.
 \]
-\item In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
+\rcond In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
 Many of these properties could be extended to the case \( 0 < k < 1 \) using a formula we thought of only after sending our manuscript, namely:
 \begin{equation*}
     \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k}
@@ -939,6 +936,5 @@ This relation follows immediately from the easily proved inequality
     \quad \text{for } 0 < k \leq 1,
 \]
 for any numbers \( a \) and \( b \).
-\end{enumerate}
 \end{enremarks}
 }%
