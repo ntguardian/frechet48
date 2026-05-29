@@ -80,7 +80,7 @@
 % --- Named topic heading (Fréchet's bold in-section style) -------------------
 % Usage: \topic{Equiprobable values} Text continues here...
 % Renders: bold "Equiprobable values." followed by an em dash.
-\newcommand{\topic}[1]{\medskip\noindent\textbf{#1.} ---}
+\newcommand{\topic}[1]{\resetconds\medskip\noindent\textbf{#1.} ---}
 
 % --- Fréchet-style notation for this translation ---------------------
 % Change \frfont to \mathfrak to revert to Fréchet's original Fraktur.
@@ -211,4 +211,32 @@
 % provided: an environment whose name begins with "en" + "degre" would force
 % LaTeX to define \endegre, which clashes with the auto-generated end-macro of a
 % hypothetical "degre" environment.)
+
+% --- Auto-numbered run-in headings for Fréchet's I./II. and 1°/2° runs --------
+% When a run of conditions/definitions is a *clean* sequence (I, II, III or
+% 1°, 2°), use these instead of \begin{fredegre}[...] (which hardcodes the
+% numeral) or an enumerate (which indents the body). They behave like a
+% lightweight numbered sub-heading: a bold numeral set FLUSH at the left margin
+% with NO hanging indent, so a long, multi-line entry wraps back to the margin
+% like ordinary text rather than under its own first line. The numeral is
+% auto-incremented and \ref-able: put a \label immediately after \rcond / \dcond.
+%
+% \rcond  -> next Roman numeral  (I., II., III., ...)
+% \dcond  -> next degree numeral (1°, 2°, 3°, ...)
+%
+% Each run begins with \resetconds so the sequence restarts at I / 1°. \topic
+% also calls \resetconds, so a run that opens a topic resets automatically; call
+% \resetconds explicitly for a run that is not introduced by its own \topic.
+% The reset is explicit (rather than tied to a sectioning counter) because under
+% paracol the two language columns share counter state, and an explicit reset
+% immediately before each run keeps the FR and EN columns numbering independently.
+\newcounter{frromancond}
+\renewcommand{\thefrromancond}{\Roman{frromancond}}
+\newcounter{frdegcond}
+\renewcommand{\thefrdegcond}{\arabic{frdegcond}\degsym}
+\newcommand{\resetconds}{\setcounter{frromancond}{0}\setcounter{frdegcond}{0}}
+\newcommand{\rcond}{\par\medskip\refstepcounter{frromancond}%
+  \noindent\textbf{\thefrromancond.}\hspace{0.5em}\ignorespaces}
+\newcommand{\dcond}{\par\medskip\refstepcounter{frdegcond}%
+  \noindent\textbf{\thefrdegcond.}\hspace{0.5em}\ignorespaces}
 
