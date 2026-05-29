@@ -183,7 +183,7 @@ Indeed, we have
 \end{multline*}
 by virtue of \eqref{eqn:rvrootsquaremeandistineqgeneralk}.
 
-Now if \( g(x) \) is the distribution function of the random variable
+Now if \( g(x) \) is the cumulative distribution function of the random variable
 \( \dist{X}{b}^k \), since \( \dist{X}{X_n^b} = 0 \) if \( \dist{X}{b}^k < n^k
 \) and \( \dist{X}{X_n^b}^k = \dist{X}{b}^k \) in the contrary case, we have
 \[
@@ -324,7 +324,7 @@ An interpretation of our intuitive exposition on page~\pageref{sub:first_definit
 
 This definition is in fact the one we adopted as preferable in a memoir \parencite{frechet46} devoted to translating the current results to the case where \( X \) is a number.
 For in that case, \( X_n^b \), which is bounded across all trials, always has at least one typical value of order \( k \).
- But when \( X \) moves in a space \( \frfont{D} \) known only to be metric, the existence of the \( \gamma_n^{(k)} \) is not guaranteed, as we saw on page~\pageref{sub:metric_spaces}.
+ But when \( X \) moves in a space \( \frfont{D} \) known only to be metric, the existence of the \( \gamma_n^{(k)} \) is not guaranteed, as we saw on page~\pageref{sub:dispersion}.
  Therefore, not only can one not say that the auxiliary definition is equivalent to the second definition, but one cannot even say that it is strictly a generalization of the first definition.
 
 However, if \( X \) is bounded in mean of order \( k \) and there exists a typical position of order \( k \), \( \gamma^{(k)} \), of \( X \) in the sense of the auxiliary definition, then there will also exist at least one in the sense of the first definition, namely \( \gamma^{(k)} \) itself.
@@ -468,7 +468,7 @@ Thus, for the definition of the mean in our new sense to coincide with the defin
     J_n = \int_{b-n}^{b+n} x \, dF(x).
 \]
 
-In the memoir cited above, we gave two examples showing that this new definition of the mean is strictly broader than the definition of the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) by its principal value, and stricter than the classical definition which requires absolute convergence.
+In the memoir cited above, we gave two examples showing that this new definition of the mean is effectively stricter than the definition of the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) by its principal value, and less strict than the classical definition which requires absolute convergence.
 One can say that the mean value of \( X \) in our new sense is the \emph{superprincipal value} of \( \int_{-\infty}^{+\infty} x \, dF(x) \), meaning the limit (assumed unique and independent of \( b \)) of \( \int_{b-n}^{b+n} x \, dF(x) \).
 
 \label{par:sqrtmodification}%
@@ -1130,6 +1130,7 @@ The dispersion of \( X(t) \) for a given \( t \) will be \( \sigma(t) \) where
     &= pq^2(x_1 - x_2)^2 + qp^2(x_2 - x_1)^2 = pq\,x^2(t).
 \end{align*}
 So \( \sigma(t) < \sigma \) except at the values of \( t \) where \( x(t) = M \).
+Here again, \( \sigma(t) \equiv \sigma \) only when \( x(t) \) is itself constant.
 
 By contrast, with this same definition of distance, the equiprobable position \( \eqipos{X(t)} \) of \( X(t) \) is identical in the present example to the function \( \overline{X}(t) \) whose value at each \( t \) is the equiprobable value of \( X(t) \).
 For \( q < \frac{1}{2} \), for instance, this latter function is \( x_1(t) \).
@@ -1401,7 +1402,7 @@ For example, one draws an individual \( R \) at random from a given population; 
 The first three are elements drawn at each trial from the space of real numbers.
 But one can also consider the space \( \Delta \) whose elements are the random weight of \( R \), the random height, the random age, etc.
 Given this, it may be possible to define a distance between two elements of \( \Delta \), in a way that accords with our intuition of distance.
-For example, if the functions \( g \), \( h \), \dots are numerical, one could take as the distance between two elements \( Y = g(R) \), \( Z = h(R) \) the maximum of \( |g(R) - h(R)| \) as \( R \) varies over \( \frfont{E} \).
+For example, if the functions \( g \), \( h \), \dots are numerical, one could take as the distance between two elements \( Y = g(R) \), \( Z = h(R) \) the maximum of \( |g(R) - h(R)| \) as \( R \) varies over \( \frfont{E} \) (without it being necessary that \( R \) be a number).
 
 When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
 This is for instance the case in \( \frfont{B}_k \): if \( \dist{X}{Y} \) takes only two values \( \alpha \), \( \beta \) with probabilities \( p \), \( q \), one has \( \dist{\glob{X}}{\glob{Y}} = \sqrt[k]{p\,\alpha^k + q\,\beta^k} \), and when \( q \) is small the result depends mainly on \( \alpha \) and little on \( \beta \).

@@ -50,10 +50,10 @@ Random \emph{numbers} have been studied by selecting a city at random within a g
 However, one can also consider elements associated with a randomly chosen city that cannot be described using standard mathematical notions such as numbers, functions, or curves.
 For example, the morality of its population, its political mindset, or the impression of beauty it conveys.
 This represents a new category of random elements.
-Without going that far, it is certain that urban planning will lead to the study of random elements such as the shape of a randomly selected city, allowing, for example, a scientific verification of the hypothesis that cities tend to develop westward, and so on.
+Without going that far, it appears certain that urban planning will lead to the study of random elements such as the shape of a randomly selected city, allowing, for example, a scientific verification of the hypothesis that cities tend to develop westward, and so on.
 
 We thus see that if probability theory and mathematical statistics have so far focused primarily on random numbers, it is not because the study of random elements of various natures is not equally necessary in applications.
-Rather, it is mainly because, as in all sciences, attention was first given to what was simpler or easier to study.
+Rather, it is mainly because, as in all sciences, attention was first given to what was simpler or easier.
 }%
 
 \frchunk{%
@@ -75,7 +75,7 @@ Now that we have acknowledged that the study of various types of random elements
 Should we treat random elements by studying each of their categories separately and successively: vectors, then functions, then curves, then surfaces, etc.? Certainly, there will be differences in the methods to be used and in the results obtained.
 But should we follow the same path as when forces, velocities, accelerations, rotations, vortices, etc., were studied successively, only to realize quite late that, alongside the different results obtained, there were a great number of common notions and properties that were eventually unified into a single theory---Vector Analysis---instead of being repeated multiple times under different names?
 
-This historical experience has led us to ask whether it would be possible to extend certain notions and results concerning random numbers to random elements of a more general nature.
+This experience has led us to ask whether it would be possible to extend certain notions and results concerning random numbers to random elements of a more general nature.
 As we will see, this is indeed possible, not only for a specific list of random elements of diverse but specified natures, but even for abstract random elements.
 }%
 
@@ -157,7 +157,7 @@ Now, let \( e \) be any subset of elements from \( \frfont{E} \).
 We will say that \( e \) is ``probabilizable'' relative to \( X \) if there is a determined probability that \( X \) belongs to \( e \).
  This probability, determined by \( e \), is a function of \( e \), which we can represent as \( p(e) \) and call the distribution function of \( X \).
 To know the probability law of \( X \) is to know its distribution function, that is, the correspondence between the probabilizable sets \( e \) relative to \( X \) and the probabilities \( p(e) \) that \( X \) belongs to \( e \).
-If, for example, \( X \) is a random number between \( 0 \) and \( 1 \) with a so-called uniform probability law, the probabilizable sets relative to \( X \) are the measurable sets\footnote{It is the restriction, in this simple case, to measurable sets that justifies the limitation, in the general case, to ``probabilizable'' sets.} of numbers between \( 0 \) and \( 1 \), and the distribution function \( p(e) \) is the number, called the measure of \( e \), which reduces to the length of the segment when \( e \) is an interval.
+If, for example, \( X \) is a random number between \( 0 \) and \( 1 \) with a so-called uniform probability law, the probabilizable sets relative to \( X \) are the measurable sets\footnote{It is the restriction, in this simple case, to measurable sets that justifies the limitation, in the general case, to ``probabilizable'' sets.} of numbers between \( 0 \) and \( 1 \), and the distribution function \( p(e) \) is the number, called the measure of \( e \), which reduces to the length of the segment when \( e \) is a segment.
  
 
 It is clear that the function \( p(e) \) cannot be arbitrary.
@@ -179,7 +179,7 @@ In fact, to avoid other theoretical difficulties and without resulting in any pr
 
 When attempting to compute \( p(e) \), one encounters difficulties, even in the simple case where \( X \) is a number.
 Therefore, to determine the probability law, it is generally sufficient in this case to provide the values of \( p(e) \) for specific sets of numbers, namely those that are less than a given arbitrary number \( x \).
-This introduces the ``distribution function of \( X \)'': \( F(x) = \Prob{X < x} \), which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X < x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
+This introduces the ``cumulative distribution function of \( X \)'': \( F(x) = \Prob{X < x} \), which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X < x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
 This avoids many confusions that arise in works neglecting this typographical distinction.}.
 
 Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions
@@ -190,9 +190,9 @@ Similarly, in the theory of random numerical functions \( X(t) \) of a certain n
 where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
 
 However, these are practical restrictions, and the probability law of a random element cannot be considered completely determined unless \( p(e) \) is known for every probabilizable set \( e \).
-Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its distribution function \( F(x) \) implies the knowledge of its probability function \( p(e) \).
+Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its cumulative distribution function \( F(x) \) implies the knowledge of its distribution function \( p(e) \).
 
-We will later indicate, in an Additional Note on page~\pageref{sec:noteadd}, a very general method for extending the notion of a distribution function to random elements of any nature.
+We will later indicate, in an Additional Note on page~\pageref{sec:noteadd}, a very general method for extending the notion of a cumulative distribution function to random elements of any nature.
 }%
 
 \frchunk{%
@@ -243,7 +243,7 @@ In particular, the frequency laws of the first coefficients taken individually w
 These are lengthy and difficult operations, to which two well-known physicists, who have successfully studied periodic phenomena, have kindly agreed to contribute, each on their own side (in collaboration with the Computing Laboratory of the Henri Poincar\'{e} Institute): Messrs.
 Labrouste and Duffieux, assisted by their aides, operating respectively on two harmonic analyzers.
 
-For the threads, approximately 120 (!) coefficients \emph{each} per thread shape seemed necessary to represent them adequately, and we have 100 such shapes, corresponding to 100 throws.
+For the threads, approximately 120 coefficients(!) for \emph{each} thread shape seemed necessary to represent them adequately, and we have 100 such shapes, corresponding to 100 throws.
 For the cranial contours, whose shapes are infinitely less varied, we settled on 12 harmonics, or 25 coefficients per skull.
 
 The calculations are ongoing, but without yet being able to draw definitive conclusions, we have already raised the following problem.
@@ -307,11 +307,11 @@ Indiquons d'abord l'idée à la base de ces extensions.
 \subsection*{Return to theory: Averages}%
 \label{sub:theoryaverages}
 
-In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a ``metric abstract vector space'' \parencite{frechet44}.
+In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a ``metric abstract vector space''.
 This latter space was simultaneously obtained in 1920 by Wiener and Banach by combining the notion of an abstract vector space, defined earlier by Grassmann, and the notion of a metric abstract space, which we introduced much later in 1904 and whose definition will be recalled on page \pageref{sub:metric_spaces}.
 
-By imposing a few simple intuitive conditions on the notion of average, we have shown \parencite{frechet44} that if \( X \) remains, in every trial, within the same Wiener-Banach space, the average of \( X \) can be expressed using a suitable generalization of the notion of an integral.
-We refer to this matter in our cited memoir \parencite{frechet44}.
+By imposing a few simple intuitive conditions on the notion of average, we have shown that if \( X \) remains, in every trial, within the same Wiener-Banach space, the average of \( X \) can be expressed using a suitable generalization of the notion of an integral.
+We refer to this matter in our cited memoir.
 
 This extension was well-suited to the case where the random element \( X \) is a random numerical \emph{function} of a certain number---a case where these functions can be considered as belonging to a metric vector space.
 Indeed, the distance can be defined in various ways, as will be explained on pages~\pageref{ssub:cartesian_space} and~\pageref{ssub:function_case}, and, moreover, functions possess several properties of vectors; for example, it is known what the sum of two functions and the product of a function by a number consist of.
@@ -324,7 +324,7 @@ However, when applying our definition to the specific case where the random elem
 Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element \( X \) so that it would still cover, when \( X \) is a number, the case where the classical integral  \[ \E{X} = \int_{-\infty}^{+\infty} x \, dF(x) \]  is absolutely convergent (whether the dispersion of \( X \) is finite or not).
 This is what we will do later, on pages~\pageref{sub:second_definition}, \pageref{sub:another_form_second_def}, and~\pageref{sub:auxiliary_definition}, after recalling on page~\pageref{sub:first_definition} the definition suitable for the case of finite dispersion.
 
-Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler formulations, and then extend the obtained definitions to more general typical values.
+Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler expressions, and then extend the obtained definitions to more general typical values.
 Let us first outline the idea underlying these extensions.
 }%
 
@@ -395,7 +395,7 @@ Si, en outre, il existe un élément $c$ de $\frfont{E}$ pour lequel l'écart mo
 
 Par analogie avec le cas où $X$ est un nombre, on pourrait aussi substituer dans ce qui précède à l'écart moyen $\mu$ de $X$ et de $a$, leur écart quadratique moyen $\sigma_a = \sqrt{\E{\dist{X}{a}^2}}$ qui constitue aussi une sorte d'indice de dissemblance entre $a$ et $X$.
 
-Si le minimum de $\sigma_a$ quand $a$ varie est atteint pour une position $d$ de $a$, on pourra aussi considérer $d$ comme une position typique de $a$.
+Si le minimum de $\sigma_a$ quand $a$ varie est atteint pour une position $d$ de $a$, on pourra aussi considérer $d$ comme une position typique de $X$\footnote{Le texte original de Fréchet porte ``une position typique de $a$''~; il s'agit manifestement d'une coquille, $d$ étant une position typique de l'élément aléatoire $X$, comme dans la phrase précédente relative à $c$.}.
 
 Mais observons que si $\dist{a}{b}$ est un écart, $\dist{a}{b}^2$ en est aussi un, étant symétrique, $\geq 0$ et nul seulement si $b \equiv a$.
 Si l'on applique la première définition en remplaçant $\dist{a}{b}$ par $\dist{a}{b}^2$, et $\dist{X}{a}$ par $\dist{X}{a}^2$, on aura à chercher le minimum de $\E{\dist{X}{a}^2}$ au titre de la première définition.
@@ -414,7 +414,7 @@ If, moreover, there exists an element \( c \) of \( \frfont{E} \) for which the 
 
 By analogy with the case where \( X \) is a number, one could also substitute, in the above, the mean square deviation \(\sigma_a = \sqrt{\E{\dist{X}{a}^2}} \) for the mean deviation of \( X \) and \( a \), as it also constitutes a kind of index of dissimilarity between \( a \) and \( X \).
 
-If the minimum of \( \sigma_a \) as \( a \) varies is attained for a position \( d \) of \( a \), then \( d \) can also be considered a typical position of \( X \).
+If the minimum of \( \sigma_a \) as \( a \) varies is attained for a position \( d \) of \( a \), then \( d \) can also be considered a typical position of \( X \)\footnote{Fréchet's original text reads ``a typical position of $a$''; this is evidently a misprint, since $d$ is a typical position of the random element $X$, as in the preceding sentence concerning $c$.}.
 
 But observe that if \( \dist{a}{b} \) is a deviation, \( \dist{a}{b}^2 \) is also one, being symmetric, \( \geq 0 \), and zero only if \( b = a \).
 If we apply the first definition by replacing \( \dist{a}{b} \) with \( \dist{a}{b}^2 \) and \( \dist{X}{a} \) with \( \dist{X}{a}^2 \), we will have to seek the minimum of \( \E{\dist{X}{a}^2} \) under the first definition.
