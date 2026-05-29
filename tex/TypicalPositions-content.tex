@@ -774,14 +774,14 @@ Posons
 \]
 on aura en posant $b(t) = a(t) - x_1(t)$
 \begin{align*}
-    \varphi(a) &= p[\text{Max}|b(t)|]^2 + q[\text{Max}|x(t) - b(t)|]^2 \\
-               &= p\,\text{Max}\,b^2(t) + q\,\text{Max}[x(t) - b(t)]^2.
+    \varphi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
+               &= p\,\max\,b^2(t) + q\,\max[x(t) - b(t)]^2.
 \end{align*}
 
 Cherchons si $\varphi(a)$ atteint sa borne inférieure.
 On a en appelant $m$ et $M$ le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
 \[
-    \text{Max}|x(t) - b(t)| \geq \text{Max}[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
+    \max|x(t) - b(t)| \geq \max[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
 \]
 
 Lorsque $\mu \leq m (\leq M)$, on a donc
@@ -860,8 +860,8 @@ Par contre, avec cette même définition de la distance, la position équiprobab
 Car pour $q < \frac{1}{2}$ par exemple, cette dernière fonction est $x_1(t)$.
 Or pour trouver $\eqipos{X(t)}$, formons
 \begin{align*}
-    \psi(a) &= \E{\dist{X}{a}} = p\,\text{Max}|x_1 - a| + q\,\text{Max}|x_2 - a| \\
-            &= p\,\text{Max}|b(t)| + q\,\text{Max}|x(t) - b(t)|.
+    \psi(a) &= \E{\dist{X}{a}} = p\,\max|x_1 - a| + q\,\max|x_2 - a| \\
+            &= p\,\max|b(t)| + q\,\max|x(t) - b(t)|.
 \end{align*}
 
 On a
@@ -869,7 +869,7 @@ On a
     x(t) - b(t) \geq m - \mu.
 \]
 
-Si donc $\mu \leq m$, $\text{Max}|x(t) - b(t)| = M - \mu$ et si $\mu \leq m$,
+Si donc $\mu \leq m$, $\max|x(t) - b(t)| = M - \mu$ et si $\mu \leq m$,
 \begin{equation*}
     \psi(a) \geq p\mu + q(M - \mu) = (p - q)\mu + qM \geq qM. \tag{35}\label{eqn:fr:psibound}
 \end{equation*}
@@ -878,7 +878,7 @@ Si $\mu > m$, $\psi(a) \geq p\mu > pm \geq qM$ pourvu que $q \leq \frac{m}{m + M
 Si $q$ est assez petit, $\psi(a)$ sera $\geq qM$ quel que soit $a$.
 Or pour $a(t) \equiv x_1(t)$, on a
 \[
-    \psi(a) = q\,\text{Max}\left(x_2 - x_1\right) = qM.
+    \psi(a) = q\,\max\left(x_2 - x_1\right) = qM.
 \]
 
 Donc $\psi(a)$ atteint son minimum pour $a \equiv x_1$.
@@ -889,7 +889,7 @@ Car si $\mu > m$, $\psi(a) > qM$ et si $\mu \leq m$, on avait $\psi(a) = qM$, on
 \]
 Donc
 \[
-    0 = \mu = \text{Max}|a(t) - x_1(t)|, \quad \text{c'est-à-dire} \quad a(t) = x_1(t).
+    0 = \mu = \max|a(t) - x_1(t)|, \quad \text{c'est-à-dire} \quad a(t) = x_1(t).
 \]
 
 \medskip\noindent\textbf{2. Cas des fonctions de carré intégrable.} ---
