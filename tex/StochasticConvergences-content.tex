@@ -167,7 +167,7 @@ in a space $\frfont{B}_k$ of random elements bounded in mean of order $k$.
 \medskip\noindent\textbf{Application.} ---
 Suppose we take $\dist{\glob{Z}}{\glob{Y}} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
 If $Y$ and the $Y_n$ are each bounded in mean of order $k$, and if $Y_n$ has a typical position $\gamma_n$ of order $k$, then by the foregoing, when $Y_n$ converges towards $Y$ in m.\,o.\,$k$ (abbreviating: in mean of order $k$) and if there exists a subsequence $\sigma$ extracted from the $\gamma_n$ that converges: 1° $Y$ will also have at least one typical position of order $k$; 2° the limit of $\sigma$ will be a typical position of order $k$ of $Y$.
-The interest of this application concerns naturally above all the cases $k = 1$ or $2$.
+The interest of this application naturally concerns above all the cases $k = 1$ or $2$.
 
 \medskip\noindent\textbf{Cartesian space.} ---
 Let $Z$, $Y$ be two points of Cartesian space of $r$ dimensions, with coordinates $Z_1$, \ldots, $Z_r$ and $Y_1$, \ldots, $Y_r$ respectively.
@@ -404,7 +404,7 @@ tende vers l'unité quand le plus petit des nombres $n$ et $m$ tend vers l'infin
 On peut exprimer cette proposition sous une forme différente et la démontrer ainsi indirectement en introduisant un espace distancié $\Delta$ d'éléments aléatoires globaux.
 }%
 \enchunk{%
-\topic{The notion of a complete space}
+\topic{The notion of a complete space}\label{sub:complete_space_en}
 The generalization of an important proposition of Slutsky provides an example of the care with which the present generalizations must be carried out.
 All those made so far applied to an arbitrary metric space.
 Now it will be necessary to introduce and use the notion of a \textit{complete} space.
@@ -848,11 +848,11 @@ Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at rando
 \topic{Égale sommabilité}
 Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet~: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} \dist{a}{X}^k & \text{pour } \dist{a}{X} \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
+    U_n\dist{a}{X} = \begin{cases} \dist{a}{X}^k & \text{pour } \dist{a}{X} \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
 \end{equation*}
-$\E{U_n(a, X)}$ converge \textit{également} vers zéro, c'est-à-dire quand, pour tout $\epsilon > 0$, il existe un nombre $N$ indépendant du choix de l'élément $X$ dans $\frfont{F}$, tel que
+$\E{U_n\dist{a}{X}}$ converge \textit{également} vers zéro, c'est-à-dire quand, pour tout $\epsilon > 0$, il existe un nombre $N$ indépendant du choix de l'élément $X$ dans $\frfont{F}$, tel que
 \begin{equation*}
-    \E{U_n(a, X)} < \epsilon \quad \text{pour } n > N. \tag{80}\label{eqn:fr:unifsummcond}
+    \E{U_n\dist{a}{X}} < \epsilon \quad \text{pour } n > N. \tag{80}\label{eqn:fr:unifsummcond}
 \end{equation*}
 C'est ce qui aura lieu en particulier quand les $X$ de $\frfont{F}$ sont \textit{également} bornés, c'est-à-dire s'il existe un élément certain $b$ et un nombre $H$ tel que $\dist{b}{X} < H$ dans toute épreuve et pour tout $X$ de $\frfont{F}$.
 Car alors
@@ -861,11 +861,11 @@ Car alors
 \]
 et pour $n > \dist{a}{b} + H$, on aura
 \[
-    \dist{a}{X} < n, \quad \text{d'où} \quad U_n(a, X) = 0
+    \dist{a}{X} < n, \quad \text{d'où} \quad U_n\dist{a}{X} = 0
 \]
 et
 \[
-    \E{U_n(a, X)} = 0 < \epsilon.
+    \E{U_n\dist{a}{X}} = 0 < \epsilon.
 \]
 D'ailleurs, s'il existe un élément certain $a$ de $\frfont{D}$ jouissant de la propriété~\eqref{eqn:fr:unifsummcond}, tout autre élément $b$ de $\frfont{D}$ jouira de la même propriété.
 En effet, on a
@@ -876,20 +876,20 @@ Si donc $\dist{b}{X} \geq p$, on aura $\dist{a}{X} \geq n$ en prenant $p - \dist
 
 Or, dans ce cas, on a, d'après~\eqref{eqn:fr:unifsummdef},
 \[
-    \sqrt[k]{U_p(b, X)} \leq \sqrt[k]{U_n(a, X)} + Z,
+    \sqrt[k]{U_p\dist{b}{X}} \leq \sqrt[k]{U_n\dist{a}{X}} + Z,
 \]
 où $Z = \dist{a}{b}$ si $\dist{b}{X} \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p(b, Z)}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
+    \sqrt[k]{\E{U_p\dist{b}{X}}} \leq \sqrt[k]{\E{U_n\dist{a}{X}}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p\dist{b}{Z}}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
 \]
 où $\Pi_p$ est la probabilité pour que $\dist{b}{X} \geq p$.
 Or on a évidemment
 \[
-    \E{U_n(a, X)} \geq n^k \Pi_p,
+    \E{U_n\dist{a}{X}} \geq n^k \Pi_p,
 \]
 d'où
 \begin{align*}
-    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
+    \sqrt[k]{\E{U_p\dist{b}{X}}} &\leq \sqrt[k]{\E{U_n\dist{a}{X}}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
     &< \sqrt[k]{\epsilon} \left[ 1 + \frac{\dist{a}{b}}{2N} \right]
 \end{align*}
 pour $p \geq \dist{a}{b} + 2N$, en prenant $n = 2N$.
@@ -911,9 +911,9 @@ donc
 \end{equation*}
 Puisque $X$ et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
-    U_p(c, X) = \begin{cases} \dist{c}{X}^r & \text{pour } \dist{c}{X} > p, \\ 0 & \text{pour } \dist{c}{X} \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $\dist{c}{X}$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
+    U_p\dist{c}{X} = \begin{cases} \dist{c}{X}^r & \text{pour } \dist{c}{X} > p, \\ 0 & \text{pour } \dist{c}{X} \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $\dist{c}{X}$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
 \]
-on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p(c, X)} < \eta$ et $\E{U_p(c, X_n)} < \eta$.
+on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p\dist{c}{X}} < \eta$ et $\E{U_p\dist{c}{X_n}} < \eta$.
 Or on a
 \[
     \sqrt[r]{V_n} \leq W_n + T_n,
@@ -941,11 +941,11 @@ alors, ou bien
 \]
 ou bien
 \[
-    \dist{c}{X} > p \quad \text{et} \quad W_n^r = \dist{c}{X}^r = U_p(c, X).
+    \dist{c}{X} > p \quad \text{et} \quad W_n^r = \dist{c}{X}^r = U_p\dist{c}{X}.
 \]
 Donc
 \begin{align*}
-    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p(c, X)} \\
+    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p\dist{c}{X}} \\
     &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \eta.
 \end{align*}
 Soit $\omega > 0$.
@@ -977,11 +977,11 @@ Dans le cas où $r = 2$, on sait que les $X$ et $X_n$ seront aussi également so
 \topic{Equal summability}\label{sub:equal_summability}
 We shall say that random elements $X$ forming a family $\frfont{F}$ are \textit{equally summable}\footnote{We generalize here an expression introduced by Flamant in the study of families of integrals of ordinary functions.} in mean of order $k$ when, for at least one certain element $a$, setting\footnote{From this equation onward our numbering differs by one from Fréchet's original: his text passes from equation~(78) to equation~(80), with no equation~(79). We have renumbered from this point on to close the gap.}
 \begin{equation*}
-    U_n(a, X) = \begin{cases} \dist{a}{X}^k & \text{for } \dist{a}{X} \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
+    U_n\dist{a}{X} = \begin{cases} \dist{a}{X}^k & \text{for } \dist{a}{X} \geq n, \\ 0 & \text{otherwise,} \end{cases} \tag{79}\label{eqn:unifsummdef}
 \end{equation*}
-$\E{U_n(a, X)}$ converges \textit{equally} to zero, that is, when for every $\epsilon > 0$ there exists a number $N$ independent of the choice of $X$ in $\frfont{F}$ such that
+$\E{U_n\dist{a}{X}}$ converges \textit{equally} to zero, that is, when for every $\epsilon > 0$ there exists a number $N$ independent of the choice of $X$ in $\frfont{F}$ such that
 \begin{equation*}
-    \E{U_n(a, X)} < \epsilon \quad \text{for } n > N. \tag{80}\label{eqn:unifsummcond}
+    \E{U_n\dist{a}{X}} < \epsilon \quad \text{for } n > N. \tag{80}\label{eqn:unifsummcond}
 \end{equation*}
 This holds in particular when the $X$ in $\frfont{F}$ are \textit{equally bounded}, that is, if there exists a certain element $b$ and a number $H$ such that $\dist{b}{X} < H$ in every trial and for every $X$ in $\frfont{F}$.
 For then
@@ -990,11 +990,11 @@ For then
 \]
 and for $n > \dist{a}{b} + H$,
 \[
-    \dist{a}{X} < n, \quad \text{whence} \quad U_n(a, X) = 0
+    \dist{a}{X} < n, \quad \text{whence} \quad U_n\dist{a}{X} = 0
 \]
 and
 \[
-    \E{U_n(a, X)} = 0 < \epsilon.
+    \E{U_n\dist{a}{X}} = 0 < \epsilon.
 \]
 Moreover, if there exists a certain element $a$ of $\frfont{D}$ enjoying property~\eqref{eqn:unifsummcond}, every other element $b$ of $\frfont{D}$ enjoys the same property.
 Indeed,
@@ -1005,20 +1005,20 @@ So if $\dist{b}{X} \geq p$, then $\dist{a}{X} \geq n$ on taking $p - \dist{a}{b}
 
 In that case, by~\eqref{eqn:unifsummdef},
 \[
-    \sqrt[k]{U_p(b, X)} \leq \sqrt[k]{U_n(a, X)} + Z,
+    \sqrt[k]{U_p\dist{b}{X}} \leq \sqrt[k]{U_n\dist{a}{X}} + Z,
 \]
 where $Z = \dist{a}{b}$ if $\dist{b}{X} \geq p$ and $Z = 0$ otherwise; whence, by~\eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p(b, X)}} \leq \sqrt[k]{\E{U_n(a, X)}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Fréchet's original writes $\sqrt[k]{U_p(b, Z)}$; this is evidently a misprint, since $Z$ is defined in the preceding sentence as a numerical auxiliary, not as the random element $X$.}
+    \sqrt[k]{\E{U_p\dist{b}{X}}} \leq \sqrt[k]{\E{U_n\dist{a}{X}}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Fréchet's original writes $\sqrt[k]{U_p\dist{b}{Z}}$; this is evidently a misprint, since $Z$ is defined in the preceding sentence as a numerical auxiliary, not as the random element $X$.}
 \]
 where $\Pi_p$ is the probability that $\dist{b}{X} \geq p$.
 Now we evidently have
 \[
-    \E{U_n(a, X)} \geq n^k \Pi_p,
+    \E{U_n\dist{a}{X}} \geq n^k \Pi_p,
 \]
 whence
 \begin{align*}
-    \sqrt[k]{\E{U_p(b, X)}} &\leq \sqrt[k]{\E{U_n(a, X)}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
+    \sqrt[k]{\E{U_p\dist{b}{X}}} &\leq \sqrt[k]{\E{U_n\dist{a}{X}}} \left[ 1 + \frac{\dist{a}{b}}{n} \right] \\
     &< \sqrt[k]{\epsilon} \left[ 1 + \frac{\dist{a}{b}}{2N} \right]
 \end{align*}
 for $p \geq \dist{a}{b} + 2N$, taking $n = 2N$.
@@ -1040,9 +1040,9 @@ hence
 \end{equation*}
 Since $X$ and the $X_n$ are equally summable, there exists a certain element $c$ such that, setting\footnote{Fréchet's original writes $\dist{c}{X}$ for the first branch; this is evidently a misprint, by parallelism with equation~\eqref{eqn:unifsummdef}.}
 \[
-    U_p(c, X) = \begin{cases} \dist{c}{X}^r & \text{for } \dist{c}{X} > p, \\ 0 & \text{for } \dist{c}{X} \leq p, \end{cases}
+    U_p\dist{c}{X} = \begin{cases} \dist{c}{X}^r & \text{for } \dist{c}{X} > p, \\ 0 & \text{for } \dist{c}{X} \leq p, \end{cases}
 \]
-one can, for every $\eta > 0$, choose $p$ so that $\E{U_p(c, X)} < \eta$ and $\E{U_p(c, X_n)} < \eta$.
+one can, for every $\eta > 0$, choose $p$ so that $\E{U_p\dist{c}{X}} < \eta$ and $\E{U_p\dist{c}{X_n}} < \eta$.
 Now we have
 \[
     \sqrt[r]{V_n} \leq W_n + T_n,
@@ -1062,11 +1062,11 @@ Now when $\dist{X}{X_n} \leq \epsilon$, $W_n = 0$; when $\dist{X}{X_n} > \epsilo
 \]
 or
 \[
-    \dist{c}{X} > p \quad \text{and} \quad W_n^r = \dist{c}{X}^r = U_p(c, X).
+    \dist{c}{X} > p \quad \text{and} \quad W_n^r = \dist{c}{X}^r = U_p\dist{c}{X}.
 \]
 Therefore
 \begin{align*}
-    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p(c, X)} \\
+    \E{(W_n)^r} &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \E{U_p\dist{c}{X}} \\
     &\leq p^r \Prob{\dist{X}{X_n} > \epsilon} + \eta.
 \end{align*}
 Let $\omega > 0$.
@@ -1314,7 +1314,7 @@ and consequently
     P(i) \leq \text{every limit (as } n \to \infty\text{) of } P_n(E) \leq 1 - P(j).
 \]
 
-In the case where $X$, $X_n$ are random numbers with distribution functions $F(x)$, $F_n(x)$, and where one takes for $E$ the set of points $X$ with abscissa $< x$, $i$ coincides with $E$ and $j$ is the set of points with abscissa $> x$, so that
+In the case where $X$, $X_n$ are random numbers with cumulative distribution functions $F(x)$, $F_n(x)$, and where one takes for $E$ the set of points $X$ with abscissa $< x$, $i$ coincides with $E$ and $j$ is the set of points with abscissa $> x$, so that
 \[
     F(x) \leq \text{every limit of } F_n(x) \leq F(x + 0).
 \]
@@ -1374,7 +1374,8 @@ La convergence en probabilité de $X_n$ vers $X$ est une propriété qui, en pri
 La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E, E)$.
 
 \topic{Condition de convergence en probabilité de $X_n$ vers X}\label{sub:condition_prob_conv_to_X}
-I. On a, avec les notations précédentes,
+\begin{enumerate}[label=\Roman*.]
+\item On a, avec les notations précédentes,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ et } X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ et } X \in i} \\
@@ -1401,7 +1402,7 @@ Quand on suppose que $P(h)$ est continu pour $h = E$, on en conclut
 \begin{equation*}
     \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:fr:probconvlegal}
 \end{equation*}
-II. Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
+\item Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
 
 Nous nous limiterons au cas où l'espace distancié $\frfont{D}$ est \textit{séparable}\label{sub:separable}, c'est-à-dire où il existe une suite $N$ dénombrable d'éléments $a_1$, $a_2$, \ldots, $a_r$, \ldots, de $\frfont{D}$ tel que tout élément $x$ de $\frfont{D}$ soit limite d'une suite $a_{n_1}$, $a_{n_2}$, \ldots, d'éléments, distincts ou non, convenablement extraite de la suite $N$.
 La plupart des espaces distanciés importants (mais non tous) sont séparables et en particulier l'espace des nombres réels.
@@ -1498,6 +1499,7 @@ En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \textit{distanci
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
+\end{enumerate}
 
 \topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
 Les raisonnements précédents s'adaptent facilement au cas où l'on ne considère que la suite des $X_n$ sans faire intervenir leur limite éventuelle $X$.
@@ -1566,7 +1568,8 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 \pagebreak[4]
 \fi
 \topic{Condition for probability convergence of $X_n$ towards $X$}\label{sub:condition_prob_conv_to_X_en}
-I. We have, with the preceding notation,
+\begin{enumerate}[label=\Roman*.]
+\item We have, with the preceding notation,
 \begin{align*}
     p_n(E, E) &\geq \Prob{X_n \in E \text{ and } X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ and } X \in i} \\
@@ -1593,7 +1596,7 @@ When $P(h)$ is continuous for $h = E$, one concludes
 \begin{equation*}
     \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:probconvlegal}
 \end{equation*}
-II. To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
+\item To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
 
 We shall restrict to the case where the metric space $\frfont{D}$ is \textit{separable}\label{sub:separable_en}, that is, where there exists a countable sequence $N$ of elements $a_1$, $a_2$, \ldots, $a_r$, \ldots of $\frfont{D}$ such that every element $x$ of $\frfont{D}$ is the limit of a sequence $a_{n_1}$, $a_{n_2}$, \ldots of elements, distinct or not, suitably extracted from $N$.
 Most important metric spaces (but not all) are separable, and in particular the space of real numbers.
@@ -1686,6 +1689,7 @@ In summary, if $X$ and $X_n$ are chosen at random in a \textit{separable metric}
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
 \end{equation*}
+\end{enumerate}
 
 \topic{Condition for probability convergence of $X_n$}\label{sub:condition_prob_conv_xn_en}
 The preceding arguments adapt easily to the case where one considers only the sequence $X_n$ without involving their eventual limit $X$.

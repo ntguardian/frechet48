@@ -196,7 +196,7 @@ C'est ce qui résulte de l'inégalité triangulaire
 \begin{equation}
     \sqrt[k]{\E{\dist{X(t)}{\xi}^k}} \leq \sqrt[k]{\E{\dist{X(t_0)}{\xi}^k}} + \sqrt[k]{\E{\dist{X(t)}{X(t_0)}^k}} \tag{104}\label{eqn:fr:chIII:triangle_mok}
 \end{equation}
-déduite de~(9) et où $\xi$ est un élément certain arbitrairement choisi dans $\frfont{D}$.
+déduite de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} et où $\xi$ est un élément certain arbitrairement choisi dans $\frfont{D}$.
 
 Remarquons que la borne peut être prise uniformément au sens suivant.
 Prenons $\omega$ tel que pour $|t - t_0| < \omega$, le dernier terme de~\eqref{eqn:fr:chIII:triangle_mok} soit inférieur à un nombre $\epsilon$ donné $> 0$.
@@ -219,7 +219,7 @@ This follows from the triangular inequality
 \begin{equation}
     \sqrt[k]{\E{\dist{X(t)}{\xi}^k}} \leq \sqrt[k]{\E{\dist{X(t_0)}{\xi}^k}} + \sqrt[k]{\E{\dist{X(t)}{X(t_0)}^k}} \tag{104}\label{eqn:chIII:triangle_mok}
 \end{equation}
-deduced from~(9), where $\xi$ is a certain element chosen arbitrarily in $\frfont{D}$.
+deduced from~\eqref{eqn:rvrootsquaremeandistineqgeneralk}, where $\xi$ is a certain element chosen arbitrarily in $\frfont{D}$.
 
 Let us note that the bound may be taken uniformly in the following sense.
 Choose $\omega$ such that for $|t - t_0| < \omega$, the last term of~\eqref{eqn:chIII:triangle_mok} is less than a given number $\epsilon > 0$.
@@ -258,8 +258,8 @@ La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité 
 
 Enfin observons aussi que~:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:trial_uniform_cont}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:trial_uniform_cont}
 Dans une épreuve, la continuité d'une fonction aléatoire $X(t)$ (dont les déterminations appartiennent à un espace distancié $\frfont{D}$) définie sur un segment fini $S$, entraîne dans cette épreuve la continuité uniforme.
 Car, dans le cas contraire, il existerait $\epsilon_0 > 0$, tel que pour tout entier $n$, il existe $t_n$ et $t'_n$ pour lesquels
 \[
@@ -272,13 +272,10 @@ Alors
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 Le second membre tendra vers zéro avec $\frac{1}{p}$, d'où la contradiction.
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:stoch_not_uniform}
+\item\label{deg:chIII:stoch_not_uniform}
 La continuité stochastique en chaque point n'entraînera pas la continuité uniforme dans chaque épreuve, puisqu'elle n'entraîne même pas (dans chaque épreuve) la continuité en chaque point.
 Cependant, on peut garder quelque chose de la continuité uniforme classique, sous la forme qui suit.
-\end{fredegre}
+\end{enumerate}
 }%
 \enchunk{%
 \topic{Relations between stochastic continuities and ordinary continuity}\label{sub:chIII:relations_continuites_en}
@@ -294,7 +291,7 @@ is infinite for every $t \neq t_0$, so that $X(t)$ is not continuous in m.\,o.\,
 And yet in this example $X(t)$ is bounded in m.\,o.\,$k$ at $t = t_0$.
 On the other hand, if the random elements $X(t)$ corresponding to values of $t$ near $t_0$ are not only bounded in m.\,o.\,$k$ but also equally summable of order $k$ (\emph{see} definition p.~\pageref{sub:equal_summability}), and if moreover $X(t)$ is continuous at $t = t_0$ in every trial and $X(t)$ is continuous in probability at $t = t_0$, then it follows from the preceding page that $X(t)$ will also be continuous in m.\,o.\,$k$ at $t = t_0$.
 
-Another kind of difficulty arises when one considers the set $S$ of values of $t$ for which $X(t)$ is defined: generally $S$ will be an segment or the entire real line.
+Another kind of difficulty arises when one considers the set $S$ of values of $t$ for which $X(t)$ is defined: generally $S$ will be a segment or the entire real line.
 If $X(t)$ is almost surely continuous for each value of $t$ in $S$, can one say that $X(t)$ is almost surely continuous at every point of $S$?
 The answer is negative, as the following example shows.
 A point is chosen at random on the segment $(0, 1)$ with uniform probability law.
@@ -307,8 +304,8 @@ The probability of the event that $X(t)$ is continuous at $t = t_0$ is therefore
 
 Finally let us also observe that:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:trial_uniform_cont_en}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:trial_uniform_cont_en}
 In a trial, the continuity of a random function $X(t)$ (whose values belong to a metric space $\frfont{D}$) defined on a finite segment $S$ implies, in that trial, uniform continuity.
 For otherwise there would exist $\epsilon_0 > 0$ such that for every integer $n$ there exist $t_n$ and $t'_n$ for which
 \[
@@ -321,13 +318,10 @@ Then
     &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
 \end{align*}
 The right-hand side tends to zero with $\frac{1}{p}$, giving the contradiction.
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:stoch_not_uniform_en}
+\item\label{deg:chIII:stoch_not_uniform_en}
 Stochastic continuity at each point does not imply uniform continuity in each trial, since it does not even imply (in each trial) continuity at each point.
 However, one can retain something of classical uniform continuity, in the form that follows.
-\end{fredegre}
+\end{enumerate}
 }%
 
 % --- Chunk 7: Continuité stochastique uniforme ----------------------------
@@ -541,14 +535,14 @@ D'après cette formule, si $\Gamma(t, t')$ est une fonction de $t$, $t'$ continu
 
 Inversement, si $X(t)$ est continue en m.\,q. pour $t = t_0$, alors écrivant pour abréger $X$, $X_0$ pour $X(t)$, $X(t_0)$, posons
 \[
-    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta(X, X_0).
+    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta\dist{X}{X_0}.
 \]
 
 En vertu de l'inégalité triangulaire, on pourra supposer $\left|\Theta\right| \leq 1$.
 Dès lors
 \begin{multline*}
-    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta(X_0, \xi)\dist{X}{X_0}} \\
-    + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
+    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} \\
+    + \E{\Theta^2\dist{X}{X_0}^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 D'où, en vertu de l'inégalité de Schwarz,
 \begin{align*}
@@ -558,9 +552,8 @@ D'où, en vertu de l'inégalité de Schwarz,
 Quand $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tend vers zéro et par suite $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ si $X(t_0)$ est borné en m.\,q.
 De même
 \begin{align*}
-    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
-    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
-    &+ 2\E{\dist{X}{X_0}^2}
+    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} + \E{\Theta^2\dist{X}{X_0}^2}\bigr| \\
+    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
 \end{align*}
 et quand $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
 
@@ -606,14 +599,14 @@ From this formula, if $\Gamma(t, t')$ is a function of $t$, $t'$ continuous at $
 
 Conversely, if $X(t)$ is continuous in m.\,sq.\ at $t = t_0$, then writing for brevity $X$, $X_0$ for $X(t)$, $X(t_0)$, set
 \[
-    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta(X, X_0).
+    \dist{X}{\xi} = \dist{X_0}{\xi} + \Theta\dist{X}{X_0}.
 \]
 
 By virtue of the triangular inequality, one may assume $\left|\Theta\right| \leq 1$.
 Then
 \begin{multline*}
-    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta(X_0, \xi)\dist{X}{X_0}} \\
-    + \E{\Theta^2(X, X_0)^2} - \E{\dist{X}{X_0}^2}.
+    2\Gamma(t, t_0) - 2\Gamma(t_0, t_0) = \E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} \\
+    + \E{\Theta^2\dist{X}{X_0}^2} - \E{\dist{X}{X_0}^2}.
 \end{multline*}
 Hence, by Schwarz's inequality,
 \begin{align*}
@@ -623,9 +616,8 @@ Hence, by Schwarz's inequality,
 As $t \to t_0$, $\E{\dist{X}{X_0}^2}$ tends to zero and consequently $\Gamma(t, t_0) \to \Gamma(t_0, t_0)$ if $X(t_0)$ is bounded in m.\,sq.
 Likewise
 \begin{align*}
-    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta(X_0, \xi)\dist{X}{X_0}} + \E{\Theta^2(X, X_0)^2}\bigr| \\
-    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} \\
-    &+ 2\E{\dist{X}{X_0}^2}
+    2\left|\Gamma(t, t) - \Gamma(t_0, t_0)\right| &= \bigl|\E{2\Theta\dist{X_0}{\xi}\dist{X}{X_0}} + \E{\Theta^2\dist{X}{X_0}^2}\bigr| \\
+    &\leq 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X}{X_0}^2}} + 2\E{\dist{X}{X_0}^2}
 \end{align*}
 and as $t \to t_0$, $\Gamma(t, t) \to \Gamma(t_0, t_0)$.
 
@@ -656,16 +648,16 @@ avec
 \end{align*}
 On a
 \begin{align*}
-    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n(X_0, X_0^{(n)}), \\
-    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n(X, X^{(n)}), \\
+    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n\dist{X_0}{X_0^{(n)}}, \\
+    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n\dist{X}{X^{(n)}}, \\
     \dist{X^{(n)}}{X_0^{(n)}} &= \dist{X}{X_0} - \Omega_n\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr],
 \end{align*}
 avec $|\Theta_n| \leq 1$, $|\Theta'_n| \leq 1$, $|\Omega_n| \leq 1$.
 D'où
 \begin{align*}
-    U^{(n)} &= 2\Theta_n(X, X^{(n)})\dist{X}{\xi} + \Theta_n^2(X, X^{(n)})^2 \\
-            &\quad + 2\Theta'_n(X_0, X_0^{(n)})\dist{X_0}{\xi} + \Theta_n'^2(X_0, X_0^{(n)})^2 \\
-            &\quad + 2\Omega_n(X, X_0)\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
+    U^{(n)} &= 2\Theta_n\dist{X}{X^{(n)}}\dist{X}{\xi} + \Theta_n^2\dist{X}{X^{(n)}}^2 \\
+            &\quad + 2\Theta'_n\dist{X_0}{X_0^{(n)}}\dist{X_0}{\xi} + \Theta_n'^2\dist{X_0}{X_0^{(n)}}^2 \\
+            &\quad + 2\Omega_n\dist{X}{X_0}\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
             &\quad - \Omega_n^2\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr]^2.
 \end{align*}
 Par suite
@@ -701,16 +693,16 @@ with
 \end{align*}
 One has
 \begin{align*}
-    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n(X_0, X_0^{(n)}), \\
-    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n(X, X^{(n)}), \\
+    \dist{X_0^{(n)}}{\xi} &= \dist{X_0}{\xi} + \Theta'_n\dist{X_0}{X_0^{(n)}}, \\
+    \dist{X^{(n)}}{\xi}   &= \dist{X}{\xi} + \Theta_n\dist{X}{X^{(n)}}, \\
     \dist{X^{(n)}}{X_0^{(n)}} &= \dist{X}{X_0} - \Omega_n\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr],
 \end{align*}
 with $|\Theta_n| \leq 1$, $|\Theta'_n| \leq 1$, $|\Omega_n| \leq 1$.
 Hence
 \begin{align*}
-    U^{(n)} &= 2\Theta_n(X, X^{(n)})\dist{X}{\xi} + \Theta_n^2(X, X^{(n)})^2 \\
-            &\quad + 2\Theta'_n(X_0, X_0^{(n)})\dist{X_0}{\xi} + \Theta_n'^2(X_0, X_0^{(n)})^2 \\
-            &\quad + 2\Omega_n(X, X_0)\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
+    U^{(n)} &= 2\Theta_n\dist{X}{X^{(n)}}\dist{X}{\xi} + \Theta_n^2\dist{X}{X^{(n)}}^2 \\
+            &\quad + 2\Theta'_n\dist{X_0}{X_0^{(n)}}\dist{X_0}{\xi} + \Theta_n'^2\dist{X_0}{X_0^{(n)}}^2 \\
+            &\quad + 2\Omega_n\dist{X}{X_0}\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr] \\
             &\quad - \Omega_n^2\bigl[\dist{X}{X^{(n)}} + \dist{X_0}{X_0^{(n)}}\bigr]^2.
 \end{align*}
 Consequently
@@ -783,40 +775,34 @@ Nous allons auparavant donner une formule analogue à la formule de Kolmogoroff,
 
 En employant les mêmes raisonnements qu'aux pages~\pageref{sub:kolmogorov_formula} à~\pageref{sub:condition_as_convergence}, on verra facilement que~:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:prob_Gamma_conv}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:prob_Gamma_conv}
 Si l'on appelle $\Gamma$ la convergence, dans une épreuve, de $X(t)$ vers l'élément $\xi$ de $\frfont{D}$ quand $t \to t_0$ par valeurs quelconques, on a
 \begin{multline}
     \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ pour } |t - t_0| < \tau}. \tag{111}\label{eqn:fr:chIII:prob_Gamma_as}
 \end{multline}
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:prob_C_conv}
+\item\label{deg:chIII:prob_C_conv}
 Si l'on appelle $C$ la convergence dans une épreuve, de $X(t)$ quand $t \to t_0$, on a, quand l'espace $\frfont{D}$ est métriquement \emph{complet},
 \begin{multline}
     \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ pour } \left\{\substack{|t - t_0| \\ \text{et} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:fr:chIII:prob_C_complete}
 \end{multline}
 où $0 < \tau$.
-\end{fredegre}
+\end{enumerate}
 
 Il en résulte par le même raisonnement qu'à la page~\pageref{sub:intervention_limite}, que la \emph{condition nécessaire et suffisante}~:
 
-\begin{fredegre}[I]
-\label{deg:chIII:as_conv_I}
+\begin{enumerate}[wide, label=\textbf{\Roman*.}, ref=\Roman*]
+\item\label{deg:chIII:as_conv_I}
 Pour que $X(t)$ converge \emph{presque certainement} vers $\xi$ de $\frfont{D}$ quand $t \to t_0$, est que
 \begin{equation}
     \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ pour } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:fr:chIII:as_conv_I}
 \end{equation}
-\end{fredegre}
-
-\begin{fredegre}[II]
-    Pour que $X(t)$ converge presque certainement dans un espace $\frfont{D}$ métriquement \emph{complet}, quand $t \to t_0$ par valeurs distinctes de $t_0$, est que\footnote{\eqref{eqn:fr:chIII:as_conv_II} est difficile à lire dans le document original; elle pourrait donc comporter une erreur de transcription.}
+\item Pour que $X(t)$ converge presque certainement dans un espace $\frfont{D}$ métriquement \emph{complet}, quand $t \to t_0$ par valeurs distinctes de $t_0$, est que\footnote{\eqref{eqn:fr:chIII:as_conv_II} est difficile à lire dans le document original; elle pourrait donc comporter une erreur de transcription.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
 \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ pour } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:fr:chIII:as_conv_II}
 \end{multline}
-\end{fredegre}
+\end{enumerate}
 
 De~\ref{deg:chIII:as_conv_I}, on déduit~:
 
@@ -828,7 +814,7 @@ Pour que $X(t)$ soit presque certainement continu pour $t = t_0$, il faut et il 
 \end{equation}
 \end{fredegre}
 
-On peut aussi exprimer la condition I en faisant intervenir les fonctions de distribution.
+On peut aussi exprimer la condition~\ref{deg:chIII:as_conv_I} en faisant intervenir les fonctions de distribution.
 
 Soit, pour $\omega > 0$ et en posant $X_0 \equiv X(t_0)$,
 \[
@@ -899,41 +885,34 @@ We shall first give a formula analogous to Kolmogoroff's formula, passing from d
 
 Using the same arguments as on pages~\pageref{sub:kolmogorov_formula_en} to~\pageref{sub:condition_as_convergence_en}, one will easily see that:
 
-\begin{fredegre}[1\degsym]
-\label{deg:chIII:prob_Gamma_conv_en}
+\begin{enumerate}[wide, label=\textbf{\arabic*\degsym.}, ref=\arabic*\degsym]
+\item\label{deg:chIII:prob_Gamma_conv_en}
 If $\Gamma$ denotes convergence, in a trial, of $X(t)$ towards the element $\xi$ of $\frfont{D}$ as $t \to t_0$ through arbitrary values, then
 \begin{multline}
     \Prob{\Gamma} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ for } |t - t_0| < \tau}. \tag{111}\label{eqn:chIII:prob_Gamma_as}
 \end{multline}
-\end{fredegre}
-
-\begin{fredegre}[2\degsym]
-\label{deg:chIII:prob_C_conv_en}
+\item\label{deg:chIII:prob_C_conv_en}
 If $C$ denotes convergence, in a trial, of $X(t)$ as $t \to t_0$, then, when the space $\frfont{D}$ is metrically \emph{complete},
 \begin{multline}
     \Prob{C} = \lim_{\epsilon \to 0} \lim_{\tau \to 0} \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ for } \left\{\substack{|t - t_0| \\ \text{and} \\ |t' - t_0|}\right\} \leq \tau}, \tag{112}\label{eqn:chIII:prob_C_complete}
 \end{multline}
 where $0 < \tau$.
-\end{fredegre}
+\end{enumerate}
 
 It follows, by the same argument as on page~\pageref{sub:intervention_limite_en}, that \emph{the necessary and sufficient condition}:
 
-\begin{fredegre}[I]
-\label{deg:chIII:as_conv_I_en}
+\begin{enumerate}[wide, label=\textbf{\Roman*.}, ref=\Roman*]
+\item\label{deg:chIII:as_conv_I_en}
 For $X(t)$ to converge \emph{almost surely} towards $\xi$ in $\frfont{D}$ as $t \to t_0$, is that
 \begin{equation}
     \lim_{\tau \to 0} \Probbig{\dist{X(t)}{\xi} < \epsilon \text{ for } |t - t_0| \leq \tau} = 1. \tag{113}\label{eqn:chIII:as_conv_I}
 \end{equation}
-\end{fredegre}
-
-\begin{fredegre}[II]
-\label{deg:chIII:as_conv_II_en}
-For $X(t)$ to converge almost surely in a metrically \emph{complete} space $\frfont{D}$, as $t \to t_0$ through values distinct from $t_0$, is that\footnote{\eqref{eqn:chIII:as_conv_II} is difficult to read in the original document and may therefore contain a transcription error.}
+\item\label{deg:chIII:as_conv_II_en} For $X(t)$ to converge almost surely in a metrically \emph{complete} space $\frfont{D}$, as $t \to t_0$ through values distinct from $t_0$, is that\footnote{\eqref{eqn:chIII:as_conv_II} is difficult to read in the original document and may therefore contain a transcription error.}
 \begin{multline}
     \lim_{\tau  \to 0} \lim_{\tau' \to 0} \\
 \Probbig{\dist{X(t)}{X(t')} < \epsilon \text{ for } \tau' \le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|} \leq \tau} = 1. \tag{114}\label{eqn:chIII:as_conv_II}
 \end{multline}
-\end{fredegre}
+\end{enumerate}
 
 From~\ref{deg:chIII:as_conv_I_en}, one deduces:
 
@@ -945,7 +924,7 @@ For $X(t)$ to be almost surely continuous at $t = t_0$, it is necessary and suff
 \end{equation}
 \end{fredegre}
 
-One can also express condition~I using distribution functions.
+One can also express condition~\ref{deg:chIII:as_conv_I_en} using distribution functions.
 
 Let, for $\omega > 0$ and setting $X_0 \equiv X(t_0)$,
 \[

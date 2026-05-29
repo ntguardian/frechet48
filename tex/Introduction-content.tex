@@ -50,10 +50,10 @@ Random \emph{numbers} have been studied by selecting a city at random within a g
 However, one can also consider elements associated with a randomly chosen city that cannot be described using standard mathematical notions such as numbers, functions, or curves.
 For example, the morality of its population, its political mindset, or the impression of beauty it conveys.
 This represents a new category of random elements.
-Without going that far, it is certain that urban planning will lead to the study of random elements such as the shape of a randomly selected city, allowing, for example, a scientific verification of the hypothesis that cities tend to develop westward, and so on.
+Without going that far, it appears certain that urban planning will lead to the study of random elements such as the shape of a randomly selected city, allowing, for example, a scientific verification of the hypothesis that cities tend to develop westward, and so on.
 
 We thus see that if probability theory and mathematical statistics have so far focused primarily on random numbers, it is not because the study of random elements of various natures is not equally necessary in applications.
-Rather, it is mainly because, as in all sciences, attention was first given to what was simpler or easier to study.
+Rather, it is mainly because, as in all sciences, attention was first given to what was simpler or easier.
 }%
 
 \frchunk{%
@@ -75,7 +75,7 @@ Now that we have acknowledged that the study of various types of random elements
 Should we treat random elements by studying each of their categories separately and successively: vectors, then functions, then curves, then surfaces, etc.? Certainly, there will be differences in the methods to be used and in the results obtained.
 But should we follow the same path as when forces, velocities, accelerations, rotations, vortices, etc., were studied successively, only to realize quite late that, alongside the different results obtained, there were a great number of common notions and properties that were eventually unified into a single theory---Vector Analysis---instead of being repeated multiple times under different names?
 
-This historical experience has led us to ask whether it would be possible to extend certain notions and results concerning random numbers to random elements of a more general nature.
+This experience has led us to ask whether it would be possible to extend certain notions and results concerning random numbers to random elements of a more general nature.
 As we will see, this is indeed possible, not only for a specific list of random elements of diverse but specified natures, but even for abstract random elements.
 }%
 
@@ -105,12 +105,12 @@ However, we will not assume prior knowledge of it and will provide the necessary
 Parmi les premières notions à généraliser figurent celles de loi de probabilité, de valeurs typiques (moyenne, équiprobable, etc.), de dispersion, de convergence stochastique, que nous allons d'abord examiner.
 
 En ce qui concerne la loi de probabilité, s'il y a des difficultés d'application, il n'y a aucune difficulté de principe.
-Soit X un élément aléatoire choisi au hasard dans un ensemble $\frfont{E}$ d'éléments.
+Soit $X$ un élément aléatoire choisi au hasard dans un ensemble $\frfont{E}$ d'éléments.
 Soit maintenant $e$ un sous-ensemble quelconque d'éléments de $\frfont{E}$.
-Nous dirons que $e$ est ``probabilisable'', relativement à X, s'il y a une probabilité déterminée que X appartienne à $e$.
-Cette probabilité, déterminée par $e$, est une fonction de $e$, que nous pouvons représenter par $p(e)$ et appeler la \textit{fonction de distribution} de X.
-Connaître la \textit{loi de probabilité} de X, c'est connaître sa fonction de distribution, c'est-à-dire la correspondance entre les ensembles $e$ probabilisables relativement à X et les probabilités $p(e)$ pour que X appartienne à $e$.
-Si, par exemple, X est un nombre aléatoire compris entre 0 et 1 et dont la loi de probabilité est dite uniforme, les ensembles probabilisables relativement à X sont les ensembles, dits mesurables\footnote{C'est la restriction dans ce cas simple aux ensembles mesurables qui justifie la limitation dans le cas général aux ensembles ``probabilisables''.}, de nombres entre 0 et 1 et la fonction de distribution $p(e)$ est le nombre, dit mesure de $e$, qui se réduit, quand $e$ est un segment, à la longueur de ce segment.
+Nous dirons que $e$ est ``probabilisable'', relativement à $X$, s'il y a une probabilité déterminée que $X$ appartienne à $e$.
+Cette probabilité, déterminée par $e$, est une fonction de $e$, que nous pouvons représenter par $p(e)$ et appeler la \textit{fonction de distribution} de $X$.
+Connaître la \textit{loi de probabilité} de $X$, c'est connaître sa fonction de distribution, c'est-à-dire la correspondance entre les ensembles $e$ probabilisables relativement à $X$ et les probabilités $p(e)$ pour que $X$ appartienne à $e$.
+Si, par exemple, $X$ est un nombre aléatoire compris entre 0 et 1 et dont la loi de probabilité est dite uniforme, les ensembles probabilisables relativement à $X$ sont les ensembles, dits mesurables\footnote{C'est la restriction dans ce cas simple aux ensembles mesurables qui justifie la limitation dans le cas général aux ensembles ``probabilisables''.}, de nombres entre 0 et 1 et la fonction de distribution $p(e)$ est le nombre, dit mesure de $e$, qui se réduit, quand $e$ est un segment, à la longueur de ce segment.
 
 Il est clair que la fonction $p(e)$ ne peut être quelconque.
 On a d'abord $0 \leq p(e) \leq 1$.
@@ -126,11 +126,11 @@ C'est là une précaution de principe, car dans la pratique tous les événement
 
 Nous voyons, d'autre part, qu'en vertu du principe des probabilités totales, toute fonction de distribution est additive au sens restreint, c'est-à-dire vérifie~\eqref{eqn:fr:disjointprob}.
 
-En fait, pour éviter d'autres difficultés théoriques et sans qu'il en résulte aucune restriction dans la pratique, nous supposerons même que la famille $\frfont{L}$ des ensembles probabilisables et la fonction de distribution de X sont additives non seulement au sens restreint ci-dessus mais au sens complet, consistant en ce que la validité des définitions précédentes est étendue au cas où au lieu d'un nombre fini d'ensembles $e_i$, on en a une suite infinie dénombrable (c'est-à-dire qu'on peut numéroter par la suite infinie des entiers) $e_1, e_2, \dots, e_n, e_{n+1}, \dots$
+En fait, pour éviter d'autres difficultés théoriques et sans qu'il en résulte aucune restriction dans la pratique, nous supposerons même que la famille $\frfont{L}$ des ensembles probabilisables et la fonction de distribution de $X$ sont additives non seulement au sens restreint ci-dessus mais au sens complet, consistant en ce que la validité des définitions précédentes est étendue au cas où au lieu d'un nombre fini d'ensembles $e_i$, on en a une suite infinie dénombrable (c'est-à-dire qu'on peut numéroter par la suite infinie des entiers) $e_1, e_2, \dots, e_n, e_{n+1}, \dots$
 
-Quand on veut passer au calcul de $p(e)$, on se heurte à des difficultés, même dans le cas simple où X est un \textit{nombre}.
+Quand on veut passer au calcul de $p(e)$, on se heurte à des difficultés, même dans le cas simple où $X$ est un \textit{nombre}.
 De sorte que pour déterminer la loi de probabilité, on se contente généralement dans ce cas de donner les valeurs de $p(e)$ pour les ensembles de nombres particuliers, à savoir ceux qui sont inférieurs à un nombre donné $x$ arbitraire.
-On introduit ainsi la ``fonction de répartition de X''~: $F(x) = \Prob{X < x}$, qui n'est autre que $p(e_x)$ où $e_x$ est l'ensemble des nombres $X < x$\footnote{Ici, comme dans toutes nos publications, nous représentons les éléments aléatoires par de grandes lettres et les éléments certains par des minuscules. On évite ainsi nombre de confusions qui se présentent dans les mémoires négligeant cette distinction typographique.}.
+On introduit ainsi la ``fonction de répartition de $X$''~: $F(x) = \Prob{X < x}$, qui n'est autre que $p(e_x)$ où $e_x$ est l'ensemble des nombres $X < x$\footnote{Ici, comme dans toutes nos publications, nous représentons les éléments aléatoires par de grandes lettres et les éléments certains par des minuscules. On évite ainsi nombre de confusions qui se présentent dans les mémoires négligeant cette distinction typographique.}.
 
 De même, dans la théorie des fonctions numériques aléatoires $\mathrm{X}(t)$ d'un nombre numérique certain $t$, on définit généralement la loi de probabilité par l'ensemble des fonctions
 \begin{multline*}
@@ -141,9 +141,9 @@ où sont variables $n$, $t_1, \dots, t_n$, $x_1, \dots, x_n$.
 
 Mais ce sont là des restrictions d'ordre pratique et l'on ne peut considérer la loi de probabilité d'un élément aléatoire comme complètement déterminée que si l'on connaît $p(e)$ pour tout ensemble probabilisable $e$.
 
-D'ailleurs, on sait bien, par exemple dans le cas où X est un nombre, que la connaissance de sa fonction de répartition $F(x)$ entraîne celle de sa fonction de distribution $p(e)$.
+D'ailleurs, on sait bien, par exemple dans le cas où $X$ est un nombre, que la connaissance de sa fonction de répartition $F(x)$ entraîne celle de sa fonction de distribution $p(e)$.
 
-Nous indiquerons plus loin en Note additionnelle, page~306, un moyen très général d'étendre la notion de fonction de répartition à des éléments aléatoires de nature quelconque.
+Nous indiquerons plus loin en Note additionnelle, page~\pageref{sec:fr:noteadd}, un moyen très général d'étendre la notion de fonction de répartition à des éléments aléatoires de nature quelconque.
 }%
 \enchunk{%
 \subsection*{Probability law}%
@@ -157,7 +157,7 @@ Now, let \( e \) be any subset of elements from \( \frfont{E} \).
 We will say that \( e \) is ``probabilizable'' relative to \( X \) if there is a determined probability that \( X \) belongs to \( e \).
  This probability, determined by \( e \), is a function of \( e \), which we can represent as \( p(e) \) and call the distribution function of \( X \).
 To know the probability law of \( X \) is to know its distribution function, that is, the correspondence between the probabilizable sets \( e \) relative to \( X \) and the probabilities \( p(e) \) that \( X \) belongs to \( e \).
-If, for example, \( X \) is a random number between \( 0 \) and \( 1 \) with a so-called uniform probability law, the probabilizable sets relative to \( X \) are the measurable sets\footnote{It is the restriction, in this simple case, to measurable sets that justifies the limitation, in the general case, to ``probabilizable'' sets.} of numbers between \( 0 \) and \( 1 \), and the distribution function \( p(e) \) is the number, called the measure of \( e \), which reduces to the length of the segment when \( e \) is an interval.
+If, for example, \( X \) is a random number between \( 0 \) and \( 1 \) with a so-called uniform probability law, the probabilizable sets relative to \( X \) are the measurable sets\footnote{It is the restriction, in this simple case, to measurable sets that justifies the limitation, in the general case, to ``probabilizable'' sets.} of numbers between \( 0 \) and \( 1 \), and the distribution function \( p(e) \) is the number, called the measure of \( e \), which reduces to the length of the segment when \( e \) is a segment.
  
 
 It is clear that the function \( p(e) \) cannot be arbitrary.
@@ -179,7 +179,7 @@ In fact, to avoid other theoretical difficulties and without resulting in any pr
 
 When attempting to compute \( p(e) \), one encounters difficulties, even in the simple case where \( X \) is a number.
 Therefore, to determine the probability law, it is generally sufficient in this case to provide the values of \( p(e) \) for specific sets of numbers, namely those that are less than a given arbitrary number \( x \).
-This introduces the ``distribution function of \( X \)'': \( F(x) = \Prob{X < x} \), which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X < x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
+This introduces the ``cumulative distribution function of \( X \)'': \( F(x) = \Prob{X < x} \), which is none other than \( p(e_x) \), where \( e_x \) is the set of numbers \( X < x \)\footnote{Here, as in all our publications, we represent random elements with uppercase letters and certain (non-random) elements with lowercase letters.
 This avoids many confusions that arise in works neglecting this typographical distinction.}.
 
 Similarly, in the theory of random numerical functions \( X(t) \) of a certain numerical variable \( t \), the probability law is generally defined by the set of functions
@@ -190,9 +190,9 @@ Similarly, in the theory of random numerical functions \( X(t) \) of a certain n
 where \( n \), \( t_1, \dots, t_n \), and \( x_1, \dots, x_n \) are variable.
 
 However, these are practical restrictions, and the probability law of a random element cannot be considered completely determined unless \( p(e) \) is known for every probabilizable set \( e \).
-Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its distribution function \( F(x) \) implies the knowledge of its probability function \( p(e) \).
+Moreover, it is well known, for example in the case where \( X \) is a number, that the knowledge of its cumulative distribution function \( F(x) \) implies the knowledge of its distribution function \( p(e) \).
 
-We will later indicate, in an Additional Note on page 306, a very general method for extending the notion of a distribution function to random elements of any nature.
+We will later indicate, in an Additional Note on page~\pageref{sec:noteadd}, a very general method for extending the notion of a cumulative distribution function to random elements of any nature.
 }%
 
 \frchunk{%
@@ -243,7 +243,7 @@ In particular, the frequency laws of the first coefficients taken individually w
 These are lengthy and difficult operations, to which two well-known physicists, who have successfully studied periodic phenomena, have kindly agreed to contribute, each on their own side (in collaboration with the Computing Laboratory of the Henri Poincar\'{e} Institute): Messrs.
 Labrouste and Duffieux, assisted by their aides, operating respectively on two harmonic analyzers.
 
-For the threads, approximately 120 (!) coefficients \emph{each} per thread shape seemed necessary to represent them adequately, and we have 100 such shapes, corresponding to 100 throws.
+For the threads, approximately 120 coefficients(!) for \emph{each} thread shape seemed necessary to represent them adequately, and we have 100 such shapes, corresponding to 100 throws.
 For the cranial contours, whose shapes are infinitely less varied, we settled on 12 harmonics, or 25 coefficients per skull.
 
 The calculations are ongoing, but without yet being able to draw definitive conclusions, we have already raised the following problem.
@@ -254,7 +254,7 @@ If we represent by
 }%
 
 \frchunk{%
-le développement en série de Fourier de l'équation en coordonnées polaires $\rho$, $\omega$, d'un contour crânien, on pourrait assez naturellement être conduit à supposer comme premier cas simple que chaque coefficient $a_k$ ou $b_k$ obéit à la loi de Laplace et que les coefficients $a_0, a_1, b_1, a_2, b_2, \dots$, sont indépendants\footnote{Nous appliquons ici, dans un cas particulier, l'idée de définir la loi de probabilité d'un élément aléatoire par celle d'une suite de nombres définissant cet élément, idée précisée dans la Note additionnelle de la page~306.}.
+le développement en série de Fourier de l'équation en coordonnées polaires $\rho$, $\omega$, d'un contour crânien, on pourrait assez naturellement être conduit à supposer comme premier cas simple que chaque coefficient $a_k$ ou $b_k$ obéit à la loi de Laplace et que les coefficients $a_0, a_1, b_1, a_2, b_2, \dots$, sont indépendants\footnote{Nous appliquons ici, dans un cas particulier, l'idée de définir la loi de probabilité d'un élément aléatoire par celle d'une suite de nombres définissant cet élément, idée précisée dans la Note additionnelle de la page~\pageref{sec:fr:noteadd}.}.
 
 Les premiers calculs faits semblent révéler que \textit{les coefficients, s'ils ne sont pas indépendants}, ont au moins une dépendance assez lâche et qu'ils suivent, quoique assez grossièrement, \textit{la loi de Laplace}.
 
@@ -265,7 +265,7 @@ C'est pourquoi, nous ne considérons leur étude statistique que comme pouvant s
 On pourra sans doute assez vite aborder l'étude statistique des surfaces aléatoires, puis plus tard celle d'éléments aléatoires de natures plus complexes.
 }%
 \enchunk{%
-the Fourier series expansion of the equation in polar coordinates \( \rho, \omega \) of a cranial contour, one might naturally be led to assume, as a first simple case, that each coefficient \( a_k \) or \( b_k \) follows the Laplace law and that the coefficients \( a_0, a_1, b_1, a_2, b_2, \dots \) are independent\footnote{Here, in a specific case, we apply the idea of defining the probability law of a random element by that of a sequence of numbers defining this element, an idea detailed in the Additional Note on page 306.}.
+the Fourier series expansion of the equation in polar coordinates \( \rho, \omega \) of a cranial contour, one might naturally be led to assume, as a first simple case, that each coefficient \( a_k \) or \( b_k \) follows the Laplace law and that the coefficients \( a_0, a_1, b_1, a_2, b_2, \dots \) are independent\footnote{Here, in a specific case, we apply the idea of defining the probability law of a random element by that of a sequence of numbers defining this element, an idea detailed in the Additional Note on page~\pageref{sec:noteadd}.}.
 
 The initial calculations seem to reveal that \emph{the coefficients, if not independent}, at least exhibit a fairly loose dependence and that they follow, albeit roughly, \emph{the Laplace law}.
 
@@ -283,21 +283,21 @@ It will likely be possible to soon begin the statistical study of random surface
 Dans un premier essai \parencite{frechet44} de généralisation de la notion de moyenne d'un nombre aléatoire, nous avons d'abord défini la moyenne d'un élément aléatoire appartenant à un ``espace abstrait \textit{vectoriel} distancié''.
 Ce dernier espace a été obtenu simultanément en 1920 par Wiener et Banach en combinant la notion d'espace abstrait vectoriel défini autrefois par Grassmann et la notion d'espace abstrait distancié que nous avons introduite beaucoup plus tard en 1904 et dont la définition sera rappelée page~\pageref{sub:metric_spaces}.
 
-En imposant à la notion de moyenne quelques conditions intuitives simples, nous avons montré que si X reste dans toute épreuve dans un même espace de Wiener-Banach, la moyenne de X peut s'exprimer au moyen d'une généralisation convenable de la notion d'intégrale.
+En imposant à la notion de moyenne quelques conditions intuitives simples, nous avons montré que si $X$ reste dans toute épreuve dans un même espace de Wiener-Banach, la moyenne de $X$ peut s'exprimer au moyen d'une généralisation convenable de la notion d'intégrale.
 Nous renverrons à ce sujet à notre Mémoire cité.
 
-Cette extension convenait bien au cas où l'élément aléatoire X est une \textit{fonction} numérique aléatoire d'un nombre certain, cas où l'on peut considérer ces fonctions comme appartenant à un espace vectoriel distancié.
+Cette extension convenait bien au cas où l'élément aléatoire $X$ est une \textit{fonction} numérique aléatoire d'un nombre certain, cas où l'on peut considérer ces fonctions comme appartenant à un espace vectoriel distancié.
 On peut, en effet, y définir la distance de diverses manières comme il sera expliqué pages~\pageref{ssub:cartesian_space}, \pageref{ssub:function_case}, et d'autre part, les fonctions jouissent de plusieurs propriétés des vecteurs~; par exemple, on sait en quoi consiste la somme de deux fonctions et le produit d'une fonction par un nombre.
 
-Mais il y a des cas où, même si une telle analogie avec les vecteurs est possible à établir, on ne voit pas bien actuellement comment la réaliser, d'une façon conforme à notre intuition des notions de somme, de produit, etc. (Voir cependant le dernier alinéa de la \textit{Note additionnelle}, p.~308.)
+Mais il y a des cas où, même si une telle analogie avec les vecteurs est possible à établir, on ne voit pas bien actuellement comment la réaliser, d'une façon conforme à notre intuition des notions de somme, de produit, etc. (Voir cependant le dernier alinéa de la \textit{Note additionnelle}, p.~\pageref{par:noteadd:lastalinea}.)
 
 C'est pourquoi, dans le même Mémoire (à la page~512) nous avions indiqué brièvement une autre extension de la notion de moyenne, s'appliquant cette fois à un espace distancié qui \textit{ne serait pas} supposé vectoriel.
-Toutefois, en appliquant notre définition au cas particulier où l'élément aléatoire X est un nombre, notre définition ne couvrait que le cas où la dispersion de X est finie.
-Bien que ce soit le seul cas se présentant en statistique numérique, il n'en est pas de même en statistique théorique et il restait à étendre notre définition au cas d'un élément abstrait X de façon qu'elle couvre encore quand X est un nombre, le cas où l'intégrale classique
+Toutefois, en appliquant notre définition au cas particulier où l'élément aléatoire $X$ est un nombre, notre définition ne couvrait que le cas où la dispersion de $X$ est finie.
+Bien que ce soit le seul cas se présentant en statistique numérique, il n'en est pas de même en statistique théorique et il restait à étendre notre définition au cas d'un élément abstrait $X$ de façon qu'elle couvre encore quand $X$ est un nombre, le cas où l'intégrale classique
 \[
     \E{X} = \int_{-\infty}^{+\infty} x \, dF(x)
 \]
-est absolument convergente (que la dispersion de X soit finie ou non).
+est absolument convergente (que la dispersion de $X$ soit finie ou non).
 C'est ce que nous ferons plus loin, pages~\pageref{sub:second_definition}, \pageref{sub:another_form_second_def}, \pageref{sub:auxiliary_definition}, après avoir rappelé page~\pageref{sub:first_definition}, la définition convenant au cas d'une dispersion finie.
 
 Puisque, par le même procédé, on peut généraliser la notion de valeur équiprobable, nous commencerons par celle-ci qui donne lieu à des écritures plus simples et nous étendrons ensuite les définitions obtenues à des valeurs typiques plus générales.
@@ -307,24 +307,24 @@ Indiquons d'abord l'idée à la base de ces extensions.
 \subsection*{Return to theory: Averages}%
 \label{sub:theoryaverages}
 
-In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a ``metric abstract vector space'' \parencite{frechet44}.
+In an initial attempt \parencite{frechet44} to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a ``metric abstract vector space''.
 This latter space was simultaneously obtained in 1920 by Wiener and Banach by combining the notion of an abstract vector space, defined earlier by Grassmann, and the notion of a metric abstract space, which we introduced much later in 1904 and whose definition will be recalled on page \pageref{sub:metric_spaces}.
 
-By imposing a few simple intuitive conditions on the notion of average, we have shown \parencite{frechet44} that if \( X \) remains, in every trial, within the same Wiener-Banach space, the average of \( X \) can be expressed using a suitable generalization of the notion of an integral.
-We refer to this matter in our cited memoir \parencite{frechet44}.
+By imposing a few simple intuitive conditions on the notion of average, we have shown that if \( X \) remains, in every trial, within the same Wiener-Banach space, the average of \( X \) can be expressed using a suitable generalization of the notion of an integral.
+We refer to this matter in our cited memoir.
 
 This extension was well-suited to the case where the random element \( X \) is a random numerical \emph{function} of a certain number---a case where these functions can be considered as belonging to a metric vector space.
 Indeed, the distance can be defined in various ways, as will be explained on pages~\pageref{ssub:cartesian_space} and~\pageref{ssub:function_case}, and, moreover, functions possess several properties of vectors; for example, it is known what the sum of two functions and the product of a function by a number consist of.
 
 However, there are cases where, even if such an analogy with vectors can be established, it is not currently clear how to realize it in a way consistent with our intuition of the notions of sum, product, etc.
-(See, however, the last paragraph of the Additional Note, p. 308.)
+(See, however, the last paragraph of the Additional Note, p.~\pageref{par:noteadd:lastalinea_en}.)
 
 This is why, in the same memoir (on page 512), we briefly indicated another extension of the notion of average, this time applicable to a metric space that is not assumed to be vectorial.
 However, when applying our definition to the specific case where the random element \( X \) is a number, our definition only covered the case where the dispersion of \( X \) is finite.
 Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element \( X \) so that it would still cover, when \( X \) is a number, the case where the classical integral  \[ \E{X} = \int_{-\infty}^{+\infty} x \, dF(x) \]  is absolutely convergent (whether the dispersion of \( X \) is finite or not).
 This is what we will do later, on pages~\pageref{sub:second_definition}, \pageref{sub:another_form_second_def}, and~\pageref{sub:auxiliary_definition}, after recalling on page~\pageref{sub:first_definition} the definition suitable for the case of finite dispersion.
 
-Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler formulations, and then extend the obtained definitions to more general typical values.
+Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler expressions, and then extend the obtained definitions to more general typical values.
 Let us first outline the idea underlying these extensions.
 }%
 
@@ -349,10 +349,10 @@ Une définition beaucoup moins naturelle et conduisant à des calculs numérique
 
 On sait qu'alors cet écart atteint son minimum quand $a$ est égal à la moyenne arithmétique des $y$.
 
-En correspondance avec ces définitions statistiques, quand on passe au calcul des probabilités, toute valeur certaine $\eqipos{X}$ telle que l'écart moyen, $\E{|X - a|}$, d'un nombre aléatoire X avec un nombre certain $a$ atteigne son minimum, quand $a$ varie, pour $a = \eqipos{X}$, est une valeur équiprobable de X.
-De même toute valeur certaine $\typpos{X}$ telle que l'écart quadratique moyen $\sqrt{\E{(X - a)^2}}$ du nombre aléatoire X avec le nombre certain $a$, atteigne son minimum quand $a$ varie, pour $a = \typpos{X}$ est une valeur moyenne de X.
+En correspondance avec ces définitions statistiques, quand on passe au calcul des probabilités, toute valeur certaine $\eqipos{X}$ telle que l'écart moyen, $\E{|X - a|}$, d'un nombre aléatoire $X$ avec un nombre certain $a$ atteigne son minimum, quand $a$ varie, pour $a = \eqipos{X}$, est une valeur équiprobable de $X$.
+De même toute valeur certaine $\typpos{X}$ telle que l'écart quadratique moyen $\sqrt{\E{(X - a)^2}}$ du nombre aléatoire $X$ avec le nombre certain $a$, atteigne son minimum quand $a$ varie, pour $a = \typpos{X}$ est une valeur moyenne de $X$.
 
-On observe que $\E{|X - a|}$, (l'écart moyen de X avec $a$) est la moyenne de l'écart aléatoire de X avec $a$.
+On observe que $\E{|X - a|}$, (l'écart moyen de $X$ avec $a$) est la moyenne de l'écart aléatoire de $X$ avec $a$.
 On est donc conduit naturellement, \textit{quand on est accoutumé} à l'idée d'un espace abstrait \textit{où un écart est défini}, à généraliser la définition de la valeur équiprobable de la manière suivante.
 }%
 \enchunk{%
@@ -387,15 +387,15 @@ One is therefore naturally led, \emph{when accustomed} to the idea of an abstrac
 \frchunk{%
 \subsection*{Définition de l'écart dans un espace abstrait}
 
-Supposons que X et $a$ soient des éléments (l'un aléatoire, l'autre certain) pris dans un ensemble $\frfont{E}$ d'éléments \textit{de nature quelconque} où un écart est défini.
+Supposons que $X$ et $a$ soient des éléments (l'un aléatoire, l'autre certain) pris dans un ensemble $\frfont{E}$ d'éléments \textit{de nature quelconque} où un écart est défini.
 C'est-à-dire, supposons qu'à tout couple d'éléments $a$, $b$ de $\frfont{E}$ soit associé un nombre $\dist{a}{b} = \dist{b}{a} \geq 0$, appelé écart de $a$ et de $b$ et tel que $\dist{a}{b}$ ne soit nul que si $a$ et $b$ ne sont pas distincts et réciproquement.
-Alors $\E{\dist{X}{a}}$ est une sorte d'écart moyen de X et de $a$.
+Alors $\E{\dist{X}{a}}$ est une sorte d'écart moyen de $X$ et de $a$.
 Si $\E{\dist{X}{a}}$ est fini pour au moins un élément certain $a$, $\E{\dist{X}{a}}$ a une borne inférieure finie $m \geq 0$, quand $a$ varie sur $\frfont{E}$.
-Si, en outre, il existe un élément $c$ de $\frfont{E}$ pour lequel l'écart moyen $\E{\dist{X}{a}}$ atteint son minimum, cet élément $c$ pourra être considéré comme une position typique de X.
+Si, en outre, il existe un élément $c$ de $\frfont{E}$ pour lequel l'écart moyen $\E{\dist{X}{a}}$ atteint son minimum, cet élément $c$ pourra être considéré comme une position typique de $X$.
 
-Par analogie avec le cas où X est un nombre, on pourrait aussi substituer dans ce qui précède à l'écart moyen $\mu$ de X et de $a$, leur écart quadratique moyen $\sigma_a = \sqrt{\E{\dist{X}{a}^2}}$ qui constitue aussi une sorte d'indice de dissemblance entre $a$ et X.
+Par analogie avec le cas où $X$ est un nombre, on pourrait aussi substituer dans ce qui précède à l'écart moyen $\mu$ de $X$ et de $a$, leur écart quadratique moyen $\sigma_a = \sqrt{\E{\dist{X}{a}^2}}$ qui constitue aussi une sorte d'indice de dissemblance entre $a$ et $X$.
 
-Si le minimum de $\sigma_a$ quand $a$ varie est atteint pour une position $d$ de $a$, on pourra aussi considérer $d$ comme une position typique de $a$.
+Si le minimum de $\sigma_a$ quand $a$ varie est atteint pour une position $d$ de $a$, on pourra aussi considérer $d$ comme une position typique de $X$\footnote{Le texte original de Fréchet porte ``une position typique de $a$''~; il s'agit manifestement d'une coquille, $d$ étant une position typique de l'élément aléatoire $X$, comme dans la phrase précédente relative à $c$.}.
 
 Mais observons que si $\dist{a}{b}$ est un écart, $\dist{a}{b}^2$ en est aussi un, étant symétrique, $\geq 0$ et nul seulement si $b \equiv a$.
 Si l'on applique la première définition en remplaçant $\dist{a}{b}$ par $\dist{a}{b}^2$, et $\dist{X}{a}$ par $\dist{X}{a}^2$, on aura à chercher le minimum de $\E{\dist{X}{a}^2}$ au titre de la première définition.
@@ -414,7 +414,7 @@ If, moreover, there exists an element \( c \) of \( \frfont{E} \) for which the 
 
 By analogy with the case where \( X \) is a number, one could also substitute, in the above, the mean square deviation \(\sigma_a = \sqrt{\E{\dist{X}{a}^2}} \) for the mean deviation of \( X \) and \( a \), as it also constitutes a kind of index of dissimilarity between \( a \) and \( X \).
 
-If the minimum of \( \sigma_a \) as \( a \) varies is attained for a position \( d \) of \( a \), then \( d \) can also be considered a typical position of \( X \).
+If the minimum of \( \sigma_a \) as \( a \) varies is attained for a position \( d \) of \( a \), then \( d \) can also be considered a typical position of \( X \)\footnote{Fréchet's original text reads ``a typical position of $a$''; this is evidently a misprint, since $d$ is a typical position of the random element $X$, as in the preceding sentence concerning $c$.}.
 
 But observe that if \( \dist{a}{b} \) is a deviation, \( \dist{a}{b}^2 \) is also one, being symmetric, \( \geq 0 \), and zero only if \( b = a \).
 If we apply the first definition by replacing \( \dist{a}{b} \) with \( \dist{a}{b}^2 \) and \( \dist{X}{a} \) with \( \dist{X}{a}^2 \), we will have to seek the minimum of \( \E{\dist{X}{a}^2} \) under the first definition.
@@ -435,22 +435,22 @@ Alors, il n'y a aucune raison pour qu'on ait nécessairement aussi
 \]
 de sorte que le carré d'une distance ne peut généralement pas être considéré lui-même comme une distance.
 
-Quand à tout couple d'éléments $a$, $b$ d'un ensemble E, on peut associer une distance entendue au sens précédent, on dira que ces éléments appartiennent à un \textit{espace distancié} $\frfont{D}$.
+Quand à tout couple d'éléments $a$, $b$ d'un ensemble $\frfont{E}$, on peut associer une distance entendue au sens précédent, on dira que ces éléments appartiennent à un \textit{espace distancié} $\frfont{D}$.
 
-Dans la suite, nous supposerons toujours que les éléments aléatoires X, Y, \dots, déterminés simultanément par une même épreuve, sont définis sur la même catégorie d'épreuves et que ces éléments peuvent être considérés comme des points abstraits appartenant à un même espace distancié $\frfont{D}$.
+Dans la suite, nous supposerons toujours que les éléments aléatoires $X$, $Y$, \dots, déterminés simultanément par une même épreuve, sont définis sur la même catégorie d'épreuves et que ces éléments peuvent être considérés comme des points abstraits appartenant à un même espace distancié $\frfont{D}$.
 
-Dès lors, si nous pouvons continuer à dire, quand $\dist{a}{b}$ est un écart que si $\E{\dist{X}{a}}$ atteint son minimum en un élément certain $a = c$ de $\frfont{E}$, $c$ est une position typique de X, c'est seulement \textit{quand la notation $\dist{a}{b}$ représente une distance}, dans un espace distancié $\frfont{D}$ que nous dirons~:
+Dès lors, si nous pouvons continuer à dire, quand $\dist{a}{b}$ est un écart que si $\E{\dist{X}{a}}$ atteint son minimum en un élément certain $a = c$ de $\frfont{E}$, $c$ est une position typique de $X$, c'est seulement \textit{quand la notation $\dist{a}{b}$ représente une distance}, dans un espace distancié $\frfont{D}$ que nous dirons~:
 
 \begin{enumerate}[label=\textnormal{\Roman*.}]
-    \item S'il existe un élément certain $\eqipos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}}$ atteigne pour $a \equiv \eqipos{X}$ un minimum fini, $\eqipos{X}$ est une position équiprobable de X.
-    \item S'il existe un élément certain $\typpos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}^2}$ atteigne pour $a \equiv \typpos{X}$ un minimum fini, $\typpos{X}$ est une position moyenne de X.
+    \item S'il existe un élément certain $\eqipos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}}$ atteigne pour $a \equiv \eqipos{X}$ un minimum fini, $\eqipos{X}$ est une position équiprobable de $X$.
+    \item S'il existe un élément certain $\typpos{X}$ de $\frfont{D}$ tel que $\E{\dist{X}{a}^2}$ atteigne pour $a \equiv \typpos{X}$ un minimum fini, $\typpos{X}$ est une position moyenne de $X$.
 \end{enumerate}
 
-Rien n'indique dans ces définitions que s'il existe une position moyenne, il n'en existe qu'une seule, bien qu'il en soit ainsi quand X est un nombre aléatoire.
+Rien n'indique dans ces définitions que s'il existe une position moyenne, il n'en existe qu'une seule, bien qu'il en soit ainsi quand $X$ est un nombre aléatoire.
 Cela ne doit pas nous surprendre puisque, même dans ce cas simple, la définition analogue d'une valeur équiprobable peut, comme on sait, nous donner une infinité de valeurs équiprobables prises arbitrairement dans un segment probable.
 
 D'autre part, si $\E{\dist{X}{a}}$ et $\E{\dist{X}{a}^2}$ sont finis, chacun pour au moins une position de l'élément certain $a$ de $\frfont{D}$, leurs bornes inférieures sont finies mais ne sont pas nécessairement atteintes.
-C'est ce qu'on verrait en prenant par exemple pour X un élément appartenant à l'espace distancié $\frfont{D}$ constitué par les nombres réels entre $-1$ et $+1$, \textit{sauf} zéro, en prenant $|a - b|$ pour distance $\dist{a}{b}$ et en supposant la loi de probabilité uniforme.
+C'est ce qu'on verrait en prenant par exemple pour $X$ un élément appartenant à l'espace distancié $\frfont{D}$ constitué par les nombres réels entre $-1$ et $+1$, \textit{sauf} zéro, en prenant $|a - b|$ pour distance $\dist{a}{b}$ et en supposant la loi de probabilité uniforme.
 Alors
 }%
 \enchunk{%
@@ -508,9 +508,9 @@ Then
 \frchunk{%
 \subsection*{Dispersion}
 
-Cependant on pourra toujours caractériser la \textit{dispersion} de X au moyen de ces bornes inférieures.
+Cependant on pourra toujours caractériser la \textit{dispersion} de $X$ au moyen de ces bornes inférieures.
 
-Nous appellerons écart moyen de X, la borne inférieure $\mu$ de $\E{\dist{X}{a}}$ quand $a$ varie sur $\frfont{D}$ et écart quadratique moyen de X, la borne inférieure $\sigma$ de $\sqrt{\E{\dist{X}{a}^2}}$ quand $a$ varie sur $\frfont{D}$.
+Nous appellerons écart moyen de $X$, la borne inférieure $\mu$ de $\E{\dist{X}{a}}$ quand $a$ varie sur $\frfont{D}$ et écart quadratique moyen de $X$, la borne inférieure $\sigma$ de $\sqrt{\E{\dist{X}{a}^2}}$ quand $a$ varie sur $\frfont{D}$.
 D'après l'inégalité de Schwarz, on a
 \[
     \mu^2 \leq [\E{\dist{X}{a}}]^2 \leq \E{\dist{X}{a}^2}
@@ -587,12 +587,12 @@ facile à établir à partir de l'inégalité
 \]
 permet de conclure que si $\E{\dist{X}{a}^k}$ est (pour $k \geq 1$) fini pour au moins une position $b$ de $a$, dans $\frfont{D}$, cette quantité est finie pour tout élément certain $a$ de $\frfont{D}$.
 
-Nous dirons alors que X est \textit{borné en moyenne d'ordre $k$}.
+Nous dirons alors que $X$ est \textit{borné en moyenne d'ordre $k$}.
 
-Dans le cas où X est un nombre aléatoire, on appelle écart moyen de X avec $a$ la quantité $\E{|X - a|}$ et écart quadratique moyen de X avec $a$ la quantité $\sqrt{\E{[X - a]^2}}$.
-On peut maintenant appeler plus généralement \textit{écart moyen d'ordre $k$} d'un élément aléatoire X choisi au hasard dans un espace distancié $\frfont{D}$ avec un élément certain $a$ de $\frfont{D}$, la quantité $\sqrt[k]{\E{\dist{X}{a}^k}}$.
+Dans le cas où $X$ est un nombre aléatoire, on appelle écart moyen de $X$ avec $a$ la quantité $\E{|X - a|}$ et écart quadratique moyen de $X$ avec $a$ la quantité $\sqrt{\E{[X - a]^2}}$.
+On peut maintenant appeler plus généralement \textit{écart moyen d'ordre $k$} d'un élément aléatoire $X$ choisi au hasard dans un espace distancié $\frfont{D}$ avec un élément certain $a$ de $\frfont{D}$, la quantité $\sqrt[k]{\E{\dist{X}{a}^k}}$.
 
-Nous pourrons appeler dispersion d'ordre $k$ ou \textit{écart moyen d'ordre $k$} d'un élément aléatoire X borné en moyenne d'ordre $k$, la borne inférieure (nécessairement finie et $\geq 0$) de l'écart moyen d'ordre $k$ de X avec un élément certain $a$, quand $a$ varie sur $\frfont{D}$.
+Nous pourrons appeler dispersion d'ordre $k$ ou \textit{écart moyen d'ordre $k$} d'un élément aléatoire $X$ borné en moyenne d'ordre $k$, la borne inférieure (nécessairement finie et $\geq 0$) de l'écart moyen d'ordre $k$ de $X$ avec un élément certain $a$, quand $a$ varie sur $\frfont{D}$.
 }%
 \enchunk{%
 \subsection*{Order}%
@@ -600,7 +600,7 @@ Nous pourrons appeler dispersion d'ordre $k$ ou \textit{écart moyen d'ordre $k$
 
 More generally, the inequality  
 \begin{equation*}
-    \dist{X}{a}^k \leq 2^{k-1} \bigl( \dist{X}{b}^k + \dist{b}{a}^k \bigr) \quad \text{for } k \geq 1, \tag{5}\label{eqn:kerrorbounds}
+    \dist{X}{a}^k \leq 2^{k-1} \bigl[ \dist{X}{b}^k + \dist{b}{a}^k \bigr] \quad \text{for } k \geq 1, \tag{5}\label{eqn:kerrorbounds}
 \end{equation*}
 easily established from the inequality  
 \[
@@ -644,7 +644,7 @@ d'où
 en vertu de l'inégalité de Schwarz.
 Par conséquent
 \begin{equation*}
-    \sqrt{\E{\dist{X}{Y}^2}} \leq \sqrt{\E{\dist{X}{Z}^2}} + \sqrt{\E{\dist{Z}{Y}^2}}. \tag{8}\label{eqn:fr:rvrootsquaremeandistineq}
+    \sqrt{\E{\dist{X}{Y}^2}} \leq \sqrt{\E{\dist{X}{Z}^2}} + \sqrt{\E{\dist{Y}{Z}^2}}. \tag{8}\label{eqn:fr:rvrootsquaremeandistineq}
 \end{equation*}
 
 Ainsi, on a établi la relation
@@ -688,7 +688,7 @@ Mais cette inégalité est moins forte que~\eqref{eqn:fr:rvrootsquaremeandistine
     \E{T^{2r}} \leq \sqrt{\E{T^{4r}}}, \quad \E{W^{2r}} \leq \sqrt{\E{W^{4r}}}.\footnote{Le texte original de Fréchet porte $\sqrt{\E{W^{2r}}}$ au second membre~; il s'agit manifestement d'une coquille, l'exposant attendu étant $4r$ par parallélisme avec le terme en $T$.}
 \]
 
-Pour démontrer l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, il suffit évidemment de démontrer que pour deux nombres aléatoires quelconques V, W définis à la fois dans chaque épreuve, on a
+Pour démontrer l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}, il suffit évidemment de démontrer que pour deux nombres aléatoires quelconques $V$, $W$ définis à la fois dans chaque épreuve, on a
 \begin{equation*}
     \sqrt[k]{\E{|V + W|^k}} \leq \sqrt[k]{\E{|V|^k}} + \sqrt[k]{\E{|W|^k}} \quad \text{pour } k \geq 1. \tag{10}\label{eqn:fr:krootsumineqmean}
 \end{equation*}
@@ -707,7 +707,7 @@ En remplaçant dans~\eqref{eqn:fr:holderstart}, $x$ par $\frac{A}{B}$, ($A \geq 
 \end{equation*}
 qui reste vrai pour $B = 0$.
 
-Soient alors deux nombres aléatoires Y et Z toujours $\geq 0$ et tels que
+Soient alors deux nombres aléatoires $Y$ et $Z$ toujours $\geq 0$ et tels que
 \[
     \mu = \sqrt[k]{\E{Y^k}} \quad \text{et} \quad \nu = \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}
 \]
@@ -744,18 +744,19 @@ d'où, en divisant par le facteur commun du second membre\footnote{Si ce facteur
 Elle est d'ailleurs évidente pour $k = 1$.
 
 \begin{fremarques}
-I. L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
+\begin{enumerate}[label=\Roman*.]
+\item L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
 \[
     \E{|VW|} \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[h]{\E{|W|^h}},
 \]
 en posant $\frac{1}{k} + \frac{1}{h} = 1$, avec $k > 1$.
 
-Quand V, W sont des nombres aléatoires prenant respectivement avec des probabilités égales les valeurs $a_1, \dots, a_n$~; $b_1, \dots, b_n$, cette inégalité se réduit à celle de Hölder~:
+Quand $V$, $W$ sont des nombres aléatoires prenant respectivement avec des probabilités égales les valeurs $a_1, \dots, a_n$~; $b_1, \dots, b_n$, cette inégalité se réduit à celle de Hölder~:
 \[
     \left|\sum_{r=1}^n a_r b_r\right| \leq \sqrt[k]{\sum_{r=1}^n |a_r|^k} \cdot \sqrt[h]{\sum_{r=1}^n |b_r|^h}.
 \]
 
-II. Dans ce qui suit, nous avons démontré un certain nombre de propriétés relatives à \textit{l'ordre $k$} en supposant implicitement $k \geq 1$ et faisant usage de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
+\item Dans ce qui suit, nous avons démontré un certain nombre de propriétés relatives à \textit{l'ordre $k$} en supposant implicitement $k \geq 1$ et faisant usage de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
 Beaucoup de ces propriétés pourraient être étendues au cas où $0 < k < 1$ en utilisant une formule à laquelle nous n'avons pensé qu'après envoi de notre manuscrit, à savoir
 \begin{equation*}
     \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k} \quad \text{pour } 0 < k \leq 1. \tag{9\,\textit{bis}}\label{eqn:fr:momentineqsmallk}
@@ -765,6 +766,7 @@ Cette dernière relation se déduit immédiatement de l'inégalité facile à pr
     |a + b|^k \leq |a|^k + |b|^k \quad \text{pour } 0 < k \leq 1,
 \]
 quels que soient les nombres $a$ et $b$.
+\end{enumerate}
 \end{fremarques}
 }%
 \enchunk{%
@@ -801,7 +803,7 @@ Consequently,
 Thus, we have established the relation
 \begin{equation*}
     \sqrt[k]{\E{\dist{X}{Y}^k}} \leq \sqrt[k]{\E{\dist{X}{Z}^k}} +
-    \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{9}\label{eqn:rvrootsquaremeandistineqgeneralk}
+    \sqrt[k]{\E{\dist{Z}{Y}^k}}, \tag{9}\label{eqn:rvrootsquaremeandistineqgeneralk}
 \end{equation*}
 for \( k = 1, 2 \).
 However, \emph{this inequality holds} for other values of \( k \geq 1 \), as we will now see.
@@ -916,7 +918,8 @@ whence, dividing by the common factor of the right-hand side,\footnote{If this c
 It is moreover obvious for \( k = 1 \).
 
 \begin{enremarks}
-I. Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
+\begin{enumerate}[label=\Roman*.]
+\item Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
 \[
     \E{|VW|} \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
     \sqrt[h]{\E{\left|W\right|^h}},
@@ -928,7 +931,7 @@ When \( V \) and \( W \) are random numbers taking, with equal probabilities, th
     \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \cdot
     \sqrt[h]{\sum_{r=1}^{n} \left|b_r\right|^h}.
 \]
-II. In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
+\item In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
 Many of these properties could be extended to the case \( 0 < k < 1 \) using a formula we thought of only after sending our manuscript, namely:
 \begin{equation*}
     \E{\dist{X}{Y}^k} \leq \E{\dist{X}{Z}^k} + \E{\dist{Z}{Y}^k}
@@ -940,5 +943,6 @@ This relation follows immediately from the easily proved inequality
     \quad \text{for } 0 < k \leq 1,
 \]
 for any numbers \( a \) and \( b \).
+\end{enumerate}
 \end{enremarks}
 }%
