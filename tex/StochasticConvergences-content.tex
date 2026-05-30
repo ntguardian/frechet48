@@ -434,7 +434,7 @@ Considérons l'espace distancié $\Delta$ où chaque élément \textit{global} $
 Soit, en effet, une suite d'éléments aléatoires \textit{globaux} $\glob{X_n}$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \epsilon_p$ une série convergente de nombres $> 0$.
 Il existe un nombre $N_p$, tel que
 \begin{equation*}
-    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{pour } n \geq N_p \cap m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
 \end{equation*}
 
 Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
@@ -444,7 +444,7 @@ Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
 
 En vertu de l'inégalité de Boole généralisée
 \begin{multline*}
-    \Prob{H_1 \text{ et } H_2 \ldots \text{ et } H_r \ldots} \\
+    \Prob{H_1 \cap H_2 \ldots \cap H_r \ldots} \\
     \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
 \end{multline*}
 où $C(H_r)$ est l'évènement contraire à $H_r$, on aura ici
@@ -507,7 +507,7 @@ Consider the metric space $\Delta$ where each \textit{global} element $\glob{X}$
 Indeed, let $\glob{X_n}$ be a sequence of \textit{global} random elements of $\Delta$ satisfying the generalized Cauchy criterion, and let $\Sigma_p \epsilon_p$ be a convergent series of positive numbers.
 There exists a number $N_p$ such that
 \begin{equation*}
-    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{for } n \geq N_p \cap m \geq N_p. \tag{72}\label{eqn:cauchyprob}
 \end{equation*}
 
 And consequently one sees easily that for these values of $n$, $m$,
@@ -517,7 +517,7 @@ And consequently one sees easily that for these values of $n$, $m$,
 
 By virtue of the generalized Boole inequality
 \begin{multline*}
-    \Prob{H_1 \text{ and } H_2 \ldots \text{ and } H_r \ldots} \\
+    \Prob{H_1 \cap H_2 \ldots \cap H_r \ldots} \\
     \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
 \end{multline*}
 where $C(H_r)$ is the event complementary to $H_r$, we have here
@@ -590,7 +590,7 @@ On pourrait démontrer qu'elle est vraie quand les $Y_n$ sont \textit{également
 \]
 qu'à tout nombre $\omega > 0$, correspond $N$ tel que
 \[
-    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{pour } n > N \text{ et } p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{pour } n > N \cap p > N,
 \]
 ou encore que
 \begin{equation*}
@@ -689,7 +689,7 @@ pour $p > q$, d'où
 \]
 et ceci pour des $\omega$ et $\epsilon$ positifs aussi petits que l'on veut, donc
 \[
-    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \text{pour tout } A < \E{\dist{U}{V}^k}.
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \forall A < \E{\dist{U}{V}^k}.
 \]
 D'où résulte enfin~\eqref{eqn:fr:liminf}.
 Le lemme de Paul Lévy est ainsi étendu au cas plus général où, d'une part, on ne suppose pas que les $U$, $V$, $U_p$ sont des nombres, où d'autre part on ne suppose pas vérifiée par les $U_p$, la condition de Cauchy qui intervient dans son raisonnement, où enfin $k$ n'est plus supposé égal à 2 mais simplement $\geq 1$.
@@ -700,7 +700,7 @@ on aura, pour $n$ fixe,
 \]
 Or, si la condition~\eqref{eqn:fr:cauchymoyk} est vérifiée, à tout $\eta > 0$, correspond $\theta > 0$, tel que
 \[
-    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{entraîne} \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
+    \frac{1}{n} + \frac{1}{p} < \theta \quad \implies \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
 \]
 Pour $n > \frac{2}{\theta}$, cette condition sera remplie quel que soit $p > \frac{2}{\theta}$, donc finalement
 \[
@@ -725,7 +725,7 @@ One could show that it holds when the $Y_n$ are \textit{equally bounded}, but we
 \]
 that for every $\omega > 0$ there exists $N$ such that
 \[
-    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{for } n > N \text{ and } p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{for } n > N \cap p > N,
 \]
 or equivalently
 \begin{equation*}
@@ -824,7 +824,7 @@ for $p > q$, whence
 \]
 and this for $\omega$ and $\epsilon$ positive and as small as one wishes, therefore
 \[
-    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \text{for all } A < \E{\dist{U}{V}^k}.
+    \liminf_{p \to \infty} \E{\dist{U_p}{V}^k} \geq A \quad \forall A < \E{\dist{U}{V}^k}.
 \]
 From which~\eqref{eqn:liminf} finally follows.
 Paul Lévy's lemma is thus extended to the more general case where, on one hand, $U$, $V$, $U_p$ are not assumed to be numbers; on the other hand, the Cauchy condition appearing in his argument is not assumed to hold for the $U_p$; and finally, $k$ is no longer assumed equal to $2$ but simply $\geq 1$.
@@ -835,7 +835,7 @@ one has, for fixed $n$,
 \]
 Now, if condition~\eqref{eqn:cauchymoyk} holds, for every $\eta > 0$ there exists $\theta > 0$ such that
 \[
-    \frac{1}{n} + \frac{1}{p} < \theta \quad \text{implies} \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
+    \frac{1}{n} + \frac{1}{p} < \theta \quad \implies \quad \E{\dist{Y_p}{Y_n}^k} < \eta.
 \]
 For $n > \frac{2}{\theta}$, this condition is satisfied for every $p > \frac{2}{\theta}$, and thus finally
 \[
@@ -861,7 +861,7 @@ Car alors
 \]
 et pour $n > \dist{a}{b} + H$, on aura
 \[
-    \dist{a}{X} < n, \quad \text{d'où} \quad U_n\dist{a}{X} = 0
+    \dist{a}{X} < n \quad \implies \quad U_n\dist{a}{X} = 0
 \]
 et
 \[
@@ -990,7 +990,7 @@ For then
 \]
 and for $n > \dist{a}{b} + H$,
 \[
-    \dist{a}{X} < n, \quad \text{whence} \quad U_n\dist{a}{X} = 0
+    \dist{a}{X} < n \quad \implies \quad U_n\dist{a}{X} = 0
 \]
 and
 \[
@@ -1111,7 +1111,7 @@ Observons d'abord que si des événements $E_n$ sont tels que\footnote{La notati
 \end{equation*}
 (c'est-à-dire que $E_1$ a pour conséquence $E_2$, etc.), on a
 \begin{equation*}
-    \Prob{E_1 \text{ ou } E_2 \ldots \text{ ou } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:fr:limitunion}
+    \Prob{E_1 \cup E_2 \ldots \cup E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:fr:limitunion}
 \end{equation*}
 Et si l'on a
 \begin{equation*}
@@ -1119,7 +1119,7 @@ Et si l'on a
 \end{equation*}
 on a
 \begin{equation*}
-    \Prob{F_1 \text{ et } F_2 \ldots \text{ et } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:fr:limitintersect}
+    \Prob{F_1 \cap F_2 \ldots \cap F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:fr:limitintersect}
 \end{equation*}
 \end{fremarque}
 
@@ -1133,7 +1133,7 @@ Nous allons comparer $P(E)$ aux limites de $P_n(E)$ quand $n \to \infty$.
 Soit $i$ l'\textit{intérieur} de $E$, $j$ son \textit{extérieur}, c'est-à-dire soit $i$ l'ensemble des points $x$ de $E$ dont chacun est le centre d'une sphéroïde $S_x$ de rayon non nul $\epsilon_x$\footnote{Ce sphéroïde est l'ensemble des points $y$ de $\frfont{D}$ tels que $(x, y) < \epsilon_x$.} appartenant à $E$ et soit $j$ l'intérieur de l'ensemble complémentaire de $E$.
 On a
 \[
-    \Prob{X_n \in E} \geq \Prob{X \in i \text{ et } X_n \in S_X}.
+    \Prob{X_n \in E} \geq \Prob{X \in i \cap X_n \in S_X}.
 \]
 D'où, en supposant $\epsilon_x = 1$ quand $x$ n'appartient pas à $i$,
 \[
@@ -1144,7 +1144,7 @@ Or soit $\epsilon$ positif arbitraire.
 On a
 \begin{align*}
     \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
-    &\geq \Prob{\dist{X}{X_n} < \epsilon \text{ et } \epsilon_X > \epsilon} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon \cap \epsilon_X > \epsilon} \\
     &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 Il est clair que $\Prob{\epsilon_X > \epsilon}$ ne décroît pas quand $\epsilon$ décroît et, en vertu de~\eqref{eqn:fr:limitunion}, converge vers $\Prob{\epsilon_X > 0} = 1$.
@@ -1246,7 +1246,7 @@ We observe first that if events $E_n$ are such that\footnote{The notation $x \in
 \end{equation*}
 (that is, $E_1$ implies $E_2$, etc.), then
 \begin{equation*}
-    \Prob{E_1 \text{ or } E_2 \ldots \text{ or } E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:limitunion}
+    \Prob{E_1 \cup E_2 \ldots \cup E_n \ldots} = \lim_{n \to \infty} \Prob{E_n}. \tag{83}\label{eqn:limitunion}
 \end{equation*}
 And if
 \begin{equation*}
@@ -1254,7 +1254,7 @@ And if
 \end{equation*}
 then
 \begin{equation*}
-    \Prob{F_1 \text{ and } F_2 \ldots \text{ and } F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:limitintersect}
+    \Prob{F_1 \cap F_2 \ldots \cap F_n \ldots} = \lim_{n \to \infty} \Prob{F_n}. \tag{85}\label{eqn:limitintersect}
 \end{equation*}
 \end{enremark}
 
@@ -1268,7 +1268,7 @@ We shall compare $P(E)$ with the limits of $P_n(E)$ as $n \to \infty$.
 Let $i$ be the \textit{interior} of $E$ and $j$ its \textit{exterior}, that is, let $i$ be the set of points $x$ of $E$ each of which is the center of a spheroid $S_x$ of nonzero radius $\epsilon_x$\footnote{This spheroid is the set of points $y$ of $\frfont{D}$ such that $(x, y) < \epsilon_x$.} belonging to $E$, and let $j$ be the interior of the complement of $E$.
 We have
 \[
-    \Prob{X_n \in E} \geq \Prob{X \in i \text{ and } X_n \in S_X}.
+    \Prob{X_n \in E} \geq \Prob{X \in i \cap X_n \in S_X}.
 \]
 Hence, setting $\epsilon_x = 1$ when $x$ does not belong to $i$,
 \[
@@ -1279,7 +1279,7 @@ Now let $\epsilon$ be an arbitrary positive number.
 We have
 \begin{align*}
     \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
-    &\geq \Prob{\dist{X}{X_n} < \epsilon \text{ and } \epsilon_X > \epsilon} \\
+    &\geq \Prob{\dist{X}{X_n} < \epsilon \cap \epsilon_X > \epsilon} \\
     &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 It is clear that $\Prob{\epsilon_X > \epsilon}$ does not decrease as $\epsilon$ decreases and, by virtue of~\eqref{eqn:limitunion}, converges towards $\Prob{\epsilon_X > 0} = 1$.
@@ -1369,15 +1369,15 @@ This will be achieved by extending to the case of a metric space a remark and pr
 \frchunk{%
 La convergence en probabilité de $X_n$ vers $X$ est une propriété qui, en principe, fait intervenir évidemment non seulement les lois de probabilité de $X_n$ et de $X$ pris séparément, mais la loi de distribution du couple $X_n$, $X$, soit
 \[
-    p_n(E, e) = \Prob{X_n \in E \text{ et } X \in e}.
+    p_n(E, e) = \Prob{X_n \in E \cap X \in e}.
 \]
 La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E, E)$.
 
 \topic{Condition de convergence en probabilité de $X_n$ vers X}\label{sub:condition_prob_conv_to_X}
 \rcond On a, avec les notations précédentes,
 \begin{align*}
-    p_n(E, E) &\geq \Prob{X_n \in E \text{ et } X \in i} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ et } X \in i} \\
+    p_n(E, E) &\geq \Prob{X_n \in E \cap X \in i} \\
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \cap X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 Quand $X_n \to X$ en probabilité, on voit comme plus haut que, pour $\eta$ arbitraire $> 0$, il existe $q$ indépendant de $X$ et tel que
@@ -1390,7 +1390,7 @@ Donc
 \]
 Mais il est clair que
 \[
-    \Prob{X \in E} \geq \Prob{X \in E \text{ et } X_n \in E}.
+    \Prob{X \in E} \geq \Prob{X \in E \cap X_n \in E}.
 \]
 On a donc
 \[
@@ -1432,19 +1432,19 @@ L'ensemble $T$ des $\rho_s^{(r)}$ est un ensemble dénombrable de nombres qu'on 
 Dès lors, quel que soit $q$, il y a au moins un nombre $\epsilon_q$ différent de tous les nombres $\rho_k'$ et $< \frac{1}{q}$.
 Et $P(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de centre $a_r$, de rayon $\epsilon_q$.
 Ces préliminaires posés, on a évidemment
-\begin{multline*}
-    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
-    \geq \Probbig{[X \in U_1^q \text{ et } X_n \in U_1^q] \text{ ou } \ldots \\
-    \text{ou } [X \in U_r^q \text{ et } X_n \in U_r^q]}.
-\end{multline*}
+\begin{align*}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
+    \geq \Probbig{& [\{X \in U_1^q\} \cap \{X_n \in U_1^q]\} \cup \ldots \\
+                  & \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
+\end{align*}
 Posons $V_1^q = U_1^q$ et, pour $r > 1$,
 \[
     V_r^q = U_r^q - (U_1^q + \ldots + U_{r-1}^q).
 \]
-Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = [X \in V_k^q \text{ et } X_n \in V_k^q]$), on pourra écrire l'inégalité précédente sous la forme
+Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = [X \in V_k^q \cap X_n \in V_k^q]$), on pourra écrire l'inégalité précédente sous la forme
 \begin{align*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    &\geq \Prob{T_1 \text{ ou } \ldots \text{ ou } T_r} \\
+    &\geq \Prob{T_1 \cup \ldots \cup T_r} \\
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
@@ -1496,7 +1496,7 @@ Ainsi $P(f_2) = 0$ et par suite $P(h)$ est continu sur $U - U_1$.
 
 En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \textit{distancié séparable}, la condition \textit{nécessaire et suffisante} pour que $X_n \to X$ en \textit{probabilité} est que, pour tout ensemble $E$ pour lequel $P(h)$ est continu, on ait $P(E) = \lim_{n \to \infty} p_n(E, E)$, c'est-à-dire
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ et } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{\{X \in E\} \cap \{X_n \in E\}}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
 \topic{Condition de convergence en probabilité de $X_n$}\label{sub:condition_prob_conv_xn}
 Les raisonnements précédents s'adaptent facilement au cas où l'on ne considère que la suite des $X_n$ sans faire intervenir leur limite éventuelle $X$.
@@ -1523,10 +1523,10 @@ On sait, en effet, déjà dans le cas où $X_n$ est un nombre aléatoire, qu'il 
 
 Pour notre démonstration de la réciproque, nous devrons supposer l'espace $\frfont{D}$ à la fois séparable et complet.
 
-On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \text{ et } X_m \in V_k^q]$),
+On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \cap X_m \in V_k^q]$),
 \begin{align*}
     \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
-    &\geq \Prob{S_1 \text{ ou } \ldots \text{ ou } S_r} \\
+    &\geq \Prob{S_1 \cup \ldots \cup S_r} \\
     &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
 \end{align*}
 
@@ -1549,7 +1549,7 @@ pour tout $\omega > 0$.
 
 La condition de Slutsky étant satisfaite, il en résulte que $X_n$ converge en probabilité vers un élément aléatoire $X$.
 
-Ainsi, nous avons démontré que: \emph{si un élément aléatoire $X_n$ est choisi au hasard dans un espace $\frfont{D}$ distancié, séparable et métriquement complet et si chaque épreuve détermine simultanément $X_1, X_2, \ldots$, la condition nécessaire et suffisante pour que $X_n$ converge en probabilité est qu'il existe une fonction d'ensembles $E$ d'éléments de $\frfont{D}$, soit $\Pi(E)$ qui soit $\geq 0$, additive au sens complet et pour laquelle $\Pi(\frfont{D}) = 1$ et telle que} $\Prob{X_n \in E \text{ et } X_m \in E}$ \emph{converge vers $\Pi(E)$ quand $\frac{1}{n} + \frac{1}{m} \to 0$ pourvu que $\Pi(h)$ soit continu pour $h = E$}\footnote{On suppose que $\Pi(E)$ est définie sur une famille (additive au sens complet) d'ensembles probabilisables pour tous les $X_n$ et comprenant les sphéroïdes.}.
+Ainsi, nous avons démontré que: \emph{si un élément aléatoire $X_n$ est choisi au hasard dans un espace $\frfont{D}$ distancié, séparable et métriquement complet et si chaque épreuve détermine simultanément $X_1, X_2, \ldots$, la condition nécessaire et suffisante pour que $X_n$ converge en probabilité est qu'il existe une fonction d'ensembles $E$ d'éléments de $\frfont{D}$, soit $\Pi(E)$ qui soit $\geq 0$, additive au sens complet et pour laquelle $\Pi(\frfont{D}) = 1$ et telle que} $\Prob{\{X_n \in E\} \cap \{X_m \in E\}}$ \emph{converge vers $\Pi(E)$ quand $\frac{1}{n} + \frac{1}{m} \to 0$ pourvu que $\Pi(h)$ soit continu pour $h = E$}\footnote{On suppose que $\Pi(E)$ est définie sur une famille (additive au sens complet) d'ensembles probabilisables pour tous les $X_n$ et comprenant les sphéroïdes.}.
 
 On sait qu'alors, d'après la proposition directe, $\Prob{X_n \in E, X_m \in E}$ tend vers la fonction de distribution $P(E)$ de $X$ (limite en probabilité de $X_n$), si $P(h)$ est continu pour $h = E$.
 Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble $E$ tel que $P(h)$ et $\Pi(h)$ soient continus pour $h = E$ et aussi qu'on peut prendre $P(E)$ pour $\Pi(E)$.
@@ -1557,7 +1557,7 @@ Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble $E$ tel que $P(h)$ et $\Pi
 \enchunk{%
 Convergence in probability of $X_n$ towards $X$ is a property that in principle evidently involves not only the probability laws of $X_n$ and $X$ taken separately, but the probability law of the pair $X_n$, $X$, namely
 \[
-    p_n(E, e) = \Prob{X_n \in E \text{ and } X \in e}.
+    p_n(E, e) = \Prob{X_n \in E \cap X \in e}.
 \]
 The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 
@@ -1567,8 +1567,8 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 \topic{Condition for probability convergence of $X_n$ towards $X$}\label{sub:condition_prob_conv_to_X_en}
 \rcond We have, with the preceding notation,
 \begin{align*}
-    p_n(E, E) &\geq \Prob{X_n \in E \text{ and } X \in i} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \text{ and } X \in i} \\
+    p_n(E, E) &\geq \Prob{X_n \in E \cap X \in i} \\
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \cap X \in i} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 When $X_n \to X$ in probability, one sees as above that for arbitrary $\eta > 0$ there exists $q$ independent of $X$ such that
@@ -1581,7 +1581,7 @@ Therefore
 \]
 But it is clear that
 \[
-    \Prob{X \in E} \geq \Prob{X \in E \text{ and } X_n \in E}.
+    \Prob{X \in E} \geq \Prob{X \in E \cap X_n \in E}.
 \]
 Thus
 \[
@@ -1620,19 +1620,19 @@ The set $T$ of the $\rho_s^{(r)}$ is a countable set of numbers, which we can de
 Therefore, for every $q$, there is at least one number $\epsilon_q$ different from all the $\rho_k'$ and $< \frac{1}{q}$.
 And $P(h)$ will be continuous when taking for $h$ each of the spheroids $U_r^q$ centered at $a_r$ with radius $\epsilon_q$.
 With these preliminaries, we evidently have
-\begin{multline*}
-    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
-    \geq \Probbig{[X \in U_1^q \text{ and } X_n \in U_1^q] \text{ or } \ldots \\
-    \text{or } [X \in U_r^q \text{ and } X_n \in U_r^q]}.
-\end{multline*}
+\begin{align*}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
+    \geq \Probbig{& [\{X \in U_1^q\} \cap \{X_n \in U_1^q]\} \cup \ldots \\
+                  & \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
+\end{align*}
 Set $V_1^q = U_1^q$ and, for $r > 1$,
 \[
     V_r^q = U_r^q - (U_1^q + \ldots + U_{r-1}^q).
 \]
-The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = [X \in V_k^q \text{ and } X_n \in V_k^q]$), the preceding inequality can be written
+The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = [X \in V_k^q \cap X_n \in V_k^q]$), the preceding inequality can be written
 \begin{align*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    &\geq \Prob{T_1 \text{ or } \ldots \text{ or } T_r} \\
+    &\geq \Prob{T_1 \cup \ldots \cup T_r} \\
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
@@ -1683,7 +1683,7 @@ Thus $P(f_2) = 0$, and consequently $P(h)$ is continuous on $U - U_1$.
 
 In summary, if $X$ and $X_n$ are chosen at random in a \textit{separable metric} space, the \textit{necessary and sufficient condition} for $X_n \to X$ in \textit{probability} is that, for every set $E$ for which $P(h)$ is continuous, $P(E) = \lim_{n \to \infty} p_n(E, E)$, that is,
 \begin{equation*}
-    \Prob{X \in E} = \lim_{n \to \infty} \Prob{X \in E \text{ and } X_n \in E}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
+    \Prob{X \in E} = \lim_{n \to \infty} \Prob{\{X \in E\} \cap \{X_n \in E\}}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
 \end{equation*}
 \topic{Condition for probability convergence of $X_n$}\label{sub:condition_prob_conv_xn_en}
 The preceding arguments adapt easily to the case where one considers only the sequence $X_n$ without involving their eventual limit $X$.
@@ -1710,10 +1710,10 @@ It is already known, in the case where $X_n$ is a random number, that infinitely
 
 For our proof of the converse, we shall need to assume $\frfont{D}$ to be both separable and complete.
 
-We have, with the preceding notation (setting $S_k = [X_n \in V_k^q \text{ and } X_m \in V_k^q]$),
+We have, with the preceding notation (setting $S_k = [X_n \in V_k^q \cap X_m \in V_k^q]$),
 \begin{align*}
     \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
-    &\geq \Prob{S_1 \text{ or } \ldots \text{ or } S_r} \\
+    &\geq \Prob{S_1 \cup \ldots \cup S_r} \\
     &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
 \end{align*}
 
@@ -1736,7 +1736,7 @@ for every $\omega > 0$.
 
 Slutsky's condition being satisfied, it follows that $X_n$ converges in probability towards a random element $X$.
 
-Thus we have shown that: \emph{if a random element $X_n$ is chosen at random in a separable, metrically complete metric space $\frfont{D}$, and if each trial simultaneously determines $X_1, X_2, \ldots$, the necessary and sufficient condition for $X_n$ to converge in probability is that there exist a set function $\Pi(E)$, defined for sets $E$ of elements of $\frfont{D}$, which is $\geq 0$, additive in the complete sense, satisfies $\Pi(\frfont{D}) = 1$, and is such that} $\Prob{X_n \in E \text{ and } X_m \in E}$ \emph{converges towards $\Pi(E)$ as $\frac{1}{n} + \frac{1}{m} \to 0$, provided $\Pi(h)$ is continuous for $h = E$}\footnote{It is assumed that $\Pi(E)$ is defined on a family (additive in the complete sense) of sets probabilizable for all the $X_n$ and containing the spheroids.}.
+Thus we have shown that: \emph{if a random element $X_n$ is chosen at random in a separable, metrically complete metric space $\frfont{D}$, and if each trial simultaneously determines $X_1, X_2, \ldots$, the necessary and sufficient condition for $X_n$ to converge in probability is that there exist a set function $\Pi(E)$, defined for sets $E$ of elements of $\frfont{D}$, which is $\geq 0$, additive in the complete sense, satisfies $\Pi(\frfont{D}) = 1$, and is such that} $\Prob{\{X_n \in E\} \cap \{X_m \in E\}}$ \emph{converges towards $\Pi(E)$ as $\frac{1}{n} + \frac{1}{m} \to 0$, provided $\Pi(h)$ is continuous for $h = E$}\footnote{It is assumed that $\Pi(E)$ is defined on a family (additive in the complete sense) of sets probabilizable for all the $X_n$ and containing the spheroids.}.
 
 It is then known, by the direct proposition, that $\Prob{X_n \in E, X_m \in E}$ tends towards the distribution function $P(E)$ of $X$ (the limit in probability of $X_n$), when $P(h)$ is continuous for $h = E$.
 It follows that $P(E) = \Pi(E)$ for every set $E$ such that $P(h)$ and $\Pi(h)$ are both continuous for $h = E$, and also that one may take $P(E)$ for $\Pi(E)$.
@@ -1762,7 +1762,7 @@ Il est clair que $E_1 \subset E_2 \subset E_3 \ldots$.
 
 D'où, par~\eqref{eqn:fr:limitunion},
 \[
-    \Prob{X_n \to X} \leq \Prob{E_1 \text{ ou } E_2 \text{ ou } \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
+    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
 \]
 
 Si donc $X_n \to X$ presque certainement, on a $\lim_{n \to \infty} \Prob{E_n} = 1$ et comme
@@ -1904,7 +1904,7 @@ It is clear that $E_1 \subset E_2 \subset E_3 \ldots$.
 
 Hence, by~\eqref{eqn:limitunion},
 \[
-    \Prob{X_n \to X} \leq \Prob{E_1 \text{ or } E_2 \text{ or } \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
+    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
 \]
 
 If $X_n \to X$ almost surely, then $\lim_{n \to \infty} \Prob{E_n} = 1$ and since
@@ -2113,7 +2113,7 @@ entraîne le concours de
 lequel entraîne $\Gamma_{n,n+r}(2\epsilon_q)$.
 On a donc pour tout entier $\alpha > 0$
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \text{ ou } S_2 \text{ ou } \ldots \text{ ou } S_\alpha}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \ldots \cup S_\alpha}
 \]
 et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
@@ -2277,7 +2277,7 @@ implies the simultaneous occurrence of
 which implies $\Gamma_{n,n+r}(2\epsilon_q)$.
 Therefore, for every integer $\alpha > 0$,
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \text{ or } S_2 \text{ or } \ldots \text{ or } S_\alpha}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \ldots \cup S_\alpha}
 \]
 and since $S_1, \ldots, S_\alpha$ are mutually exclusive,
 \[
