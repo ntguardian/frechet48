@@ -117,10 +117,14 @@
 \renewcommand{\limsup}{\varlimsup}
 \renewcommand{\liminf}{\varliminf}
 
-% Variant of \Prob for multline displays: uses \bigl\{ ... \bigr\} delimiters
-% (which can be broken across multline rows, unlike \left\{ ... \right\}).
+% Variant of \Prob for multline displays: uses \bigl( ... \bigr) delimiters
+% (independent sized delimiters that can be broken across multline rows,
+% unlike \left( ... \right), which must balance within a single line).
 % Use \Probbig{...} when the argument is too wide for a single column line.
-\newcommand{\Probbig}[1]{\PP\left(#1\right)}
+% The bare \textstyle (not a {\textstyle ...} group, which would trap the \\
+% that split displays rely on) keeps large operators (\bigcap, \bigcup) inline-
+% sized, matching \Prob, whose argument is already wrapped in {\textstyle ...}.
+\newcommand{\Probbig}[1]{\PP\bigl(\textstyle #1\bigr)}
 
 \addbibresource{./references.bib}
 % \addbibresource{/home/curtis/REFERENCES.bib}    % Potential global bib file

@@ -1376,8 +1376,8 @@ La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E
 \topic{Condition de convergence en probabilité de $X_n$ vers X}\label{sub:condition_prob_conv_to_X}
 \rcond On a, avec les notations précédentes,
 \begin{align*}
-    p_n(E, E) &\geq \Prob{X_n \in E \cap X \in i} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \cap X \in i} \\
+    p_n(E, E) &\geq \Prob{\{X_n \in E\} \cap \{X \in i\}} \\
+              &\geq \Prob{\{\dist{X}{X_n} < \epsilon_X\} \cap \{X \in i\}} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 Quand $X_n \to X$ en probabilité, on voit comme plus haut que, pour $\eta$ arbitraire $> 0$, il existe $q$ indépendant de $X$ et tel que
@@ -1432,16 +1432,17 @@ L'ensemble $T$ des $\rho_s^{(r)}$ est un ensemble dénombrable de nombres qu'on 
 Dès lors, quel que soit $q$, il y a au moins un nombre $\epsilon_q$ différent de tous les nombres $\rho_k'$ et $< \frac{1}{q}$.
 Et $P(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de centre $a_r$, de rayon $\epsilon_q$.
 Ces préliminaires posés, on a évidemment
-\begin{align*}
-    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    \geq \Probbig{& [\{X \in U_1^q\} \cap \{X_n \in U_1^q]\} \cup \ldots \\
-                  & \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
-\end{align*}
+\begin{multline*}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
+    \geq \Probbig{[\{X \in U_1^q\} \cap \{X_n \in U_1^q\}] \cup \ldots \\
+    \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
+\end{multline*}
 Posons $V_1^q = U_1^q$ et, pour $r > 1$,
 \[
-    V_r^q = U_r^q - (U_1^q + \ldots + U_{r-1}^q).
+    V_r^q = U_r^q \setminus (U_1^q \cup  \cdots \cup  U_{r-1}^q).
 \]
-Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = [X \in V_k^q \cap X_n \in V_k^q]$), on pourra écrire l'inégalité précédente sous la forme
+($\setminus$ désigne la différence ensembliste.)
+Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = \{X \in V_k^q\} \cap \{X_n \in V_k^q\}$), on pourra écrire l'inégalité précédente sous la forme
 \begin{align*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq \Prob{T_1 \cup \ldots \cup T_r} \\
@@ -1452,16 +1453,16 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 \begin{align*}
     \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq P(V_1^q) + \ldots + P(V_r^q) \\
-    &= P(V_1^q + \ldots + V_r^q) \\
-    &= P(U_1^q + \ldots + U_r^q).
+    &= P(V_1^q \cup  \cdots \cup  V_r^q) \\
+    &= P(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \epsilon_q$.
-Par suite, $x$ appartient à $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
+Par suite, $x$ appartient à $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \cdots$.
 Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86)~; or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
 
 \[
-    \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
+    \lim_{r \to \infty} P(U_1^q \cup  \cdots \cup  U_r^q) = P(\frfont{D}) = 1.
 \]
 On a donc
 \begin{align*}
@@ -1484,13 +1485,13 @@ Finalement, pour tout $\omega > 0$,
 c'est-à-dire que $X_n \to X$ en probabilité.
 
 Démontrons maintenant la propriété admise chemin faisant.
-Comme $V_r^q$ peut s'obtenir en formant successivement $W_1 = U_1^q$, $W_2 = W_1 + U_2^q$, $W_3 = W_2 + U_3^q$, \ldots, d'où $V_r^q = W_r - W_{r-1}$, il suffit de prouver que si $P(h)$ est continu pour $h = U$ et $h = U_1$, il est continu pour $h = U - U_1$.
+Comme $V_r^q$ peut s'obtenir en formant successivement $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, d'où $V_r^q = W_r \setminus W_{r-1}$, il suffit de prouver que si $P(h)$ est continu pour $h = U$ et $h = U_1$, il est continu pour $h = U \setminus U_1$.
 Or, soient $f$ et $f_1$ les frontières de $U$ et $U_1$; on doit avoir $P(f) = P(f_1) = 0$.
-Mais tout point de la frontière $f_2$ de $U - U_1$ appartient à $f$ ou à $f_1$\footnote{On voit facilement que pour qu'un point $x$ appartienne à la frontière d'un ensemble $E$, il faut et il suffit que tout sphéroïde de centre $x$ contienne un élément de $E$ et un élément de $C(E)$. Dès lors, tout élément de $f_2$ est centre d'un sphéroïde contenant un élément de $U - U_1$ et un élément de $C(U - U_1)$, donc un élément commun à $U$ et $C(U_1)$ et un élément appartenant à $C(U)$ ou à $U_1$, donc il possède un élément de $U$ et un élément de $C(U)$ ou un élément de $C(U_1)$ et de $U_1$, donc il appartient à $f$ ou à $f_1$.}.
+Mais tout point de la frontière $f_2$ de $U \setminus U_1$ appartient à $f$ ou à $f_1$\footnote{On voit facilement que pour qu'un point $x$ appartienne à la frontière d'un ensemble $E$, il faut et il suffit que tout sphéroïde de centre $x$ contienne un élément de $E$ et un élément de $C(E)$. Dès lors, tout élément de $f_2$ est centre d'un sphéroïde contenant un élément de $U - U_1$ et un élément de $C(U - U_1)$, donc un élément commun à $U$ et $C(U_1)$ et un élément appartenant à $C(U)$ ou à $U_1$, donc il possède un élément de $U$ et un élément de $C(U)$ ou un élément de $C(U_1)$ et de $U_1$, donc il appartient à $f$ ou à $f_1$.}.
 On a donc
 \begin{multline*}
-    0 \leq P(f_2) \leq P(f + f_1) = P\bigl(f + [f_1 - f]\bigr) \\
-    = P(f) + P(f_1 - f) \leq P(f) + P(f_1) = 0.
+    0 \leq P(f_2) \leq P(f \cup  f_1) = P\bigl(f \cup  [f_1 \setminus f]\bigr) \\
+    = P(f) + P(f_1 \setminus f) \leq P(f) + P(f_1) = 0.
 \end{multline*}
 Ainsi $P(f_2) = 0$ et par suite $P(h)$ est continu sur $U - U_1$.
 
@@ -1523,11 +1524,11 @@ On sait, en effet, déjà dans le cas où $X_n$ est un nombre aléatoire, qu'il 
 
 Pour notre démonstration de la réciproque, nous devrons supposer l'espace $\frfont{D}$ à la fois séparable et complet.
 
-On a, avec les notations précédentes (où l'on pose $S_k = [X_n \in V_k^q \cap X_m \in V_k^q]$),
+On a, avec les notations précédentes (où l'on pose $S_k = \{X_n \in V_k^q\} \cap \{X_m \in V_k^q\}$),
 \begin{align*}
     \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
-    &\geq \Prob{S_1 \cup \ldots \cup S_r} \\
-    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
+    &\geq \Prob{S_1 \cup \cdots \cup S_r} \\
+    &= \Prob{S_1} + \cdots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
 \end{align*}
 
 Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectivement, les $V_r^q$ étant définis comme précédemment à partir des $U_r^q$, mais les $U_r^q$ étant définis à partir, non de $P(E)$, mais de la fonction $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (pour les $E$ non exceptionnels).
@@ -1535,7 +1536,7 @@ Donc, quel que soit $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
       &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} \\
-      &\geq \Pi(U_1^q + \ldots + U_r^q).
+      &\geq \Pi(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 Et comme le dernier terme tend vers $\Pi(\frfont{D}) = 1$, quand $r \to \infty$, on voit qu'on a
 \[
@@ -1567,8 +1568,8 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 \topic{Condition for probability convergence of $X_n$ towards $X$}\label{sub:condition_prob_conv_to_X_en}
 \rcond We have, with the preceding notation,
 \begin{align*}
-    p_n(E, E) &\geq \Prob{X_n \in E \cap X \in i} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X \cap X \in i} \\
+    p_n(E, E) &\geq \Prob{\{X_n \in E\} \cap \{X \in i\}} \\
+              &\geq \Prob{\{\dist{X}{X_n} < \epsilon_X\} \cap \{X \in i\}} \\
               &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
 \end{align*}
 When $X_n \to X$ in probability, one sees as above that for arbitrary $\eta > 0$ there exists $q$ independent of $X$ such that
@@ -1620,16 +1621,17 @@ The set $T$ of the $\rho_s^{(r)}$ is a countable set of numbers, which we can de
 Therefore, for every $q$, there is at least one number $\epsilon_q$ different from all the $\rho_k'$ and $< \frac{1}{q}$.
 And $P(h)$ will be continuous when taking for $h$ each of the spheroids $U_r^q$ centered at $a_r$ with radius $\epsilon_q$.
 With these preliminaries, we evidently have
-\begin{align*}
-    \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    \geq \Probbig{& [\{X \in U_1^q\} \cap \{X_n \in U_1^q]\} \cup \ldots \\
-                  & \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
-\end{align*}
+\begin{multline*}
+    \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
+    \geq \Probbig{[\{X \in U_1^q\} \cap \{X_n \in U_1^q\}] \cup \ldots \\
+    \cup [\{X \in U_r^q\} \cap \{X_n \in U_r^q\}]}.
+\end{multline*}
 Set $V_1^q = U_1^q$ and, for $r > 1$,
 \[
-    V_r^q = U_r^q - (U_1^q + \ldots + U_{r-1}^q).
+    V_r^q = U_r^q \setminus (U_1^q \cup  \cdots \cup  U_{r-1}^q).
 \]
-The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = [X \in V_k^q \cap X_n \in V_k^q]$), the preceding inequality can be written
+($\setminus$ means set difference.)
+The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = \{X \in V_k^q\} \cap \{X_n \in V_k^q\}$), the preceding inequality can be written
 \begin{align*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq \Prob{T_1 \cup \ldots \cup T_r} \\
@@ -1640,15 +1642,15 @@ If we can show that $P(h)$ is continuous for $h$ equal to any one of the $V_r^q$
 \begin{align*}
     \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
     &\geq P(V_1^q) + \ldots + P(V_r^q) \\
-    &= P(V_1^q + \ldots + V_r^q) \\
-    &= P(U_1^q + \ldots + U_r^q).
+    &= P(V_1^q \cup  \cdots \cup  V_r^q) \\
+    &= P(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 The last term tends to $1$ as $r \to \infty$.
 For every element $x$ of $\frfont{D}$, being the limit of a sequence of the $a_k$, there is at least one $a_k$ such that $(x, a_k) \leq \epsilon_q$.
-Hence $x$ belongs to $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
+Hence $x$ belongs to $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \cdots$.
 This last union is therefore none other than $\frfont{D}$; consequently, by virtue of~\eqref{eqn:limitunion},\footnote{Fréchet's original cites equation~(86); but it is the limit of an increasing sequence of events that is at issue here, which calls for equation~\eqref{eqn:limitunion}.}
 \[
-    \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
+    \lim_{r \to \infty} P(U_1^q \cup  \cdots \cup  U_r^q) = P(\frfont{D}) = 1.
 \]
 Therefore
 \begin{align*}
@@ -1671,13 +1673,13 @@ Finally, for every $\omega > 0$,
 that is, $X_n \to X$ in probability.
 
 Let us now prove the property used along the way.
-Since $V_r^q$ can be obtained by successively forming $W_1 = U_1^q$, $W_2 = W_1 + U_2^q$, $W_3 = W_2 + U_3^q$, \ldots, giving $V_r^q = W_r - W_{r-1}$, it suffices to prove that if $P(h)$ is continuous for $h = U$ and $h = U_1$, it is continuous for $h = U - U_1$.
+Since $V_r^q$ can be obtained by successively forming $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, giving $V_r^q = W_r \setminus W_{r-1}$, it suffices to prove that if $P(h)$ is continuous for $h = U$ and $h = U_1$, it is continuous for $h = U \setminus U_1$.
 Now let $f$ and $f_1$ be the boundaries of $U$ and $U_1$; one must have $P(f) = P(f_1) = 0$.
-But every point of the boundary $f_2$ of $U - U_1$ belongs to $f$ or to $f_1$\footnote{One sees easily that for a point $x$ to belong to the boundary of a set $E$, it is necessary and sufficient that every spheroid centered at $x$ contain an element of $E$ and an element of $C(E)$. Therefore every element of $f_2$ is the center of a spheroid containing an element of $U - U_1$ and an element of $C(U - U_1)$, hence an element common to $U$ and $C(U_1)$ and an element belonging to $C(U)$ or to $U_1$, hence it has an element of $U$ and an element of $C(U)$, or an element of $C(U_1)$ and one of $U_1$, hence it belongs to $f$ or to $f_1$.}.
+But every point of the boundary $f_2$ of $U \setminus U_1$ belongs to $f$ or to $f_1$\footnote{One sees easily that for a point $x$ to belong to the boundary of a set $E$, it is necessary and sufficient that every spheroid centered at $x$ contain an element of $E$ and an element of $C(E)$. Therefore every element of $f_2$ is the center of a spheroid containing an element of $U - U_1$ and an element of $C(U - U_1)$, hence an element common to $U$ and $C(U_1)$ and an element belonging to $C(U)$ or to $U_1$, hence it has an element of $U$ and an element of $C(U)$, or an element of $C(U_1)$ and one of $U_1$, hence it belongs to $f$ or to $f_1$.}.
 Therefore
 \begin{multline*}
-    0 \leq P(f_2) \leq P(f + f_1) = P\bigl(f + [f_1 - f]\bigr) \\
-    = P(f) + P(f_1 - f) \leq P(f) + P(f_1) = 0.
+    0 \leq P(f_2) \leq P(f \cup  f_1) = P\bigl(f \cup  [f_1 \setminus f]\bigr) \\
+    = P(f) + P(f_1 \setminus f) \leq P(f) + P(f_1) = 0.
 \end{multline*}
 Thus $P(f_2) = 0$, and consequently $P(h)$ is continuous on $U - U_1$.
 
@@ -1710,11 +1712,11 @@ It is already known, in the case where $X_n$ is a random number, that infinitely
 
 For our proof of the converse, we shall need to assume $\frfont{D}$ to be both separable and complete.
 
-We have, with the preceding notation (setting $S_k = [X_n \in V_k^q \cap X_m \in V_k^q]$),
+We have, with the preceding notation (setting $S_k = \{X_n \in V_k^q\} \cap \{X_m \in V_k^q\}$),
 \begin{align*}
     \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q}
-    &\geq \Prob{S_1 \cup \ldots \cup S_r} \\
-    &= \Prob{S_1} + \ldots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
+    &\geq \Prob{S_1 \cup \cdots \cup S_r} \\
+    &= \Prob{S_1} + \cdots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
 \end{align*}
 
 We assume that each of the last terms tends to $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectively, the $V_r^q$ being defined as before from the $U_r^q$, but the $U_r^q$ being defined not from $P(E)$, but from the function $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (for non-exceptional $E$).
@@ -1722,7 +1724,7 @@ Therefore, for every $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
       &\geq \liminf_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{\dist{X_n}{X_m} \leq 2\epsilon_q} \\
-      &\geq \Pi(U_1^q + \ldots + U_r^q).
+      &\geq \Pi(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 And since the last term tends to $\Pi(\frfont{D}) = 1$ as $r \to \infty$, one sees that
 \[
@@ -1755,14 +1757,14 @@ Mais auparavant, nous allons prouver ce fait, qui, intuitivement, est évident: 
 
 Car soit $\epsilon > 0$ arbitraire et $E_n$ l'événement consistant en ce que, simultanément
 \[
-    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots
+    \dist{X}{X_n} < \epsilon, ~\dist{X}{X_{n+1}} < \epsilon, ~\ldots
 \]
 
 Il est clair que $E_1 \subset E_2 \subset E_3 \ldots$.
 
 D'où, par~\eqref{eqn:fr:limitunion},
 \[
-    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
+    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \cdots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
 \]
 
 Si donc $X_n \to X$ presque certainement, on a $\lim_{n \to \infty} \Prob{E_n} = 1$ et comme
@@ -1779,7 +1781,7 @@ Et même, on peut citer des cas où $X_n \to X$ en probabilité alors que $X_n$ 
 
 \topic{Cas de l'espace cartésien}\label{sub:cartesian_case}
 Quand l'espace distancié est un espace cartésien à un nombre entier $r$ de dimensions, $X^{(n)}$ a $r$ coordonnées $X_1^{(n)}, \ldots, X_r^{(n)}$.
-Si l'on prend, comme plus haut, avec des notations évidentes $\glob{X, X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \textit{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
+Si l'on prend, comme plus haut, avec des notations évidentes $\dist{X}{X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \cdots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \textit{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
 
 Dès lors, la condition nécessaire et suffisante pour que $X^{(n)} \to X$ presque certainement est que \textit{chacune des coordonnées} de $X^{(n)}$ converge presque certainement vers la coordonnée correspondante de $X$.
 
@@ -1858,7 +1860,7 @@ Mais pour la même raison, on peut et l'on doit lui en préférer une autre quan
 A cet effet, il suffit de reprendre le raisonnement précédent en substituant aux distances $\dist{X_n}{X_q}$ les distances $\dist{X}{X_n}$.
 Appelons $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ les probabilités respectives: pour que $X_n \to X$; pour qu'il existe un entier $n$, tel que $\dist{X}{X_q} < \epsilon$ pour $q > n$; pour que ces inégalités aient lieu, $n$ étant donné, enfin pour que simultanément
 \[
-    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots, \dist{X}{X_m} < \epsilon.
+    \dist{X}{X_n} < \epsilon,~\dist{X}{X_{n+1}} < \epsilon,~\ldots,~\dist{X}{X_m} < \epsilon.
 \]
 Alors
 \begin{gather*}
@@ -1897,14 +1899,14 @@ But first, let us prove this fact, which intuitively is obvious: if $X_n \to X$ 
 
 For let $\epsilon > 0$ be arbitrary and $E_n$ the event consisting in the simultaneous occurrence of
 \[
-    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots
+    \dist{X}{X_n} < \epsilon, ~\dist{X}{X_{n+1}} < \epsilon,~ \ldots
 \]
 
 It is clear that $E_1 \subset E_2 \subset E_3 \ldots$.
 
 Hence, by~\eqref{eqn:limitunion},
 \[
-    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \ldots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
+    \Prob{X_n \to X} \leq \Prob{E_1 \cup E_2 \cup \cdots} = \lim_{n \to \infty} \Prob{E_n} \leq 1.
 \]
 
 If $X_n \to X$ almost surely, then $\lim_{n \to \infty} \Prob{E_n} = 1$ and since
@@ -1921,7 +1923,7 @@ And one can even cite cases where $X_n \to X$ in probability while $X_n$ does no
 
 \topic{The Cartesian case}\label{sub:cartesian_case_as_en}
 When the metric space is a Cartesian space of $r$ integer dimensions, $X^{(n)}$ has $r$ coordinates $X_1^{(n)}, \ldots, X_r^{(n)}$.
-If one takes, as above, with obvious notation $\glob{X, X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \ldots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \textit{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
+If one takes, as above, with obvious notation $\glob{X}{X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \cdots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \textit{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
 
 Therefore, the necessary and sufficient condition for $X^{(n)} \to X$ almost surely is that \textit{each of the coordinates} of $X^{(n)}$ converges almost surely towards the corresponding coordinate of $X$.
 
@@ -2000,7 +2002,7 @@ But for the same reason, one can and should prefer another condition when one wa
 To this end, it suffices to take up the preceding argument again, replacing the distances $\dist{X_n}{X_q}$ with the distances $\dist{X}{X_n}$.
 Let us denote by $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsilon)$ the respective probabilities: that $X_n \to X$; that there exists an integer $n$ such that $\dist{X}{X_q} < \epsilon$ for $q > n$; that these inequalities hold, $n$ being given; and finally that simultaneously
 \[
-    \dist{X}{X_n} < \epsilon, \dist{X}{X_{n+1}} < \epsilon, \ldots, \dist{X}{X_m} < \epsilon.
+    \dist{X}{X_n} < \epsilon,~\dist{X}{X_{n+1}} < \epsilon,~\ldots,~\dist{X}{X_m} < \epsilon.
 \]
 Then
 \begin{gather*}
@@ -2113,11 +2115,11 @@ entraîne le concours de
 lequel entraîne $\Gamma_{n,n+r}(2\epsilon_q)$.
 On a donc pour tout entier $\alpha > 0$
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \ldots \cup S_\alpha}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \cdots \cup S_\alpha}
 \]
 et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\epsilon_q)$~; d'après la ligne précédente, l'argument devrait être $2\epsilon_q$.}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \cdots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\epsilon_q)$~; d'après la ligne précédente, l'argument devrait être $2\epsilon_q$.}
 \]
 Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[
@@ -2128,12 +2130,12 @@ Pour $\omega > 0$ donné, il existe donc $N_k$ tel que pour $n > N_k$
 \[
     \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
 \]
-d'où, pour $n > N' = N_1 + \ldots + N_\alpha$,
+d'où, pour $n > N' = N_1 + \cdots + N_\alpha$,
 \begin{align*}
-    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \ldots + P(V_\alpha^q) - \omega \\
-    &= P(V_1^q + \ldots + V_\alpha^q) - \omega = P(U_1^q + \ldots + U_\alpha^q) - \omega.
+    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \cdots + P(V_\alpha^q) - \omega \\
+    &= P(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = P(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
 \end{align*}
-$\alpha$ étant arbitraire, prenons-le de sorte que $P(U_1^q + \ldots + U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
+$\alpha$ étant arbitraire, prenons-le de sorte que $P(U_1^q \cup  \cdots \cup  U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
 On voit qu'on a pour $r$ quelconque et $n > N$
 \[
     1 \geq \Gamma_{n,n+r}(2\epsilon_q) \geq 1 - 2\omega.
@@ -2277,11 +2279,11 @@ implies the simultaneous occurrence of
 which implies $\Gamma_{n,n+r}(2\epsilon_q)$.
 Therefore, for every integer $\alpha > 0$,
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \ldots \cup S_\alpha}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1 \cup S_2 \cup \cdots \cup S_\alpha}
 \]
 and since $S_1, \ldots, S_\alpha$ are mutually exclusive,
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Fréchet's original writes $\Gamma_{n,n+r}(\epsilon_q)$; according to the preceding line, the argument should be $2\epsilon_q$.}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \cdots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Fréchet's original writes $\Gamma_{n,n+r}(\epsilon_q)$; according to the preceding line, the argument should be $2\epsilon_q$.}
 \]
 But $P(h)$ is, as we have seen, continuous for $h = V_k^q$ and if condition~\eqref{eqn:psilimit} is satisfied,
 \[
@@ -2292,12 +2294,12 @@ For given $\omega > 0$, there therefore exists $N_k$ such that for $n > N_k$,
 \[
     \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
 \]
-whence, for $n > N' = N_1 + \ldots + N_\alpha$,
+whence, for $n > N' = N_1 + \cdots + N_\alpha$,
 \begin{align*}
-    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \ldots + P(V_\alpha^q) - \omega \\
-    &= P(V_1^q + \ldots + V_\alpha^q) - \omega = P(U_1^q + \ldots + U_\alpha^q) - \omega.
+    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \cdots + P(V_\alpha^q) - \omega \\
+    &= P(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = P(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
 \end{align*}
-$\alpha$ being arbitrary, let us choose it so that $P(U_1^q + \ldots + U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
+$\alpha$ being arbitrary, let us choose it so that $P(U_1^q \cup  \cdots \cup  U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
 One sees that for arbitrary $r$ and $n > N$,
 \[
     1 \geq \Gamma_{n,n+r}(2\epsilon_q) \geq 1 - 2\omega.
