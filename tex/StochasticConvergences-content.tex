@@ -12,7 +12,7 @@ La notion de distance de deux éléments aléatoires de nature quelconque permet
 
 Supposons que chaque épreuve d'une certaine catégorie $C$ détermine à la fois une suite d'éléments aléatoires $Y$, $Y_1$, $Y_2$, \ldots, $Y_n$, \ldots appartenant à un espace distancié $\frfont{D}$.
 Nous appellerons \textit{convergence stochastique de $Y_n$ vers $Y$} (dans l'ensemble des épreuves de $C$) tout mode de convergence qui est d'autant moins strict sur un ensemble particulier $e$ d'épreuves que la probabilité qu'une épreuve appartienne à $e$ est plus petite.
-Sous cette désignation intuitive et encore vague, on range un certain nombre de modes de convergence, de définitions très précises et déjà profondément étudiées dans le cas des nombres aléatoires~: les convergences \textit{légale}, \textit{en probabilité}, \textit{en moyenne d'ordre $k$}, (en particulier pour $k = 2$, \textit{en moyenne quadratique}) et \textit{presque certaine}.
+Sous cette désignation intuitive et encore vague, on range un certain nombre de modes de convergence, de définitions très précises et déjà profondément étudiées dans le cas des nombres aléatoires: les convergences \textit{légale}, \textit{en probabilité}, \textit{en moyenne d'ordre $k$}, (en particulier pour $k = 2$, \textit{en moyenne quadratique}) et \textit{presque certaine}.
 La notion de distance de deux éléments aléatoires \textit{globaux}, introduite page~\pageref{sub:global_elements}, permet de considérer des convergences stochastiques plus variées encore.
 Dans un espace distancié, $\Delta$, d'éléments aléatoires globaux, nous pouvons en effet dire que $Y_n$ converge stochastiquement vers $Y$ dans $\Delta$ (c'est-à-dire au sens correspondant à la définition adoptée pour la distance dans $\Delta$), si $\dist{\glob{Y_n}}{\glob{Y}}$ tend vers zéro avec $\frac{1}{n}$.
 }%
@@ -134,11 +134,11 @@ dans un espace $\frfont{B}_k$ d'éléments aléatoires bornés en moyenne d'ordr
 
 \medskip\noindent\textbf{Application.} ---
 Supposons qu'on prenne $\dist{\glob{Z}}{\glob{Y}} = \sqrt[k]{\E{\dist{Z}{Y}^k}}$.
-Si $Y$ et les $Y_n$ sont chacun borné en moyenne d'ordre $k$ et si $Y_n$ a une position typique $\gamma_n$, d'ordre $k$ alors d'après ce qui précède, quand $Y_n$ converge vers $Y$ en m.~o.~$k$ (en abrégé pour~: en moyenne d'ordre $k$) et s'il existe une suite $\sigma$ extraite des $\gamma_n$ qui soit convergente~: 1° $Y$ aura aussi au moins une position typique d'ordre $k$~; 2° la limite de $\sigma$ sera une position typique d'ordre $k$ de $Y$.
+Si $Y$ et les $Y_n$ sont chacun borné en moyenne d'ordre $k$ et si $Y_n$ a une position typique $\gamma_n$, d'ordre $k$ alors d'après ce qui précède, quand $Y_n$ converge vers $Y$ en m.~o.~$k$ (en abrégé pour: en moyenne d'ordre $k$) et s'il existe une suite $\sigma$ extraite des $\gamma_n$ qui soit convergente: 1° $Y$ aura aussi au moins une position typique d'ordre $k$; 2° la limite de $\sigma$ sera une position typique d'ordre $k$ de $Y$.
 L'intérêt de cette application concerne naturellement surtout les cas où $k = 1$ ou $2$.
 
 \medskip\noindent\textbf{Cas de l'espace cartésien.} ---
-Soient deux points $Z$, $Y$ de l'espace cartésien à $r$ dimensions~; $Z_1$, \ldots, $Z_r$~; $Y_1$, \ldots, $Y_r$ leurs coordonnées.
+Soient deux points $Z$, $Y$ de l'espace cartésien à $r$ dimensions; $Z_1$, \ldots, $Z_r$; $Y_1$, \ldots, $Y_r$ leurs coordonnées.
 En posant $U_j = (Y_j - Z_j)^2$, on a
 \[
     \dist{Z}{Y}^k = \left(\sum_j U_j\right)^{k/2} \geq U_j^{k/2},
@@ -194,7 +194,7 @@ Quand $Y_n$ et $Y$ sont choisis au hasard dans un espace distancié $\frfont{D}$
     \lim_{n \to \infty} \Prob{\dist{Y_n}{Y} > \epsilon} = 0.
 \]
 
-Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les $Y$ sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive~: la fréquence $f_n$ d'un évènement de probabilité constante $p$ au cours de $n$ épreuves, converge en probabilité vers $p$.
+Ce mode de convergence a été inventé dans le cas où les $Y_n$ et les $Y$ sont des nombres pour généraliser le théorème de Bernoulli qui, grâce à lui peut s'énoncer d'une façon plus intuitive: la fréquence $f_n$ d'un évènement de probabilité constante $p$ au cours de $n$ épreuves, converge en probabilité vers $p$.
 
 \begin{fremarque}
 Cette définition suppose que l'évènement $\dist{Y_n}{Y} > \epsilon$ a une probabilité déterminée.
@@ -224,7 +224,7 @@ Donc, en utilisant la formule de Boole (rappelée page~\pageref{eqn:fr:limitinte
     \Prob{\dist{X}{X^{(n)}} < \epsilon\sqrt{r}} \geq \Prob{\left|X_1 - X_1^{(n)}\right| < \epsilon} + \ldots \\
     + \Prob{\left|X_r - X_r^{(n)}\right| < \epsilon} - r + 1.
 \end{multline*}
-Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabilité vers $X_1, \ldots, X_r$, le dernier membre tend vers $1$, donc aussi le premier et par suite $X^{(n)}$ converge en probabilité vers $X$~; en résumé~: \textit{la condition nécessaire et suffisante} pour qu'un point aléatoire $X^{(n)}$ de l'espace euclidien converge en probabilité vers un point aléatoire $X$ est \textit{que chaque coordonnée de $X^{(n)}$ converge en probabilité} vers la coordonnée correspondante de $X$.
+Dès lors, si $X_1^{(n)}, \ldots, X_r^{(n)}$ tendent respectivement en probabilité vers $X_1, \ldots, X_r$, le dernier membre tend vers $1$, donc aussi le premier et par suite $X^{(n)}$ converge en probabilité vers $X$; en résumé: \textit{la condition nécessaire et suffisante} pour qu'un point aléatoire $X^{(n)}$ de l'espace euclidien converge en probabilité vers un point aléatoire $X$ est \textit{que chaque coordonnée de $X^{(n)}$ converge en probabilité} vers la coordonnée correspondante de $X$.
 }%
 \enchunk{%
 \topic{Convergence in probability}\label{sub:convergence_in_probability}
@@ -278,13 +278,13 @@ On prendra pour $\dist{\glob{X}}{\glob{Y}}$ la borne inférieure, quand le nombr
 \]
 
 J'avais fait observer que si cette définition atteignait le but principal, qui était d'établir la \textit{possibilité} de définir la convergence en probabilité au moyen d'une distance, néanmoins, cette définition faisait intervenir la somme de deux quantités de dimensions différentes et qu'il serait au moins plus esthétique d'éviter cette rencontre.
-Ky Fan a montré qu'on pouvait le faire en faisant intervenir au lieu d'une somme, un quotient~: pour lequel cette disparité de dimension n'a pas les mêmes inconvénients.
+Ky Fan a montré qu'on pouvait le faire en faisant intervenir au lieu d'une somme, un quotient: pour lequel cette disparité de dimension n'a pas les mêmes inconvénients.
 En étendant sa définition des nombres aléatoires aux éléments aléatoires, $\dist{\glob{X}}{\glob{Y}}$ se trouve défini comme la borne inférieure des valeurs de $\epsilon$ ($> 0$), telle que
 \[
     \frac{\Prob{\dist{X}{Y} > \epsilon}}{\epsilon} < 1.
 \]
 
-Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans le cas des nombres aléatoires)~: 1° qu'elle fournit une distance~; 2° que la condition nécessaire et suffisante pour que la distance ainsi définie de $\glob{Y_n}$ et de $\glob{Y}$ tende vers zéro est que $Y_n$ converge vers $Y$ en probabilité.
+Pour chacune de ces deux définitions, on peut démontrer (exactement comme dans le cas des nombres aléatoires): 1° qu'elle fournit une distance; 2° que la condition nécessaire et suffisante pour que la distance ainsi définie de $\glob{Y_n}$ et de $\glob{Y}$ tende vers zéro est que $Y_n$ converge vers $Y$ en probabilité.
 
 Enfin, on peut aussi étendre aux éléments aléatoires une famille de définitions (correspondant aux différentes fonctions $f$ employées) que j'avais données pour les nombres aléatoires.
 On appellera $f$-\textit{écart} de $Z$ et de $Y$, la quantité $\lambda \geq 0$ qui vérifie la relation
@@ -293,7 +293,7 @@ On appellera $f$-\textit{écart} de $Z$ et de $Y$, la quantité $\lambda \geq 0$
 \end{equation*}
 où $f(x)$ est une fonction $\geq 0$, continue, croissante, définie pour $x \geq 0$, avec $f(0) = 0$.
 
-Quand $f(x) \equiv x$, $\lambda$ est l'écart moyen de $Z$ et de $Y$~; quand $f(x) \equiv x^2$, $\lambda$ est leur écart quadratique moyen.
+Quand $f(x) \equiv x$, $\lambda$ est l'écart moyen de $Z$ et de $Y$; quand $f(x) \equiv x^2$, $\lambda$ est leur écart quadratique moyen.
 Mais il peut arriver que ces quantités soient infinies.
 Il y a, au contraire, deux cas importants où $\lambda$ est nécessairement fini, d'abord le cas où, dans toute épreuve, $\dist{Z}{Y}$ est fini, ce qui a lieu en particulier quand il existe au moins un point certain $c$ tel que les écarts $\dist{c}{Z}$ et $\dist{c}{Y}$ soient bornés dans la catégorie d'épreuves envisagée.
 Alors $\lambda$ est fini pour chaque fonction $f$.
@@ -460,7 +460,7 @@ qui entraîne $\dist{X_{N_{p+r}}}{X_{N_{p+q}}} < \omega_{p+h}$ quels que soient 
     \omega_p = \epsilon_p + \epsilon_{p+1} + \ldots
 \]
 Dès lors, quand $e_p$ a lieu, les $X_{N_p}$ vérifient le critère de Cauchy dans $\frfont{D}$ et \textit{puisque $\frfont{D}$ est complet}, forment une suite convergente.
-La convergence des $Y_r = X_{n_r}$ a lieu au moins quand a lieu l'événement $e_p$ de probabilité $> 1 - \omega_p$~; sa probabilité est donc égale à 1.
+La convergence des $Y_r = X_{n_r}$ a lieu au moins quand a lieu l'événement $e_p$ de probabilité $> 1 - \omega_p$; sa probabilité est donc égale à 1.
 Ainsi, on voit d'abord qu'on peut extraire de la suite des $X_n$, une suite $Y_1, Y_2, \ldots$, qui converge \textit{presque certainement}, c'est-à-dire sauf un cas de probabilité nulle.
 Soit $Y$ un élément aléatoire identique à la limite des $Y_p$ quand les $Y_p$ convergent et prenant une position arbitrairement choisie dans le cas contraire.
 On a, quand $e_p$ a lieu,
@@ -471,7 +471,7 @@ d'où, quand $q \to \infty$,
 \[
     \dist{X_{N_p}}{Y} \leq \omega_p.
 \]
-Or on a vu que la probabilité de $e_p$ est $\geq 1 - \omega_p$~; on a donc
+Or on a vu que la probabilité de $e_p$ est $\geq 1 - \omega_p$; on a donc
 \begin{equation*}
     \dist{\glob{X_{N_p}}}{\glob{Y}} \leq \omega_p + \Prob{\dist{X_{N_p}}{Y} > \omega_p} \leq 2\omega_p. \tag{73}\label{eqn:fr:deltabound}
 \end{equation*}
@@ -491,7 +491,7 @@ Dès lors, puisque
     \dist{\glob{Z}}{\glob{Y}} \leq \dist{\glob{Z}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{Y}},
 \]
 $\dist{\glob{Z}}{\glob{Y}}$ est nul, c'est-à-dire que $Y$ est égal à $Z$ presque certainement et par conséquent la suite $\frfont{S}$ converge aussi presque certainement vers $Z$.
-En résumé~: de toute suite d'éléments aléatoires $X_n$ (dont les positions appartiennent à un espace distancié \textit{complet} $\frfont{D}$) qui converge vers l'élément aléatoire $Z$ en probabilité, \textit{on peut extraire} une suite qui converge presque certainement vers $Z$.
+En résumé: de toute suite d'éléments aléatoires $X_n$ (dont les positions appartiennent à un espace distancié \textit{complet} $\frfont{D}$) qui converge vers l'élément aléatoire $Z$ en probabilité, \textit{on peut extraire} une suite qui converge presque certainement vers $Z$.
 
 \begin{fremarque}
 La condition de Slutsky~\eqref{eqn:fr:slutsky} est évidemment nécessaire pour la convergence en probabilité.
@@ -846,7 +846,7 @@ Thus, when the metric space $\frfont{D}$ (in which the $Y_n$ are chosen at rando
 
 \frchunk{%
 \topic{Égale sommabilité}
-Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet~: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
+Nous dirons que des éléments aléatoires $X$ formant une famille $\frfont{F}$ sont également sommables\footnote{Nous généralisons ici une expression introduite par Flamant dans l'étude des ensembles d'intégrales de fonctions ordinaires.} en moyenne d'ordre $k$ lorsque, pour au moins un élément certain $a$, si l'on pose\footnote{À partir de cette équation, notre numérotation diffère d'une unité de celle de Fréchet: son texte original passe de l'équation~(78) à l'équation~(80), sans équation~(79). Nous renumérotons à partir d'ici pour combler cette lacune.}
 \begin{equation*}
     U_n\dist{a}{X} = \begin{cases} \dist{a}{X}^k & \text{pour } \dist{a}{X} \geq n, \\ 0 & \text{au cas contraire,} \end{cases} \tag{79}\label{eqn:fr:unifsummdef}
 \end{equation*}
@@ -880,7 +880,7 @@ Or, dans ce cas, on a, d'après~\eqref{eqn:fr:unifsummdef},
 \]
 où $Z = \dist{a}{b}$ si $\dist{b}{X} \geq p$ et $Z = 0$ dans le cas contraire; d'où, en tenant compte de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
 \[
-    \sqrt[k]{\E{U_p\dist{b}{X}}} \leq \sqrt[k]{\E{U_n\dist{a}{X}}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p\dist{b}{Z}}}$~; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
+    \sqrt[k]{\E{U_p\dist{b}{X}}} \leq \sqrt[k]{\E{U_n\dist{a}{X}}} + \dist{a}{b} \sqrt[k]{\Pi_p},\footnote{Le texte original de Fréchet porte $\sqrt[k]{\E{U_p\dist{b}{Z}}}$; il s'agit manifestement d'une coquille, la variable $Z$ étant définie dans la phrase précédente comme un auxiliaire numérique, non comme l'élément aléatoire $X$.}
 \]
 où $\Pi_p$ est la probabilité pour que $\dist{b}{X} \geq p$.
 Or on a évidemment
@@ -911,7 +911,7 @@ donc
 \end{equation*}
 Puisque $X$ et les $X_n$ sont également sommables, il existe un élément certain, $c$, tel qu'en posant
 \[
-    U_p\dist{c}{X} = \begin{cases} \dist{c}{X}^r & \text{pour } \dist{c}{X} > p, \\ 0 & \text{pour } \dist{c}{X} \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $\dist{c}{X}$ pour la première branche~; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
+    U_p\dist{c}{X} = \begin{cases} \dist{c}{X}^r & \text{pour } \dist{c}{X} > p, \\ 0 & \text{pour } \dist{c}{X} \leq p, \end{cases}\footnote{Le texte original de Fréchet porte $\dist{c}{X}$ pour la première branche; il s'agit manifestement d'une coquille, par parallélisme avec l'équation~\eqref{eqn:fr:unifsummdef}.}
 \]
 on puisse, pour tout $\eta > 0$, choisir $p$ de sorte que $\E{U_p\dist{c}{X}} < \eta$ et $\E{U_p\dist{c}{X_n}} < \eta$.
 Or on a
@@ -1458,7 +1458,7 @@ Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \epsilon_q$.
 Par suite, $x$ appartient à $U_1^q + \ldots + U_k^q + U_{k+1}^q + \ldots$.
-Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86)~; or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
+Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86); or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
 
 \[
     \lim_{r \to \infty} P(U_1^q + \ldots + U_r^q) = P(\frfont{D}) = 1.
@@ -2117,7 +2117,7 @@ On a donc pour tout entier $\alpha > 0$
 \]
 et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
-    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\epsilon_q)$~; d'après la ligne précédente, l'argument devrait être $2\epsilon_q$.}
+    \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \ldots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\epsilon_q)$; d'après la ligne précédente, l'argument devrait être $2\epsilon_q$.}
 \]
 Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[
