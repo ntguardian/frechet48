@@ -9,10 +9,18 @@
 
 \ProvidesPackage{paperstyle}
 
+\usepackage[T1]{fontenc}
+% Bilingual typography: main language English (document chrome, sectioning, ToC,
+% bibliography stay English); French is secondary and applied per-column via
+% \foreignlanguage{french}{} inside \frchunk. babel is loaded before biblatex so
+% biblatex picks up the language. French automatic punctuation spacing (thin
+% space before ; : ! ? and around guillemets) is handled by babel-french, so FR
+% source must NOT hardcode it (no ~: etc.).
+\usepackage[main=english,french]{babel}
+\frenchsetup{StandardLists=true,FrenchFootnotes=false}
 \usepackage[backend=biber,style=authoryear]{biblatex}
 \usepackage[margin=0.3in,bottom=1in,top=1in]{geometry}
 \usepackage{etoolbox}
-\usepackage[T1]{fontenc}
 \usepackage{ebgaramond}
 \usepackage{graphicx}
 \usepackage{mathrsfs}
@@ -53,7 +61,7 @@
 % In non-bilingual mode \frchunk is silent, \enchunk emits its argument, and
 % \bilingualeq just renders the math.
 \newcommand{\frchunk}[1]{%
-  \ifbilingual #1\switchcolumn\fi
+  \ifbilingual\foreignlanguage{french}{#1}\switchcolumn\fi
 }
 \newcommand{\enchunk}[1]{%
   \ifbilingual #1\switchcolumn*\else #1\fi
@@ -111,8 +119,11 @@
 % the audit in global_element_audit.md.
 \newcommand{\glob}[1]{[#1]}
 
-% Author input style: write \epsilon in the source; it renders as \varepsilon.
+% Author input style: write \epsilon, \rho, \phi in the source; they render as
+% the variant glyphs \varepsilon, \varrho, \varphi.
 \renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\rho}{\varrho}
+\renewcommand{\phi}{\varphi}
 % Style: display of limsup and liminf
 \renewcommand{\limsup}{\varlimsup}
 \renewcommand{\liminf}{\varliminf}

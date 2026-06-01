@@ -66,7 +66,7 @@ d'où
 \end{equation*}
 Ainsi l'écart moyen d'ordre $k$ de $X_n^b$ avec $a$
 \[
-    \varphi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
+    \phi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
 \]
 est une fonction de $a$ finie quels que soient $a$ et $b$, il a donc une borne inférieure finie $m_{n,b,k} \geq 0$ quand $a$ varie sur $\frfont{D}$.
 }%
@@ -101,7 +101,7 @@ whence
 \end{equation*}
 Thus the mean deviation of order \( k \) of \( X_n^b \) with \( a \),
 \[
-    \varphi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
+    \phi_{n,b}(a) = \sqrt[k]{\E{\dist{X_n^b}{a}^k}},
 \]
 is a finite function of \( a \) for any \( a \) and \( b \); it therefore has a finite lower bound \( m_{n,b,k} \geq 0 \) as \( a \) varies over \( \frfont{D} \).
 }%
@@ -117,10 +117,10 @@ Nous appellerons position typique d'ordre $k$ de $X$ tout élément certain $\de
 On peut se demander quelles sont les relations de cette deuxième définition avec la première.
 Nous allons démontrer que la première est un cas particulier de la seconde.
 La comparaison ne peut se faire que quand la première définition a un sens, c'est-à-dire quand $X$ est borné en moyenne d'ordre $k$.
-Notons d'abord que dans ce cas $\varphi_{n,b}(a)$ converge uniformément vers $\varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}}$ lorsque $a$ varie sur $\frfont{D}$.
+Notons d'abord que dans ce cas $\phi_{n,b}(a)$ converge uniformément vers $\phi(a) = \sqrt[k]{\E{\dist{X}{a}^k}}$ lorsque $a$ varie sur $\frfont{D}$.
 Car, on a
 \begin{multline*}
-    \left|\varphi(a) - \varphi_{n,b}(a)\right| = \left|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\right| \\
+    \left|\phi(a) - \phi_{n,b}(a)\right| = \left|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\right| \\
     \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}}, \tag{22}\label{eqn:fr:truncatedmeanapprox}
 \end{multline*}
 en vertu de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
@@ -131,17 +131,17 @@ Or si $g(x)$ est la fonction de répartition de la variable aléatoire $\dist{X}
 \]
 et le second membre tend vers zéro avec $\frac{1}{n}$, puisque dans le cas actuel nous supposons fini $\int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k}$.
 
-Comme d'ailleurs le second membre de~\eqref{eqn:fr:truncatedmeanapprox} est indépendant de $a$, on voit bien que la convergence de $\varphi_{n,b}(a)$ vers $\varphi(a)$ est uniforme.
-Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\varphi(a)$.
+Comme d'ailleurs le second membre de~\eqref{eqn:fr:truncatedmeanapprox} est indépendant de $a$, on voit bien que la convergence de $\phi_{n,b}(a)$ vers $\phi(a)$ est uniforme.
+Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\phi(a)$.
 C'est une conséquence connue de la convergence uniforme.
-Rappelons sa démonstration~: on vient de prouver que
+Rappelons sa démonstration: on vient de prouver que
 \[
-    \left|\varphi(a) - \varphi_{n,b}(a)\right| \leq \epsilon_{n,b},
+    \left|\phi(a) - \phi_{n,b}(a)\right| \leq \epsilon_{n,b},
 \]
 où $\epsilon_{n,b}$ indépendant de $a$, tend vers zéro avec $\frac{1}{n}$.
 On a donc
 \[
-    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \epsilon_{n,b},
+    m_k \leq \phi(a) \leq \phi_{n,b}(a) + \epsilon_{n,b},
 \]
 d'où
 \[
@@ -158,9 +158,9 @@ d'où
 
 D'après ce qui précède, on a, quel que soit l'élément certain $\gamma$ de $\frfont{D}$,
 \[
-    \lim_{n \to \infty} \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr| = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+    \lim_{n \to \infty} \bigl|[\phi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr| = \bigl|[\phi(\gamma)]^k - (m_k)^k\bigr|.
 \]
-Donc si $\gamma$ est une position typique d'ordre $k$ de $X$, 1° au sens de la première définition, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la deuxième~; 2° au sens de la deuxième, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la première définition.
+Donc si $\gamma$ est une position typique d'ordre $k$ de $X$, 1° au sens de la première définition, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la deuxième; 2° au sens de la deuxième, le premier est nul, donc aussi le second, et $\gamma$ est aussi position typique d'ordre $k$ au sens de la première définition.
 
 En résumé, dans le cas où $X$ est borné en moyenne d'ordre $k$, les deux ensembles de ses positions typiques d'ordre $k$ aux sens respectifs de la première et de la deuxième définition, sont identiques.
 En particulier ils sont vides en même temps.
@@ -177,10 +177,10 @@ We will call a \emph{typical position of order \( k \)} of \( X \) any certain e
 
 One may ask about the relationship between this second definition and the first.  We will show that the first is a special case of the second.
 The comparison can only be made when the first definition has meaning, i.e., when \( X \) is bounded in mean of order \( k \).
-Note first that in this case \( \varphi_{n,b}(a) \) converges uniformly to \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
+Note first that in this case \( \phi_{n,b}(a) \) converges uniformly to \( \phi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) as \( a \) varies over \( \frfont{D} \).
 Indeed, we have
 \begin{multline*}
-    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr|
+    \bigl|\phi(a) - \phi_{n,b}(a)\bigr|
     = \Bigl|\sqrt[k]{\E{\dist{X}{a}^k}} - \sqrt[k]{\E{\dist{X_n^b}{a}^k}}\Bigr| \\
     \leq \sqrt[k]{\E{\dist{X}{X_n^b}^k}}, \tag{22}\label{eqn:truncatedmeanapprox}
 \end{multline*}
@@ -194,17 +194,17 @@ Now if \( g(x) \) is the cumulative distribution function of the random variable
 \]
 and the right-hand side tends to zero with \( \frac{1}{n} \), since in the present case we assume \( \int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k} \) is finite.
 
-Since moreover the right-hand side of \eqref{eqn:truncatedmeanapprox} is independent of \( a \), we see that the convergence of \( \varphi_{n,b}(a) \) to \( \varphi(a) \) is uniform.
-It follows that \( m_{n,b,k} \) tends to the lower bound \( m_k \) of \( \varphi(a) \).
+Since moreover the right-hand side of \eqref{eqn:truncatedmeanapprox} is independent of \( a \), we see that the convergence of \( \phi_{n,b}(a) \) to \( \phi(a) \) is uniform.
+It follows that \( m_{n,b,k} \) tends to the lower bound \( m_k \) of \( \phi(a) \).
 This is a well-known consequence of uniform convergence.
 Recall its proof: we have just shown that
 \[
-    \bigl|\varphi(a) - \varphi_{n,b}(a)\bigr| \leq \epsilon_{n,b},
+    \bigl|\phi(a) - \phi_{n,b}(a)\bigr| \leq \epsilon_{n,b},
 \]
 where \( \epsilon_{n,b} \), independent of \( a \), tends to zero with \( \frac{1}{n} \).
 We therefore have
 \[
-    m_k \leq \varphi(a) \leq \varphi_{n,b}(a) + \epsilon_{n,b},
+    m_k \leq \phi(a) \leq \phi_{n,b}(a) + \epsilon_{n,b},
 \]
 whence
 \[
@@ -222,8 +222,8 @@ whence
 From the foregoing, for any certain element \( \gamma \) of \( \frfont{D} \),
 \[
     \lim_{n \to \infty}
-    \bigl|[\varphi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr|
-    = \bigl|[\varphi(\gamma)]^k - (m_k)^k\bigr|.
+    \bigl|[\phi_{n,b}(\gamma)]^k - (m_{n,b,k})^k\bigr|
+    = \bigl|[\phi(\gamma)]^k - (m_k)^k\bigr|.
 \]
 Therefore, if \( \gamma \) is a typical position of order \( k \) of \( X \): (1°) in the sense of the first definition, the left-hand limit is zero, so the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the second; (2°) in the sense of the second definition, the left-hand limit is zero, the right-hand side is also zero, and \( \gamma \) is also a typical position of order \( k \) in the sense of the first.
 
@@ -293,7 +293,7 @@ We will see on page~\pageref{par:sqrtmodification} that such a substitution cann
 \frchunk{%
 \subsection*{Définition auxiliaire}
 
-Une interprétation de notre exposé intuitif de la page~\pageref{sub:first_definition} qui aurait pu paraître plus naturelle que celle qui a conduit à la seconde définition, est celle qui conduit à ce que nous appellerons une définition auxiliaire d'une position typique d'ordre $k$ de $X$~: c'est un élément certain $\gamma^{(k)}$ de $\frfont{D}$ indépendant de $b$ et qui est la limite\footnote{Bien entendu, on dit que $\gamma_n^{(k)} \to \gamma^{(k)}$ si la distance $(\gamma_n^{(k)}, \gamma^{(k)}) \to 0$ avec $\frac{1}{n}$.} quand $n \to \infty$ d'une position typique d'ordre $k$, $\gamma_n^{(k)}$, de $X_n^b$.
+Une interprétation de notre exposé intuitif de la page~\pageref{sub:first_definition} qui aurait pu paraître plus naturelle que celle qui a conduit à la seconde définition, est celle qui conduit à ce que nous appellerons une définition auxiliaire d'une position typique d'ordre $k$ de $X$: c'est un élément certain $\gamma^{(k)}$ de $\frfont{D}$ indépendant de $b$ et qui est la limite\footnote{Bien entendu, on dit que $\gamma_n^{(k)} \to \gamma^{(k)}$ si la distance $(\gamma_n^{(k)}, \gamma^{(k)}) \to 0$ avec $\frac{1}{n}$.} quand $n \to \infty$ d'une position typique d'ordre $k$, $\gamma_n^{(k)}$, de $X_n^b$.
 
 Cette définition est même celle que nous avons adoptée de préférence dans un mémoire \parencite{frechet46} consacré à la traduction des résultats actuels dans le cas où $X$ est un nombre.
 Car, dans ce cas, $X_n^b$ qui est borné dans l'ensemble des épreuves, a toujours au moins une valeur typique d'ordre $k$.
@@ -309,7 +309,7 @@ En effet on a, d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk},
     &\leq (\gamma^{(k)}, \gamma_n^{(k)}) \to 0.
 \end{align*}
 
-La limite du premier membre est donc nulle~; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
+La limite du premier membre est donc nulle; or, d'après la page~\pageref{par:sqrtmodification}, c'est aussi
 \[
     \sqrt[k]{\E{\dist{X}{\gamma^{(k)}}^k}} - m_k.
 \]
@@ -502,7 +502,7 @@ Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_
 \frchunk{%
 \subsubsection{Cas de l'espace cartésien}
 
-Un point aléatoire $X$ de l'espace cartésien à $r$ dimensions est défini par ses $r$ coordonnées $X_1, \ldots, X_r$~; avec des notations évidentes, la distance y est définie par
+Un point aléatoire $X$ de l'espace cartésien à $r$ dimensions est défini par ses $r$ coordonnées $X_1, \ldots, X_r$; avec des notations évidentes, la distance y est définie par
 \[
     \dist{X}{Y} = \sqrt{[X_1 - Y_1]^2 + \ldots + [X_r - Y_r]^2}.
 \]
@@ -603,25 +603,25 @@ Et ceci d'autant mieux que ces deux façons de procéder appliquées à des él�
 Nous n'en dirons que quelques mots en les considérant comme cas particuliers ($k = 1$) des positions moyennes d'ordre $k$.
 
 Nous avons déjà montré par l'exemple de la valeur équiprobable d'un nombre aléatoire qu'il peut y avoir dans un espace cartésien, plus d'une position moyenne d'ordre $k$.
-Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un point aléatoire $X$ d'un espace cartésien, au moins quand ce point est borné en moyenne d'ordre $k$, c'est-à-dire quand $\varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}}$ est fini pour chaque point certain $a$.
+Démontrons qu'il y a toujours au moins une position moyenne d'ordre $k$ pour un point aléatoire $X$ d'un espace cartésien, au moins quand ce point est borné en moyenne d'ordre $k$, c'est-à-dire quand $\phi(a) = \sqrt[k]{\E{\dist{X}{a}^k}}$ est fini pour chaque point certain $a$.
 
-En effet, notons d'abord que $\varphi(a)$ est continu.
+En effet, notons d'abord que $\phi(a)$ est continu.
 Cela résulte de ce que d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}
 \[
-    \left|\varphi(a) - \varphi(b)\right| \leq \dist{a}{b}.
+    \left|\phi(a) - \phi(b)\right| \leq \dist{a}{b}.
 \]
 
 Mais on a de même
 \[
-    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \varphi(a) \geq \dist{a}{b} - \varphi(b).
+    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \phi(a) \geq \dist{a}{b} - \phi(b).
 \]
 
 Si donc, on prend $a$ assez loin pour que
 \[
-    \dist{a}{b} \geq 2\varphi(b),
+    \dist{a}{b} \geq 2\phi(b),
 \]
-on aura $\varphi(a) \geq \varphi(b)$, c'est-à-dire que si $S$ est la sphère de centre $b$ et de rayon $2\varphi(b)$, la borne inférieure de $\varphi(a)$ dans tout l'espace sera la même que dans $S$ seulement.
-Or une fonction qui comme $\varphi(a)$ est continue dans la sphère $S$ y atteint certainement son minimum dans $S$ (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
+on aura $\phi(a) \geq \phi(b)$, c'est-à-dire que si $S$ est la sphère de centre $b$ et de rayon $2\phi(b)$, la borne inférieure de $\phi(a)$ dans tout l'espace sera la même que dans $S$ seulement.
+Or une fonction qui comme $\phi(a)$ est continue dans la sphère $S$ y atteint certainement son minimum dans $S$ (qui se trouve être aussi son minimum dans tout l'espace) en au moins un point $\gamma^{(k)}$.
 Il y a bien au moins un point certain, à savoir $\gamma^{(k)}$ qui est position moyenne d'ordre $k$ de $X$.
 }%
 \enchunk{%
@@ -726,21 +726,21 @@ This is all the more valuable because these two approaches, when applied to elem
 We will say only a few words about these, viewing them as special cases (\( k = 1 \)) of mean positions of order \( k \).
 
 We have already shown, by the example of the equiprobable value of a random number, that there can be more than one mean position of order \( k \) in a Cartesian space.
-Let us show that there is always at least one mean position of order \( k \) for a random point \( X \) in a Cartesian space, at least when this point is bounded in mean of order \( k \), that is, when \( \varphi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) is finite for each certain point \( a \).
+Let us show that there is always at least one mean position of order \( k \) for a random point \( X \) in a Cartesian space, at least when this point is bounded in mean of order \( k \), that is, when \( \phi(a) = \sqrt[k]{\E{\dist{X}{a}^k}} \) is finite for each certain point \( a \).
 
-Indeed, note first that \( \varphi(a) \) is continuous.
+Indeed, note first that \( \phi(a) \) is continuous.
 This follows from the fact that, by \eqref{eqn:rvrootsquaremeandistineqgeneralk},
 \[
-    \left|\varphi(a) - \varphi(b)\right| \leq \dist{a}{b}.
+    \left|\phi(a) - \phi(b)\right| \leq \dist{a}{b}.
 \]
 
 But one also has
 \[
     \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}},
-    \quad \varphi(a) \geq \dist{a}{b} - \varphi(b).
+    \quad \phi(a) \geq \dist{a}{b} - \phi(b).
 \]
-If one takes \( a \) far enough that \( \dist{a}{b} \geq 2\varphi(b) \), then \( \varphi(a) \geq \varphi(b) \), meaning that if \( S \) is the sphere of center \( b \) and radius \( 2\varphi(b) \), the lower bound of \( \varphi(a) \) over all of space equals the lower bound over \( S \) alone.
-Now a function like \( \varphi(a) \), which is continuous on the sphere \( S \), certainly attains its minimum in \( S \) (which is also its minimum over all space) at least one point \( \gamma^{(k)} \).
+If one takes \( a \) far enough that \( \dist{a}{b} \geq 2\phi(b) \), then \( \phi(a) \geq \phi(b) \), meaning that if \( S \) is the sphere of center \( b \) and radius \( 2\phi(b) \), the lower bound of \( \phi(a) \) over all of space equals the lower bound over \( S \) alone.
+Now a function like \( \phi(a) \), which is continuous on the sphere \( S \), certainly attains its minimum in \( S \) (which is also its minimum over all space) at least one point \( \gamma^{(k)} \).
 There is therefore at least one certain point, namely \( \gamma^{(k)} \), that is a mean position of order \( k \) of \( X \).
 }%
 
@@ -751,7 +751,7 @@ There is therefore at least one certain point, namely \( \gamma^{(k)} \), that i
 Lorsque les éléments aléatoires sont pris dans une famille $\frfont{F}$ de fonctions numériques $x(t)$ d'une variable numérique $t$ $(\alpha \leq t \leq \beta)$, on a à distinguer deux sortes de notations.
 On peut désigner par $\typpos{X(t)}$ la valeur moyenne du nombre aléatoire $X(t)$ pour $t$ donné et par $\glob{\typpos{X(t)}}$ la position moyenne de l'élément aléatoire $\glob{X(t)}$ défini par la correspondance entre l'ensemble des valeurs de $t$ et l'ensemble des valeurs de $X(t)$ (Pour abréger, nous supprimerons souvent les crochets).
 
-Dans la littérature actuelle, on considère comme évident que la définition de la position moyenne de $X(t)$ doit être la suivante~: c'est la fonction égale pour chaque valeur de $t$ à la valeur moyenne $\typpos{X(t)}$ du nombre $X(t)$.
+Dans la littérature actuelle, on considère comme évident que la définition de la position moyenne de $X(t)$ doit être la suivante: c'est la fonction égale pour chaque valeur de $t$ à la valeur moyenne $\typpos{X(t)}$ du nombre $X(t)$.
 Mais il n'y a aucune raison pour qu'il en soit nécessairement ainsi.
 Nous allons en donner un exemple.
 
@@ -765,7 +765,7 @@ Si la famille $\frfont{F}$ est constituée par les fonctions continues sur un se
 Considérons le cas où $X(t)$, pris au hasard dans cette famille $\frfont{F}$, ne peut prendre que les déterminations $x_1(t)$, $x_2(t)$ avec les probabilités respectives $p$ et $q$.
 Alors, si $a(t)$ est une fonction certaine continue sur $(\alpha, \beta)$, on a
 \[
-    \varphi(a) = \E{\dist{X}{a}^2} = p(x_1, a)^2 + q(x_2, a)^2.
+    \phi(a) = \E{\dist{X}{a}^2} = p(x_1, a)^2 + q(x_2, a)^2.
 \]
 
 Posons
@@ -774,11 +774,11 @@ Posons
 \]
 on aura en posant $b(t) = a(t) - x_1(t)$
 \begin{align*}
-    \varphi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
+    \phi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
                &= p\,\max\,b^2(t) + q\,\max[x(t) - b(t)]^2.
 \end{align*}
 
-Cherchons si $\varphi(a)$ atteint sa borne inférieure.
+Cherchons si $\phi(a)$ atteint sa borne inférieure.
 On a en appelant $m$ et $M$ le minimum et le maximum de $|x(t)|$ et $\mu$ le maximum de $|b(t)|$
 \[
     \max|x(t) - b(t)| \geq \max[|x(t)| - |b(t)|] \geq M - \mu \quad \text{pour } \mu \leq M.
@@ -786,12 +786,12 @@ On a en appelant $m$ et $M$ le minimum et le maximum de $|x(t)|$ et $\mu$ le max
 
 Lorsque $\mu \leq m (\leq M)$, on a donc
 \begin{equation*}
-    \varphi(a) \geq p\mu^2 + q(M - \mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}\label{eqn:fr:phiineq}
+    \phi(a) \geq p\mu^2 + q(M - \mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}\label{eqn:fr:phiineq}
 \end{equation*}
-Donc $\varphi(a) \geq pqM^2$.
+Donc $\phi(a) \geq pqM^2$.
 Quand $\mu \geq m$, on peut écrire
 \[
-    \varphi(a) \geq p\mu^2 \geq pm^2,
+    \phi(a) \geq p\mu^2 \geq pm^2,
 \]
 et pour que le second membre soit encore $\geq pqM^2$, il suffit que $pm^2 \geq pqM^2$, ou
 \begin{equation*}
@@ -801,7 +801,7 @@ cas où nous nous placerons maintenant.
 
 Donc, lorsque cette condition est satisfaite, on a toujours
 \begin{equation*}
-    \varphi(a) \geq pqM^2. \tag{34}\label{eqn:fr:phibound}
+    \phi(a) \geq pqM^2. \tag{34}\label{eqn:fr:phibound}
 \end{equation*}
 
 Si l'on suppose $x(t)$ toujours $\geq 0$, on a même dans~\eqref{eqn:fr:phibound} l'égalité pour un choix convenable de $a$, c'est-à-dire de $b$.
@@ -816,7 +816,7 @@ donc
 \]
 dont le maximum est $M - qM = pM$, d'où, puisqu'alors $a = x_1 + qM$,
 \[
-    \varphi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
+    \phi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
 \]
 
 Ainsi une position moyenne de $X$ existe, qui est $\typpos{X(t)} = x_1(t) + qM$\footnote{On pourrait montrer que c'est la seule, mais, pour notre but, ce n'est pas nécessaire.}.
@@ -843,7 +843,7 @@ de sorte que $\typpos{X(t)}$ n'est identique à $\overline{X}(t)$ que dans le ca
 
 La dispersion sera, au nouveau sens, la racine carrée de
 \[
-    \sigma^2 = \E{\dist{X}{x_1 + qM}^2} = \varphi(x_1 + qM) = pqM^2,
+    \sigma^2 = \E{\dist{X}{x_1 + qM}^2} = \phi(x_1 + qM) = pqM^2,
 \]
 soit $\sigma = M\sqrt{pq}$.
 Tandis que la dispersion de $X(t)$ pour $t$ donnée sera $\sigma(t)$ où
@@ -914,7 +914,7 @@ d'où\footnote{On suppose $\E{\dist{X}{a}^2}$ fini, donc la moyenne de l'intégr
     \left. - 2\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta} X^2(t) \, dt} \right\}, \tag{38}\label{eqn:fr:l2expansion}
 \end{multline*}
 dont les trois termes sont finis.
-Pour ne pas interrompre l'argument, admettons un instant~: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire $X(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle~; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$~; 3° que l'on ait
+Pour ne pas interrompre l'argument, admettons un instant: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire $X(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$; 3° que l'on ait
 \[
     \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, dt.
 \]
@@ -988,7 +988,7 @@ On aura d'abord
     & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
 \end{align*}
 
-Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné~; par conséquent il a une moyenne déterminée.
+Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné; par conséquent il a une moyenne déterminée.
 De plus
 \begin{multline*}
     \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
@@ -1058,7 +1058,7 @@ If the family \( \frfont{F} \) consists of the continuous functions on a fixed s
 Consider the case where \( X(t) \), drawn at random from this family \( \frfont{F} \), can take only the values \( x_1(t) \), \( x_2(t) \) with respective probabilities \( p \) and \( q \).
 Then, if \( a(t) \) is a certain continuous function on \( (\alpha, \beta) \), one has
 \[
-    \varphi(a) = \E{\dist{X}{a}^2} = p\dist{x_1}{a}^2 + q\dist{x_2}{a}^2.
+    \phi(a) = \E{\dist{X}{a}^2} = p\dist{x_1}{a}^2 + q\dist{x_2}{a}^2.
 \]
 
 Set
@@ -1067,11 +1067,11 @@ Set
 \]
 then setting \( b(t) = a(t) - x_1(t) \),
 \begin{align*}
-    \varphi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
+    \phi(a) &= p[\max|b(t)|]^2 + q[\max|x(t) - b(t)|]^2 \\
                &= p\max b^2(t) + q\max[x(t) - b(t)]^2.
 \end{align*}
 
-Let us determine whether \( \varphi(a) \) attains its lower bound.
+Let us determine whether \( \phi(a) \) attains its lower bound.
 Let \( m \) and \( M \) denote the minimum and maximum of \( |x(t)| \), and \( \mu \) the maximum of \( |b(t)| \).
 Then
 \[
@@ -1080,17 +1080,17 @@ Then
 
 When \( \mu \leq m (\leq M) \), we therefore have
 \begin{equation*}
-    \varphi(a) \geq p\mu^2 + q(M-\mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}\label{eqn:phiineq}
+    \phi(a) \geq p\mu^2 + q(M-\mu)^2 = \mu^2 - 2\mu qM + qM^2 = (\mu - qM)^2 + pqM^2. \tag{32}\label{eqn:phiineq}
 \end{equation*}
-Hence \( \varphi(a) \geq pqM^2 \).
-When \( \mu \geq m \), one can write \( \varphi(a) \geq p\mu^2 \geq pm^2 \), and for this to be \( \geq pqM^2 \) it suffices that
+Hence \( \phi(a) \geq pqM^2 \).
+When \( \mu \geq m \), one can write \( \phi(a) \geq p\mu^2 \geq pm^2 \), and for this to be \( \geq pqM^2 \) it suffices that
 \begin{equation*}
     q \leq \frac{m^2}{M^2}, \tag{33}\label{eqn:smallqcondition}
 \end{equation*}
 which we now assume.
 Under this condition one always has
 \begin{equation*}
-    \varphi(a) \geq pqM^2. \tag{34}\label{eqn:phibound}
+    \phi(a) \geq pqM^2. \tag{34}\label{eqn:phibound}
 \end{equation*}
 If one supposes \( x(t) \geq 0 \), equality holds in \eqref{eqn:phibound} for the choice \( b(t) = qM \), i.e., \( a = x_1 + qM \), since
 \[
@@ -1098,7 +1098,7 @@ If one supposes \( x(t) \geq 0 \), equality holds in \eqref{eqn:phibound} for th
 \]
 so \( |x - b| = x(t) - b(t) \) with maximum \( pM \), giving
 \[
-    \varphi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
+    \phi(x_1 + qM) = pq^2M^2 + qp^2M^2 = pqM^2.
 \]
 
 Thus a mean position of \( X \) exists, namely \( \typpos{X(t)} = x_1(t) + qM \).\footnote{One could show that it is the unique such position, but this is not necessary for our purpose.}
@@ -1125,7 +1125,7 @@ so \( \typpos{X(t)} \) is identical to \( \overline{X}(t) \) only when \( x(t) \
 
 The dispersion will be, in the new sense, the square root of
 \[
-    \sigma^2 = \E{\dist{X}{x_1 + qM}^2} = \varphi(x_1 + qM) = pqM^2,
+    \sigma^2 = \E{\dist{X}{x_1 + qM}^2} = \phi(x_1 + qM) = pqM^2,
 \]
 i.e., \( \sigma = M\sqrt{pq} \).
 The dispersion of \( X(t) \) for a given \( t \) will be \( \sigma(t) \) where
@@ -1291,7 +1291,7 @@ Quand chaque épreuve (d'une certaine catégorie $C$ d'épreuves) détermine par
 \]
 Mais on peut à leur tour envisager ces fonctions comme points d'un certain espace fonctionnel et par suite $Y$, $Z$, \ldots comme éléments d'un certain espace $\Delta$ correspondant.
 
-Dans le cas particulier où $Y$, $Z$, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\frfont{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$~; ils appartiennent à un sous-espace $\frfont{B}_k$ de $\Delta$.
+Dans le cas particulier où $Y$, $Z$, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\frfont{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$; ils appartiennent à un sous-espace $\frfont{B}_k$ de $\Delta$.
 L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à considérer à son tour $\frfont{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments $Y$, $Z$ (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
 \begin{equation*}
     \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
@@ -1368,12 +1368,12 @@ Mais nous verrons plus loin, page~\pageref{sub:conv_prob_distance}, qu'il est pa
 Celles-ci seront définies en supposant encore que les éléments aléatoires considérés sont pris au hasard à chaque épreuve dans un espace distancié déterminé $\frfont{D}$.
 
 Mais ce dernier point n'est pas essentiel.
-Supposons donc que l'on considère un ensemble d'éléments aléatoires $Y$, $Z$, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière $C$ d'épreuves et fonctions~: $Y = g(R)$, $Z = h(R)$, \ldots du résultat $R$ de cette épreuve, fonction étant ici prise au sens général de transformation~: $R$, $Y$, $Z$, \ldots peuvent n'être pas des nombres.
+Supposons donc que l'on considère un ensemble d'éléments aléatoires $Y$, $Z$, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière $C$ d'épreuves et fonctions: $Y = g(R)$, $Z = h(R)$, \ldots du résultat $R$ de cette épreuve, fonction étant ici prise au sens général de transformation: $R$, $Y$, $Z$, \ldots peuvent n'être pas des nombres.
 Nous pouvons considérer $Y$, $Z$, \ldots comme appartenant à deux sortes d'espaces.
 L'un est un espace $\frfont{E}$, où sont pris au hasard à chaque épreuve, les déterminations correspondantes de $Y$, $Z$, \ldots
 L'autre, $\Delta$, est un espace dont les éléments sont en fait des \textit{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux $Y$, $Z$, \ldots, pris chacun dans l'ensemble des épreuves.
 
-Par exemple, on choisit au hasard un individu $R$ dans une population donnée~; $Y$, $Z$, $T$, $U$, $V$, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
+Par exemple, on choisit au hasard un individu $R$ dans une population donnée; $Y$, $Z$, $T$, $U$, $V$, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
 Les trois premiers sont des éléments pris à chaque épreuve dans l'espace des nombres réels.
 Mais on peut considérer aussi l'espace $\Delta$ dont les éléments sont.
 L'un le poids aléatoire de $R$, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
@@ -1426,10 +1426,10 @@ En posant
 on pourra considérer $a$, $b$, $c$ comme les côtés d'un triangle.
 Dans ce triangle, on a
 \begin{equation*}
-    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}\label{eqn:fr:scalarproductlaw}
+    ab\cos\phi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}\label{eqn:fr:scalarproductlaw}
 \end{equation*}
-en appelant $\varphi$ l'angle des côtés $a$, $b$.
-L'expression $ab\cos\varphi$ est le produit scalaire des côtés $a$, $b$.
+en appelant $\phi$ l'angle des côtés $a$, $b$.
+L'expression $ab\cos\phi$ est le produit scalaire des côtés $a$, $b$.
 Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par $\scalprod{YZ}{YT}$ la quantité
 \[
     \scalprod{YZ}{YT} = \frac{\dist{\glob{Y}}{\glob{Z}}^2 + \dist{\glob{Y}}{\glob{T}}^2 - \dist{\glob{Z}}{\glob{T}}^2}{2},
@@ -1461,10 +1461,10 @@ Setting
 one may regard \( a \), \( b \), \( c \) as the sides of a triangle.
 In this triangle,
 \begin{equation*}
-    ab\cos\varphi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}\label{eqn:scalarproductlaw}
+    ab\cos\phi = \frac{a^2 + b^2 - c^2}{2}, \tag{52}\label{eqn:scalarproductlaw}
 \end{equation*}
-where \( \varphi \) is the angle between sides \( a \) and \( b \).
-The expression \( ab\cos\varphi \) is the scalar product of sides \( a \) and \( b \).
+where \( \phi \) is the angle between sides \( a \) and \( b \).
+The expression \( ab\cos\phi \) is the scalar product of sides \( a \) and \( b \).
 We may therefore call the quantity
 \[
     \scalprod{YZ}{YT} = \frac{\dist{\glob{Y}}{\glob{Z}}^2 + \dist{\glob{Y}}{\glob{T}}^2 - \dist{\glob{Z}}{\glob{T}}^2}{2}
@@ -1491,14 +1491,14 @@ Hence the inequality we wished to establish:
 \topic{Coefficient de linéarité}
 On pourra donc appeler le rapport
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}}, \tag{55}\label{eqn:fr:linearitycoeff}
+    \rho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}}, \tag{55}\label{eqn:fr:linearitycoeff}
 \end{equation*}
 coefficient d'alignement ou de linéarité de $Y$, $Z$, $T$ dans l'espace des éléments aléatoires globaux.
 }%
 \enchunk{%
 \topic{Linearity coefficient} One may call the ratio
 \begin{equation*}
-    \varrho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}} \tag{55}\label{eqn:linearitycoeff}
+    \rho = \frac{\scalprod{YZ}{YT}}{\dist{\glob{Y}}{\glob{Z}}\dist{\glob{Y}}{\glob{T}}} \tag{55}\label{eqn:linearitycoeff}
 \end{equation*}
 the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \) in the space of global random elements.
 }%
@@ -1506,8 +1506,8 @@ the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \
 \frchunk{%
 \topic{Cas de $\frfont{B}_2$}
 Considérons le cas particulier où à chaque épreuve $Y$, $Z$, $T$ appartiennent à $\frfont{B}_2$.
-Dans ce cas, on peut préciser la signification géométrique de l'égalité $\varrho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \textit{dans l'espace distancié} $\frfont{D}$.
-Quand $\varrho = \theta \equiv \pm 1$, \eqref{eqn:fr:linearitycoeff} devient
+Dans ce cas, on peut préciser la signification géométrique de l'égalité $\rho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \textit{dans l'espace distancié} $\frfont{D}$.
+Quand $\rho = \theta \equiv \pm 1$, \eqref{eqn:fr:linearitycoeff} devient
 \begin{align*}
     \E{\dist{Z}{T}^2} = &\E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
                         &- 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}},
@@ -1522,7 +1522,7 @@ Or
 \[
     \left|\dist{Y}{Z} - \dist{Y}{T}\right| \leq \dist{Z}{T} \leq \dist{Y}{Z} + \dist{Y}{T},
 \]
-d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~\eqref{eqn:fr:distexpansionbounds} ainsi que dans l'inégalité combinée immédiatement suivante~; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
+d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~\eqref{eqn:fr:distexpansionbounds} ainsi que dans l'inégalité combinée immédiatement suivante; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{align*}
     -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2}
     - \E{\dist{Z}{T}^2} \\
@@ -1565,7 +1565,7 @@ Nous venons d'établir une conséquence de la relation symétrique
 \begin{equation*}
     \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right| = 0, \tag{60}\label{eqn:fr:rhopm1cond}
 \end{equation*}
-condition non seulement nécessaire mais aussi suffisante pour que $\varrho = \pm 1$.
+condition non seulement nécessaire mais aussi suffisante pour que $\rho = \pm 1$.
 On verrait de la même façon, en permutant $Y$, $Z$, $T$, qu'il existe aussi des nombres certains $\lambda'$, $\mu'$ non tous deux nuls tels que
 \begin{equation*}
     \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:fr:linearrelationZT}
@@ -1606,7 +1606,7 @@ ou, presque certainement
 \begin{equation*}
     \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|, \tag{66}\label{eqn:fr:distlinearcondsign}
 \end{equation*}
-suivant que $\varrho = +1$ ou $-1$.
+suivant que $\rho = +1$ ou $-1$.
 
 Réciproquement, si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcondsign}, ont lieu presque certainement, mais avec, pour~\eqref{eqn:fr:distlinearcondsign}, un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} ont lieu en prenant pour $\theta$ un nombre \textit{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~\eqref{eqn:fr:proportionmeans},
 \[
@@ -1620,22 +1620,21 @@ puis~\eqref{eqn:fr:gammadeltarelation} découle de~\eqref{eqn:fr:proportionmeans
 
 Par suite, en tenant compte de~\eqref{eqn:fr:gammadeltarelation},
 \[
-    \varrho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta} = \frac{\gamma^2 +
-    \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta \quad \implies |\varrho| = 1.
+    \rho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta} = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta \quad \implies |\rho| = 1.
 \]
-Ainsi pour que $|\varrho| = 1$, il faut et il suffit que $Z$ soit identique à $T$ presque certainement, cas où $\varrho = 1$ ou plus généralement qu'on ait presque certainement les relations~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} où $\theta$ est un nombre certain égal à $\pm 1$, et s'il en est ainsi, on aura non seulement $|\varrho| = 1$, mais $\varrho = \theta$.
+Ainsi pour que $|\rho| = 1$, il faut et il suffit que $Z$ soit identique à $T$ presque certainement, cas où $\rho = 1$ ou plus généralement qu'on ait presque certainement les relations~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} où $\theta$ est un nombre certain égal à $\pm 1$, et s'il en est ainsi, on aura non seulement $|\rho| = 1$, mais $\rho = \theta$.
 On peut exprimer ces deux conditions dans un langage géométrique plus intuitif.
 Nous pouvons exprimer la relation~\eqref{eqn:fr:distlinearcondsign} dans l'espace $\frfont{D}$ comme plus haut la relation analogue dans l'espace $\frfont{B}_2$, en disant d'abord que, sauf un cas de probabilité nulle, dans chaque épreuve $Y$, $Z$, $T$ seront alignés dans $\frfont{D}$.
 Il faut ensuite tenir compte de l'une des égalités~\eqref{eqn:fr:proportions}, car l'autre sera alors conséquence de~\eqref{eqn:fr:gammadeltarelation} en posant l'égalité~\eqref{eqn:fr:distlinearcond}.
 On peut exprimer l'une ou l'autre de ces égalités~\eqref{eqn:fr:proportions} en disant que, sauf un cas de probabilité nulle, les positions $Y$, $Z$, $T$ déterminent dans chaque cas un segment rectiligne de longueur aléatoire, mais partagé dans un rapport certain.
 De plus, en s'inspirant de~\eqref{eqn:fr:distlinearcond}, on pourra dire que si $\theta = 1$, $Y$ est en dehors de ZT et si $\theta = -1$, que $Y$ est entre $Z$ et $T$.
 
-Dans le cas où $Y$, $Z$, $T$ seraient des points aléatoires dans un espace $\frfont{D}$ qui serait euclidien et où l'on aurait pris pour distance la distance euclidienne, on n'aurait plus là de simples façons de s'exprimer, mais l'énoncé même des conditions pour que $\varrho = \pm 1$.
+Dans le cas où $Y$, $Z$, $T$ seraient des points aléatoires dans un espace $\frfont{D}$ qui serait euclidien et où l'on aurait pris pour distance la distance euclidienne, on n'aurait plus là de simples façons de s'exprimer, mais l'énoncé même des conditions pour que $\rho = \pm 1$.
 }%
 \enchunk{%
 \topic{Case of \( \frfont{B}_2 \)} Consider the special case where at each trial \( Y \), \( Z \), \( T \) belong to \( \frfont{B}_2 \).
-In this case, one can clarify the geometric meaning of the equality \( \varrho = \pm 1 \), not only in \( \frfont{B}_2 \) but \emph{in the metric space} \( \frfont{D} \).
-When \( \varrho = \theta \equiv \pm 1 \), \eqref{eqn:linearitycoeff} becomes
+In this case, one can clarify the geometric meaning of the equality \( \rho = \pm 1 \), not only in \( \frfont{B}_2 \) but \emph{in the metric space} \( \frfont{D} \).
+When \( \rho = \theta \equiv \pm 1 \), \eqref{eqn:linearitycoeff} becomes
 \begin{align*}
     \E{\dist{Z}{T}^2} = &\E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
                         &- 2\theta\sqrt{\E{\dist{Y}{Z}^2}\E{\dist{Y}{T}^2}}, \tag{56}\label{eqn:distexpansion}
@@ -1685,7 +1684,7 @@ We have thus established a consequence of the symmetric relation
 \begin{equation*}
     \sqrt{\E{\dist{Z}{T}^2}} = \left|\sqrt{\E{\dist{Y}{Z}^2}} - \theta\sqrt{\E{\dist{Y}{T}^2}}\right| = 0, \tag{60}\label{eqn:rhopm1cond}
 \end{equation*}
-a condition that is not only necessary but also sufficient for \( \varrho = \pm 1 \).
+a condition that is not only necessary but also sufficient for \( \rho = \pm 1 \).
 By the same argument with \( Y \), \( Z \), \( T \) permuted, there also exist certain numbers \( \lambda' \), \( \mu' \) not both zero such that
 \begin{equation*}
     \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:linearrelationZT}
@@ -1723,7 +1722,7 @@ or, almost surely,
 \begin{equation*}
     \dist{Z}{T} = |\dist{Y}{Z} \mp \dist{Y}{T}|, \tag{66}\label{eqn:distlinearcondsign}
 \end{equation*}
-according as \( \varrho = +1 \) or \( -1 \).
+according as \( \rho = +1 \) or \( -1 \).
 
 Conversely, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcondsign} hold almost surely with a non-random sign — that is, if \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold for a certain number \( \theta = \pm 1 \) — then by \eqref{eqn:proportionmeans},
 \[
@@ -1736,18 +1735,18 @@ and
 moreover, \eqref{eqn:gammadeltarelation} follows from \eqref{eqn:proportionmeans} and \eqref{eqn:distlinearcond}.
 Accounting for \eqref{eqn:gammadeltarelation},
 \[
-    \varrho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta}
+    \rho = \frac{\gamma^2 + \delta^2 - 1}{2\gamma\delta}
     = \frac{\gamma^2 + \delta^2 - (\gamma - \theta\delta)^2}{2\gamma\delta} = \theta
-    \implies |\varrho| = 1.
+    \implies |\rho| = 1.
 \]
-Thus for \( |\varrho| = 1 \) it is necessary and sufficient that \( Z \) be almost surely identical to \( T \) (in which case \( \varrho = 1 \)), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost surely with \( \theta \) a certain number equal to \( \pm 1 \), in which case \( \varrho = \theta \).
+Thus for \( |\rho| = 1 \) it is necessary and sufficient that \( Z \) be almost surely identical to \( T \) (in which case \( \rho = 1 \)), or more generally that \eqref{eqn:proportions} and \eqref{eqn:distlinearcond} hold almost surely with \( \theta \) a certain number equal to \( \pm 1 \), in which case \( \rho = \theta \).
 These two conditions may be expressed in more intuitive geometric language.
 Relation \eqref{eqn:distlinearcondsign} in \( \frfont{D} \) expresses, just as the analogous relation did in \( \frfont{B}_2 \) above, that except in a set of trials of probability zero, in each trial \( Y \), \( Z \), \( T \) are collinear in \( \frfont{D} \).
 One of the equalities \eqref{eqn:proportions} must also hold — the other then follows from \eqref{eqn:gammadeltarelation} once \eqref{eqn:distlinearcond} is imposed.
 Either equality in \eqref{eqn:proportions} states that, except in a set of probability zero, the positions \( Y \), \( Z \), \( T \) determine in each trial a rectilinear segment of random length divided in a fixed ratio.
 From \eqref{eqn:distlinearcond}: if \( \theta = 1 \), \( Y \) lies outside segment \( ZT \); if \( \theta = -1 \), \( Y \) lies between \( Z \) and \( T \).
 
-In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frfont{D} \) that is Euclidean with the Euclidean distance, these are no longer merely ways of expressing the conditions for \( \varrho = \pm 1 \) — they are the exact statement of those conditions.
+In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frfont{D} \) that is Euclidean with the Euclidean distance, these are no longer merely ways of expressing the conditions for \( \rho = \pm 1 \) — they are the exact statement of those conditions.
 }%
 
 \frchunk{%

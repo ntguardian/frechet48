@@ -23,7 +23,7 @@ La suite ainsi obtenue sera alors celle des déterminations dans une même épre
 En somme, chaque épreuve\footnote{Dans les études récentes sur les fonctions aléatoires numériques, les applications à l'aérodynamique, etc.{}, conduisent à déterminer $X(t)$ par une suite d'épreuves correspondant aux valeurs successives de $t$.
 Les applications que nous avons mentionnées pages~317, \pageref{sub:statproblaw} et ici, amènent au contraire à considérer la fonction $X(t)$ toute entière comme un seul élément choisi dans une seule épreuve dans une famille donnée de fonctions.} déterminera une \emph{fonction aléatoire} $X(t)$, mais une fonction qui ne sera pas nécessairement numérique.
 
-Par exemple $X(t)$ est la suite des formes prises successivement aux différents instants $t$ par une vague considérée au hasard~; c'est encore la suite des états de santé, aux différents instants $t$, d'un individu pris au hasard dans une population donnée.
+Par exemple $X(t)$ est la suite des formes prises successivement aux différents instants $t$ par une vague considérée au hasard; c'est encore la suite des états de santé, aux différents instants $t$, d'un individu pris au hasard dans une population donnée.
 
 On pourra dire que $Y = X(t)$ est une transformation aléatoire d'un nombre certain $t$ en un élément aléatoire de nature quelconque.
 }%
@@ -48,11 +48,11 @@ On définira les diverses convergences stochastiques de $X(t)$ vers un élément
 Mais une seconde idée vient naturellement aussi à l'esprit, celle d'étendre ces définitions au cas où $t$ tend vers un nombre réel quelconque $t_0$, infini ou fini.
 Il conviendra à cet effet de supposer que, pour chaque valeur de $t$, $X(t)$ est choisi (ainsi que sa limite) dans un espace distancié $\frfont{D}$ indépendant de $t$.
 
-Nous dirons alors qu'une fonction aléatoire $X(t)$ tend quand $t \to t_0$, vers un élément aléatoire $X$ I, légalement~; II, en moyenne d'ordre $k$; III, en probabilité; IV, presque certainement, selon que~:
+Nous dirons alors qu'une fonction aléatoire $X(t)$ tend quand $t \to t_0$, vers un élément aléatoire $X$ I, légalement; II, en moyenne d'ordre $k$; III, en probabilité; IV, presque certainement, selon que:
 \resetconds
-\rcond la fonction de distribution $P(E/t)$ de $X(t)$ tend vers celle, $P(E)$ de $X$ quand $t \to t_0$ pourvu que $P(h)$ soit continu pour $h = E$~;
-\rcond $\E{\dist{X(t)}{X}^k} \to 0$ quand $t \to t_0$~;
-\rcond $\Prob{\dist{X(t)}{X} > \epsilon}$ tend vers zéro pour chaque valeur de $\epsilon > 0$, quand $t \to t_0$~;
+\rcond la fonction de distribution $P(E/t)$ de $X(t)$ tend vers celle, $P(E)$ de $X$ quand $t \to t_0$ pourvu que $P(h)$ soit continu pour $h = E$;
+\rcond $\E{\dist{X(t)}{X}^k} \to 0$ quand $t \to t_0$;
+\rcond $\Prob{\dist{X(t)}{X} > \epsilon}$ tend vers zéro pour chaque valeur de $\epsilon > 0$, quand $t \to t_0$;
 \rcond la probabilité que $\dist{X(t)}{X} \to 0$ quand $t \to t_0$ est égale à l'unité.
 }%
 \enchunk{%
@@ -188,7 +188,7 @@ De même, la \emph{continuité en moyenne d'ordre $k$ de $X(t)$ pour $t = t_0$} 
 \end{equation}
 pour $t = t_0$ [en écrivant pour abréger $X = X(t)$, $X_0 = X(t_0)$]\footnote{Cette condition peut aussi être exprimée par la continuité pour $t = t_0$ de $[\gamma(t, t_0)]^k$, c'est-à-dire de $\E{\dist{X(t)}{X(t_0)}^k}$, quantité dont l'expression est souvent plus simple que celle de $\gamma(t, t_0)$.}.
 
-Cette condition ne suppose pas que $X(t_0)$, ni $X(t)$, soient bornés en m.\,o.\,$k$ (en abrégé pour~: moyenne d'ordre $k$).
+Cette condition ne suppose pas que $X(t_0)$, ni $X(t)$, soient bornés en m.\,o.\,$k$ (en abrégé pour: moyenne d'ordre $k$).
 \label{par:chIII:mq_bound}Si toutefois $X(t_0)$ est borné en m.\,o.\,$k$, $X(t)$ ne pourra être continu en m.\,o.\,$k$ pour $t = t_0$ que si $X(t)$ est aussi borné en m.\,o.\,$k$ pour chaque valeur de $t$ suffisamment voisine de $t_0$.
 C'est ce qui résulte de l'inégalité triangulaire
 \begin{equation}
@@ -232,7 +232,7 @@ so that the left-hand side is not only finite but less than a fixed number indep
 \frchunk{%
 \topic{Relations des continuités stochastiques avec la continuité certaine}\label{sub:chIII:relations_continuites}
 Si $X(t)$ est continue stochastiquement pour $t = t_0$, on ne peut pas affirmer qu'elle soit continue au sens ordinaire dans chaque épreuve.
-Réciproquement, supposons qu'elle soit continue au sens ordinaire dans chaque épreuve pour $t = t_0$~; elle est alors \emph{a fortiori} continue presque certainement et donc aussi continue en probabilité pour $t = t_0$.
+Réciproquement, supposons qu'elle soit continue au sens ordinaire dans chaque épreuve pour $t = t_0$; elle est alors \emph{a fortiori} continue presque certainement et donc aussi continue en probabilité pour $t = t_0$.
 Mais il faudra une condition supplémentaire pour affirmer qu'elle est continue en m.\,o.\,$k$.
 Supposons par exemple que, en prenant pour $\frfont{D}$ l'ensemble des nombres réels, $X(t)$ soit une fonction numérique égale à $(t - t_0)\,U$ où $U$ est un nombre aléatoire fini, $\geq 0$ dans chaque épreuve, mais dont la moyenne d'ordre $k$ est infinie.
 Alors
@@ -243,18 +243,18 @@ sera infini quel que soit $t \neq t_0$, de sorte que $X(t)$ n'est pas continu en
 Et pourtant $X(t)$ est dans cet exemple, borné en m.\,o.\,$k$ pour $t = t_0$.
 Par contre, si les éléments aléatoires $X(t)$ correspondant aux valeurs de $t$ voisines de $t_0$ sont non seulement bornés en m.\,o.\,$k$, mais aussi également sommables d'ordre $k$ (\emph{voir} définition p.~\pageref{sub:equal_summability}), comme d'autre part si $X(t)$ est continu pour $t = t_0$ dans toute épreuve, $X(t)$ est continu en probabilité pour $t = t_0$, alors il résulte de la page précédente que $X(t)$ sera aussi continu en m.\,o.\,$k$ pour $t = t_0$.
 
-Un autre genre de difficulté se présente quand on considère l'ensemble $S$ des valeurs de $t$ pour lequel $X(t)$ est défini~: généralement $S$ sera un segment ou toute la droite des $t$.
+Un autre genre de difficulté se présente quand on considère l'ensemble $S$ des valeurs de $t$ pour lequel $X(t)$ est défini: généralement $S$ sera un segment ou toute la droite des $t$.
 Si $X(t)$ est continu presque certainement pour chaque valeur de $t$ sur $S$, peut-on dire qu'il est presque certain que $X(t)$ soit continu en tout point de $S$?
 La réponse est négative, comme le montre l'exemple suivant.
 On choisit au hasard un point sur le segment $(0, 1)$ avec loi de probabilité uniforme.
-A chaque épreuve $X(t)$ est défini ainsi~: quand à cette épreuve on a choisi le point d'abscisse $x_0$, on prend $X(t) = 1$ si $t = x_0$ et zéro dans le cas contraire.
+A chaque épreuve $X(t)$ est défini ainsi: quand à cette épreuve on a choisi le point d'abscisse $x_0$, on prend $X(t) = 1$ si $t = x_0$ et zéro dans le cas contraire.
 Il est clair que cette fonction n'est pour aucune épreuve continue pour toute valeur de $t$ (de~$0$ à~$1$).
 C'est-à-dire que la continuité dans une épreuve, pour toute valeur de $t$ est un événement dont la probabilité non seulement n'est pas égale à~$1$, mais est même nulle.
 Pourtant pour chaque valeur de $t$, $X(t)$ est presque certainement continue.
 En effet, pour les épreuves où le point choisi n'est pas dans le segment $t_0 - \epsilon$, $t_0 + \epsilon$, $X(t)$ est dans ce segment égal à zéro et par suite, y est continu.
-La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité est donc $\geq 1 - 2\epsilon$ pour tout $\epsilon > 0$~; elle est donc bien égale à~$1$.
+La continuité de $X(t)$ pour $t = t_0$ est un événement dont la probabilité est donc $\geq 1 - 2\epsilon$ pour tout $\epsilon > 0$; elle est donc bien égale à~$1$.
 
-Enfin observons aussi que~:
+Enfin observons aussi que:
 
 \resetconds
 \dcond\label{deg:chIII:trial_uniform_cont}
@@ -337,7 +337,7 @@ En effet, s'il n'y avait pas continuité uniforme sur $S$ ($\alpha \leq t \leq \
     |t_n - t'_n| < \frac{1}{n}, \quad (\glob{X(t_n)},\,\glob{X(t'_n)}) > \omega_0.
 \]
 Or, en vertu du théorème de Weierstrass-Bolzano, on pourrait extraire de la suite des $t_n$, une suite convergente $t_{n_1}, t_{n_2}, \ldots$.
-Soit $u$ sa limite~; c'est aussi celle de $t'_{n_1}, t'_{n_2}, \ldots$, et l'on aurait
+Soit $u$ sa limite; c'est aussi celle de $t'_{n_1}, t'_{n_2}, \ldots$, et l'on aurait
 \begin{align*}
     0 < \omega_0 &< (\glob{X(t_{n_r})},\,\glob{X(t'_{n_r})}) \\
     &\leq (\glob{X(t_{n_r})},\,\glob{X(u)}) + (\glob{X(u)},\,\glob{X(t'_{n_r})}).
@@ -408,7 +408,7 @@ Thus, when $X(t)$ is continuous in probability at each point $t$ of $S$, to ever
 Soit $X^{(1)}(t), \ldots, X^{(n)}(t), \ldots$ une suite de fonctions aléatoires définie dans chaque épreuve en même temps que $X(t)$ dans le même espace distancié $\Delta$ d'éléments aléatoires globaux.
 Quand $X^{(n)}(t)$ converge stochastiquement vers $X(t)$ au sens de la convergence stochastique dans l'espace $\Delta$, pour chaque valeur de $t$, que devient
 \[
-    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)~?
+    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)?
 \]
 
 On déduit de l'inégalité triangulaire
@@ -452,7 +452,7 @@ Donc si $X(t)$ est borné en m.\,o.\,$k$ pour toute valeur de $t$ et si $X^{(n)}
 Let $X^{(1)}(t), \ldots, X^{(n)}(t), \ldots$ be a sequence of random functions defined in each trial simultaneously with $X(t)$, in the same metric space $\Delta$ of global random elements.
 When $X^{(n)}(t)$ converges stochastically towards $X(t)$ in the sense of stochastic convergence in the space $\Delta$, for each value of $t$, what becomes of
 \[
-    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)~?
+    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)?
 \]
 
 From the triangular inequality one deduces
@@ -512,7 +512,7 @@ Mais il faudra supposer $X(t_0)$ borné en m.\,q.
 Or on a vu (p.~\pageref{par:chIII:mq_bound}) qu'alors si $X(t)$ est continu en m.\,q. pour $t = t_0$, $X(t)$ est aussi borné en m.\,q. pour $t$ voisin de $t_0$.
 
 Supposons donc $X(t)$ borné en moyenne quadratique pour $t$ voisin de $t_0$.
-Alors pour tout élément certain $\xi$ de $\frfont{D}$, le produit scalaire moyen\footnote{Le texte original porte ici un second appel de note identique à celui de la page précédente~; la note correspondante, reproduite ci-dessus, n'est imprimée qu'une seule fois dans l'original, au bas de la page~301.}
+Alors pour tout élément certain $\xi$ de $\frfont{D}$, le produit scalaire moyen\footnote{Le texte original porte ici un second appel de note identique à celui de la page précédente; la note correspondante, reproduite ci-dessus, n'est imprimée qu'une seule fois dans l'original, au bas de la page~301.}
 \begin{align*}
     \Gamma(t_0, t) &= \Gamma(t, t_0) = \scalprod{\xi X(t_0)}{\xi X(t)} \\
     &= \tfrac{1}{2}\bigl[\E{\dist{\xi}{X(t)}^2} + \E{\dist{\xi}{X(t_0)}^2} \\
@@ -633,7 +633,7 @@ Soit $X^{(n)}(t)$ une autre fonction aléatoire et $\Gamma^{(n)}(t, t_0)$ son pr
 \[
     \Gamma^{(n)}(t, t_0) = \tfrac{1}{2}\bigl[\E{\dist{X^{(n)}}{\xi}^2} + \E{\dist{X_0^{(n)}}{\xi}^2} - \E{\dist{X^{(n)}}{X_0^{(n)}}^2}\bigr].
 \]
-Que devient $\Gamma_n(t, t_0)$ quand $X^{(n)}(t)$ converge en m.\,q. vers $X(t)$ pour toute valeur de $t$~?
+Que devient $\Gamma_n(t, t_0)$ quand $X^{(n)}(t)$ converge en m.\,q. vers $X(t)$ pour toute valeur de $t$?
 La question a été posée et résolue par Loève dans le cas des nombres.
 Nous allons en étendre, sinon sa démonstration, du moins son énoncé au cas d'éléments aléatoires pris dans un même espace distancié $\frfont{D}$.
 
@@ -773,7 +773,7 @@ Mais, en se référant aux pages~\pageref{sub:autre_forme}, \pageref{sub:conditi
 
 Nous allons auparavant donner une formule analogue à la formule de Kolmogoroff, en passant des suites discontinues aux suites continues.
 
-En employant les mêmes raisonnements qu'aux pages~\pageref{sub:kolmogorov_formula} à~\pageref{sub:condition_as_convergence}, on verra facilement que~:
+En employant les mêmes raisonnements qu'aux pages~\pageref{sub:kolmogorov_formula} à~\pageref{sub:condition_as_convergence}, on verra facilement que:
 
 \resetconds
 \dcond\label{deg:chIII:prob_Gamma_conv}
@@ -788,7 +788,7 @@ Si l'on appelle $C$ la convergence dans une épreuve, de $X(t)$ quand $t \to t_0
 \end{align*}
 où $0 < \tau$.
 
-Il en résulte par le même raisonnement qu'à la page~\pageref{sub:intervention_limite}, que la \emph{condition nécessaire et suffisante}~:
+Il en résulte par le même raisonnement qu'à la page~\pageref{sub:intervention_limite}, que la \emph{condition nécessaire et suffisante}:
 
 \resetconds
 \rcond\label{deg:chIII:as_conv_I}
@@ -801,7 +801,7 @@ Pour que $X(t)$ converge \emph{presque certainement} vers $\xi$ de $\frfont{D}$ 
     \lim_{\tau  \to 0} \lim_{\tau' \to 0}
 \Probbig{\bigcap_{t,t':\tau'\le \frac{\left|t - t_0\right|}{\left|t' - t_0\right|}\le \tau } \{\dist{X(t)}{X(t')} < \epsilon\}} = 1. \tag{114}\label{eqn:fr:chIII:as_conv_II}
 \end{align*}
-De~\ref{deg:chIII:as_conv_I}, on déduit~:
+De~\ref{deg:chIII:as_conv_I}, on déduit:
 
 \begin{fredegre}[I bis]
 \label{deg:chIII:as_cont_I_bis}
