@@ -612,9 +612,10 @@ Cela résulte de ce que d'après~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}
 \]
 
 Mais on a de même
-\[
-    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}}, \quad \phi(a) \geq \dist{a}{b} - \phi(b).
-\]
+\begin{align*}
+    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| &\leq \sqrt[k]{\E{\dist{X}{b}^k}}, \\
+    \phi(a) &\geq \dist{a}{b} - \phi(b).
+\end{align*}
 
 Si donc, on prend $a$ assez loin pour que
 \[
@@ -735,10 +736,10 @@ This follows from the fact that, by \eqref{eqn:rvrootsquaremeandistineqgeneralk}
 \]
 
 But one also has
-\[
-    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| \leq \sqrt[k]{\E{\dist{X}{b}^k}},
-    \quad \phi(a) \geq \dist{a}{b} - \phi(b).
-\]
+\begin{align*}
+    \left|\dist{a}{b} - \sqrt[k]{\E{\dist{X}{a}^k}}\right| &\leq \sqrt[k]{\E{\dist{X}{b}^k}}, \\
+    \phi(a) &\geq \dist{a}{b} - \phi(b).
+\end{align*}
 If one takes \( a \) far enough that \( \dist{a}{b} \geq 2\phi(b) \), then \( \phi(a) \geq \phi(b) \), meaning that if \( S \) is the sphere of center \( b \) and radius \( 2\phi(b) \), the lower bound of \( \phi(a) \) over all of space equals the lower bound over \( S \) alone.
 Now a function like \( \phi(a) \), which is continuous on the sphere \( S \), certainly attains its minimum in \( S \) (which is also its minimum over all space) at least one point \( \gamma^{(k)} \).
 There is therefore at least one certain point, namely \( \gamma^{(k)} \), that is a mean position of order \( k \) of \( X \).
@@ -1524,10 +1525,10 @@ Or
 \]
 d'où en élevant au carré et en prenant les moyennes\footnote{Le texte original de Fréchet porte $\dist{Y}{Z}\dist{Z}{T}$ dans les crochets de l'équation~\eqref{eqn:fr:distexpansionbounds} ainsi que dans l'inégalité combinée immédiatement suivante; il s'agit manifestement d'une coquille, l'expansion de $\dist{Z}{T}^2$ par l'inégalité triangulaire faisant apparaître le produit $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{align*}
-    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2}
-    - \E{\dist{Z}{T}^2} \\
-                                    &\leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}.
-                                    \tag{58}\label{eqn:fr:distexpansionbounds}
+    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2}
+                                    + \E{\dist{Y}{T}^2} \\
+                                    &\quad- \E{\dist{Z}{T}^2} \\
+                                    &\leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:fr:distexpansionbounds}
 \end{align*}
 et en combinant~\eqref{eqn:fr:distexpansion} et~\eqref{eqn:fr:distexpansionbounds}
 \begin{multline*}
@@ -1650,8 +1651,9 @@ Now
 \]
 so squaring and taking means,\footnote{Fréchet's original text has $\dist{Y}{Z}\dist{Z}{T}$ in the bracketed product at~\eqref{eqn:distexpansionbounds}; this is evidently a typographical error, since the triangle-inequality expansion of $\dist{Z}{T}^2$ yields the product $\dist{Y}{Z}\dist{Y}{T}$.}
 \begin{align*}
-    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2}
-    - \E{\dist{Z}{T}^2} \\
+    -2\E{[\dist{Y}{Z}][\dist{Y}{T}]}& \leq \E{\dist{Y}{Z}^2}
+                                    + \E{\dist{Y}{T}^2} \\
+                                    &\quad- \E{\dist{Z}{T}^2} \\
                                     &\leq 2\E{[\dist{Y}{Z}][\dist{Y}{T}]}. \tag{58}\label{eqn:distexpansionbounds}
 \end{align*}
 Combining \eqref{eqn:distexpansion} and \eqref{eqn:distexpansionbounds},

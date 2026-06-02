@@ -630,9 +630,11 @@ We shall likewise show that convergence in m.\,sq.\ implies convergence of the a
 \frchunk{%
 \topic{Suite de fonctions aléatoires}\label{sub:chIII:suite_fonctions}
 Soit $X^{(n)}(t)$ une autre fonction aléatoire et $\Gamma^{(n)}(t, t_0)$ son produit scalaire moyen
-\[
-    \Gamma^{(n)}(t, t_0) = \tfrac{1}{2}\bigl[\E{\dist{X^{(n)}}{\xi}^2} + \E{\dist{X_0^{(n)}}{\xi}^2} - \E{\dist{X^{(n)}}{X_0^{(n)}}^2}\bigr].
-\]
+\begin{align*}
+    \Gamma^{(n)}(t, t_0) = &\tfrac{1}{2}\Bigl[\E{\dist{X^{(n)}}{\xi}^2} \\
+                           & + \E{\dist{X_0^{(n)}}{\xi}^2} \\
+                           &- \E{\dist{X^{(n)}}{X_0^{(n)}}^2}\Bigr].
+\end{align*}
 Que devient $\Gamma_n(t, t_0)$ quand $X^{(n)}(t)$ converge en m.\,q. vers $X(t)$ pour toute valeur de $t$?
 La question a été posée et résolue par Loève dans le cas des nombres.
 Nous allons en étendre, sinon sa démonstration, du moins son énoncé au cas d'éléments aléatoires pris dans un même espace distancié $\frfont{D}$.
@@ -662,10 +664,12 @@ D'où
 \end{align*}
 Par suite
 \begin{align*}
-    |\E{U^{(n)}}| &\leq 2\sqrt{\E{\dist{X}{\xi}^2}\,\E{\dist{X}{X^{(n)}}^2}} + \E{\dist{X}{X^{(n)}}^2} \\
-    &\quad + 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X_0}{X_0^{(n)}}^2}} + \E{\dist{X_0}{X_0^{(n)}}^2} \\
-    &\quad + 2\sqrt{\E{\dist{X}{X_0}^2}}\bigl[\sqrt{\E{\dist{X}{X^{(n)}}^2}} \\
-    & \quad \quad + \sqrt{\E{\dist{X_0}{X_0^{(n)}}^2}}\bigr]^2.
+    \left|\E{U^{(n)}}\right| &\leq 2\sqrt{\E{\dist{X}{\xi}^2}\,\E{\dist{X}{X^{(n)}}^2}} \\
+                             &\quad+ \E{\dist{X}{X^{(n)}}^2} \\
+    &\quad + 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X_0}{X_0^{(n)}}^2}} \\
+    &\quad+ \E{\dist{X_0}{X_0^{(n)}}^2} \\
+    &\quad + 2\sqrt{\E{\dist{X}{X_0}^2}}\Bigl[\sqrt{\E{\dist{X}{X^{(n)}}^2}} \\
+    & \quad \quad + \sqrt{\E{\dist{X_0}{X_0^{(n)}}^2}}\Bigr]^2.
 \end{align*}
 
 Dès lors si $\E{\dist{X}{\xi}^2}$, $\E{\dist{X_0}{\xi}^2}$ et par suite $\E{\dist{X}{X_0}^2}$ sont finis, on voit que $\Gamma^{(n)}(t, t_0) \to \Gamma(t, t_0)$.
@@ -675,9 +679,11 @@ Ainsi quand $X(t)$ est borné en m.\,q. pour chaque valeur de $t$, alors, si $X^
 \enchunk{%
 \topic{Sequence of random functions}\label{sub:chIII:suite_fonctions_en}
 Let $X^{(n)}(t)$ be another random function and $\Gamma^{(n)}(t, t_0)$ its mean scalar product
-\[
-    \Gamma^{(n)}(t, t_0) = \tfrac{1}{2}\bigl[\E{\dist{X^{(n)}}{\xi}^2} + \E{\dist{X_0^{(n)}}{\xi}^2} - \E{\dist{X^{(n)}}{X_0^{(n)}}^2}\bigr].
-\]
+\begin{align*}
+    \Gamma^{(n)}(t, t_0) = &\tfrac{1}{2}\Bigl[\E{\dist{X^{(n)}}{\xi}^2} \\
+                           & + \E{\dist{X_0^{(n)}}{\xi}^2} \\
+                           &- \E{\dist{X^{(n)}}{X_0^{(n)}}^2}\Bigr].
+\end{align*}
 What becomes of $\Gamma_n(t, t_0)$ when $X^{(n)}(t)$ converges in m.\,sq.\ towards $X(t)$ for all values of $t$?
 The question was posed and solved by Loève in the case of numbers.
 We shall extend, if not his proof, at least his statement, to the case of random elements taken in a common metric space $\frfont{D}$.
@@ -707,10 +713,12 @@ Hence
 \end{align*}
 Consequently
 \begin{align*}
-    |\E{U^{(n)}}| &\leq 2\sqrt{\E{\dist{X}{\xi}^2}\,\E{\dist{X}{X^{(n)}}^2}} + \E{\dist{X}{X^{(n)}}^2} \\
-    &\quad + 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X_0}{X_0^{(n)}}^2}} + \E{\dist{X_0}{X_0^{(n)}}^2} \\
-    &\quad + 2\sqrt{\E{\dist{X}{X_0}^2}}\bigl[\sqrt{\E{\dist{X}{X^{(n)}}^2}} \\
-    & \quad \quad + \sqrt{\E{\dist{X_0}{X_0^{(n)}}^2}}\bigr]^2.
+    \left|\E{U^{(n)}}\right| &\leq 2\sqrt{\E{\dist{X}{\xi}^2}\,\E{\dist{X}{X^{(n)}}^2}} \\
+                             &\quad+ \E{\dist{X}{X^{(n)}}^2} \\
+    &\quad + 2\sqrt{\E{\dist{X_0}{\xi}^2}\,\E{\dist{X_0}{X_0^{(n)}}^2}} \\
+    &\quad+ \E{\dist{X_0}{X_0^{(n)}}^2} \\
+    &\quad + 2\sqrt{\E{\dist{X}{X_0}^2}}\Bigl[\sqrt{\E{\dist{X}{X^{(n)}}^2}} \\
+    & \quad \quad + \sqrt{\E{\dist{X_0}{X_0^{(n)}}^2}}\Bigr]^2.
 \end{align*}
 
 Now if $\E{\dist{X}{\xi}^2}$, $\E{\dist{X_0}{\xi}^2}$ and hence $\E{\dist{X}{X_0}^2}$ are finite, one sees that $\Gamma^{(n)}(t, t_0) \to \Gamma(t, t_0)$.

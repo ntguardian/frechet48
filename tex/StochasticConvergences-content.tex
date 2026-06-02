@@ -39,13 +39,17 @@ Par hypothèse, il y a deux éléments certains $a_n$, $b_n$ tels que
 \]
 
 D'où
-\[
-    D \leq \dist{\glob{X}}{\glob{b_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} < \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
-\]
+\begin{align*}
+    D &\leq \dist{\glob{X}}{\glob{b_n}} \\
+      &\leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} \\
+      &< \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
+\end{align*}
 et de même
-\[
-    D_n \leq \dist{\glob{X_n}}{\glob{a_n}} \leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} < \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
-\]
+\begin{align*}
+    D_n &\leq \dist{\glob{X_n}}{\glob{a_n}} \\
+        &\leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} \\
+        &< \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
+\end{align*}
 Donc
 \[
     \left|D - D_n\right| \leq \dist{\glob{X}}{\glob{X_n}} + \frac{1}{n},
@@ -86,13 +90,17 @@ By hypothesis, there exist two certain elements $a_n$, $b_n$ such that
 \]
 
 Hence
-\[
-    D \leq \dist{\glob{X}}{\glob{b_n}} \leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} < \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
-\]
+\begin{align*}
+    D &\leq \dist{\glob{X}}{\glob{b_n}} \\
+      &\leq \dist{\glob{X}}{\glob{X_n}} + \dist{\glob{X_n}}{\glob{b_n}} \\
+      &< \dist{\glob{X}}{\glob{X_n}} + D_n + \frac{1}{n},
+\end{align*}
 and likewise
-\[
-    D_n \leq \dist{\glob{X_n}}{\glob{a_n}} \leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} < \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
-\]
+\begin{align*}
+    D_n &\leq \dist{\glob{X_n}}{\glob{a_n}} \\
+        &\leq \dist{\glob{X_n}}{\glob{X}} + \dist{\glob{X}}{\glob{a_n}} \\
+        &< \dist{\glob{X}}{\glob{X_n}} + D + \frac{1}{n}.
+\end{align*}
 Therefore
 \[
     \left|D - D_n\right| \leq \dist{\glob{X}}{\glob{X_n}} + \frac{1}{n},
@@ -1133,7 +1141,7 @@ Nous allons comparer $\PP_{X}(E)$ aux limites de $\PP_{X_n}(E)$ quand $n \to \in
 Soit $i$ l'\emph{intérieur} de $E$, $j$ son \emph{extérieur}, c'est-à-dire soit $i$ l'ensemble des points $x$ de $E$ dont chacun est le centre d'une sphéroïde $S_x$ de rayon non nul $\epsilon_x$\footnote{Ce sphéroïde est l'ensemble des points $y$ de $\frfont{D}$ tels que $(x, y) < \epsilon_x$.} appartenant à $E$ et soit $j$ l'intérieur de l'ensemble complémentaire de $E$.
 On a
 \[
-    \Prob{X_n \in E} \geq \Prob{X \in i \cap X_n \in S_X}.
+    \Prob{X_n \in E} \geq \Prob{\{X \in i\} \cap \{X_n \in S_X\}}.
 \]
 D'où, en supposant $\epsilon_x = 1$ quand $x$ n'appartient pas à $i$,
 \[
@@ -1144,7 +1152,7 @@ Or soit $\epsilon$ positif arbitraire.
 On a
 \begin{align*}
     \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
-    &\geq \Prob{\dist{X}{X_n} < \epsilon \cap \epsilon_X > \epsilon} \\
+                       &\geq \Prob{\{\dist{X}{X_n} < \epsilon\} \cap \{\epsilon_X > \epsilon\}} \\
     &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 Il est clair que $\Prob{\epsilon_X > \epsilon}$ ne décroît pas quand $\epsilon$ décroît et, en vertu de~\eqref{eqn:fr:limitunion}, converge vers $\Prob{\epsilon_X > 0} = 1$.
@@ -1270,7 +1278,7 @@ We shall compare $\PP_{X}(E)$ with the limits of $\PP_{X_n}(E)$ as $n \to \infty
 Let $i$ be the \emph{interior} of $E$ and $j$ its \emph{exterior}, that is, let $i$ be the set of points $x$ of $E$ each of which is the center of a spheroid $S_x$ of nonzero radius $\epsilon_x$\footnote{This spheroid is the set of points $y$ of $\frfont{D}$ such that $(x, y) < \epsilon_x$.} belonging to $E$, and let $j$ be the interior of the complement of $E$.
 We have
 \[
-    \Prob{X_n \in E} \geq \Prob{X \in i \cap X_n \in S_X}.
+    \Prob{X_n \in E} \geq \Prob{\{X \in i\} \cap \{X_n \in S_X\}}.
 \]
 Hence, setting $\epsilon_x = 1$ when $x$ does not belong to $i$,
 \[
@@ -1281,7 +1289,7 @@ Now let $\epsilon$ be an arbitrary positive number.
 We have
 \begin{align*}
     \Prob{X_n \in S_X} &= \Prob{\dist{X}{X_n} < \epsilon_X} \\
-    &\geq \Prob{\dist{X}{X_n} < \epsilon \cap \epsilon_X > \epsilon} \\
+                       &\geq \Prob{\{\dist{X}{X_n} < \epsilon\} \cap \{\epsilon_X > \epsilon\}} \\
     &\geq \Prob{\dist{X}{X_n} < \epsilon} + \Prob{\epsilon_X > \epsilon} - 1.
 \end{align*}
 It is clear that $\Prob{\epsilon_X > \epsilon}$ does not decrease as $\epsilon$ decreases and, by virtue of~\eqref{eqn:limitunion}, converges towards $\Prob{\epsilon_X > 0} = 1$.

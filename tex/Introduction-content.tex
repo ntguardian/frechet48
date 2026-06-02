@@ -451,6 +451,9 @@ Cela ne doit pas nous surprendre puisque, même dans ce cas simple, la définiti
 D'autre part, si $\E{\dist{X}{a}}$ et $\E{\dist{X}{a}^2}$ sont finis, chacun pour au moins une position de l'élément certain $a$ de $\frfont{D}$, leurs bornes inférieures sont finies mais ne sont pas nécessairement atteintes.
 C'est ce qu'on verrait en prenant par exemple pour $X$ un élément appartenant à l'espace distancié $\frfont{D}$ constitué par les nombres réels entre $-1$ et $+1$, \emph{sauf} zéro, en prenant $|a - b|$ pour distance $\dist{a}{b}$ et en supposant la loi de probabilité uniforme.
 Alors
+\[
+    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
+\]
 }%
 \enchunk{%
 \subsection*{Metric spaces}%
@@ -488,14 +491,10 @@ metric space \( \frfont{D} \) consisting of the real numbers between \(-1\) and
 \(+1\), excluding zero, taking \( |a - b| \) as the distance \( \dist{a}{b} \), and
 assuming a uniform probability law.
 Then
-}%
-
-\bilingualeq{%
 \[
     \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
 \]
-}
-
+}%
 \frchunk{%
 \noindent a une borne inférieure finie $\frac{1}{2}\int_{-1}^{1} x^2 \, dx$, mais cette borne n'est pas atteinte puisque $a$ n'atteint pas la valeur zéro sur $\frfont{D}$.
 }%
