@@ -127,9 +127,9 @@ en vertu de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
 
 Or si $g(x)$ est la fonction de répartition de la variable aléatoire $\dist{X}{b}^k$, puisque $\dist{X}{X_n^b} = 0$ si $\dist{X}{b}^k < n^k$ et $\dist{X}{X_n^b}^k = \dist{X}{b}^k$ dans le cas contraire, on a
 \[
-    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, dg(x),
+    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, \dee g(x),
 \]
-et le second membre tend vers zéro avec $\frac{1}{n}$, puisque dans le cas actuel nous supposons fini $\int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k}$.
+et le second membre tend vers zéro avec $\frac{1}{n}$, puisque dans le cas actuel nous supposons fini $\int_0^{+\infty} x \, \dee g(x) = \E{\dist{X}{b}^k}$.
 
 Comme d'ailleurs le second membre de~\eqref{eqn:fr:truncatedmeanapprox} est indépendant de $a$, on voit bien que la convergence de $\phi_{n,b}(a)$ vers $\phi(a)$ est uniforme.
 Il en résulte que $m_{n,b,k}$ tend vers la borne inférieure $m_k$ de $\phi(a)$.
@@ -190,9 +190,9 @@ Now if \( g(x) \) is the cumulative distribution function of the random variable
 \( \dist{X}{b}^k \), since \( \dist{X}{X_n^b} = 0 \) if \( \dist{X}{b}^k < n^k
 \) and \( \dist{X}{X_n^b}^k = \dist{X}{b}^k \) in the contrary case, we have
 \[
-    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, dg(x),
+    \E{\dist{X}{X_n^b}^k} = \int_{n^k}^{+\infty} x \, \dee g(x),
 \]
-and the right-hand side tends to zero with \( \frac{1}{n} \), since in the present case we assume \( \int_0^{+\infty} x \, dg(x) = \E{\dist{X}{b}^k} \) is finite.
+and the right-hand side tends to zero with \( \frac{1}{n} \), since in the present case we assume \( \int_0^{+\infty} x \, \dee g(x) = \E{\dist{X}{b}^k} \) is finite.
 
 Since moreover the right-hand side of \eqref{eqn:truncatedmeanapprox} is independent of \( a \), we see that the convergence of \( \phi_{n,b}(a) \) to \( \phi(a) \) is uniform.
 It follows that \( m_{n,b,k} \) tends to the lower bound \( m_k \) of \( \phi(a) \).
@@ -384,22 +384,22 @@ Donc, dans ce dernier cas, les quatre définitions sont équivalentes.
 
 \frchunk{%
 \topic{Valeur moyenne}
-Dans le même cas où $X$ est un nombre aléatoire, nous avons montré \parencite{frechet46} que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \Prob{X < x}$, l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
+Dans le même cas où $X$ est un nombre aléatoire, nous avons montré \parencite{frechet46} que s'il existe une position moyenne $\E{X}$, au sens classique, c'est-à-dire si, en posant $F(x) = \Prob{X < x}$, l'intégrale $\int_{-\infty}^{+\infty} x \, \dee F(x)$ est absolument convergente, alors il existe une position moyenne au sens de notre seconde définition, comme au sens de la définition auxiliaire, il n'en existe qu'une seule et elle est égale à $\E{X}$.
 
-Quand on ne sait pas s'il existe une position moyenne $\typpos{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, dF(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x)$ existe et soit unique) et alors $\typpos{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\typpos{X}$.
+Quand on ne sait pas s'il existe une position moyenne $\typpos{X}$ au sens classique, il faut pour qu'il en existe au sens de la seconde définition ou de la définition auxiliaire qui lui est, ici, équivalente, que la valeur principale, au sens de Cauchy de $\int_{-\infty}^{+\infty} x \, \dee F(x)$ existe (c'est-à-dire que $\lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, \dee F(x)$ existe et soit unique) et alors $\typpos{X}$ sera égal à cette valeur principale, de sorte qu'il n'existe qu'une seule telle valeur $\typpos{X}$.
 Mais il ne suffit pas que la valeur principale existe pour que la position moyenne au sens de la seconde définition existe.
 
 En effet, on a
 \begin{align*}
     \psi_{n,b}(a) &= \E{|X_n^b - a|^2} \\
-    &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
-    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
-    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    &= \int_{b-n}^{b+n} (x - a)^2 \, \dee F(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, \dee F(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, \dee F(x) \\
     &= (a - R_n)^2 + m_{n,b}^2,
 \end{align*}
 avec
 \[
-    R_n = \int_{b-n}^{b+n} x \, dF(x) + \int_{-\infty}^{b-n} b \, dF(x) + \int_{b+n}^{+\infty} b \, dF(x),
+    R_n = \int_{b-n}^{b+n} x \, \dee F(x) + \int_{-\infty}^{b-n} b \, \dee F(x) + \int_{b+n}^{+\infty} b \, \dee F(x),
 \]
 et, pour qu'il existe $\typpos{X}$ tel que
 \[
@@ -407,13 +407,13 @@ et, pour qu'il existe $\typpos{X}$ tel que
 \]
 il faut que $R_n$ tende vers une limite indépendante de $b$ quand $n \to \infty$ --- et alors cette limite sera $\typpos{X}$.
 
-De sorte que pour que la définition de la moyenne à notre nouveau sens coïncide avec la définition de la moyenne par l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$, il faut et il suffit que cette intégrale soit définie, comme plus haut, comme la limite (indépendante de $b$) de $R_n$, ou plus simplement (puisque les deux derniers termes de $R_n$ tendent vers zéro) de l'intégrale
+De sorte que pour que la définition de la moyenne à notre nouveau sens coïncide avec la définition de la moyenne par l'intégrale $\int_{-\infty}^{+\infty} x \, \dee F(x)$, il faut et il suffit que cette intégrale soit définie, comme plus haut, comme la limite (indépendante de $b$) de $R_n$, ou plus simplement (puisque les deux derniers termes de $R_n$ tendent vers zéro) de l'intégrale
 \[
-    J_n = \int_{b-n}^{b+n} x \, dF(x).
+    J_n = \int_{b-n}^{b+n} x \, \dee F(x).
 \]
 
-Dans le mémoire cité plus haut, nous avons donné deux exemples montrant que cette nouvelle définition de la moyenne est effectivement plus stricte que la définition de l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ par sa valeur principale et moins stricte que la définition classique qui exige sa convergence absolue.
-On peut dire que la valeur moyenne de $X$ à notre nouveau sens est la valeur \emph{superprincipale} de $\int_{-\infty}^{+\infty} x \, dF(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, dF(x)$.
+Dans le mémoire cité plus haut, nous avons donné deux exemples montrant que cette nouvelle définition de la moyenne est effectivement plus stricte que la définition de l'intégrale $\int_{-\infty}^{+\infty} x \, \dee F(x)$ par sa valeur principale et moins stricte que la définition classique qui exige sa convergence absolue.
+On peut dire que la valeur moyenne de $X$ à notre nouveau sens est la valeur \emph{superprincipale} de $\int_{-\infty}^{+\infty} x \, \dee F(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, \dee F(x)$.
 
 On pourrait avoir l'idée de modifier la seconde définition en exigeant que soit infiniment petit avec $\frac{1}{n}$ non pas
 \[
@@ -437,27 +437,27 @@ De sorte que lorsque $X$ a une valeur moyenne $\typpos{X}$ au sens de notre seco
     h(a) = (a - \typpos{X})^2.
 \]
 
-Ainsi, même quand $X$ n'est pas borné en moyenne quadratique (c'est-à-dire quand $\int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty$), on peut dire que $\typpos{X}$ réalise le minimum d'une certaine fonction de $a$, $h(a)$, jouant presque le rôle du carré d'un écart entre $X$ et $a$ ou, tout au moins, le rôle de la ``partie finie'' de l'intégrale $\int_{-\infty}^{+\infty} (x - a)^2 \, dF(x)$ dans le langage de M.~Hadamard.
+Ainsi, même quand $X$ n'est pas borné en moyenne quadratique (c'est-à-dire quand $\int_{-\infty}^{+\infty} x^2 \, \dee F(x) = +\infty$), on peut dire que $\typpos{X}$ réalise le minimum d'une certaine fonction de $a$, $h(a)$, jouant presque le rôle du carré d'un écart entre $X$ et $a$ ou, tout au moins, le rôle de la ``partie finie'' de l'intégrale $\int_{-\infty}^{+\infty} (x - a)^2 \, \dee F(x)$ dans le langage de M.~Hadamard.
 }%
 \enchunk{%
-\topic{Mean value} In the same case where \( X \) is a random number, we have shown \parencite{frechet46} that if there exists a mean position \( \E{X} \), in the classical sense — that is, if setting \( F(x) = \Prob{X < x} \), the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) is absolutely convergent — then there exists a mean position in the sense of our second definition, as in the sense of the auxiliary definition; it is unique and equals \( \E{X} \).
+\topic{Mean value} In the same case where \( X \) is a random number, we have shown \parencite{frechet46} that if there exists a mean position \( \E{X} \), in the classical sense — that is, if setting \( F(x) = \Prob{X < x} \), the integral \( \int_{-\infty}^{+\infty} x \, \dee F(x) \) is absolutely convergent — then there exists a mean position in the sense of our second definition, as in the sense of the auxiliary definition; it is unique and equals \( \E{X} \).
 
-When it is not known whether there exists a mean position \( \typpos{X} \) in the classical sense, for one to exist in the sense of the second definition (or of the auxiliary definition, which is here equivalent), it is necessary and sufficient that the Cauchy principal value of \( \int_{-\infty}^{+\infty} x \, dF(x) \) exist — that is, that \( \lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, dF(x) \) exist and be unique — in which case \( \typpos{X} \) equals this principal value, so there is only one such \( \typpos{X} \).
+When it is not known whether there exists a mean position \( \typpos{X} \) in the classical sense, for one to exist in the sense of the second definition (or of the auxiliary definition, which is here equivalent), it is necessary and sufficient that the Cauchy principal value of \( \int_{-\infty}^{+\infty} x \, \dee F(x) \) exist — that is, that \( \lim_{\lambda \to \infty} \int_{-\lambda}^{+\lambda} x \, \dee F(x) \) exist and be unique — in which case \( \typpos{X} \) equals this principal value, so there is only one such \( \typpos{X} \).
 But the existence of the principal value does not suffice for the mean position in the sense of the second definition to exist.
 
 Indeed, one has
 \begin{align*}
     \psi_{n,b}(a) &= \E{\bigl(X_n^b - a\bigr)^2} \\
-    &= \int_{b-n}^{b+n} (x - a)^2 \, dF(x)
-    + \int_{-\infty}^{b-n} (b - a)^2 \, dF(x) \\
-    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, dF(x) \\
+    &= \int_{b-n}^{b+n} (x - a)^2 \, \dee F(x)
+    + \int_{-\infty}^{b-n} (b - a)^2 \, \dee F(x) \\
+    &\quad + \int_{b+n}^{+\infty} (b - a)^2 \, \dee F(x) \\
     &= (a - R_n)^2 + m_{n,b}^2,
 \end{align*}
 with
 \[
-    R_n = \int_{b-n}^{b+n} x \, dF(x)
-    + \int_{-\infty}^{b-n} b \, dF(x)
-    + \int_{b+n}^{+\infty} b \, dF(x),
+    R_n = \int_{b-n}^{b+n} x \, \dee F(x)
+    + \int_{-\infty}^{b-n} b \, \dee F(x)
+    + \int_{b+n}^{+\infty} b \, \dee F(x),
 \]
 and for there to exist \( \typpos{X} \) such that
 \[
@@ -466,13 +466,13 @@ and for there to exist \( \typpos{X} \) such that
 \]
 it is necessary that \( R_n \) tend to a limit independent of \( b \) as \( n \to \infty \) — and this limit will then be \( \typpos{X} \).
 
-Thus, for the definition of the mean in our new sense to coincide with the definition of the mean via the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \), it is necessary and sufficient that this integral be defined, as above, as the limit (independent of \( b \)) of \( R_n \), or more simply (since the last two terms of \( R_n \) tend to zero) as the limit of the integral
+Thus, for the definition of the mean in our new sense to coincide with the definition of the mean via the integral \( \int_{-\infty}^{+\infty} x \, \dee F(x) \), it is necessary and sufficient that this integral be defined, as above, as the limit (independent of \( b \)) of \( R_n \), or more simply (since the last two terms of \( R_n \) tend to zero) as the limit of the integral
 \[
-    J_n = \int_{b-n}^{b+n} x \, dF(x).
+    J_n = \int_{b-n}^{b+n} x \, \dee F(x).
 \]
 
-In the memoir cited above, we gave two examples showing that this new definition of the mean is effectively stricter than the definition of the integral \( \int_{-\infty}^{+\infty} x \, dF(x) \) by its principal value, and less strict than the classical definition which requires absolute convergence.
-One can say that the mean value of \( X \) in our new sense is the \emph{superprincipal value} of \( \int_{-\infty}^{+\infty} x \, dF(x) \), meaning the limit (assumed unique and independent of \( b \)) of \( \int_{b-n}^{b+n} x \, dF(x) \).
+In the memoir cited above, we gave two examples showing that this new definition of the mean is effectively stricter than the definition of the integral \( \int_{-\infty}^{+\infty} x \, \dee F(x) \) by its principal value, and less strict than the classical definition which requires absolute convergence.
+One can say that the mean value of \( X \) in our new sense is the \emph{superprincipal value} of \( \int_{-\infty}^{+\infty} x \, \dee F(x) \), meaning the limit (assumed unique and independent of \( b \)) of \( \int_{b-n}^{b+n} x \, \dee F(x) \).
 
 \label{par:sqrtmodification}%
 One might consider modifying the second definition by requiring that it be infinitely small with \( \frac{1}{n} \), not
@@ -496,7 +496,7 @@ So when \( X \) has a mean value \( \typpos{X} \) in the sense of our second def
     h(a) = (a - \typpos{X})^2.
 \]
 
-Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_{-\infty}^{+\infty} x^2 \, dF(x) = +\infty \) — one can say that \( \typpos{X} \) realizes the minimum of a certain function of \( a \), \( h(a) \), playing almost the role of the square of a deviation between \( X \) and \( a \), or at the very least the role of the ``finite part'' of the integral \( \int_{-\infty}^{+\infty} (x - a)^2 \, dF(x) \) in the sense of M.~Hadamard.
+Thus, even when \( X \) is not bounded in mean square — that is, when \( \int_{-\infty}^{+\infty} x^2 \, \dee F(x) = +\infty \) — one can say that \( \typpos{X} \) realizes the minimum of a certain function of \( a \), \( h(a) \), playing almost the role of the square of a deviation between \( X \) and \( a \), or at the very least the role of the ``finite part'' of the integral \( \int_{-\infty}^{+\infty} (x - a)^2 \, \dee F(x) \) in the sense of M.~Hadamard.
 }%
 
 \frchunk{%
@@ -582,11 +582,11 @@ On aura
 \begin{align*}
     \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| &\leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \\
                                                &\leq \E{Z_k} = \int_n^{+\infty}
-                                               t \, dg(t).
+                                               t \, \dee g(t).
                                                \tag{30}\label{eqn:fr:coordinatemeanapprox}
 \end{align*}
 
-Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}}$, est fini.
+Or on vient de voir que dans le cas actuel $\int_0^{+\infty} t \, \dee g(t) = \E{\dist{b}{X}}$, est fini.
 Donc le dernier membre de~\eqref{eqn:fr:coordinatemeanapprox} tend vers zéro avec $\frac{1}{n}$.
 Or dans le cas actuel si $X_k$ a une valeur moyenne à notre sens, $\E{Y_k^{n,b}} \to \typpos{X}_k$.
 Donc $\E{X_k^{n,b}}$ tend aussi vers $\typpos{X}_k$.
@@ -708,10 +708,10 @@ Let
 One has
 \begin{align*}
     \left|\E{X_k^{n,b}} - \E{Y_k^{n,b}}\right| &\leq \E{\left|X_k^{n,b} - Y_k^{n,b}\right|} \\
-                                               &\leq \E{Z_k} = \int_n^{+\infty} t \, dg(t). \tag{30}\label{eqn:coordinatemeanapprox}
+                                               &\leq \E{Z_k} = \int_n^{+\infty} t \, \dee g(t). \tag{30}\label{eqn:coordinatemeanapprox}
 \end{align*}
 
-Since \( \int_0^{+\infty} t \, dg(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
+Since \( \int_0^{+\infty} t \, \dee g(t) = \E{\dist{b}{X}} \) is finite, the right-hand side of \eqref{eqn:coordinatemeanapprox} tends to zero with \( \frac{1}{n} \).
 In the present case, if \( X_k \) has a mean value in our sense, \( \E{Y_k^{n,b}} \to \typpos{X}_k \).
 Hence \( \E{X_k^{n,b}} \) also tends to \( \typpos{X}_k \).
 
@@ -896,7 +896,7 @@ Donc
 \medskip\noindent\textbf{2. Cas des fonctions de carré intégrable.} ---
 Pour la commodité du calcul (et non pas parce que la définition de la distance de deux fonctions que nous allons étudier maintenant est meilleure en soi), nous prendrons comme on le fait souvent pour distance de deux fonctions $X(t)$, $Y(t)$ définies sur un segment $(\alpha, \beta)$, l'expression
 \begin{equation*}
-    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:fr:l2dist}
+    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, \dee t}. \tag{36}\label{eqn:fr:l2dist}
 \end{equation*}
 
 Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~\pageref{sub:complete_space}.}.
@@ -907,22 +907,22 @@ Si $X(t)$ est quadratiquement borné, cette position moyenne $\gamma(t)$ est une
 
 Or
 \begin{equation*}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt}, \tag{37}\label{eqn:fr:l2meansquare}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, \dee t}, \tag{37}\label{eqn:fr:l2meansquare}
 \end{equation*}
-d'où\footnote{On suppose $\E{\dist{X}{a}^2}$ fini, donc la moyenne de l'intégrale dans~\eqref{eqn:fr:l2meansquare} existe. En particulier en prenant $a = 0$, $\E{\int_\alpha^\beta X^2(t) \, dt}$ existe. Donc, dans~\eqref{eqn:fr:l2expansion} tous les termes existent et sont finis, sauf peut-être $\E{\int_\alpha^\beta X(t) a(t) \, dt}$. Ainsi, par différence, on voit que ce terme (où $\int_\alpha^\beta X(t) a(t) \, dt$ est fini) existe aussi et est fini.}
+d'où\footnote{On suppose $\E{\dist{X}{a}^2}$ fini, donc la moyenne de l'intégrale dans~\eqref{eqn:fr:l2meansquare} existe. En particulier en prenant $a = 0$, $\E{\int_\alpha^\beta X^2(t) \, \dee t}$ existe. Donc, dans~\eqref{eqn:fr:l2expansion} tous les termes existent et sont finis, sauf peut-être $\E{\int_\alpha^\beta X(t) a(t) \, \dee t}$. Ainsi, par différence, on voit que ce terme (où $\int_\alpha^\beta X(t) a(t) \, \dee t$ est fini) existe aussi et est fini.}
 \begin{multline*}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, dt \right. \\
-    \left. - 2\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta} X^2(t) \, dt} \right\}, \tag{38}\label{eqn:fr:l2expansion}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \left\{ \int_{\alpha}^{\beta} a^2(t) \, \dee t \right. \\
+    \left. - 2\E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} + \E{\int_{\alpha}^{\beta} X^2(t) \, \dee t} \right\}, \tag{38}\label{eqn:fr:l2expansion}
 \end{multline*}
 dont les trois termes sont finis.
 Pour ne pas interrompre l'argument, admettons un instant: 1° que pour chaque valeur de $t$ sur $(\alpha, \beta)$, le nombre aléatoire $X(t)$ ait une valeur moyenne finie $\overline{X}(t)$, sauf peut-être pour un ensemble de valeurs de $t$ de mesure nulle; 2° que la suite des nombres $\overline{X}(t)$ quand $t$ varie, définisse une fonction de $t$ de carré intégrable sur $(\alpha, \beta)$; 3° que l'on ait
 \[
-    \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, dt.
+    \E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, \dee t.
 \]
 
 Alors
 \[
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, dt + m,
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, \dee t + m,
 \]
 où $m$ est indépendant de $a(t)$.
 Le minimum de $\E{\dist{X}{a}^2}$ a lieu pour $a(t) = \overline{X}(t)$.
@@ -940,27 +940,27 @@ Le point 1° n'est qu'une conséquence du point 2°.
 En ce qui concerne l'hypothèse 2°, comme, d'après l'inégalité de Schwarz, on a $[\E{X}]^2 \leq \E{X^2}$, il suffit de prouver que $\E{X^2(t)}$ est intégrable.
 Or, comme nous l'avons vu en note de la page précédente,
 \[
-    \E{\dist{X}{0}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} X^2(t) \, dt},
+    \E{\dist{X}{0}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} X^2(t) \, \dee t},
 \]
 est fini.
 Si l'on peut prouver qu'on peut permuter $\E{\cdot}$ avec le signe d'intégration, non seulement le point 2° sera prouvé mais aussi le point 3°.
 Nous avons, dans les deux cas, à prouver la propriété~(P)
 
-\medskip\noindent\textbf{(P)}\quad Si $\int_{\alpha}^{\beta} Y(t) \, dt$ [où $Y(t)$ est une fonction aléatoire] est un nombre aléatoire $U$ fini qui possède une moyenne déterminée $\E{U}$, alors $Y(t)$ a une intégrale finie
+\medskip\noindent\textbf{(P)}\quad Si $\int_{\alpha}^{\beta} Y(t) \, \dee t$ [où $Y(t)$ est une fonction aléatoire] est un nombre aléatoire $U$ fini qui possède une moyenne déterminée $\E{U}$, alors $Y(t)$ a une intégrale finie
 \begin{equation*}
-    \int_{\alpha}^{\beta} \E{Y(t)} \, dt = \E{\int_{\alpha}^{\beta} Y(t) \, dt}. \tag{40}\label{eqn:fr:fubinirv}
+    \int_{\alpha}^{\beta} \E{Y(t)} \, \dee t = \E{\int_{\alpha}^{\beta} Y(t) \, \dee t}. \tag{40}\label{eqn:fr:fubinirv}
 \end{equation*}
 
 Il y a un cas simple où cette propriété a évidemment lieu.
 C'est celui où $Y(t)$ ne peut prendre qu'un nombre fini de déterminations $y_1(t), \ldots, y_r(t)$ chacune intégrable sur $(\alpha, \beta)$ et avec les probabilités respectives $p_1, \ldots, p_r$.
 
-Alors $W = \int_{\alpha}^{\beta} Y(t) \, dt$ est bien un nombre aléatoire qui prend les valeurs finies $\int_{\alpha}^{\beta} y_k(t) \, dt$, avec les probabilités $p_k$ et qui a, par suite, une moyenne déterminée
+Alors $W = \int_{\alpha}^{\beta} Y(t) \, \dee t$ est bien un nombre aléatoire qui prend les valeurs finies $\int_{\alpha}^{\beta} y_k(t) \, \dee t$, avec les probabilités $p_k$ et qui a, par suite, une moyenne déterminée
 \[
-    \E{W} = \sum_k p_k \int_{\alpha}^{\beta} y_k \, dt.
+    \E{W} = \sum_k p_k \int_{\alpha}^{\beta} y_k \, \dee t.
 \]
 Or on a évidemment
 \[
-    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, dt = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, dt,
+    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, \dee t = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, \dee t,
 \]
 c'est-à-dire que $\E{Y(t)}$ est intégrable et qu'on a bien, dans ce cas, l'égalité~\eqref{eqn:fr:l2meancoincide}.
 
@@ -984,47 +984,47 @@ En effet, divisons $(\alpha, \beta)$ en intervalles de longueurs $< \epsilon$ pa
 
 On aura d'abord
 \begin{align*}
-    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
-    & \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
-    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, \dee t\right]^2
+    & \leq \int_{\alpha}^{\beta} X^2 \, \dee t \int_{\alpha}^{\beta} a^2(t) \, \dee t \\
+    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, \dee t,
 \end{align*}
 
-Donc $\int_{\alpha}^{\beta} X(t) a(t) \, dt$ existe et c'est un nombre aléatoire borné; par conséquent il a une moyenne déterminée.
+Donc $\int_{\alpha}^{\beta} X(t) a(t) \, \dee t$ existe et c'est un nombre aléatoire borné; par conséquent il a une moyenne déterminée.
 De plus
 \begin{multline*}
-    \left|\int_{\alpha}^{\beta} X(t) a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, dt\right| \\
-    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, dt\right| \\
-    \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt} \\
-    \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt} = \omega M.
+    \left|\int_{\alpha}^{\beta} X(t) a(t) \, \dee t - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} X(\alpha_r) a(t) \, \dee t\right| \\
+    = \left|\int_{\alpha}^{\beta} [X(t) - Z(t)] a(t) \, \dee t\right| \\
+    \leq \sqrt{\int_{\alpha}^{\beta} [X(t) - Z(t)]^2 \, \dee t \int_{\alpha}^{\beta} a^2(t) \, \dee t} \\
+    \leq \omega \sqrt{(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, \dee t} = \omega M.
 \end{multline*}
 
 où $Z(t) = X(\alpha_r)$ dans $(\alpha_r, \alpha_{r+1})$ et où $M$ est un nombre indépendant de $X$.
 Ainsi
 \[
-    \int_{\alpha}^{\beta} X(t) a(t) \, dt = \sum_r \lambda_r X(\alpha_r) + \theta\omega M,
+    \int_{\alpha}^{\beta} X(t) a(t) \, \dee t = \sum_r \lambda_r X(\alpha_r) + \theta\omega M,
 \]
-où les $\lambda_r = \int_{\alpha_r}^{\alpha_{r+1}} a(t) \, dt$ sont indépendants de $X$ et où $\theta$ est un nombre aléatoire, en valeur absolue $\leq 1$.
+où les $\lambda_r = \int_{\alpha_r}^{\alpha_{r+1}} a(t) \, \dee t$ sont indépendants de $X$ et où $\theta$ est un nombre aléatoire, en valeur absolue $\leq 1$.
 Les $X(\alpha_r)$ sont en valeur absolue, inférieurs à $K$.
 Donc le second membre, étant borné dans l'ensemble des épreuves, a une moyenne déterminée et par suite aussi le premier membre et l'on a
 \[
-    \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \sum_r \lambda_r \E{X(\alpha_r)} + \theta\omega M,
+    \E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} = \sum_r \lambda_r \E{X(\alpha_r)} + \theta\omega M,
 \]
 où $\theta$ est un nombre certain en module $\leq 1$.
 On peut donc écrire
 \begin{equation*}
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, dt\right| < \omega M. \tag{41}\label{eqn:fr:riemannmean}
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, \dee t\right| < \omega M. \tag{41}\label{eqn:fr:riemannmean}
 \end{equation*}
 
 D'autre part, puisque $|X(t)| < K$, $X(t)$ a une moyenne déterminée $\overline{X}(t)$ qui est une fonction de $t$ bornée donc intégrable et même de carré intégrable.
 Par suite, on peut écrire
 \begin{multline*}
-    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} \glob{\E{X(\alpha_r)}} a(t) \, dt\right| \\
-    = \left|\int_{\alpha}^{\beta} \E{\left(X(t) - Z(t)\right)} a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:fr:riemannmean2}
+    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, \dee t - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} \glob{\E{X(\alpha_r)}} a(t) \, \dee t\right| \\
+    = \left|\int_{\alpha}^{\beta} \E{\left(X(t) - Z(t)\right)} a(t) \, \dee t\right| \leq \omega M. \tag{42}\label{eqn:fr:riemannmean2}
 \end{multline*}
 
 D'où, en combinant les deux inégalités~\eqref{eqn:fr:riemannmean}, \eqref{eqn:fr:riemannmean2}
 \[
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt\right| \leq 2\omega M.
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, \dee t\right| \leq 2\omega M.
 \]
 Ceci ayant lieu pour tout $\omega > 0$, l'égalité constituant la condition 3° se trouve établie.
 
@@ -1176,7 +1176,7 @@ hence
 \medskip\noindent\textbf{2. Case of square-integrable functions.} ---
 For computational convenience (and not because the distance definition we now study is intrinsically better), we take as distance between two functions \( X(t) \), \( Y(t) \) defined on \( (\alpha, \beta) \) the expression
 \begin{equation*}
-    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, dt}. \tag{36}\label{eqn:l2dist}
+    \dist{X}{Y} = \sqrt{\frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [X(t) - Y(t)]^2 \, \dee t}. \tag{36}\label{eqn:l2dist}
 \end{equation*}
 If we restricted to continuous functions on \( (\alpha, \beta) \), this distance would yield a space that is not metrically complete.\footnote{See the definition, p.~\pageref{sub:complete_space_en}.}
 We therefore suppose only that the functions \( X(t) \), \( Y(t) \) are square-integrable on \( (\alpha, \beta) \), with two functions equal \emph{almost everywhere}\footnote{\label{fn:chI:mesurenulle}That is, equal except possibly on a set of values of \( t \) of measure zero (a set that can be enclosed in a countable union of intervals whose total length is arbitrarily small).} on \( (\alpha, \beta) \) considered equivalent.
@@ -1186,22 +1186,22 @@ If \( X(t) \) is quadratically bounded, this mean position \( \gamma(t) \) is a 
 
 Now
 \begin{equation*}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, dt}, \tag{37}\label{eqn:l2meansquare}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \E{\int_{\alpha}^{\beta} [X(t) - a(t)]^2 \, \dee t}, \tag{37}\label{eqn:l2meansquare}
 \end{equation*}
-whence\footnote{We assume \( \E{\dist{X}{a}^2} \) finite, so the mean of the integral in \eqref{eqn:l2meansquare} exists. Taking \( a = 0 \) in particular, \( \E{\int_\alpha^\beta X^2(t) \, dt} \) exists. In \eqref{eqn:l2expansion} all terms therefore exist and are finite except possibly \( \E{\int_\alpha^\beta X(t) a(t) \, dt} \). By difference, this term also exists and is finite.}
+whence\footnote{We assume \( \E{\dist{X}{a}^2} \) finite, so the mean of the integral in \eqref{eqn:l2meansquare} exists. Taking \( a = 0 \) in particular, \( \E{\int_\alpha^\beta X^2(t) \, \dee t} \) exists. In \eqref{eqn:l2expansion} all terms therefore exist and are finite except possibly \( \E{\int_\alpha^\beta X(t) a(t) \, \dee t} \). By difference, this term also exists and is finite.}
 \begin{multline*}
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, dt \right. \\
-    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, dt} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, dt}\right\}, \tag{38}\label{eqn:l2expansion}
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha}\!\left\{\int_{\alpha}^{\beta}\! a^2(t) \, \dee t \right. \\
+    \left. - 2\E{\int_{\alpha}^{\beta}\! X(t) a(t) \, \dee t} + \E{\int_{\alpha}^{\beta}\! X^2(t) \, \dee t}\right\}, \tag{38}\label{eqn:l2expansion}
 \end{multline*}
 all three terms being finite.
 To avoid interrupting the argument, let us temporarily admit: (1°) that for each value of \( t \) on \( (\alpha, \beta) \), the random number \( X(t) \) has a finite mean value \( \overline{X}(t) \), except possibly on a set of measure zero; (2°) that the function \( \overline{X}(t) \) of \( t \) is square-integrable on \( (\alpha, \beta) \); (3°) that one has
 \[
-    \E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, dt.
+    \E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} = \int_{\alpha}^{\beta} \E{X(t) a(t)} \, \dee t.
 \]
 
 Then
 \[
-    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, dt + m,
+    \E{\dist{X}{a}^2} = \frac{1}{\beta - \alpha} \int_{\alpha}^{\beta} [a(t) - \overline{X}(t)]^2 \, \dee t + m,
 \]
 where \( m \) is independent of \( a(t) \).
 The minimum of \( \E{\dist{X}{a}^2} \) occurs for \( a(t) = \overline{X}(t) \).
@@ -1217,19 +1217,19 @@ Let us return to the points left pending.
 Point (1°) is a consequence of (2°).
 
 For hypothesis (2°): since by Schwarz's inequality \( [\E{X}]^2 \leq \E{X^2} \), it suffices to show that \( \E{X^2(t)} \) is integrable.
-Now, as we saw in the footnote to the preceding page, \( \E{\dist{X}{0}^2} = \frac{1}{\beta-\alpha}\E{\int_\alpha^\beta X^2(t) \, dt} \) is finite.
+Now, as we saw in the footnote to the preceding page, \( \E{\dist{X}{0}^2} = \frac{1}{\beta-\alpha}\E{\int_\alpha^\beta X^2(t) \, \dee t} \) is finite.
 If we can show that \( \E{\cdot} \) can be permuted with the sign of integration, not only will (2°) be proved but also (3°).
 In both cases, we must prove property (P):
 
-\medskip\noindent\textbf{(P)}\quad If \( \int_{\alpha}^{\beta} Y(t) \, dt \) [where \( Y(t) \) is a random function] is a finite random number \( U \) possessing a determined mean \( \E{U} \), then \( Y(t) \) has a finite integral
+\medskip\noindent\textbf{(P)}\quad If \( \int_{\alpha}^{\beta} Y(t) \, \dee t \) [where \( Y(t) \) is a random function] is a finite random number \( U \) possessing a determined mean \( \E{U} \), then \( Y(t) \) has a finite integral
 \begin{equation*}
-    \int_{\alpha}^{\beta} \E{Y(t)} \, dt = \E{\int_{\alpha}^{\beta} Y(t) \, dt}. \tag{40}\label{eqn:fubinirv}
+    \int_{\alpha}^{\beta} \E{Y(t)} \, \dee t = \E{\int_{\alpha}^{\beta} Y(t) \, \dee t}. \tag{40}\label{eqn:fubinirv}
 \end{equation*}
 
 There is a simple case where this property obviously holds: when \( Y(t) \) can take only finitely many values \( y_1(t), \dots, y_r(t) \) each integrable on \( (\alpha, \beta) \), with respective probabilities \( p_1, \dots, p_r \).
-Then \( W = \int_{\alpha}^{\beta} Y(t) \, dt \) is a finite random number with \( \E{W} = \sum_k p_k \int_{\alpha}^{\beta} y_k \, dt \), and
+Then \( W = \int_{\alpha}^{\beta} Y(t) \, \dee t \) is a finite random number with \( \E{W} = \sum_k p_k \int_{\alpha}^{\beta} y_k \, \dee t \), and
 \[
-    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, dt = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, dt,
+    \sum_{k=1}^{r} p_k \int_{\alpha}^{\beta} y_k(t) \, \dee t = \int_{\alpha}^{\beta} \sum_{k=1}^{r} p_k y_k(t) \, \dee t,
 \]
 so \( \E{Y(t)} \) is integrable and \eqref{eqn:l2meancoincide} holds.
 
@@ -1247,25 +1247,25 @@ Indeed, divide \( (\alpha, \beta) \) into subintervals of length \( < \epsilon \
 
 One has
 \begin{align*}
-    \left[\int_{\alpha}^{\beta} X(t) a(t) \, dt\right]^2
-    & \leq \int_{\alpha}^{\beta} X^2 \, dt \int_{\alpha}^{\beta} a^2(t) \, dt \\
-    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, dt,
+    \left[\int_{\alpha}^{\beta} X(t) a(t) \, \dee t\right]^2
+    & \leq \int_{\alpha}^{\beta} X^2 \, \dee t \int_{\alpha}^{\beta} a^2(t) \, \dee t \\
+    & \leq K^2(\beta - \alpha) \int_{\alpha}^{\beta} a^2(t) \, \dee t,
 \end{align*}
 
-So \( \int_{\alpha}^{\beta} X(t) a(t) \, dt \) exists and is a bounded random number with a determined mean.
+So \( \int_{\alpha}^{\beta} X(t) a(t) \, \dee t \) exists and is a bounded random number with a determined mean.
 Moreover,
 \begin{equation*}
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, dt\right| < \omega M, \tag{41}\label{eqn:riemannmean}
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} - \int_{\alpha}^{\beta} \glob{\E{Z(t)}} a(t) \, \dee t\right| < \omega M, \tag{41}\label{eqn:riemannmean}
 \end{equation*}
 where \( Z(t) = X(\alpha_r) \) on \( (\alpha_r, \alpha_{r+1}) \) and \( M \) is independent of \( X \), by the same Schwarz estimate.
 And since \( |X(t)| < K \), \( X(t) \) has a bounded mean \( \overline{X}(t) \), giving
 \begin{multline*}
-    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} \glob{\E{X(\alpha_r)}} a(t) \, dt\right| \\
-    = \left|\int_{\alpha}^{\beta} \E{\left(X(t) - Z(t)\right)} a(t) \, dt\right| \leq \omega M. \tag{42}\label{eqn:riemannmean2}
+    \left|\int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, \dee t - \sum_r \int_{\alpha_r}^{\alpha_{r+1}} \glob{\E{X(\alpha_r)}} a(t) \, \dee t\right| \\
+    = \left|\int_{\alpha}^{\beta} \E{\left(X(t) - Z(t)\right)} a(t) \, \dee t\right| \leq \omega M. \tag{42}\label{eqn:riemannmean2}
 \end{multline*}
 Combining \eqref{eqn:riemannmean} and \eqref{eqn:riemannmean2},
 \[
-    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, dt} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, dt\right| \leq 2\omega M.
+    \left|\E{\int_{\alpha}^{\beta} X(t) a(t) \, \dee t} - \int_{\alpha}^{\beta} \glob{\E{X(t)}} a(t) \, \dee t\right| \leq 2\omega M.
 \]
 Since this holds for all \( \omega > 0 \), condition (3°) is established.
 

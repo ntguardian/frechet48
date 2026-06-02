@@ -295,7 +295,7 @@ C'est pourquoi, dans le même Mémoire (à la page~512) nous avions indiqué bri
 Toutefois, en appliquant notre définition au cas particulier où l'élément aléatoire $X$ est un nombre, notre définition ne couvrait que le cas où la dispersion de $X$ est finie.
 Bien que ce soit le seul cas se présentant en statistique numérique, il n'en est pas de même en statistique théorique et il restait à étendre notre définition au cas d'un élément abstrait $X$ de façon qu'elle couvre encore quand $X$ est un nombre, le cas où l'intégrale classique
 \[
-    \E{X} = \int_{-\infty}^{+\infty} x \, dF(x)
+    \E{X} = \int_{-\infty}^{+\infty} x \, \dee F(x)
 \]
 est absolument convergente (que la dispersion de $X$ soit finie ou non).
 C'est ce que nous ferons plus loin, pages~\pageref{sub:second_definition}, \pageref{sub:another_form_second_def}, \pageref{sub:auxiliary_definition}, après avoir rappelé page~\pageref{sub:first_definition}, la définition convenant au cas d'une dispersion finie.
@@ -321,7 +321,7 @@ However, there are cases where, even if such an analogy with vectors can be esta
 
 This is why, in the same memoir (on page 512), we briefly indicated another extension of the notion of average, this time applicable to a metric space that is not assumed to be vectorial.
 However, when applying our definition to the specific case where the random element \( X \) is a number, our definition only covered the case where the dispersion of \( X \) is finite.
-Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element \( X \) so that it would still cover, when \( X \) is a number, the case where the classical integral  \[ \E{X} = \int_{-\infty}^{+\infty} x \, dF(x) \]  is absolutely convergent (whether the dispersion of \( X \) is finite or not).
+Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element \( X \) so that it would still cover, when \( X \) is a number, the case where the classical integral  \[ \E{X} = \int_{-\infty}^{+\infty} x \, \dee F(x) \]  is absolutely convergent (whether the dispersion of \( X \) is finite or not).
 This is what we will do later, on pages~\pageref{sub:second_definition}, \pageref{sub:another_form_second_def}, and~\pageref{sub:auxiliary_definition}, after recalling on page~\pageref{sub:first_definition} the definition suitable for the case of finite dispersion.
 
 Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler expressions, and then extend the obtained definitions to more general typical values.
@@ -452,7 +452,7 @@ D'autre part, si $\E{\dist{X}{a}}$ et $\E{\dist{X}{a}^2}$ sont finis, chacun pou
 C'est ce qu'on verrait en prenant par exemple pour $X$ un élément appartenant à l'espace distancié $\frfont{D}$ constitué par les nombres réels entre $-1$ et $+1$, \emph{sauf} zéro, en prenant $|a - b|$ pour distance $\dist{a}{b}$ et en supposant la loi de probabilité uniforme.
 Alors
 \[
-    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
+    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, \dee x = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, \dee x,
 \]
 }%
 \enchunk{%
@@ -492,14 +492,14 @@ metric space \( \frfont{D} \) consisting of the real numbers between \(-1\) and
 assuming a uniform probability law.
 Then
 \[
-    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, dx = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, dx,
+    \E{\dist{X}{a}^2} = \frac{1}{2}\int_{-1}^{1} (x-a)^2 \, \dee x = a^2 + \frac{1}{2}\int_{-1}^{1} x^2 \, \dee x,
 \]
 }%
 \frchunk{%
-\noindent a une borne inférieure finie $\frac{1}{2}\int_{-1}^{1} x^2 \, dx$, mais cette borne n'est pas atteinte puisque $a$ n'atteint pas la valeur zéro sur $\frfont{D}$.
+\noindent a une borne inférieure finie $\frac{1}{2}\int_{-1}^{1} x^2 \, \dee x$, mais cette borne n'est pas atteinte puisque $a$ n'atteint pas la valeur zéro sur $\frfont{D}$.
 }%
 \enchunk{%
-\noindent has a finite lower bound \( \frac{1}{2}\int_{-1}^{1} x^2 \, dx \), but this bound is not attained since \( a \) does not reach the value zero in \( \frfont{D} \).
+\noindent has a finite lower bound \( \frac{1}{2}\int_{-1}^{1} x^2 \, \dee x \), but this bound is not attained since \( a \) does not reach the value zero in \( \frfont{D} \).
 }%
 
 \frchunk{%
