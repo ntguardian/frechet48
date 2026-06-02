@@ -1,0 +1,350 @@
+%-------------------------------------------------------------------------------
+% exercises.tex
+%-------------------------------------------------------------------------------
+% A graduate problem set accompanying the translation of Fréchet (1948),
+% "Les éléments aléatoires de nature quelconque dans un espace distancié".
+%
+% Audience: a PhD student with graduate courses in measure-theoretic
+% probability, statistics, and point-set topology.
+%
+% Build:  latexmk -pdf exercises.tex
+%
+% This file loads paperstyle.sty for the project's fonts and notation macros
+% (\E, \dist, \Prob, \typpos, \eqipos, \glob, \scalprod, \frfont, \topic),
+% then UNDOES the bilingual half-width tuning (\everymath{\small} and the narrow
+% geometry) because this is a single full-width column, not a paracol page.
+%-------------------------------------------------------------------------------
+
+\documentclass[12pt]{article}
+
+% paperstyle references \ifbilingual inside \frchunk/\enchunk (never called
+% here); define it so the package loads cleanly as a standalone.
+\newif\ifbilingual
+\bilingualfalse
+
+\usepackage{paperstyle}
+
+% --- Un-tune the bilingual layout for a full-width problem set ----------------
+% paperstyle shrinks all math to \small (columns are half-width) and uses 0.3in
+% side margins. Restore normal size and sane margins.
+\everymath{}
+\AtBeginEnvironment{equation}{\normalsize}
+\AtBeginEnvironment{equation*}{\normalsize}
+\AtBeginEnvironment{align}{\normalsize}
+\AtBeginEnvironment{align*}{\normalsize}
+\AtBeginEnvironment{multline}{\normalsize}
+\AtBeginEnvironment{multline*}{\normalsize}
+\AtBeginEnvironment{displaymath}{\normalsize}
+\geometry{margin=1in,top=1in,bottom=1in}
+
+% Modern references for the "Context" notes (paperstyle already loaded
+% references.bib, which supplies frechet48 and banach1932).
+\addbibresource{exercises.bib}
+
+% --- Exercise environment -----------------------------------------------------
+% Sections are lettered (A, B, ...) and exercises inherit the letter (A1, A2,...).
+\renewcommand{\thesection}{\Alph{section}}
+\theoremstyle{definition}
+\newtheorem{exercise}{Exercise}[section]
+\renewcommand{\theexercise}{\thesection\arabic{exercise}}
+
+% Difficulty marks: pass as the optional note, e.g. \begin{exercise}[$\star$]
+\newcommand{\hint}[1]{\par\smallskip\noindent{\small\textit{Hint.}\ #1}}
+\newcommand{\modern}[1]{\par\smallskip\noindent{\small\textit{Context.}\ #1}}
+
+\title{Exercises on Fr\'echet's \emph{Random Elements of Any Nature\\ in a Metric Space} (1948)}
+\author{A companion problem set to the translation}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\noindent
+These problems accompany the translation of Maurice Fr\'echet's 1948 memoir.
+They accompany the translation of Fr\'echet's 1948 memoir \parencite{frechet48}
+and presuppose graduate measure-theoretic probability, basic functional
+analysis, and point-set topology.
+A few problems ($\star$, $\star\star$) are open-ended or connect Fr\'echet's
+constructions to their modern descendants.
+
+\paragraph{Standing notation.}
+$(\Omega,\mathcal{F},P)$ is a probability space.
+A \emph{random element} is a measurable map $X\colon\Omega\to\frfont{D}$ into a
+metric space $\frfont{D}$ with its Borel $\sigma$-algebra; we assume
+$\frfont{D}$ \emph{separable} whenever a probability such as
+$\Prob{\dist{X}{Y}>\epsilon}$ is written, so that
+$\omega\mapsto\dist{X(\omega)}{Y(\omega)}$ is measurable.
+Following the memoir:
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item $\dist{a}{b}$ denotes the \emph{distance} (Fr\'echet writes a metric as a
+        bare pair $(a,b)$; read it as $d(a,b)$);
+  \item $\E{\cdot}$ is \emph{expectation} (Fr\'echet's mean operator $\frfont{M}$,
+        a prefix without auto-brackets: $\E{\dist{X}{a}^{2}}=\frfont{M}(X,a)^2$);
+  \item $\typpos{X}$ is a \emph{mean position} (order $2$), $\eqipos{X}$ an
+        \emph{equiprobable position} (order $1$);
+  \item $X$ is \emph{bounded in mean of order $k$} if $\E{\dist{X}{a}^{k}}<\infty$
+        for some/every certain $a$; the \emph{Fr\'echet function} is
+        $F_k(a)=\E{\dist{X}{a}^{k}}$ and the order-$k$ \emph{dispersion} is
+        $\inf_a F_k(a)^{1/k}$;
+  \item $\glob{X}$ is the \emph{global random element} (the map $X$ viewed across
+        all trials), a point of a metric space $\Delta$;
+        e.g.\ $\dist{\glob{X}}{\glob{Y}}=\bigl(\E{\dist{X}{Y}^{k}}\bigr)^{1/k}$ on
+        $\frfont{B}_k$.
+\end{itemize}
+Equation numbers in parentheses, e.g.\ ``(9)'', refer to the displayed equations
+of the translation.
+
+\bigskip
+
+%===============================================================================
+\section{Deviation, distance, and moments}
+%===============================================================================
+
+\begin{exercise}
+Let $\frfont{D}$ be a metric space with distance $\dist{a}{b}$.
+\begin{enumerate}[label=(\alph*)]
+  \item Show that $\dist{a}{b}^{1/2}$ is again a metric.
+  \item Show that $\dist{a}{b}^{2}$ need not satisfy the triangle inequality,
+        and prove that if $\frfont{D}$ is a \emph{geodesic} space with at least
+        two points then $\dist{a}{b}^{2}$ is \emph{never} a metric.
+\end{enumerate}
+Relate this to the remark following (2): the square of a distance is generally
+not a distance, so ``order $2$'' is a genuinely different geometry, not a
+reparametrization of ``order $1$''.
+\hint{For (b), take three points on a nonconstant geodesic with
+$\dist{a}{b}=\dist{a}{c}+\dist{c}{b}$ and expand the square.}
+\end{exercise}
+
+\begin{exercise}
+Prove that $k\mapsto\bigl(\E{\dist{X}{a}^{k}}\bigr)^{1/k}$ is nondecreasing on
+$[1,\infty)$ (Lyapunov), and deduce the dichotomy of (5): $F_k(a)<\infty$ for one
+certain $a$ iff for every certain $a$.
+Identify which inequality of \S``A useful inequality'' --- (9), (13), or (14) ---
+does the work, and explain why Fr\'echet's elementary even-integer estimate (the
+$2r$\,/\,$4r$ step) is \emph{strictly weaker} than the Riesz/Minkowski route he
+then gives.
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Reproduce Fr\'echet's Riesz-style proof of the Minkowski inequality
+(10) for random numbers, and pin down precisely where $k\ge 1$ is used.
+Then prove the companion (9\,\textit{bis}),
+\[
+  \E{\dist{X}{Y}^{k}}\le \E{\dist{X}{Z}^{k}}+\E{\dist{Z}{Y}^{k}}
+  \qquad (0<k\le 1),
+\]
+from subadditivity of $t\mapsto t^{k}$.
+Conclude that $\bigl(\E{\dist{X}{Y}^{k}}\bigr)^{\min(1,\,1/k)}$ is a metric on the
+corresponding space of random elements for \emph{all} $k>0$.
+\end{exercise}
+
+%===============================================================================
+\section{Fr\'echet means and dispersion}
+%===============================================================================
+
+\begin{exercise}
+Call $\frfont{D}$ \emph{proper} if closed balls are compact, and assume $F_k$ is
+finite and not identically $+\infty$.
+\begin{enumerate}[label=(\alph*)]
+  \item Show $a\mapsto F_k(a)^{1/k}$ is $1$-Lipschitz and coercive, hence attains
+        its minimum: at least one order-$k$ mean position exists. (This
+        generalizes the $\frfont{D}=\mathbb{R}^r$ argument of
+        \S``Cartesian space''.)
+  \item Show properness is not removable: for
+        $\frfont{D}=(-1,1)\setminus\{0\}$ with distance $|a-b|$ and $X$ uniform,
+        $\inf_a F_2(a)=\tfrac13$ is unattained.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Exhibit a compact $\frfont{D}$ and a law with two distinct order-$2$ Fr\'echet
+means.
+State precisely what hypothesis restores uniqueness, and contrast Fr\'echet's
+purely metric standpoint (``nothing indicates there is only one'', \S``Metric
+spaces'') with the later Riemannian refinement.
+\modern{Global nonpositive curvature (Cartan--Hadamard / CAT(0)) gives a unique
+barycenter: see \textcite{karcher1977} and \textcite{sturm2003}; for the
+attendant statistical theory, \textcite{ziezold1977} and
+\textcite{bhattacharya2003}.}
+\end{exercise}
+
+\begin{exercise}[$\star$]
+For a real random variable $X$, show the order-$2$ typical position in Fr\'echet's
+\emph{second} definition equals
+$\displaystyle\lim_{n\to\infty}\int_{b-n}^{b+n}x\,dF(x)$ when this limit exists
+independently of $b$ (the ``superprincipal value''), and establish the strict
+inclusions
+\[
+  \{\text{absolutely convergent}\}\ \subsetneq\
+  \{\text{superprincipal}\}\ \subsetneq\
+  \{\text{Cauchy principal value}\}.
+\]
+Construct an $F$ with a principal value but no superprincipal value.
+This justifies Fr\'echet's rejection (Ch.~I, \S\emph{Mean value}) of the variant
+that would require $\sqrt{\E{(X_n^b-a)^2}}-m_{nb}\to 0$ in place of
+$\E{(X_n^b-a)^2}-(m_{nb})^2\to 0$, which would make \emph{every} certain number a
+mean value.
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Let $\frfont{D}=C[0,1]$ with $\dist{x}{y}=\max_t|x(t)-y(t)|$, and let $X=x_1$ with
+probability $p$ and $x_2$ with probability $q$; put $x=x_2-x_1\ge 0$,
+$m=\min x$, $M=\max x$, and assume $q\le m^2/M^2$.
+\begin{enumerate}[label=(\alph*)]
+  \item Prove the order-$2$ global mean position is the \emph{constant} offset
+        $x_1+qM$, while the pointwise mean is $\typpos{X}(t)=x_1(t)+q\,x(t)$;
+        they agree iff $x$ is constant. (Reconstructs the discordant example,
+        eqs.\ (31)--(34).)
+  \item Replace the sup-norm by the $L^2$ distance (36) and prove the two means
+        coincide almost everywhere (eq.\ (39)).
+  \item Explain (b) through the Hilbert structure: the $L^2$ Fr\'echet mean is an
+        orthogonal projection (a conditional-expectation-type barycenter), an
+        identity that fails in the non-inner-product space
+        $(C[0,1],\|\cdot\|_\infty)$.
+\end{enumerate}
+\hint{For a concrete instance of (a): $x_1\equiv 0$, $x_2(t)=1+t$, $q=\tfrac15$
+give mean position $\equiv\tfrac25$ but pointwise mean $\tfrac15(1+t)$, with
+dispersion $\sigma=M\sqrt{pq}=0.8$.}
+\end{exercise}
+
+\begin{exercise}
+On $\frfont{B}_2$, define the generalized scalar product $\scalprod{YZ}{YT}$ by the
+law of cosines (52).
+Prove the Cauchy--Schwarz-type bound (53),
+\[
+  \bigl|\scalprod{YZ}{YT}\bigr|\le
+  \dist{\glob{Y}}{\glob{Z}}\,\dist{\glob{Y}}{\glob{T}},
+\]
+and show equality holds iff $Y,Z,T$ are almost surely collinear in $\frfont{D}$
+with a non-random betweenness sign (i.e.\ (62) together with (65)).
+Interpret the linearity coefficient $\rho$ of (55) as a correlation, and identify
+it with the Pearson correlation when $\frfont{D}=\mathbb{R}$.
+\end{exercise}
+
+%===============================================================================
+\section{Stochastic convergence and metrization}
+%===============================================================================
+
+\begin{exercise}
+From the generalized Bienaym\'e (Markov) inequality
+$\Prob{\dist{Y_n}{Y}>\epsilon}\le\epsilon^{-k}\,\E{\dist{Y_n}{Y}^{k}}$,
+establish that convergence in mean of order $k$ implies convergence in
+probability.
+Give a sequence separating them (e.g.\ $Y_n=Y/n$ with $\E{|Y|^{k}}=\infty$), and
+show that convergence in mean of order $k$ and almost-sure convergence are
+incomparable.
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Show that Fr\'echet's $\inf_{\epsilon>0}\{\epsilon+\Prob{\dist{X}{Y}>\epsilon}\}$
+and Ky Fan's $\inf\{\epsilon>0:\Prob{\dist{X}{Y}>\epsilon}\le\epsilon\}$ are
+equivalent metrics, each inducing convergence in probability, and prove the space
+of $\frfont{D}$-valued random elements is \emph{complete} under them iff
+$\frfont{D}$ is complete.
+Deduce, as Fr\'echet does, that any sequence converging in probability has an
+almost surely convergent subsequence, and recover Slutsky's criterion (71) as
+``Cauchy in probability $\Rightarrow$ convergent'' in this complete space.
+\modern{This identifies $\Delta$ with the space $L^0(\frfont{D})$ under the Ky Fan
+metric \parencite{kyfan1943}.}
+\end{exercise}
+
+\begin{exercise}
+Show Fr\'echet's \emph{legal} convergence --- $P(E/t)\to P(E)$ at continuity sets
+$E$ of the limit law --- is exactly weak convergence of the laws, i.e.\ one
+direction of the portmanteau theorem.
+On a separable metric $\frfont{D}$, name a metric inducing it
+(the L\'evy--Prokhorov metric, \cite{prokhorov1956}) and compare its topology
+with the Ky Fan metric of C2:
+which convergence is strictly stronger, and on what does the gap depend?
+\end{exercise}
+
+\begin{exercise}
+Prove that on $\mathbb{R}^r$, convergence in probability (resp.\ in mean of order
+$k$, for $k\ge 2$) holds iff it holds coordinatewise.
+Explain why Fr\'echet restricts the mean-of-order-$k$ statement to $k\ge 2$ (the
+$k/2\ge 1$ use of Minkowski) while the in-probability statement needs no such
+restriction.
+\hint{Use Boole/Bonferroni for the in-probability direction.}
+\end{exercise}
+
+%===============================================================================
+\section{Random functions and sample-path regularity}
+%===============================================================================
+
+\begin{exercise}
+Prove that $X(t)$ is $\Delta$-stochastically continuous at $t_0$ iff the certain
+function $\gamma(t,t_0)=\dist{\glob{X(t)}}{\glob{X(t_0)}}$ is continuous at $t_0$
+(eq.\ (101)).
+For the in-probability case, derive the uniform bound (105) on a compact $S$ by a
+Bolzano--Weierstrass argument, and state the conclusion: continuity in
+probability on a compact interval is automatically uniform.
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Let $x_0\sim\mathrm{Unif}(0,1)$ and $X(t)=\mathbf{1}\{t=x_0\}$.
+Show $X$ is continuous in probability (indeed pointwise almost surely continuous)
+at every $t$, yet
+$\Prob{t\mapsto X(t)\ \text{is continuous on}\ [0,1]}=0$.
+Conclude that pointwise a.s.\ continuity gives no information about sample paths,
+and state the Kolmogorov--Chentsov theorem \parencite{karatzasshreve1991} as the
+correct remedy.
+Which of Fr\'echet's hypotheses --- continuity in mean of order $k$, or equal
+summability --- is the precursor of the Kolmogorov--Chentsov moment condition?
+\modern{The fix is a continuous \emph{modification}; Fr\'echet has the process
+but not the modification concept.}
+\end{exercise}
+
+\begin{exercise}
+With $X(t)=(t-t_0)\,U$, where $U\ge0$ is almost surely finite but
+$\E{U^{k}}=\infty$, show $X$ has continuous sample paths in every trial yet is
+nowhere continuous in mean of order $k$ (around eq.\ (104)).
+Reconcile this with D2: which implications among \{path-continuous, continuous in
+probability, continuous in mean of order $k$\} hold, and which fail in both
+directions?
+\end{exercise}
+
+\begin{exercise}[$\star$]
+Using (107),
+$\E{\dist{X(t)}{X(t_0)}^{2}}=\Gamma(t,t)+\Gamma(t_0,t_0)-2\Gamma(t,t_0)$,
+prove that for $X(t_0)$ bounded in mean square, mean-square continuity at $t_0$ is
+equivalent to continuity of $\Gamma$ at $(t_0,t_0)$.
+For numerical second-order processes, identify $\Gamma$ with the covariance kernel
+and recover Lo\`eve's criterion \parencite{loeve1978} (mean-square continuity iff
+the covariance is continuous on the diagonal).
+Show $\Gamma$ is positive definite, and comment on what fails for general
+$\frfont{D}$ (no inner product, so $\Gamma$ is only a generalized covariance).
+\end{exercise}
+
+%===============================================================================
+\section{Coordinatization and extension (Additional Note)}
+%===============================================================================
+
+\begin{exercise}
+For separable $\frfont{D}$ with a dense sequence $\{a_k\}$, set
+$X_k=\dist{X}{a_k}-\dist{a_0}{a_k}$.
+Prove $\sup_k|X_k-Y_k|=\dist{X}{Y}$, i.e.\ $X\mapsto(X_k)$ is an isometric
+embedding of $\frfont{D}$ into $\ell^\infty$
+(the Kuratowski embedding, \cite{kuratowski1935}).
+Deduce that the law of $X$ is determined by the finite-dimensional laws of
+$(X_1,\dots,X_n)$.
+\end{exercise}
+
+\begin{exercise}[$\star\star$]
+Show that the Note's passage from the consistent family $\{F_n\}$ (with
+$F_n=F(\cdot,+\infty,\dots)$) to the distribution function $p(e)$ on the
+$\sigma$-algebra generated by the semi-open prismatoids is precisely the
+Daniell--Kolmogorov extension theorem.
+State the hypotheses under which it succeeds for a law on a \emph{Polish} space,
+and explain why separability is a necessity, not a convenience.
+Connect this to the Urysohn--Banach universal-space remark: how does the
+embedding $\frfont{D}\hookrightarrow C[0,1]$ \parencite{banach1932} make the
+coordinates $X_k$ ``the values of a continuous function at rational points''?
+\modern{Every Polish space is Borel-isomorphic to a Borel subset of $[0,1]$
+\parencite[see][\S15]{kechris1995}; uncountable non-separable metric spaces break
+the construction.}
+\end{exercise}
+
+\printbibliography
+
+\end{document}
