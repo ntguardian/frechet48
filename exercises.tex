@@ -123,7 +123,7 @@ It is the standard tool for ``extracting a limit'' from a sequence.
 \item[Cauchy principal value.]
 The symmetric limit $\lim_{\lambda\to\infty}\int_{-\lambda}^{\lambda}$ of an
 integral that need not converge absolutely; it lets a divergent-looking
-$\int x\,dF(x)$ make sense when the two tails cancel.
+$\int x\,\dee F(x)$ make sense when the two tails cancel.
 
 \item[Riesz-style proof.]
 F.~Riesz's elementary derivation of the H\"older and Minkowski inequalities from
@@ -255,7 +255,7 @@ Let $X$ be uniform on the closed unit disc in $\mathbb R^2$ (Euclidean distance)
   \item Compute the order-$2$ dispersion $\sigma^2=\E{\dist{X}{0}^2}$.
 \end{enumerate}
 \hint{In polar coordinates,
-$\E{\dist{X}{0}^2}=\frac1\pi\int_0^{2\pi}\!\int_0^1 r^2\cdot r\,dr\,d\theta$.}
+$\E{\dist{X}{0}^2}=\frac1\pi\int_0^{2\pi}\!\int_0^1 r^2\smult r\, \dee r\, \dee \theta$.}
 \end{exercise}
 
 %===============================================================================
@@ -296,7 +296,7 @@ Then prove the companion (9\,\textit{bis}),
   \qquad (0<k\le 1),
 \]
 from subadditivity of $t\mapsto t^{k}$.
-Conclude that $\bigl(\E{\dist{X}{Y}^{k}}\bigr)^{\min(1,\,1/k)}$ is a metric on the
+Conclude that $\bigl(\E{\dist{X}{Y}^{k}}\bigr)^{1 \wedge 1/k}$ is a metric on the
 corresponding space of random elements for \emph{all} $k>0$.
 \end{exercise}
 
