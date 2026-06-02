@@ -662,7 +662,7 @@ On a
 d'où
 \begin{align*}
     \E{U^{2r}} &\leq \E{(T + W)^{2r}} = \sum_s \binomf{2r}{s} \E{T^s W^{2r-s}} \\
-                           &\leq \sum_s \binomf{2r}{s} \sqrt{\E{T^{2s}} \cdot \E{W^{4r-2s}}}.
+                           &\leq \sum_s \binomf{2r}{s} \sqrt{\E{T^{2s}} \smult \E{W^{4r-2s}}}.
 \end{align*}
 Or on sait que
 \[
@@ -710,21 +710,21 @@ Soient alors deux nombres aléatoires $Y$ et $Z$ toujours $\geq 0$ et tels que
 soient finis.
 Remplaçons dans~\eqref{eqn:fr:holderstep}, $A$ par $\left(\frac{Y}{\mu}\right)^k$, $B$ par $\left(\frac{Z}{\nu}\right)^{\frac{k}{k-1}}$, $\alpha$ par $\frac{1}{k}$; nous aurons
 \[
-    \frac{YZ}{\mu\nu} \leq \frac{1}{k} \cdot \frac{Y^k}{\mu^k} + \left(1 - \frac{1}{k}\right) \frac{Z^{\frac{k}{k-1}}}{\nu^{\frac{k}{k-1}}}.
+    \frac{YZ}{\mu\nu} \leq \frac{1}{k} \smult \frac{Y^k}{\mu^k} + \left(1 - \frac{1}{k}\right) \frac{Z^{\frac{k}{k-1}}}{\nu^{\frac{k}{k-1}}}.
 \]
 
 La valeur moyenne du second membre est, par hypothèse, finie et même égale à
 \[
-    \frac{1}{k} \cdot \frac{\E{Y^k}}{\mu^k} + \left(1 - \frac{1}{k}\right) \frac{\E{Z^{\frac{k}{k-1}}}}{\nu^{\frac{k}{k-1}}} = \frac{1}{k} + 1 - \frac{1}{k} = 1.
+    \frac{1}{k} \smult \frac{\E{Y^k}}{\mu^k} + \left(1 - \frac{1}{k}\right) \frac{\E{Z^{\frac{k}{k-1}}}}{\nu^{\frac{k}{k-1}}} = \frac{1}{k} + 1 - \frac{1}{k} = 1.
 \]
 
 Donc la valeur moyenne du premier membre est aussi finie: $\E{YZ}$ existe et l'on a $\frac{\E{YZ}}{\mu\nu} \leq 1$, c'est-à-dire une première inégalité intéressante qui généralise l'inégalité de Schwarz (obtenue pour $k = 2$)
 \begin{equation*}
-    \E{YZ} \leq \sqrt[k]{\E{Y^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}, \tag{13}\label{eqn:fr:generalschwarz}
+    \E{YZ} \leq \sqrt[k]{\E{Y^k}} \smult \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}, \tag{13}\label{eqn:fr:generalschwarz}
 \end{equation*}
 d'où
 \begin{equation*}
-    \left|\E{VW}\right| \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{|W|^{\frac{k}{k-1}}}} \quad \text{pour } k > 1. \tag{14}\label{eqn:fr:holderrv}
+    \left|\E{VW}\right| \leq \sqrt[k]{\E{|V|^k}} \smult \sqrt[\frac{k}{k-1}]{\E{|W|^{\frac{k}{k-1}}}} \quad \text{pour } k > 1. \tag{14}\label{eqn:fr:holderrv}
 \end{equation*}
 
 On en déduit immédiatement l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} en appliquant~\eqref{eqn:fr:holderrv} aux deux termes du second membre de l'inégalité évidente
@@ -733,8 +733,8 @@ On en déduit immédiatement l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistine
 \]
 ce qui donne
 \begin{multline*}
-    \E{|V + W|^k} \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{|V + W|^k}} \\
-    + \sqrt[k]{\E{|W|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{|V + W|^k}},
+    \E{|V + W|^k} \leq \sqrt[k]{\E{|V|^k}} \smult \sqrt[\frac{k}{k-1}]{\E{|V + W|^k}} \\
+    + \sqrt[k]{\E{|W|^k}} \smult \sqrt[\frac{k}{k-1}]{\E{|V + W|^k}},
 \end{multline*}
 d'où, en divisant par le facteur commun du second membre\footnote{Si ce facteur commun était nul, l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} s'ensuivrait sans démonstration.}, l'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} qui se trouve établie pour $k > 1$.
 Elle est d'ailleurs évidente pour $k = 1$.
@@ -743,13 +743,13 @@ Elle est d'ailleurs évidente pour $k = 1$.
 \resetconds
 \rcond L'inégalité~\eqref{eqn:fr:holderrv} peut s'écrire sous forme plus symétrique
 \[
-    \E{|VW|} \leq \sqrt[k]{\E{|V|^k}} \cdot \sqrt[h]{\E{|W|^h}},
+    \E{|VW|} \leq \sqrt[k]{\E{|V|^k}} \smult \sqrt[h]{\E{|W|^h}},
 \]
 en posant $\frac{1}{k} + \frac{1}{h} = 1$, avec $k > 1$.
 
 Quand $V$, $W$ sont des nombres aléatoires prenant respectivement avec des probabilités égales les valeurs $a_1, \dots, a_n$; $b_1, \dots, b_n$, cette inégalité se réduit à celle de Hölder:
 \[
-    \left|\sum_{r=1}^n a_r b_r\right| \leq \sqrt[k]{\sum_{r=1}^n |a_r|^k} \cdot \sqrt[h]{\sum_{r=1}^n |b_r|^h}.
+    \left|\sum_{r=1}^n a_r b_r\right| \leq \sqrt[k]{\sum_{r=1}^n |a_r|^k} \smult \sqrt[h]{\sum_{r=1}^n |b_r|^h}.
 \]
 
 \rcond Dans ce qui suit, nous avons démontré un certain nombre de propriétés relatives à \emph{l'ordre $k$} en supposant implicitement $k \geq 1$ et faisant usage de~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk}.
@@ -873,25 +873,25 @@ Substituting in \eqref{eqn:holderstep} \( A \) by
 \( \frac{1}{k} \), we obtain
 \[
     \frac{YZ}{\mu\nu} \leq
-    \frac{1}{k}\cdot\frac{Y^k}{\mu^k}
+    \frac{1}{k}\smult\frac{Y^k}{\mu^k}
     + \left(1-\frac{1}{k}\right)\frac{Z^{\frac{k}{k-1}}}{\nu^{\frac{k}{k-1}}}.
 \]
 
 The mean value of the right-hand side is, by hypothesis, finite and equals
 \[
-    \frac{1}{k}\cdot\frac{\E{Y^k}}{\mu^k}
+    \frac{1}{k}\smult\frac{\E{Y^k}}{\mu^k}
     + \left(1-\frac{1}{k}\right)\frac{\E{Z^{\frac{k}{k-1}}}}{\nu^{\frac{k}{k-1}}}
     = \frac{1}{k} + 1 - \frac{1}{k} = 1.
 \]
 
 Hence the mean value of the left-hand side is also finite: \( \E{YZ} \) exists, and we have \( \frac{\E{YZ}}{\mu\nu} \leq 1 \), that is, a first interesting inequality generalizing Schwarz's inequality (obtained for \( k = 2 \)):
 \begin{equation*}
-    \E{YZ} \leq \sqrt[k]{\E{Y^k}} \cdot
+    \E{YZ} \leq \sqrt[k]{\E{Y^k}} \smult
     \sqrt[\frac{k}{k-1}]{\E{Z^{\frac{k}{k-1}}}}, \tag{13}\label{eqn:generalschwarz}
 \end{equation*}
 whence
 \begin{equation*}
-    \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
+    \left|\E{VW}\right| \leq \sqrt[k]{\E{\left|V\right|^k}} \smult
     \sqrt[\frac{k}{k-1}]{\E{\left|W\right|^{\frac{k}{k-1}}}}
     \quad \text{for } k > 1. \tag{14}\label{eqn:holderrv}
 \end{equation*}
@@ -904,8 +904,8 @@ We immediately deduce inequality \eqref{eqn:krootsumineqmean} by applying \eqref
 which gives
 \begin{multline*}
     \E{\left|V+W\right|^k} \leq
-    \sqrt[k]{\E{\left|V\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}} \\
-    + \sqrt[k]{\E{\left|W\right|^k}} \cdot \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}},
+    \sqrt[k]{\E{\left|V\right|^k}} \smult \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}} \\
+    + \sqrt[k]{\E{\left|W\right|^k}} \smult \sqrt[\frac{k}{k-1}]{\E{\left|V+W\right|^k}},
 \end{multline*}
 whence, dividing by the common factor of the right-hand side,\footnote{If this common factor were zero, inequality~\eqref{eqn:krootsumineqmean} would follow without proof.} inequality~\eqref{eqn:krootsumineqmean} is established for \( k > 1 \).
 It is moreover obvious for \( k = 1 \).
@@ -914,14 +914,14 @@ It is moreover obvious for \( k = 1 \).
 \resetconds
 \rcond Inequality \eqref{eqn:holderrv} can be written in the more symmetric form
 \[
-    \E{|VW|} \leq \sqrt[k]{\E{\left|V\right|^k}} \cdot
+    \E{|VW|} \leq \sqrt[k]{\E{\left|V\right|^k}} \smult
     \sqrt[h]{\E{\left|W\right|^h}},
 \]
 by setting \( \frac{1}{k} + \frac{1}{h} = 1 \), with \( k > 1 \).
 When \( V \) and \( W \) are random numbers taking, with equal probabilities, the values \( a_1, \dots, a_n \) and \( b_1, \dots, b_n \) respectively, this inequality reduces to Hölder's inequality:
 \[
     \left|\sum_{r=1}^{n} a_r b_r\right| \leq
-    \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \cdot
+    \sqrt[k]{\sum_{r=1}^{n} \left|a_r\right|^k} \smult
     \sqrt[h]{\sum_{r=1}^{n} \left|b_r\right|^h}.
 \]
 \rcond In what follows, we have established a number of properties concerning order \( k \), implicitly assuming \( k \geq 1 \) and making use of \eqref{eqn:krootsumineqmean}.
