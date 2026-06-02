@@ -9,7 +9,7 @@
 \frchunk{%
 \subsection*{Première définition d'une position typique d'ordre $k$}
 
-En nous plaçant au point de vue exposé page~\pageref{sub:metric_spaces}, on pourra appeler \textit{position typique d'ordre $k$} d'un élément aléatoire $X$ borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\frfont{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$: $\sqrt[k]{\E{\dist{X}{a}^k}}$, de $X$ avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\E{\dist{X}{a}^k}$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\frfont{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente \parencite{doss1948}. On peut définir d'autres positions typiques en partant d'une idée analogue \parencite{frechet1948pos}. Cette Note est développée dans deux mémoires en cours d'impression.}.
+En nous plaçant au point de vue exposé page~\pageref{sub:metric_spaces}, on pourra appeler \emph{position typique d'ordre $k$} d'un élément aléatoire $X$ borné en moyenne d'ordre $k$, tout élément certain, $c$, de $\frfont{D}$, s'il en existe, tel que l'écart moyen d'ordre $k$: $\sqrt[k]{\E{\dist{X}{a}^k}}$, de $X$ avec un élément certain $a$, atteigne pour $a \equiv c$, son minimum\footnote{Il est clair que l'on pourrait remplacer dans cet énoncé l'écart moyen par $\E{\dist{X}{a}^k}$. La substitution se fera dans une des généralisations ultérieures (par exemple, p.~\pageref{sub:specific_natures}).} quand $a$ varie sur $\frfont{D}$\footnote{Depuis la rédaction de ce Mémoire, Shafik Doss a présenté une troisième définition de la position moyenne en parlant d'une idée différente \parencite{doss1948}. On peut définir d'autres positions typiques en partant d'une idée analogue \parencite{frechet1948pos}. Cette Note est développée dans deux mémoires en cours d'impression.}.
 
 Une position équiprobable et une position moyenne ne seront autres alors que des positions typiques d'ordres respectifs 1 et 2.
 
@@ -317,7 +317,7 @@ La limite du premier membre est donc nulle; or, d'après la page~\pageref{par:sq
 Donc $\gamma^{(k)}$ réalise bien le minimum $(m_k)^k$ de $\E{\dist{X}{a}^k}$ quand $a$ varie sur $\frfont{D}$.
 
 La réciproque n'est pas vraie, d'abord parce que nous ne savons pas si les $\gamma_n^{(k)}$ existent, ni ensuite, quand ils existent, s'ils convergent.
-Même si $X$ a au moins une position typique au sens de la définition auxiliaire et est borné en moyenne d'ordre $k$, on peut seulement dire que l'ensemble des positions typiques d'ordre $k$ de $X$ au sens auxiliaire est \textit{compris} dans l'ensemble de celles au sens de la première définition.
+Même si $X$ a au moins une position typique au sens de la définition auxiliaire et est borné en moyenne d'ordre $k$, on peut seulement dire que l'ensemble des positions typiques d'ordre $k$ de $X$ au sens auxiliaire est \emph{compris} dans l'ensemble de celles au sens de la première définition.
 }%
 \enchunk{%
 \subsection*{Auxiliary definition}%
@@ -413,7 +413,7 @@ De sorte que pour que la définition de la moyenne à notre nouveau sens coïnci
 \]
 
 Dans le mémoire cité plus haut, nous avons donné deux exemples montrant que cette nouvelle définition de la moyenne est effectivement plus stricte que la définition de l'intégrale $\int_{-\infty}^{+\infty} x \, dF(x)$ par sa valeur principale et moins stricte que la définition classique qui exige sa convergence absolue.
-On peut dire que la valeur moyenne de $X$ à notre nouveau sens est la valeur \textit{superprincipale} de $\int_{-\infty}^{+\infty} x \, dF(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, dF(x)$.
+On peut dire que la valeur moyenne de $X$ à notre nouveau sens est la valeur \emph{superprincipale} de $\int_{-\infty}^{+\infty} x \, dF(x)$ en entendant ainsi la limite (supposée unique et indépendante de $b$) de $\int_{b-n}^{b+n} x \, dF(x)$.
 
 On pourrait avoir l'idée de modifier la seconde définition en exigeant que soit infiniment petit avec $\frac{1}{n}$ non pas
 \[
@@ -424,7 +424,7 @@ mais
     \sqrt{\E{(X_n^b - a)^2}} - m_{nb}.
 \]
 
-Dans le même mémoire nous avons montré que si $X$ n'est pas borné en moyenne d'ordre~2 et a pourtant une moyenne au sens classique ou même au sens de notre première définition, la modification en question de la seconde définition conduirait à considérer \textit{tout} nombre certain $a$ comme une valeur moyenne à ce nouveau sens.
+Dans le même mémoire nous avons montré que si $X$ n'est pas borné en moyenne d'ordre~2 et a pourtant une moyenne au sens classique ou même au sens de notre première définition, la modification en question de la seconde définition conduirait à considérer \emph{tout} nombre certain $a$ comme une valeur moyenne à ce nouveau sens.
 Cette modification ne peut donc être retenue.
 
 Remarquons enfin que la fonction
@@ -540,7 +540,7 @@ Il faut donc que
 \]
 tendent vers des limites respectives, $\gamma_1, \ldots, \gamma_r$ indépendantes de $b$.
 
-Si donc, il y a à notre sens une position moyenne $\typpos{X} = \gamma$, de coordonnées $\gamma_1, \ldots, \gamma_r$, \textit{il n'y en a qu'une} et elle est donnée par
+Si donc, il y a à notre sens une position moyenne $\typpos{X} = \gamma$, de coordonnées $\gamma_1, \ldots, \gamma_r$, \emph{il n'y en a qu'une} et elle est donnée par
 \[
     \gamma_1 = \lim_{n \to \infty} \E{X_1^{n,b}}, \ldots, \gamma_r = \lim_{n \to \infty} \E{X_r^{n,b}}.
 \]
@@ -717,7 +717,7 @@ Hence \( \E{X_k^{n,b}} \) also tends to \( \typpos{X}_k \).
 In summary: when the coordinates \( X_1, \dots, X_r \) of the random point \( X \) have respective means \( \typpos{X}_1, \dots, \typpos{X}_r \) in the classical sense, the random point \( X \) has a unique mean position \( \typpos{X} \) in our sense, and the coordinates of \( \typpos{X} \) are the mean values, also in our sense, of the coordinates of \( X \).
 
 \begin{enremark}
-It is obviously faster to posit \emph{a priori} and by definition that the mean position of a random point is the point whose coordinates are the means of the coordinates of the random point.
+It is obviously faster to posit \textit{a priori} and by definition that the mean position of a random point is the point whose coordinates are the means of the coordinates of the random point.
 One may nonetheless find it worthwhile to justify this definition analytically by deriving it from a general principle applicable not only to random points but to elements of any nature.
 This is all the more valuable because these two approaches, when applied to elements of a significant nature, can yield discordant results, as will be shown later (p.~\pageref{ssub:discordant_example}).
 \end{enremark}
@@ -761,7 +761,7 @@ Si la famille $\frfont{F}$ est constituée par les fonctions continues sur un se
     \dist{x}{y} = \max_{t \in (\alpha,\beta)} |x(t) - y(t)|. \tag{31}\label{eqn:fr:maxdist}
 \end{equation*}
 
-\medskip\noindent\textit{Exemple particulier où les deux notations ne sont pas équivalentes.} ---
+\namedtopic{Exemple particulier où les deux notations ne sont pas équivalentes}
 Considérons le cas où $X(t)$, pris au hasard dans cette famille $\frfont{F}$, ne peut prendre que les déterminations $x_1(t)$, $x_2(t)$ avec les probabilités respectives $p$ et $q$.
 Alors, si $a(t)$ est une fonction certaine continue sur $(\alpha, \beta)$, on a
 \[
@@ -899,7 +899,7 @@ Pour la commodité du calcul (et non pas parce que la définition de la distance
 \end{equation*}
 
 Si l'on se bornait aux fonctions continues sur $(\alpha, \beta)$, on aurait avec cette définition de la distance un espace qui ne serait pas métriquement complet\footnote{Voir la définition, p.~\pageref{sub:complete_space}.}.
-Nous supposerons donc seulement que les fonctions $X(t)$, $Y(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \textit{presque partout}\footnote{\label{fn:fr:chI:mesurenulle}C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
+Nous supposerons donc seulement que les fonctions $X(t)$, $Y(t)$ sont de carrés intégrables sur $\alpha$, $\beta$, étant entendu qu'on considère comme équivalentes deux fonctions égales \emph{presque partout}\footnote{\label{fn:fr:chI:mesurenulle}C'est-à-dire égales sauf peut-être sur un ensemble de valeurs de $t$ de mesure nulle (l'Ensemble qu'on peut enfermer dans une suite dénombrable d'intervalles dont la longueur totale est aussi petite que l'on veut).}, sur $(\alpha, \beta)$.
 
 Ceci étant, cherchons la position moyenne de $X(t)$.
 Si $X(t)$ est quadratiquement borné, cette position moyenne $\gamma(t)$ est une fonction, de carré intégrable, telle que $\E{\dist{X}{a}^2}$ soit minimum quand la fonction certaine $a(t)$ est égale à $\gamma(t)$.
@@ -925,7 +925,7 @@ Alors
 \]
 où $m$ est indépendant de $a(t)$.
 Le minimum de $\E{\dist{X}{a}^2}$ a lieu pour $a(t) = \overline{X}(t)$.
-Ainsi $\overline{X}(t)$ est une position moyenne de la \textit{fonction} $X(t)$ et (puisque l'on est convenu de considérer deux fonctions égales presque partout comme équivalentes), c'est la seule position moyenne.
+Ainsi $\overline{X}(t)$ est une position moyenne de la \emph{fonction} $X(t)$ et (puisque l'on est convenu de considérer deux fonctions égales presque partout comme équivalentes), c'est la seule position moyenne.
 Si l'on représente la position moyenne de la fonction $X(t)$ par $\glob{\typpos{X(t)}}$ pour bien marquer que chaque épreuve consiste à choisir au hasard la fonction $X(t)$ toute entière et non successivement ses valeurs, $\glob{\typpos{X(t)}}$ et $\overline{X}(t)$ ont des origines et des significations différentes.
 Ici, et essentiellement parce que nous avons pris pour définition de la distance, l'expression~\eqref{eqn:fr:l2dist}, ces deux notions se trouvent coïncider et l'on a
 \begin{equation*}
@@ -1054,7 +1054,7 @@ If the family \( \frfont{F} \) consists of the continuous functions on a fixed s
 \end{equation*}
 
 \label{ssub:discordant_example}%
-\emph{Particular example where the two notations are not equivalent.} ---
+\namedtopic{Particular example where the two notations are not equivalent}
 Consider the case where \( X(t) \), drawn at random from this family \( \frfont{F} \), can take only the values \( x_1(t) \), \( x_2(t) \) with respective probabilities \( p \) and \( q \).
 Then, if \( a(t) \) is a certain continuous function on \( (\alpha, \beta) \), one has
 \[
@@ -1270,7 +1270,7 @@ Since this holds for all \( \omega > 0 \), condition (3°) is established.
 
 Having established the relation \( \glob{\typpos{X(t)}} = \overline{X}(t) \) for every family \( \frfont{F} \) of square-integrable random functions satisfying (1°), (2°), (3°), we see that elementary arguments suffice to show that \( \frfont{F} \) can be taken to be either of the two important particular families just considered.
 Since our aim here is only to give an example of application of our general theory, we will not seek to determine the most general \( \frfont{F} \) satisfying (1°), (2°), (3°) — a question that would require more delicate arguments.
-We note only that one would reach it by using an indication of Kolmogoroff given in an analogous case, consisting in extending to the present case the theorems of Fubini and Tonelli cited in nos.~5 and~6, on page~262 of the work \emph{Théorie de l'intégrale}, by Saks.
+We note only that one would reach it by using an indication of Kolmogoroff given in an analogous case, consisting in extending to the present case the theorems of Fubini and Tonelli cited in nos.~5 and~6, on page~262 of the work \textit{Théorie de l'intégrale}, by Saks.
 }%
 
 \frchunk{%
@@ -1292,7 +1292,7 @@ Quand chaque épreuve (d'une certaine catégorie $C$ d'épreuves) détermine par
 Mais on peut à leur tour envisager ces fonctions comme points d'un certain espace fonctionnel et par suite $Y$, $Z$, \ldots comme éléments d'un certain espace $\Delta$ correspondant.
 
 Dans le cas particulier où $Y$, $Z$, \ldots sont des éléments aléatoires qui dans toute épreuve sont pris au hasard parmi les éléments d'un espace distancié $\frfont{D}$, on peut distinguer parmi les éléments de $\Delta$ ceux qui sont bornés en moyenne d'ordre $k$; ils appartiennent à un sous-espace $\frfont{B}_k$ de $\Delta$.
-L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à considérer à son tour $\frfont{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments $Y$, $Z$ (considérés \textit{globalement} dans l'ensemble des épreuves) l'expression
+L'inégalité~\eqref{eqn:fr:rvrootsquaremeandistineqgeneralk} conduit à considérer à son tour $\frfont{B}_k$ comme un espace distancié, où l'on peut adopter pour distance de deux éléments $Y$, $Z$ (considérés \emph{globalement} dans l'ensemble des épreuves) l'expression
 \begin{equation*}
     \dist{\glob{Y}}{\glob{Z}} = \sqrt[k]{\E{\dist{Y}{Z}^k}}. \tag{50}\label{eqn:fr:globaldist}
 \end{equation*}
@@ -1302,8 +1302,8 @@ Cette quantité est finie puisque, si l'on prend pour une des fonctions $g(R)$, 
     \sqrt[k]{\E{\dist{Y}{Z}^k}} \leq \sqrt[k]{\E{\dist{Y}{a}^k}} + \sqrt[k]{\E{\dist{Z}{a}^k}},
 \]
 ou, dans $\frfont{B}_k$, le second membre est fini par hypothèse.
-Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par $Y$ et $Z$ dans \textit{une} épreuve et $\dist{\glob{Y}}{\glob{Z}}$ qui représente la distance de deux \textit{fonctions} $Y = g(R)$, $Z = h(R)$, c'est-à-dire de deux éléments aléatoires considérés \textit{globalement} dans l'ensemble des épreuves.
-(Nous dirons que $\glob{Y}$, $\glob{Z}$ représentent les \textit{éléments aléatoires globaux}.)
+Notons en passant, la différence des notations $\dist{Y}{Z}$ qui représente la distance des déterminations prises dans $\frfont{D}$ par $Y$ et $Z$ dans \emph{une} épreuve et $\dist{\glob{Y}}{\glob{Z}}$ qui représente la distance de deux \emph{fonctions} $Y = g(R)$, $Z = h(R)$, c'est-à-dire de deux éléments aléatoires considérés \emph{globalement} dans l'ensemble des épreuves.
+(Nous dirons que $\glob{Y}$, $\glob{Z}$ représentent les \emph{éléments aléatoires globaux}.)
 La première est une distance dans l'espace $\frfont{D}$, la seconde dans l'espace $\frfont{B}_k$.
 
 On voit qu'on a, pour cette distance globale,
@@ -1319,7 +1319,7 @@ En ce qui concerne la réciproque de~\eqref{eqn:fr:globaldistaxioms}, si l'on a 
 \[
     \E{\dist{Y}{Z}^k} = 0,
 \]
-ce qui exige seulement que $Y$ soit identique à $Z$, \textit{presque certainement}\footnote{C'est-à-dire, identique, sauf peut-être dans un ensemble d'épreuves dont la probabilité est nulle.}.
+ce qui exige seulement que $Y$ soit identique à $Z$, \emph{presque certainement}\footnote{C'est-à-dire, identique, sauf peut-être dans un ensemble d'épreuves dont la probabilité est nulle.}.
 C'est donc seulement en considérant comme équivalentes deux éléments aléatoires de $\frfont{B}_k$ qui coïncident dans toute épreuve, sauf peut-être dans un cas de probabilité nulle, que l'on pourra considérer $\sqrt[k]{\E{\dist{X}{Y}^k}}$ comme une distance et $\frfont{B}_k$ comme un espace distancié.
 Mais c'est là une restriction courante en analyse où, par exemple, l'espace des fonctions de carrés intégrables peut être distancié en considérant comme équivalentes deux fonctions qui ne sont égales qu'en dehors d'un ensemble de mesure nulle [voir la note~\ref{fn:fr:chI:mesurenulle}, p.~\pageref{fn:fr:chI:mesurenulle}].
 }%
@@ -1371,13 +1371,13 @@ Mais ce dernier point n'est pas essentiel.
 Supposons donc que l'on considère un ensemble d'éléments aléatoires $Y$, $Z$, \ldots tous à la fois déterminés à chaque épreuve d'une catégorie particulière $C$ d'épreuves et fonctions: $Y = g(R)$, $Z = h(R)$, \ldots du résultat $R$ de cette épreuve, fonction étant ici prise au sens général de transformation: $R$, $Y$, $Z$, \ldots peuvent n'être pas des nombres.
 Nous pouvons considérer $Y$, $Z$, \ldots comme appartenant à deux sortes d'espaces.
 L'un est un espace $\frfont{E}$, où sont pris au hasard à chaque épreuve, les déterminations correspondantes de $Y$, $Z$, \ldots
-L'autre, $\Delta$, est un espace dont les éléments sont en fait des \textit{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux $Y$, $Z$, \ldots, pris chacun dans l'ensemble des épreuves.
+L'autre, $\Delta$, est un espace dont les éléments sont en fait des \emph{fonctions} certaines $g$, $h$, \ldots, mais qu'on peut aussi appeler l'espace des éléments aléatoires globaux $Y$, $Z$, \ldots, pris chacun dans l'ensemble des épreuves.
 
 Par exemple, on choisit au hasard un individu $R$ dans une population donnée; $Y$, $Z$, $T$, $U$, $V$, \ldots seront son poids, sa taille, son âge, la forme de son nez, l'idée qu'il a en tête au moment du choix, etc.
 Les trois premiers sont des éléments pris à chaque épreuve dans l'espace des nombres réels.
 Mais on peut considérer aussi l'espace $\Delta$ dont les éléments sont.
 L'un le poids aléatoire de $R$, le second sa taille aléatoire, le troisième son âge aléatoire, etc.
-Ceci étant, il se pourra qu'on puisse définir \textit{dans} $\Delta$ une distance de deux éléments et ceci de façon à répondre à notre intuition de la distance.
+Ceci étant, il se pourra qu'on puisse définir \emph{dans} $\Delta$ une distance de deux éléments et ceci de façon à répondre à notre intuition de la distance.
 Par exemple, si les fonctions $g$, $h$, \ldots sont numériques, on pourrait prendre comme distance de deux éléments $Y = g(R)$, $Z = h(R)$, le maximum de $|g(R) - h(R)|$ quand $R$ varie sur $\frfont{E}$ (sans qu'il soit nécessaire que $R$ soit un nombre).
 
 Quand il s'agira d'éléments aléatoires, il sera en général préférable de donner une définition de la distance, où intervient le hasard et où l'on tient moins compte des ensembles d'épreuves dont la probabilité est plus petite.
@@ -1430,7 +1430,7 @@ Dans ce triangle, on a
 \end{equation*}
 en appelant $\phi$ l'angle des côtés $a$, $b$.
 L'expression $ab\cos\phi$ est le produit scalaire des côtés $a$, $b$.
-Nous pouvons donc appeler \textit{produit scalaire généralisé} de YZ et YT et représenter par $\scalprod{YZ}{YT}$ la quantité
+Nous pouvons donc appeler \emph{produit scalaire généralisé} de YZ et YT et représenter par $\scalprod{YZ}{YT}$ la quantité
 \[
     \scalprod{YZ}{YT} = \frac{\dist{\glob{Y}}{\glob{Z}}^2 + \dist{\glob{Y}}{\glob{T}}^2 - \dist{\glob{Z}}{\glob{T}}^2}{2},
 \]
@@ -1506,7 +1506,7 @@ the \emph{alignment} or \emph{linearity coefficient} of \( Y \), \( Z \), \( T \
 \frchunk{%
 \topic{Cas de $\frfont{B}_2$}
 Considérons le cas particulier où à chaque épreuve $Y$, $Z$, $T$ appartiennent à $\frfont{B}_2$.
-Dans ce cas, on peut préciser la signification géométrique de l'égalité $\rho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \textit{dans l'espace distancié} $\frfont{D}$.
+Dans ce cas, on peut préciser la signification géométrique de l'égalité $\rho = \pm 1$, non seulement dans $\frfont{B}_2$ mais \emph{dans l'espace distancié} $\frfont{D}$.
 Quand $\rho = \theta \equiv \pm 1$, \eqref{eqn:fr:linearitycoeff} devient
 \begin{align*}
     \E{\dist{Z}{T}^2} = &\E{\dist{Y}{Z}^2} + \E{\dist{Y}{T}^2} \\
@@ -1571,7 +1571,7 @@ On verrait de la même façon, en permutant $Y$, $Z$, $T$, qu'il existe aussi de
     \lambda'\dist{Z}{Y} + \mu'\dist{Z}{T} = 0 \tag{61}\label{eqn:fr:linearrelationZT}
 \end{equation*}
 presque certainement.
-L'évènement $E$ consistant en ce que l'une \textit{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
+L'évènement $E$ consistant en ce que l'une \emph{ou} l'autre de ces relations n'ait pas lieu est donc aussi de probabilité nulle.
 Leur réalisation simultanée a lieu presque certainement.
 
 L'égalité~\eqref{eqn:fr:rhopm1cond} a lieu évidemment quand une des trois racines carrées est nulle, cas où un couple déterminé des éléments $Y$, $Z$, $T$ est formé de deux éléments aléatoires qui, dans chaque épreuve (sauf un cas de probabilité nulle) occupent la même position (aléatoire) dans l'espace distancié $\frfont{D}$.
@@ -1608,7 +1608,7 @@ ou, presque certainement
 \end{equation*}
 suivant que $\rho = +1$ ou $-1$.
 
-Réciproquement, si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcondsign}, ont lieu presque certainement, mais avec, pour~\eqref{eqn:fr:distlinearcondsign}, un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} ont lieu en prenant pour $\theta$ un nombre \textit{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~\eqref{eqn:fr:proportionmeans},
+Réciproquement, si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcondsign}, ont lieu presque certainement, mais avec, pour~\eqref{eqn:fr:distlinearcondsign}, un signe~$-$ ou $+$ non aléatoire, c'est-à-dire si~\eqref{eqn:fr:proportions} et~\eqref{eqn:fr:distlinearcond} ont lieu en prenant pour $\theta$ un nombre \emph{certain} égal à $+1$ ou à $-1$, on a d'abord en vertu de~\eqref{eqn:fr:proportionmeans},
 \[
     \scalprod{YZ}{YT} = \frac{(\gamma^2 + \delta^2 - 1)}{2}\E{\dist{Z}{T}^2},
 \]
@@ -1753,7 +1753,7 @@ In the case where \( Y \), \( Z \), \( T \) are random points in a space \( \frf
 \topic{Nouvelle généralisation des positions typiques d'un élément aléatoire}
 Dans un espace distancié $\Delta$ d'éléments aléatoires globaux, nous dirons que l'un des éléments aléatoires, disons $Y$, de ces éléments aléatoires, a une position typique $\hat{Y}$ (correspondant à la définition adoptée pour la distance dans $\Delta$), si la distance $\dist{\glob{Y}}{\glob{a}}$ de $Y$ à un élément certain $a$, appartenant à $\Delta$, atteint son minimum quand $a$ devient $\hat{Y}$.
 Il n'est certain, ni qu'un tel élément $\hat{Y}$ existe, ni qu'il soit unique.
-Qu'il existe ou non, on appellera \textit{dispersion} de $Y$ (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $\dist{\glob{Y}}{\glob{a}}$ quand $a$ varie dans $\Delta$.
+Qu'il existe ou non, on appellera \emph{dispersion} de $Y$ (relativement à la définition adoptée pour la distance dans $\Delta$) la borne inférieure ($\geq 0$), qui existe toujours, de $\dist{\glob{Y}}{\glob{a}}$ quand $a$ varie dans $\Delta$.
 }%
 \enchunk{%
 \topic{New generalization of typical positions} In a metric space \( \Delta \) of global random elements, we will say that one of the random elements, say \( Y \), has a typical position \( \hat{Y} \) (corresponding to the definition of distance adopted in \( \Delta \)) if the distance \( \dist{\glob{Y}}{\glob{a}} \) from \( Y \) to a certain element \( a \) of \( \Delta \) attains its minimum when \( a \) becomes \( \hat{Y} \).

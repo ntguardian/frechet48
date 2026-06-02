@@ -90,6 +90,11 @@
 % Renders: bold "Equiprobable values." followed by an em dash.
 \newcommand{\topic}[1]{\resetconds\medskip\noindent\textbf{#1.} ---}
 
+% Italic counterpart to \topic, for the run-in headings Fréchet sets in italic
+% rather than bold (e.g. a titled worked example). Does not reset the condition
+% counters. Renders: italic "Title." followed by an em dash.
+\newcommand{\namedtopic}[1]{\medskip\noindent\textit{#1.} ---}
+
 % --- Fréchet-style notation for this translation ---------------------
 % Change \frfont to \mathfrak to revert to Fréchet's original Fraktur.
 \newcommand{\frfont}[1]{\mathscr{#1}}
@@ -112,6 +117,9 @@
 % Generalized scalar product of two "vectors" (e.g. YZ . YT, or \xi X . \xi X_0).
 % A macro so the notation (currently a \cdot b) can be changed in one place.
 \newcommand{\scalprod}[2]{\left<#1,#2\right>}
+% Generalized concept scalar multiplication (meaning the multiplication of a
+% scalar with something else)
+\newcommand{\smult}{\cdot}
 
 % Global random element: the element viewed across all trials (in \frfont{B}_k /
 % \Delta), written [X] by Fréchet and distinct from X (its value in one trial).
@@ -161,8 +169,12 @@
   \ifx\@papnum\@empty\@thmhead{Application}\else\@thmhead{Application~#1}\fi}
 \newenvironment{frlemme}   {\@thmhead{Lemme}}     {\par}
 \newenvironment{enlemma}   {\@thmhead{Lemma}}     {\par}
-\newenvironment{frtheoreme}{\@thmhead{Th\'{e}or\`{e}me}}{\par}
-\newenvironment{entheorem} {\@thmhead{Theorem}}   {\par}
+% Fréchet states a theorem as a bare, fully italic paragraph (normal first-line
+% indent), introduced by the surrounding prose and carrying no "Theorem" label
+% (the following text refers back to "this theorem"). These environments
+% reproduce that: italic body, no run-in head, no extra vertical space.
+\newenvironment{frtheoreme}{\par\itshape}{\par}
+\newenvironment{entheorem} {\par\itshape}{\par}
 
 % --- Fréchet's numbered paragraphs (degree / Roman-numeral enumerations) ------
 % Fréchet enumerates significant results or cases inside a section as run-in
