@@ -60,10 +60,9 @@
 \maketitle
 
 \noindent
-These problems accompany the translation of Maurice Fr\'echet's 1948 memoir.
-They accompany the translation of Fr\'echet's 1948 memoir \parencite{frechet48}
-and presuppose graduate measure-theoretic probability, basic functional
-analysis, and point-set topology.
+These problems accompany the translation of Maurice Fr\'echet's 1948 memoir
+\parencite{frechet48} and presuppose graduate measure-theoretic probability,
+basic functional analysis, and point-set topology.
 A few problems ($\star$, $\star\star$) are open-ended or connect Fr\'echet's
 constructions to their modern descendants.
 
@@ -77,10 +76,11 @@ $\omega\mapsto\dist{X(\omega)}{Y(\omega)}$ is measurable.
 Following the memoir:
 
 \begin{itemize}\setlength{\itemsep}{2pt}
-  \item $\dist{a}{b}$ denotes the \emph{distance} (Fr\'echet writes a metric as a
-        bare pair $(a,b)$; read it as $d(a,b)$);
-  \item $\E{\cdot}$ is \emph{expectation} (Fr\'echet's mean operator $\frfont{M}$,
-        a prefix without auto-brackets: $\E{\dist{X}{a}^{2}}=\frfont{M}(X,a)^2$);
+  \item $\dist{a}{b}$ is the \emph{distance} between $a$ and $b$ (Fr\'echet wrote
+        it as a bare pair $(a,b)$);
+  \item $\E{\cdot}$ is \emph{expectation} (Fr\'echet wrote the mean as a prefix
+        operator); e.g.\ $\E{\dist{X}{a}^{2}}$ is the mean squared distance from
+        $X$ to $a$;
   \item $\typpos{X}$ is a \emph{mean position} (order $2$), $\eqipos{X}$ an
         \emph{equiprobable position} (order $1$);
   \item $X$ is \emph{bounded in mean of order $k$} if $\E{\dist{X}{a}^{k}}<\infty$
@@ -172,7 +172,7 @@ attendant statistical theory, \textcite{ziezold1977} and
 \begin{exercise}[$\star$]
 For a real random variable $X$, show the order-$2$ typical position in Fr\'echet's
 \emph{second} definition equals
-$\displaystyle\lim_{n\to\infty}\int_{b-n}^{b+n}x\,dF(x)$ when this limit exists
+$\displaystyle\lim_{n\to\infty}\int_{b-n}^{b+n}x\,\dee F(x)$ when this limit exists
 independently of $b$ (the ``superprincipal value''), and establish the strict
 inclusions
 \[
@@ -250,9 +250,9 @@ metric \parencite{kyfan1943}.}
 \end{exercise}
 
 \begin{exercise}
-Show Fr\'echet's \emph{legal} convergence --- $P(E/t)\to P(E)$ at continuity sets
-$E$ of the limit law --- is exactly weak convergence of the laws, i.e.\ one
-direction of the portmanteau theorem.
+Show Fr\'echet's \emph{legal} convergence --- $\PP_{X(t)}(E)\to\PP_{X}(E)$ at
+continuity sets $E$ of the limit law --- is exactly weak convergence of the laws,
+i.e.\ one direction of the portmanteau theorem.
 On a separable metric $\frfont{D}$, name a metric inducing it
 (the L\'evy--Prokhorov metric, \cite{prokhorov1956}) and compare its topology
 with the Ky Fan metric of C2:
@@ -285,7 +285,7 @@ probability on a compact interval is automatically uniform.
     Let $x_0\sim\mathrm{Unif}(0,1)$ and $X(t)=\indic{\{t=x_0\}}(t)$.
 Show $X$ is continuous in probability (indeed pointwise almost surely continuous)
 at every $t$, yet
-$\Prob{t\mapsto X(t)\ \text{is continuous on}\ [0,1]}=0$.
+$\Prob{(t\mapsto X(t))\in C[0,1]}=0$.
 Conclude that pointwise a.s.\ continuity gives no information about sample paths,
 and state the Kolmogorov--Chentsov theorem \parencite{karatzasshreve1991} as the
 correct remedy.
