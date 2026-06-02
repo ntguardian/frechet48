@@ -50,7 +50,7 @@ Il conviendra à cet effet de supposer que, pour chaque valeur de $t$, $X(t)$ es
 
 Nous dirons alors qu'une fonction aléatoire $X(t)$ tend quand $t \to t_0$, vers un élément aléatoire $X$ I, légalement; II, en moyenne d'ordre $k$; III, en probabilité; IV, presque certainement, selon que:
 \resetconds
-\rcond la fonction de distribution $P(E/t)$ de $X(t)$ tend vers celle, $P(E)$ de $X$ quand $t \to t_0$ pourvu que $P(h)$ soit continu pour $h = E$;
+\rcond la fonction de distribution $\PP_{X(t)}(E)$ de $X(t)$ tend vers celle, $\PP_{X}(E)$ de $X$ quand $t \to t_0$ pourvu que $\PP_{X}(h)$ soit continu pour $h = E$;
 \rcond $\E{\dist{X(t)}{X}^k} \to 0$ quand $t \to t_0$;
 \rcond $\Prob{\dist{X(t)}{X} > \epsilon}$ tend vers zéro pour chaque valeur de $\epsilon > 0$, quand $t \to t_0$;
 \rcond la probabilité que $\dist{X(t)}{X} \to 0$ quand $t \to t_0$ est égale à l'unité.
@@ -63,7 +63,7 @@ To this end, it will be appropriate to suppose that, for each value of $t$, $X(t
 
 We shall then say that a random function $X(t)$ tends, as $t \to t_0$, towards a random element $X$ --- I, legally; II, in mean of order $k$; III, in probability; IV, almost surely --- according as:
 \resetconds
-\rcond the distribution function $P(E/t)$ of $X(t)$ tends to that, $P(E)$, of $X$ as $t \to t_0$, provided that $P(h)$ is continuous at $h = E$;
+\rcond the distribution function $\PP_{X(t)}(E)$ of $X(t)$ tends to that, $\PP_{X}(E)$, of $X$ as $t \to t_0$, provided that $\PP_{X}(h)$ is continuous at $h = E$;
 \rcond $\E{\dist{X(t)}{X}^k} \to 0$ as $t \to t_0$;
 \rcond $\Prob{\dist{X(t)}{X} > \epsilon}$ tends to zero for each value of $\epsilon > 0$, as $t \to t_0$;
 \rcond the probability that $\dist{X(t)}{X} \to 0$ as $t \to t_0$ is equal to unity.
@@ -819,29 +819,29 @@ Soit, pour $\omega > 0$ et en posant $X_0 \equiv X(t_0)$,
 \]
 et
 \[
-    P(E) = \Prob{X_0 \in E}.
+    \PP_{X_0}(E) = \Prob{X_0 \in E}.
 \]
 
 Étudions le comportement de $p(E, \omega)$ quand $X(t)$ est continue presque certainement pour $t = t_0$.
 On a
 \begin{align*}
-    P(E) &\geq p(E, \omega) \\
+    \PP_{X_0}(E) &\geq p(E, \omega) \\
          &\geq \Probbig{\bigcap_{t:|t-t_0|<\omega} \{X_0 \in E\} \cap \{\dist{X(t)}{X_0} < \epsilon_{X_0}\}} \\
          &\geq \Prob{\{X_0 \in E\} \cap \{\epsilon < \epsilon_{X_0}\}} \\
          &\quad + \Probbig{\bigcap_{t:|t-t_0|<\omega} \{\dist{X(t)}{X_0} < \epsilon\} \text{ for }} - 2.
 \end{align*}
 
 On a déjà vu que le second terme du dernier membre $\to 1$ quand $\epsilon \to 0$ et d'après~\eqref{eqn:fr:chIII:as_cont_I_bis}, le dernier terme, $\epsilon$ étant fixé, tend vers~$1$ quand $\omega \to 0$.
-Donc, si $P(h)$ est continu pour $h = E$, on aura
+Donc, si $\PP_{X_0}(h)$ est continu pour $h = E$, on aura
 \begin{equation}
-    P(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:fr:chIII:P_limit_p}
+    \PP_{X_0}(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:fr:chIII:P_limit_p}
 \end{equation}
 C'est une généralisation du résultat de la page~\pageref{sub:prob_implies_legal}.
 
 Pour la réciproque, nous aurons à supposer comme à la page~\pageref{sub:separable} que l'espace $\frfont{D}$ est \emph{séparable}.
-Alors supposons vérifiée~\eqref{eqn:fr:chIII:P_limit_p} quand $P(h)$ est continu pour $h = E$.
+Alors supposons vérifiée~\eqref{eqn:fr:chIII:P_limit_p} quand $\PP_{X_0}(h)$ est continu pour $h = E$.
 
-En donnant à $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots les mêmes significations que page~\pageref{sub:separable}, pour le cas où $P(E) = \Prob{X_0 \in E}$, on aura
+En donnant à $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots les mêmes significations que page~\pageref{sub:separable}, pour le cas où $\PP_{X_0}(E) = \Prob{X_0 \in E}$, on aura
 \begin{align*}
     1 &\geq \Probbig{\bigcap_{t:|t-t_0|<\omega} \{\dist{X(t)}{X_0} \leq 2\epsilon_q\}} \\
       &\geq \Probbig{\left(\bigcap_{t:|t-t_0|<\omega}\{X(t) \in V_1^q\}\right) \cup \cdots \\
@@ -851,9 +851,9 @@ En donnant à $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots les mêmes significations q
     &= p(V_1^q, \omega) + \cdots + p(V_r^q, \omega).
 \end{align*}
 
-On suppose $P(h)$ continu pour $h$ identique à l'un quelconque des $V_i^q$, le dernier membre tend donc vers
+On suppose $\PP_{X_0}(h)$ continu pour $h$ identique à l'un quelconque des $V_i^q$, le dernier membre tend donc vers
 \[
-    P(V_1^q) + \cdots + P(V_r^q) = P(U_1^q \cup  \cdots \cup  U_r^q)
+    \PP_{X_0}(V_1^q) + \cdots + \PP_{X_0}(V_r^q) = \PP_{X_0}(U_1^q \cup  \cdots \cup  U_r^q)
 \]
 quand $\omega \to 0$.
 Comme le dernier terme est pour $r$ assez grand aussi voisin de~$1$ que l'on veut, on voit finalement qu'on a
@@ -870,7 +870,7 @@ En résumé, si $X(t)$ est, pour chaque valeur de $t$, choisi au hasard dans un 
 \begin{align*}
     \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{\bigcap_{t: \left| t - t_0 \right| < \omega }\{X(t) \in E\}} \tag{116}\label{eqn:fr:chIII:as_cont_summary}
 \end{align*}
-pourvu que le premier membre soit une fonction d'ensemble $P(h)$ continue pour $h = E$.
+pourvu que le premier membre soit une fonction d'ensemble $\PP_{X_0}(h)$ continue pour $h = E$.
 }%
 \enchunk{%
 \topic{Almost sure continuity}\label{sub:chIII:continuite_presque_certaine_en}
@@ -925,29 +925,29 @@ Let, for $\omega > 0$ and setting $X_0 \equiv X(t_0)$,
 \]
 and
 \[
-    P(E) = \Prob{X_0 \in E}.
+    \PP_{X_0}(E) = \Prob{X_0 \in E}.
 \]
 
 Let us study the behavior of $p(E, \omega)$ when $X(t)$ is almost surely continuous at $t = t_0$.
 One has
 \begin{align*}
-    P(E) &\geq p(E, \omega) \\
+    \PP_{X_0}(E) &\geq p(E, \omega) \\
          &\geq \Probbig{\bigcap_{t:|t-t_0|<\omega} \{X_0 \in E\} \cap \{\dist{X(t)}{X_0} < \epsilon_{X_0}\}} \\
          &\geq \Prob{\{X_0 \in E\} \cap \{\epsilon < \epsilon_{X_0}\}} \\
          &\quad + \Probbig{\bigcap_{t:|t-t_0|<\omega} \{\dist{X(t)}{X_0} < \epsilon\} \text{ for }} - 2.
 \end{align*}
 
 We have already seen that the second term of the last expression $\to 1$ as $\epsilon \to 0$, and by~\eqref{eqn:chIII:as_cont_I_bis} the last term, for fixed $\epsilon$, tends to~$1$ as $\omega \to 0$.
-Therefore, if $P(h)$ is continuous at $h = E$, one will have
+Therefore, if $\PP_{X_0}(h)$ is continuous at $h = E$, one will have
 \begin{equation}
-    P(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:chIII:P_limit_p}
+    \PP_{X_0}(E) = \lim_{\omega \to 0} p(E, \omega). \tag{115}\label{eqn:chIII:P_limit_p}
 \end{equation}
 This is a generalization of the result on page~\pageref{sub:prob_implies_legal_en}.
 
 For the converse, we shall need to assume, as on page~\pageref{sub:separable_en}, that the space $\frfont{D}$ is \emph{separable}.
-Then suppose that~\eqref{eqn:chIII:P_limit_p} holds whenever $P(h)$ is continuous at $h = E$.
+Then suppose that~\eqref{eqn:chIII:P_limit_p} holds whenever $\PP_{X_0}(h)$ is continuous at $h = E$.
 
-Giving $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots the same meanings as on page~\pageref{sub:separable_en}, for the case where $P(E) = \Prob{X_0 \in E}$, one will have
+Giving $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots the same meanings as on page~\pageref{sub:separable_en}, for the case where $\PP_{X_0}(E) = \Prob{X_0 \in E}$, one will have
 \begin{align*}
     1 &\geq \Probbig{\bigcap_{t:|t-t_0|<\omega} \{\dist{X(t)}{X_0} \leq 2\epsilon_q\}} \\
       &\geq \Probbig{\left(\bigcap_{t:|t-t_0|<\omega}\{X(t) \in V_1^q\}\right) \cup \cdots \\
@@ -957,9 +957,9 @@ Giving $\epsilon_q$, $V_1^q$, $V_2^q$, \ldots the same meanings as on page~\page
     &= p(V_1^q, \omega) + \cdots + p(V_r^q, \omega).
 \end{align*}
 
-Assuming $P(h)$ continuous at $h$ equal to any of the $V_i^q$, the last expression therefore tends to
+Assuming $\PP_{X_0}(h)$ continuous at $h$ equal to any of the $V_i^q$, the last expression therefore tends to
 \[
-    P(V_1^q) + \cdots + P(V_r^q) = P(U_1^q \cup  \cdots \cup  U_r^q)
+    \PP_{X_0}(V_1^q) + \cdots + \PP_{X_0}(V_r^q) = \PP_{X_0}(U_1^q \cup  \cdots \cup  U_r^q)
 \]
 as $\omega \to 0$.
 Since for $r$ large enough this last term is as close to~$1$ as desired, one finally sees that
@@ -976,7 +976,7 @@ In summary, if $X(t)$ is, for each value of $t$, chosen at random in a separable
 \begin{align*}
     \Prob{X(t_0) \in E} = \lim_{\omega \to 0} \Probbig{\bigcap_{t: \left| t - t_0 \right| < \omega }\{X(t) \in E\}} \tag{116}\label{eqn:chIII:as_cont_summary}
 \end{align*}
-provided that the left-hand side is a set function $P(h)$ continuous at $h = E$.
+provided that the left-hand side is a set function $\PP_{X_0}(h)$ continuous at $h = E$.
 }%
 
 % --- Chunk 13: Généralisation du paramètre --------------------------------

@@ -434,7 +434,7 @@ Considérons l'espace distancié $\Delta$ où chaque élément \emph{global} $\g
 Soit, en effet, une suite d'éléments aléatoires \emph{globaux} $\glob{X_n}$ de $\Delta$ vérifiant le critère généralisé de Cauchy et soit $\Sigma_p \epsilon_p$ une série convergente de nombres $> 0$.
 Il existe un nombre $N_p$, tel que
 \begin{equation*}
-    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{pour } n \geq N_p \cap m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{pour } n \geq N_p \text{ et } m \geq N_p. \tag{72}\label{eqn:fr:cauchyprob}
 \end{equation*}
 
 Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
@@ -507,7 +507,7 @@ Consider the metric space $\Delta$ where each \emph{global} element $\glob{X}$ i
 Indeed, let $\glob{X_n}$ be a sequence of \emph{global} random elements of $\Delta$ satisfying the generalized Cauchy criterion, and let $\Sigma_p \epsilon_p$ be a convergent series of positive numbers.
 There exists a number $N_p$ such that
 \begin{equation*}
-    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{for } n \geq N_p \cap m \geq N_p. \tag{72}\label{eqn:cauchyprob}
+    \dist{\glob{X_n}}{\glob{X_m}} \leq \epsilon_p \quad \text{for } n \geq N_p \text{ and } m \geq N_p. \tag{72}\label{eqn:cauchyprob}
 \end{equation*}
 
 And consequently one sees easily that for these values of $n$, $m$,
@@ -590,7 +590,7 @@ On pourrait démontrer qu'elle est vraie quand les $Y_n$ sont \emph{également b
 \]
 qu'à tout nombre $\omega > 0$, correspond $N$ tel que
 \[
-    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{pour } n > N \cap p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{pour } n > N \text{ et } p > N,
 \]
 ou encore que
 \begin{equation*}
@@ -725,7 +725,7 @@ One could show that it holds when the $Y_n$ are \emph{equally bounded}, but we s
 \]
 that for every $\omega > 0$ there exists $N$ such that
 \[
-    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{for } n > N \cap p > N,
+    \sqrt[k]{\E{\dist{Y_n}{Y_p}^k}} < \omega \quad \text{for } n > N \text{ and } p > N,
 \]
 or equivalently
 \begin{equation*}
@@ -1125,11 +1125,11 @@ on a
 
 \topic{La convergence en probabilité est légale}\label{sub:prob_implies_legal}
 Soit $X_n$ convergeant en probabilité vers $X$.
-La loi de probabilité de $X$ peut être exprimée par la probabilité que $X$ appartienne à un ensemble donné $E$, soit $P(E)$; de même, soit
+La loi de probabilité de $X$ peut être exprimée par la probabilité que $X$ appartienne à un ensemble donné $E$, soit $\PP_{X}(E)$; de même, soit
 \[
-    P_n(E) = \Prob{X_n \in E}.
+    \PP_{X_n}(E) = \Prob{X_n \in E}.
 \]
-Nous allons comparer $P(E)$ aux limites de $P_n(E)$ quand $n \to \infty$.
+Nous allons comparer $\PP_{X}(E)$ aux limites de $\PP_{X_n}(E)$ quand $n \to \infty$.
 Soit $i$ l'\emph{intérieur} de $E$, $j$ son \emph{extérieur}, c'est-à-dire soit $i$ l'ensemble des points $x$ de $E$ dont chacun est le centre d'une sphéroïde $S_x$ de rayon non nul $\epsilon_x$\footnote{Ce sphéroïde est l'ensemble des points $y$ de $\frfont{D}$ tels que $(x, y) < \epsilon_x$.} appartenant à $E$ et soit $j$ l'intérieur de l'ensemble complémentaire de $E$.
 On a
 \[
@@ -1137,7 +1137,7 @@ On a
 \]
 D'où, en supposant $\epsilon_x = 1$ quand $x$ n'appartient pas à $i$,
 \[
-    P_n(E) \geq \Prob{X \in i} + \Prob{X_n \in S_X} - 1.
+    \PP_{X_n}(E) \geq \Prob{X \in i} + \Prob{X_n \in S_X} - 1.
 \]
 
 Or soit $\epsilon$ positif arbitraire.
@@ -1162,21 +1162,21 @@ On peut enfin, $\epsilon_0$, $\eta$ étant fixés, prendre $p$, tel que
 \]
 D'où
 \[
-    P_n(E) \geq P(i) - 2\eta \quad \text{pour } n > p.
+    \PP_{X_n}(E) \geq \PP_{X}(i) - 2\eta \quad \text{pour } n > p.
 \]
 
 Mais le même raisonnement peut s'appliquer au complémentaire de $E$ et à l'intérieur $j$ de ce complémentaire.
 On a donc
 \[
-    1 - P_n(E) \geq P(j) - 2\eta \quad \text{pour } n > p'
+    1 - \PP_{X_n}(E) \geq \PP_{X}(j) - 2\eta \quad \text{pour } n > p'
 \]
 d'où
 \[
-    P(i) - 2\eta \leq P_n(E) \leq 1 - P(j) + 2\eta
+    \PP_{X}(i) - 2\eta \leq \PP_{X_n}(E) \leq 1 - \PP_{X}(j) + 2\eta
 \]
 et par suite,
 \[
-    P(i) \leq \text{toute limite (quand } n \to \infty\text{) de } P_n(E) \leq 1 - P(j).
+    \PP_{X}(i) \leq \text{toute limite (quand } n \to \infty\text{) de } \PP_{X_n}(E) \leq 1 - \PP_{X}(j).
 \]
 
 Dans le cas où $X$, $X_n$ sont des nombres aléatoires dont les fonctions de répartition sont $F(x)$, $F_n(x)$, et où l'on prend pour $E$ l'ensemble des points $X$ d'abscisse $< x$, $i$ sera $\equiv E$ et $j$ sera l'ensemble des points d'abscisses $> x$, de sorte qu'on aura
@@ -1185,12 +1185,12 @@ Dans le cas où $X$, $X_n$ sont des nombres aléatoires dont les fonctions de r�
 \]
 
 On retrouve ainsi cette proposition connue que $F_n(x)$ tend vers $F(x)$ en tout point $x$ où $F(x)$ est continu.
-On voit, en outre, que, dans ce cas, la continuité de $P(h)$ pour $h = E$ est une conséquence de la condition $P(i) + P(j) = 1$ ou encore de $P(f) = 0$ en appelant $f$ la \emph{frontière} de $E$, c'est-à-dire $f = \frfont{D} - i - j$.
+On voit, en outre, que, dans ce cas, la continuité de $\PP_{X}(h)$ pour $h = E$ est une conséquence de la condition $\PP_{X}(i) + \PP_{X}(j) = 1$ ou encore de $\PP_{X}(f) = 0$ en appelant $f$ la \emph{frontière} de $E$, c'est-à-dire $f = \frfont{D} - i - j$.
 Généralisons cette conclusion comme une définition.
-Dans un espace distancié [où l'on a encore $P(i) \leq P(E) \leq 1 - P(j)$, puisque $i \subset E \subset$ (complémentaire de $j$) $\equiv C(j)$], la fonction $P(h)$ sera dite \emph{continue pour $h = E$} quand $P(i) = P(E) = P\bigl(C(j)\bigr)$\footnote{On peut dire que si $P(i) = P(E)$, $P(h)$ est continue par l'intérieur pour $h = E$ et que si $P\bigl(C(j)\bigr) = P(E)$, $P(h)$ est continue par l'extérieur pour $h = E$, expressions correspondant dans l'exemple traité ci-dessus aux continuités à gauche et à droite de $F(x)$.}.
+Dans un espace distancié [où l'on a encore $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, puisque $i \subset E \subset$ (complémentaire de $j$) $\equiv C(j)$], la fonction $\PP_{X}(h)$ sera dite \emph{continue pour $h = E$} quand $\PP_{X}(i) = \PP_{X}(E) = \\PP ^{X}\bigl(C(j)\bigr)$\footnote{On peut dire que si $\PP_{X}(i) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'intérieur pour $h = E$ et que si $\PP_{X}\bigl(C(j)\bigr) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'extérieur pour $h = E$, expressions correspondant dans l'exemple traité ci-dessus aux continuités à gauche et à droite de $F(x)$.}.
 Nous aurons alors le résultat suivant:
 
-\begin{frtheoreme}Dans tout espace distancié, si l'élément aléatoire $X_n$ converge en probabilité vers $X$, la fonction de distribution de $X_n$ soit $P_n(h) = \Prob{X_n \in h}$, converge vers la fonction de distribution de $X$, soit $P(h) = \Prob{X \in h}$, pour tout ensemble $E$ pour lequel $P(h)$ est continu\footnote{On pourra dire que la convergence en probabilité de $X_n$ vers $X$ entraîne sa convergence légale si l'on élargit la définition de la convergence légale en n'imposant la convergence de $P_n(E)$ vers $P(E)$ que pour $E$ tel que $P(h)$ soit continu pour $h = E$.}.\end{frtheoreme}
+\begin{frtheoreme}Dans tout espace distancié, si l'élément aléatoire $X_n$ converge en probabilité vers $X$, la fonction de distribution de $X_n$ soit $\PP_{X_n}(h) = \Prob{X_n \in h}$, converge vers la fonction de distribution de $X$, soit $\PP_{X}(h) = \Prob{X \in h}$, pour tout ensemble $E$ pour lequel $\PP_{X}(h)$ est continu\footnote{On pourra dire que la convergence en probabilité de $X_n$ vers $X$ entraîne sa convergence légale si l'on élargit la définition de la convergence légale en n'imposant la convergence de $\PP_{X_n}(E)$ vers $\PP_{X}(E)$ que pour $E$ tel que $\PP_{X}(h)$ soit continu pour $h = E$.}.\end{frtheoreme}
 
 On sait que, même pour le cas simple où $X$ et $X_n$ sont des nombres, la réciproque n'est pas vraie.
 
@@ -1199,34 +1199,36 @@ Ce théorème généralise un théorème connu, concernant les nombres aléatoir
 Mais on peut se demander si une généralisation différente de cette notion ne pourrait étendre le champ de validité du théorème obtenu.
 
 Nous allons voir qu'il n'en est pas ainsi.
-Soit, en effet, dans l'espace distancié $\frfont{D}$ un ensemble $E$ et sa frontière $f$ supposée non vide et supposons qu'une autre généralisation de la notion de continuité nous conduise à déclarer continue pour $h = E$, une fonction de distribution $P(h)$ d'un élément aléatoire $X$ telle que $p(f) \neq 0$.
+Soit, en effet, dans l'espace distancié $\frfont{D}$ un ensemble $E$ et sa frontière $f$ supposée non vide et supposons qu'une autre généralisation de la notion de continuité nous conduise à déclarer continue pour $h = E$, une fonction de distribution $\PP_{X}(h)$ d'un élément aléatoire $X$ telle que $p(f) \neq 0$.
 Appelons alors $A$ l'ensemble commun à $E$ et $f$ et $B = f - A$.
 On a
 \[
-    P(A) + P(B) = P(f) > 0,
+    \PP_{X}(A) + \PP_{X}(B) = \PP_{X}(f) > 0,
 \]
-donc l'un au moins des nombres $P(A)$, $P(B)$ n'est pas nul.
-Supposons $P(B) > 0$; prenons alors $X_n = X$ quand $X$ n'appartient pas à $B$; quand $X$ appartient à $B$, comme il y a au moins un point $y$ de $E$ à distance de $X$ inférieure à $\frac{1}{n}$, on peut prendre $X_n$ dans l'ensemble des points tels que $y$.
+donc l'un au moins des nombres $\PP_{X}(A)$, $\PP_{X}(B)$ n'est pas nul.
+Supposons $\PP_{X}(B) > 0$; prenons alors $X_n = X$ quand $X$ n'appartient pas à $B$; quand $X$ appartient à $B$, comme il y a au moins un point $y$ de $E$ à distance de $X$ inférieure à $\frac{1}{n}$, on peut prendre $X_n$ dans l'ensemble des points tels que $y$.
 Ainsi, que $X$ appartienne à $B$ ou non, on a $\dist{X}{X_n} < \frac{1}{n}$.
 Donc $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ et $X_n$ converge en probabilité vers $X$.
-Or la probabilité pour que $X_n$ appartienne à $E$ est égale à $P(E) + P(B)$, donc $P_n(E) - P(E) = P(B) \neq 0$, de sorte que $P_n(E)$ ne converge pas vers $P(E)$.
+Or la probabilité pour que $X_n$ appartienne à $E$ est égale à $\PP_{X}(E) + \PP_{X}(B)$, donc $\PP_{X_n}(E) - \PP_{X}(E) = \PP_{X}(B) \neq 0$, de sorte que $\PP_{X_n}(E)$ ne converge pas vers $\PP_{X}(E)$.
 
-Lorsque $P(B) = 0$, on a $P(A) = P(f) > 0$.
+Lorsque $\PP_{X}(B) = 0$, on a $\PP_{X}(A) = \PP_{X}(f) > 0$.
 Prenons alors $X_n = X$ quand $X$ n'appartient pas à $A$; quand $X$ appartient à $A$, on peut prendre et l'on prend pour $X_n$ un point de l'ensemble $C(E)$ complémentaire de $E$, à distance de $X$ inférieure à $\frac{1}{n}$.
 Alors on a toujours $\dist{X_n}{X} < \frac{1}{n}$, donc $X_n$ converge en probabilité vers $X$.
 D'autre part
 \[
-    P_n\bigl(C(E)\bigr) = P(A) + P\bigl(C(E)\bigr) \quad \text{ou} \quad 1 - P_n(E) = P(A) + 1 - P(E),
+\PP_{X_n}\bigl(C(E)\bigr) = \PP_{X}(A) + \PP_{X}\bigl(C(E)\bigr)\]
+ou\[
+    1 - \PP_{X_n}(E) = \PP_{X}(A) + 1 - \PP_{X}(E),
 \]
 d'où
 \[
-    P(E) - P_n(E) = P(A) > 0.
+    \PP_{X}(E) - \PP_{X_n}(E) = \PP_{X}(A) > 0.
 \]
-Donc $P_n(E)$ ne converge pas non plus vers $P(E)$.
-Ainsi le théorème obtenu plus haut cesse d'être vrai pour toute définition de la continuité de $P(E)$ qui n'implique pas celle que nous avons adoptée plus haut.
+Donc $\PP_{X_n}(E)$ ne converge pas non plus vers $\PP_{X}(E)$.
+Ainsi le théorème obtenu plus haut cesse d'être vrai pour toute définition de la continuité de $\PP_{X}(E)$ qui n'implique pas celle que nous avons adoptée plus haut.
 \end{fremarque}
 
-Il est toujours précieux de pouvoir traduire une propriété où interviennent des probabilités comme la convergence en probabilité, par une propriété où n'interviennent que des éléments certains comme les propriétés des fonctions de distribution $P_n(E)$, $P(E)$.
+Il est toujours précieux de pouvoir traduire une propriété où interviennent des probabilités comme la convergence en probabilité, par une propriété où n'interviennent que des éléments certains comme les propriétés des fonctions de distribution $\PP_{X_n}(E)$, $\PP_{X}(E)$.
 C'est pourquoi il va être utile, pour la rendre suffisante, de modifier la condition nécessaire qui vient d'être obtenue.
 On y arrivera en étendant au cas d'un espace distancié une remarque et des propositions de Kozakiewicz concernant les nombres aléatoires, mais en modifiant considérablement les démonstrations; en particulier, nous employons des fonctions de distributions au lieu de fonctions de répartition.
 }%
@@ -1260,11 +1262,11 @@ then
 
 \topic{Convergence in probability implies legal convergence}\label{sub:prob_implies_legal_en}
 Let $X_n$ converge in probability towards $X$.
-The probability law of $X$ can be expressed by the probability that $X$ belongs to a given set $E$, namely $P(E)$; likewise let
+The probability law of $X$ can be expressed by the probability that $X$ belongs to a given set $E$, namely $\PP_{X}(E)$; likewise let
 \[
-    P_n(E) = \Prob{X_n \in E}.
+    \PP_{X_n}(E) = \Prob{X_n \in E}.
 \]
-We shall compare $P(E)$ with the limits of $P_n(E)$ as $n \to \infty$.
+We shall compare $\PP_{X}(E)$ with the limits of $\PP_{X_n}(E)$ as $n \to \infty$.
 Let $i$ be the \emph{interior} of $E$ and $j$ its \emph{exterior}, that is, let $i$ be the set of points $x$ of $E$ each of which is the center of a spheroid $S_x$ of nonzero radius $\epsilon_x$\footnote{This spheroid is the set of points $y$ of $\frfont{D}$ such that $(x, y) < \epsilon_x$.} belonging to $E$, and let $j$ be the interior of the complement of $E$.
 We have
 \[
@@ -1272,7 +1274,7 @@ We have
 \]
 Hence, setting $\epsilon_x = 1$ when $x$ does not belong to $i$,
 \[
-    P_n(E) \geq \Prob{X \in i} + \Prob{X_n \in S_X} - 1.
+    \PP_{X_n}(E) \geq \Prob{X \in i} + \Prob{X_n \in S_X} - 1.
 \]
 
 Now let $\epsilon$ be an arbitrary positive number.
@@ -1297,21 +1299,21 @@ Finally, $\epsilon_0$ and $\eta$ being fixed, one can choose $p$ such that
 \]
 Hence
 \[
-    P_n(E) \geq P(i) - 2\eta \quad \text{for } n > p.
+    \PP_{X_n}(E) \geq \PP_{X}(i) - 2\eta \quad \text{for } n > p.
 \]
 
 But the same argument applies to the complement of $E$ and to the interior $j$ of that complement.
 Therefore
 \[
-    1 - P_n(E) \geq P(j) - 2\eta \quad \text{for } n > p'
+    1 - \PP_{X_n}(E) \geq \PP_{X}(j) - 2\eta \quad \text{for } n > p'
 \]
 whence
 \[
-    P(i) - 2\eta \leq P_n(E) \leq 1 - P(j) + 2\eta
+    \PP_{X}(i) - 2\eta \leq \PP_{X_n}(E) \leq 1 - \PP_{X}(j) + 2\eta
 \]
 and consequently
 \[
-    P(i) \leq \text{every limit (as } n \to \infty\text{) of } P_n(E) \leq 1 - P(j).
+    \PP_{X}(i) \leq \text{every limit (as } n \to \infty\text{) of } \PP_{X_n}(E) \leq 1 - \PP_{X}(j).
 \]
 
 In the case where $X$, $X_n$ are random numbers with cumulative distribution functions $F(x)$, $F_n(x)$, and where one takes for $E$ the set of points $X$ with abscissa $< x$, $i$ coincides with $E$ and $j$ is the set of points with abscissa $> x$, so that
@@ -1320,12 +1322,12 @@ In the case where $X$, $X_n$ are random numbers with cumulative distribution fun
 \]
 
 One thus recovers the known proposition that $F_n(x)$ tends towards $F(x)$ at every point $x$ where $F(x)$ is continuous.
-One sees moreover that in this case the continuity of $P(h)$ for $h = E$ is a consequence of the condition $P(i) + P(j) = 1$, or equivalently of $P(f) = 0$, where $f$ denotes the \emph{boundary} of $E$, that is $f = \frfont{D} - i - j$.
+One sees moreover that in this case the continuity of $\PP_{X}(h)$ for $h = E$ is a consequence of the condition $\PP_{X}(i) + \PP_{X}(j) = 1$, or equivalently of $\PP_{X}(f) = 0$, where $f$ denotes the \emph{boundary} of $E$, that is $f = \frfont{D} - i - j$.
 Let us generalize this conclusion as a definition.
-In a metric space [where we still have $P(i) \leq P(E) \leq 1 - P(j)$, since $i \subset E \subset$ (complement of $j$) $\equiv C(j)$], the function $P(h)$ will be said to be \emph{continuous for $h = E$} when $P(i) = P(E) = P\bigl(C(j)\bigr)$\footnote{One can say that if $P(i) = P(E)$, then $P(h)$ is continuous from the interior for $h = E$, and that if $P\bigl(C(j)\bigr) = P(E)$, then $P(h)$ is continuous from the exterior for $h = E$; these expressions correspond, in the example treated above, to left- and right-continuity of $F(x)$.}.
+In a metric space [where we still have $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, since $i \subset E \subset$ (complement of $j$) $\equiv C(j)$], the function $\PP_{X}(h)$ will be said to be \emph{continuous for $h = E$} when $\PP_{X}(i) = \PP_{X}(E) = \PP_{X}\bigl(C(j)\bigr)$\footnote{One can say that if $\PP_{X}(i) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the interior for $h = E$, and that if $\PP_{X}\bigl(C(j)\bigr) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the exterior for $h = E$; these expressions correspond, in the example treated above, to left- and right-continuity of $F(x)$.}.
 We shall then have the following result:
 
-\begin{entheorem}In every metric space, if the random element $X_n$ converges in probability towards $X$, the distribution function of $X_n$, namely $P_n(h) = \Prob{X_n \in h}$, converges towards the distribution function of $X$, namely $P(h) = \Prob{X \in h}$, for every set $E$ for which $P(h)$ is continuous\footnote{One may say that convergence in probability of $X_n$ towards $X$ implies its legal convergence, if one broadens the definition of legal convergence by requiring convergence of $P_n(E)$ towards $P(E)$ only for $E$ such that $P(h)$ is continuous for $h = E$.}.\end{entheorem}
+\begin{entheorem}In every metric space, if the random element $X_n$ converges in probability towards $X$, the distribution function of $X_n$, namely $\PP_{X_n}(h) = \Prob{X_n \in h}$, converges towards the distribution function of $X$, namely $\PP_{X}(h) = \Prob{X \in h}$, for every set $E$ for which $\PP_{X}(h)$ is continuous\footnote{One may say that convergence in probability of $X_n$ towards $X$ implies its legal convergence, if one broadens the definition of legal convergence by requiring convergence of $\PP_{X_n}(E)$ towards $\PP_{X}(E)$ only for $E$ such that $\PP_{X}(h)$ is continuous for $h = E$.}.\end{entheorem}
 
 It is known that even in the simple case where $X$ and $X_n$ are numbers, the converse is not true.
 
@@ -1334,34 +1336,38 @@ This theorem generalizes a known theorem, concerning random numbers, by means of
 But one may ask whether a different generalization of this notion could not extend the domain of validity of the theorem obtained.
 
 We shall see that this is not the case.
-Let $E$ be a set in the metric space $\frfont{D}$, with boundary $f$ assumed nonempty, and suppose that some other generalization of the notion of continuity leads us to declare continuous for $h = E$ a distribution function $P(h)$ of a random element $X$ such that $p(f) \neq 0$.
+Let $E$ be a set in the metric space $\frfont{D}$, with boundary $f$ assumed nonempty, and suppose that some other generalization of the notion of continuity leads us to declare continuous for $h = E$ a distribution function $\PP_{X}(h)$ of a random element $X$ such that $p(f) \neq 0$.
 Call $A$ the set common to $E$ and $f$, and $B = f - A$.
 We have
 \[
-    P(A) + P(B) = P(f) > 0,
+    \PP_{X}(A) + \PP_{X}(B) = \PP_{X}(f) > 0,
 \]
-so at least one of $P(A)$, $P(B)$ is nonzero.
-Suppose $P(B) > 0$; take then $X_n = X$ when $X$ does not belong to $B$; when $X$ belongs to $B$, since there is at least one point $y$ of $E$ at distance less than $\frac{1}{n}$ from $X$, one can take $X_n$ in the set of such points $y$.
+so at least one of $\PP_{X}(A)$, $\PP_{X}(B)$ is nonzero.
+Suppose $\PP_{X}(B) > 0$; take then $X_n = X$ when $X$ does not belong to $B$; when $X$ belongs to $B$, since there is at least one point $y$ of $E$ at distance less than $\frac{1}{n}$ from $X$, one can take $X_n$ in the set of such points $y$.
 Thus, whether $X$ belongs to $B$ or not, $\dist{X}{X_n} < \frac{1}{n}$.
 Therefore $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ and $X_n$ converges in probability towards $X$.
-Yet the probability that $X_n$ belongs to $E$ equals $P(E) + P(B)$, so $P_n(E) - P(E) = P(B) \neq 0$, and $P_n(E)$ does not converge towards $P(E)$.
+Yet the probability that $X_n$ belongs to $E$ equals $\PP_{X}(E) + \PP_{X}(B)$, so $\PP_{X_n}(E) - \PP_{X}(E) = \PP_{X}(B) \neq 0$, and $\PP_{X_n}(E)$ does not converge towards $\PP_{X}(E)$.
 
-When $P(B) = 0$, we have $P(A) = P(f) > 0$.
+When $\PP_{X}(B) = 0$, we have $\PP_{X}(A) = \PP_{X}(f) > 0$.
 Take then $X_n = X$ when $X$ does not belong to $A$; when $X$ belongs to $A$, take $X_n$ to be a point of the complement $C(E)$ of $E$, at distance less than $\frac{1}{n}$ from $X$.
 Then always $\dist{X_n}{X} < \frac{1}{n}$, so $X_n$ converges in probability towards $X$.
 Moreover
 \[
-    P_n\bigl(C(E)\bigr) = P(A) + P\bigl(C(E)\bigr) \quad \text{or} \quad 1 - P_n(E) = P(A) + 1 - P(E),
+    \PP_{X_n}\bigl(C(E)\bigr) = \PP_{X}(A) + \PP_{X}\bigl(C(E)\bigr)
+\]
+or
+\[
+    1 - \PP_{X_n}(E) = \PP_{X}(A) + 1 - \PP_{X}(E),
 \]
 whence
 \[
-    P(E) - P_n(E) = P(A) > 0.
+    \PP_{X}(E) - \PP_{X_n}(E) = \PP_{X}(A) > 0.
 \]
-Thus $P_n(E)$ does not converge towards $P(E)$ either.
-So the theorem obtained above ceases to be true for any definition of continuity of $P(E)$ that does not imply the one we have adopted.
+Thus $\PP_{X_n}(E)$ does not converge towards $\PP_{X}(E)$ either.
+So the theorem obtained above ceases to be true for any definition of continuity of $\PP_{X}(E)$ that does not imply the one we have adopted.
 \end{enremark}
 
-It is always valuable to be able to translate a property involving probabilities — such as convergence in probability — into a property involving only certain elements, such as properties of the distribution functions $P_n(E)$, $P(E)$.
+It is always valuable to be able to translate a property involving probabilities — such as convergence in probability — into a property involving only certain elements, such as properties of the distribution functions $\PP_{X_n}(E)$, $\PP_{X}(E)$.
 That is why it will be useful, in order to make the condition sufficient, to modify the necessary condition just obtained.
 This will be achieved by extending to the case of a metric space a remark and propositions of Kozakiewicz concerning random numbers, but considerably modifying the proofs; in particular, we use distribution functions rather than cumulative distribution functions.
 }%
@@ -1369,7 +1375,7 @@ This will be achieved by extending to the case of a metric space a remark and pr
 \frchunk{%
 La convergence en probabilité de $X_n$ vers $X$ est une propriété qui, en principe, fait intervenir évidemment non seulement les lois de probabilité de $X_n$ et de $X$ pris séparément, mais la loi de distribution du couple $X_n$, $X$, soit
 \[
-    p_n(E, e) = \Prob{X_n \in E \cap X \in e}.
+    p_n(E, e) = \Prob{\{X_n \in E\} \cap \{X \in e\}}.
 \]
 La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E, E)$.
 
@@ -1378,7 +1384,7 @@ La condition cherchée va faire intervenir $p_n(E, e)$ ou plus simplement $p_n(E
 \begin{align*}
     p_n(E, E) &\geq \Prob{\{X_n \in E\} \cap \{X \in i\}} \\
               &\geq \Prob{\{\dist{X}{X_n} < \epsilon_X\} \cap \{X \in i\}} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + \PP_{X}(i) - 1.
 \end{align*}
 Quand $X_n \to X$ en probabilité, on voit comme plus haut que, pour $\eta$ arbitraire $> 0$, il existe $q$ indépendant de $X$ et tel que
 \[
@@ -1386,20 +1392,20 @@ Quand $X_n \to X$ en probabilité, on voit comme plus haut que, pour $\eta$ arbi
 \]
 Donc
 \[
-    p_n(E, E) > P(i) - 2\eta \quad \text{pour } n > q.
+    p_n(E, E) > \PP_{X}(i) - 2\eta \quad \text{pour } n > q.
 \]
 Mais il est clair que
 \[
-    \Prob{X \in E} \geq \Prob{X \in E \cap X_n \in E}.
+    \Prob{X \in E} \geq \Prob{\{X \in E\} \cap \{X_n \in E\}}.
 \]
 On a donc
 \[
-    P(E) \geq p_n(E, E) > P(i) - 2\eta \quad \text{pour } n > q.
+    \PP_{X}(E) \geq p_n(E, E) > \PP_{X}(i) - 2\eta \quad \text{pour } n > q.
 \]
 
-Quand on suppose que $P(h)$ est continu pour $h = E$, on en conclut
+Quand on suppose que $\PP_{X}(h)$ est continu pour $h = E$, on en conclut
 \begin{equation*}
-    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:fr:probconvlegal}
+    \lim_{n \to \infty} p_n(E, E) = \PP_{X}(E). \tag{86}\label{eqn:fr:probconvlegal}
 \end{equation*}
 \rcond Pour démontrer la réciproque, nous commencerons par deux observations qui seraient inutiles si nous nous occupions seulement des nombres aléatoires.
 
@@ -1407,30 +1413,30 @@ Nous nous limiterons au cas où l'espace distancié $\frfont{D}$ est \emph{sépa
 La plupart des espaces distanciés importants (mais non tous) sont séparables et en particulier l'espace des nombres réels.
 
 D'autre part, considérons un élément fixe $b$ de $\frfont{D}$ et le sphéroïde $S_\rho$ de centre $b$ et de rayon $\rho$.
-La probabilité $P(S_\rho)$\footnote{Nous supposons donc ici que tout sphéroïde est un ensemble \emph{probabilisable} pour $X$.} est évidemment, pour $b$ fixe, une fonction non décroissante de $\rho$.
+La probabilité $\PP_{X}(S_\rho)$\footnote{Nous supposons donc ici que tout sphéroïde est un ensemble \emph{probabilisable} pour $X$.} est évidemment, pour $b$ fixe, une fonction non décroissante de $\rho$.
 Dès lors, elle est continue, sauf peut-être pour un ensemble dénombrable de valeurs de $\rho$, soient $\rho_1, \rho_2, \ldots$.
-Pour $\rho'$ différent des $\rho_k$, $P(S_\rho)$ est continu pour $\rho = \rho'$.
+Pour $\rho'$ différent des $\rho_k$, $\PP_{X}(S_\rho)$ est continu pour $\rho = \rho'$.
 C'est-à-dire que (pour $0 < \epsilon < \rho'$)
 \begin{align*}
-    P(S_{\rho'}) &= \lim_{\epsilon \to 0} P(S_{\rho' - \epsilon}) \\
-                 &= \lim_{\epsilon \to 0} P(S_{\rho' + \epsilon}).
+    \PP_{X}(S_{\rho'}) &= \lim_{\epsilon \to 0} \PP_{X}(S_{\rho' - \epsilon}) \\
+                 &= \lim_{\epsilon \to 0} \PP_{X}(S_{\rho' + \epsilon}).
 \end{align*}
 Or l'intérieur $i$ de $S_{\rho'}$ comprend au moins $S_{\rho' - \epsilon}$.
 Donc
 \[
-    P(S_{\rho' - \epsilon}) \leq P(i) \leq P(S_{\rho'})
+    \PP_{X}(S_{\rho' - \epsilon}) \leq \PP_{X}(i) \leq \PP_{X}(S_{\rho'})
 \]
 et quand on fait tendre $\epsilon$ vers zéro, on voit qu'on a
 \[
-    P(i) = P(S_{\rho'}).
+    \PP_{X}(i) = \PP_{X}(S_{\rho'}).
 \]
-Dès lors $P(h)$ est, pour $h = S_{\rho'}$, continu par l'intérieur; de même par l'extérieur.
-Finalement on voit que $P(h)$ est continu pour $h = S_\rho$ pour toute valeur positive de $\rho$ sauf $\rho_1, \rho_2, \ldots$.
+Dès lors $\PP_{X}(h)$ est, pour $h = S_{\rho'}$, continu par l'intérieur; de même par l'extérieur.
+Finalement on voit que $\PP_{X}(h)$ est continu pour $h = S_\rho$ pour toute valeur positive de $\rho$ sauf $\rho_1, \rho_2, \ldots$.
 
-On voit que $P(h)$ sera continu en prenant pour $h$ un sphéroïde de centre $a_r$ et de rayon $\rho$, sauf peut-être pour une suite dénombrable de nombres $\rho_1^{(r)}, \rho_2^{(r)}, \ldots$.
+On voit que $\PP_{X}(h)$ sera continu en prenant pour $h$ un sphéroïde de centre $a_r$ et de rayon $\rho$, sauf peut-être pour une suite dénombrable de nombres $\rho_1^{(r)}, \rho_2^{(r)}, \ldots$.
 L'ensemble $T$ des $\rho_s^{(r)}$ est un ensemble dénombrable de nombres qu'on peut désigner par $\rho_1', \rho_2', \ldots$.
 Dès lors, quel que soit $q$, il y a au moins un nombre $\epsilon_q$ différent de tous les nombres $\rho_k'$ et $< \frac{1}{q}$.
-Et $P(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de centre $a_r$, de rayon $\epsilon_q$.
+Et $\PP_{X}(h)$ sera continu en prenant pour $h$ chacun des sphéroïdes $U_r^q$ de centre $a_r$, de rayon $\epsilon_q$.
 Ces préliminaires posés, on a évidemment
 \begin{multline*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
@@ -1449,12 +1455,12 @@ Les ensembles $V_1^q, V_2^q, \ldots$ étant disjoints (en posant $T_k = \{X \in 
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
-Si nous pouvons démontrer que $P(h)$ est continu pour $h =$ l'un quelconque des $V_r^q$, nous aurons, d'après l'hypothèse à la base de l'énoncé de la réciproque,
+Si nous pouvons démontrer que $\PP_{X}(h)$ est continu pour $h =$ l'un quelconque des $V_r^q$, nous aurons, d'après l'hypothèse à la base de l'énoncé de la réciproque,
 \begin{align*}
     \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    &\geq P(V_1^q) + \ldots + P(V_r^q) \\
-    &= P(V_1^q \cup  \cdots \cup  V_r^q) \\
-    &= P(U_1^q \cup  \cdots \cup  U_r^q).
+    &\geq \PP_{X}(V_1^q) + \cdots + \PP_{X}(V_r^q) \\
+    &= \PP_{X}(V_1^q \cup  \cdots \cup  V_r^q) \\
+    &= \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 Le dernier terme tend vers 1 quand $r \to \infty$.
 Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \epsilon_q$.
@@ -1462,7 +1468,7 @@ Par suite, $x$ appartient à $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \
 Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86); or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
 
 \[
-    \lim_{r \to \infty} P(U_1^q \cup  \cdots \cup  U_r^q) = P(\frfont{D}) = 1.
+    \lim_{r \to \infty} \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q) = \PP_{X}(\frfont{D}) = 1.
 \]
 On a donc
 \begin{align*}
@@ -1485,17 +1491,17 @@ Finalement, pour tout $\omega > 0$,
 c'est-à-dire que $X_n \to X$ en probabilité.
 
 Démontrons maintenant la propriété admise chemin faisant.
-Comme $V_r^q$ peut s'obtenir en formant successivement $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, d'où $V_r^q = W_r \setminus W_{r-1}$, il suffit de prouver que si $P(h)$ est continu pour $h = U$ et $h = U_1$, il est continu pour $h = U \setminus U_1$.
-Or, soient $f$ et $f_1$ les frontières de $U$ et $U_1$; on doit avoir $P(f) = P(f_1) = 0$.
+Comme $V_r^q$ peut s'obtenir en formant successivement $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, d'où $V_r^q = W_r \setminus W_{r-1}$, il suffit de prouver que si $\PP_{X}(h)$ est continu pour $h = U$ et $h = U_1$, il est continu pour $h = U \setminus U_1$.
+Or, soient $f$ et $f_1$ les frontières de $U$ et $U_1$; on doit avoir $\PP_{X}(f) = \PP_{X}(f_1) = 0$.
 Mais tout point de la frontière $f_2$ de $U \setminus U_1$ appartient à $f$ ou à $f_1$\footnote{On voit facilement que pour qu'un point $x$ appartienne à la frontière d'un ensemble $E$, il faut et il suffit que tout sphéroïde de centre $x$ contienne un élément de $E$ et un élément de $C(E)$. Dès lors, tout élément de $f_2$ est centre d'un sphéroïde contenant un élément de $U - U_1$ et un élément de $C(U - U_1)$, donc un élément commun à $U$ et $C(U_1)$ et un élément appartenant à $C(U)$ ou à $U_1$, donc il possède un élément de $U$ et un élément de $C(U)$ ou un élément de $C(U_1)$ et de $U_1$, donc il appartient à $f$ ou à $f_1$.}.
 On a donc
 \begin{multline*}
-    0 \leq P(f_2) \leq P(f \cup  f_1) = P\bigl(f \cup  [f_1 \setminus f]\bigr) \\
-    = P(f) + P(f_1 \setminus f) \leq P(f) + P(f_1) = 0.
+    0 \leq \PP_{X}(f_2) \leq \PP_{X}(f \cup  f_1) = \PP_{X}\bigl(f \cup  [f_1 \setminus f]\bigr) \\
+    = \PP_{X}(f) + \PP_{X}(f_1 \setminus f) \leq \PP_{X}(f) + \PP_{X}(f_1) = 0.
 \end{multline*}
-Ainsi $P(f_2) = 0$ et par suite $P(h)$ est continu sur $U - U_1$.
+Ainsi $\PP_{X}(f_2) = 0$ et par suite $\PP_{X}(h)$ est continu sur $U - U_1$.
 
-En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \emph{distancié séparable}, la condition \emph{nécessaire et suffisante} pour que $X_n \to X$ en \emph{probabilité} est que, pour tout ensemble $E$ pour lequel $P(h)$ est continu, on ait $P(E) = \lim_{n \to \infty} p_n(E, E)$, c'est-à-dire
+En résumé, si $X$ et $X_n$ sont pris au hasard dans un espace \emph{distancié séparable}, la condition \emph{nécessaire et suffisante} pour que $X_n \to X$ en \emph{probabilité} est que, pour tout ensemble $E$ pour lequel $\PP_{X}(h)$ est continu, on ait $\PP_{X}(E) = \lim_{n \to \infty} p_n(E, E)$, c'est-à-dire
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{\{X \in E\} \cap \{X_n \in E\}}. \tag{86\,\textit{bis}}\label{eqn:fr:probconvlegalbis}
 \end{equation*}
@@ -1510,14 +1516,14 @@ On a d'abord
     &\geq \Prob{X_n \in i} + \Prob{\dist{X_n}{X_m} < \epsilon} \\
     &\phantom{{}\geq{}} + \Prob{\epsilon < \epsilon_{X_n}} - 2.
 \end{align*}
-Or si $X_n$ converge en probabilité vers $X$ et si $P(h)$ est continu pour $h = E$, le premier membre et les trois premiers termes du dernier tendent respectivement vers $P(E)$, $P(E)$, 1, 1, quand $\frac{1}{n} + \frac{1}{m} \to 0$.
+Or si $X_n$ converge en probabilité vers $X$ et si $\PP_{X}(h)$ est continu pour $h = E$, le premier membre et les trois premiers termes du dernier tendent respectivement vers $\PP_{X}(E)$, $\PP_{X}(E)$, 1, 1, quand $\frac{1}{n} + \frac{1}{m} \to 0$.
 
 On a donc
 \[
     \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E} = \Prob{X \in E}.
 \]
 
-Puisqu'on ne connaît pas $X$, on ne connaît pas $P(E)$, mais on voit que, si $X_n$ converge en probabilité, alors: 1° la fonction certaine $\Prob{X_n \in E, X_m \in E}$ doit, quand $\frac{1}{n} + \frac{1}{m} \to 0$, tendre vers une limite $\Pi(E)$ quand $E$ n'appartient pas à une certaine famille exceptionnelle $\Phi$; 2° cette limite $\Pi(E)$ doit être une fonction de distribution, donc une fonction toujours $\geq 0$, additive au sens complet et telle que $\Pi(\frfont{D}) = 1$; 3° la famille $\Phi$, si elle existe, appartient à celle des ensembles $E$ pour lesquels $\Pi(h)$ est non définie ou discontinue, s'il y en a.
+Puisqu'on ne connaît pas $X$, on ne connaît pas $\PP_{X}(E)$, mais on voit que, si $X_n$ converge en probabilité, alors: 1° la fonction certaine $\Prob{X_n \in E, X_m \in E}$ doit, quand $\frac{1}{n} + \frac{1}{m} \to 0$, tendre vers une limite $\Pi(E)$ quand $E$ n'appartient pas à une certaine famille exceptionnelle $\Phi$; 2° cette limite $\Pi(E)$ doit être une fonction de distribution, donc une fonction toujours $\geq 0$, additive au sens complet et telle que $\Pi(\frfont{D}) = 1$; 3° la famille $\Phi$, si elle existe, appartient à celle des ensembles $E$ pour lesquels $\Pi(h)$ est non définie ou discontinue, s'il y en a.
 
 Remarquons d'ailleurs que s'il existe un élément aléatoire $Y$ dont $\Pi(E)$ soit une fonction de distribution, il n'en résulte nullement que $Y$ soit limite en probabilité de $X_n$.
 On sait, en effet, déjà dans le cas où $X_n$ est un nombre aléatoire, qu'il y a une infinité d'éléments aléatoires qui ont la même fonction de distribution.
@@ -1531,7 +1537,7 @@ On a, avec les notations précédentes (où l'on pose $S_k = \{X_n \in V_k^q\} \
     &= \Prob{S_1} + \cdots + \Prob{S_r}. \tag{87}\label{eqn:fr:cauchylegal}
 \end{align*}
 
-Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectivement, les $V_r^q$ étant définis comme précédemment à partir des $U_r^q$, mais les $U_r^q$ étant définis à partir, non de $P(E)$, mais de la fonction $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (pour les $E$ non exceptionnels).
+Nous supposons que chacun des derniers termes tend vers $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectivement, les $V_r^q$ étant définis comme précédemment à partir des $U_r^q$, mais les $U_r^q$ étant définis à partir, non de $\PP_{X}(E)$, mais de la fonction $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (pour les $E$ non exceptionnels).
 Donc, quel que soit $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
@@ -1552,13 +1558,13 @@ La condition de Slutsky étant satisfaite, il en résulte que $X_n$ converge en 
 
 Ainsi, nous avons démontré que: si un élément aléatoire $X_n$ est choisi au hasard dans un espace $\frfont{D}$ distancié, séparable et métriquement complet et si chaque épreuve détermine simultanément $X_1, X_2, \ldots$, la condition \emph{nécessaire et suffisante} pour que $X_n$ converge \emph{en probabilité} est qu'il existe une fonction d'ensembles $E$ d'éléments de $\frfont{D}$, soit $\Pi(E)$ qui soit $\geq 0$, additive au sens complet et pour laquelle $\Pi(\frfont{D}) = 1$ et telle que $\Prob{\{X_n \in E\} \cap \{X_m \in E\}}$ converge vers $\Pi(E)$ quand $\frac{1}{n} + \frac{1}{m} \to 0$ pourvu que $\Pi(h)$ soit continu pour $h = E$\footnote{On suppose que $\Pi(E)$ est définie sur une famille (additive au sens complet) d'ensembles probabilisables pour tous les $X_n$ et comprenant les sphéroïdes.}.
 
-On sait qu'alors, d'après la proposition directe, $\Prob{X_n \in E, X_m \in E}$ tend vers la fonction de distribution $P(E)$ de $X$ (limite en probabilité de $X_n$), si $P(h)$ est continu pour $h = E$.
-Il en résulte que $P(E) = \Pi(E)$ pour tout ensemble $E$ tel que $P(h)$ et $\Pi(h)$ soient continus pour $h = E$ et aussi qu'on peut prendre $P(E)$ pour $\Pi(E)$.
+On sait qu'alors, d'après la proposition directe, $\Prob{X_n \in E, X_m \in E}$ tend vers la fonction de distribution $\PP_{X}(E)$ de $X$ (limite en probabilité de $X_n$), si $\PP_{X}(h)$ est continu pour $h = E$.
+Il en résulte que $\PP_{X}(E) = \Pi(E)$ pour tout ensemble $E$ tel que $\PP_{X}(h)$ et $\Pi(h)$ soient continus pour $h = E$ et aussi qu'on peut prendre $\PP_{X}(E)$ pour $\Pi(E)$.
 }%
 \enchunk{%
 Convergence in probability of $X_n$ towards $X$ is a property that in principle evidently involves not only the probability laws of $X_n$ and $X$ taken separately, but the probability law of the pair $X_n$, $X$, namely
 \[
-    p_n(E, e) = \Prob{X_n \in E \cap X \in e}.
+    p_n(E, e) = \Prob{\{X_n \in E\} \cap \{X \in e\}}.
 \]
 The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 
@@ -1570,7 +1576,7 @@ The condition sought will involve $p_n(E, e)$ or more simply $p_n(E, E)$.
 \begin{align*}
     p_n(E, E) &\geq \Prob{\{X_n \in E\} \cap \{X \in i\}} \\
               &\geq \Prob{\{\dist{X}{X_n} < \epsilon_X\} \cap \{X \in i\}} \\
-              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + P(i) - 1.
+              &\geq \Prob{\dist{X}{X_n} < \epsilon_X} + \PP_{X}(i) - 1.
 \end{align*}
 When $X_n \to X$ in probability, one sees as above that for arbitrary $\eta > 0$ there exists $q$ independent of $X$ such that
 \[
@@ -1578,20 +1584,20 @@ When $X_n \to X$ in probability, one sees as above that for arbitrary $\eta > 0$
 \]
 Therefore
 \[
-    p_n(E, E) > P(i) - 2\eta \quad \text{for } n > q.
+    p_n(E, E) > \PP_{X}(i) - 2\eta \quad \text{for } n > q.
 \]
 But it is clear that
 \[
-    \Prob{X \in E} \geq \Prob{X \in E \cap X_n \in E}.
+    \Prob{X \in E} \geq \Prob{\{X \in E\} \cap \{X_n \in E\}}.
 \]
 Thus
 \[
-    P(E) \geq p_n(E, E) > P(i) - 2\eta \quad \text{for } n > q.
+    \PP_{X}(E) \geq p_n(E, E) > \PP_{X}(i) - 2\eta \quad \text{for } n > q.
 \]
 
-When $P(h)$ is continuous for $h = E$, one concludes
+When $\PP_{X}(h)$ is continuous for $h = E$, one concludes
 \begin{equation*}
-    \lim_{n \to \infty} p_n(E, E) = P(E). \tag{86}\label{eqn:probconvlegal}
+    \lim_{n \to \infty} p_n(E, E) = \PP_{X}(E). \tag{86}\label{eqn:probconvlegal}
 \end{equation*}
 \rcond To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
 
@@ -1599,27 +1605,27 @@ We shall restrict to the case where the metric space $\frfont{D}$ is \emph{separ
 Most important metric spaces (but not all) are separable, and in particular the space of real numbers.
 
 On the other hand, consider a fixed element $b$ of $\frfont{D}$ and the spheroid $S_\rho$ centered at $b$ with radius $\rho$.
-The probability $P(S_\rho)$\footnote{We assume therefore that every spheroid is a \emph{probabilizable} set for $X$.} is evidently, for fixed $b$, a nondecreasing function of $\rho$.
+The probability $\PP_{X}(S_\rho)$\footnote{We assume therefore that every spheroid is a \emph{probabilizable} set for $X$.} is evidently, for fixed $b$, a nondecreasing function of $\rho$.
 Accordingly, it is continuous except perhaps for a countable set of values of $\rho$, say $\rho_1, \rho_2, \ldots$.
-For $\rho'$ different from the $\rho_k$, $P(S_\rho)$ is continuous for $\rho = \rho'$.
+For $\rho'$ different from the $\rho_k$, $\PP_{X}(S_\rho)$ is continuous for $\rho = \rho'$.
 That is (for $0 < \epsilon < \rho'$),
 \begin{align*}
-    P(S_{\rho'}) &= \lim_{\epsilon \to 0} P(S_{\rho' - \epsilon}) \\
-                 &= \lim_{\epsilon \to 0} P(S_{\rho' + \epsilon}).
+    \PP_{X}(S_{\rho'}) &= \lim_{\epsilon \to 0} \PP_{X}(S_{\rho' - \epsilon}) \\
+                 &= \lim_{\epsilon \to 0} \PP_{X}(S_{\rho' + \epsilon}).
 \end{align*}
 Now the interior $i$ of $S_{\rho'}$ contains at least $S_{\rho' - \epsilon}$.
 Therefore
 \[
-    P(S_{\rho' - \epsilon}) \leq P(i) \leq P(S_{\rho'})
+    \PP_{X}(S_{\rho' - \epsilon}) \leq \PP_{X}(i) \leq \PP_{X}(S_{\rho'})
 \]
-and letting $\epsilon$ tend to zero, one sees that $P(i) = P(S_{\rho'})$.
-Accordingly $P(h)$ is, for $h = S_{\rho'}$, continuous from the interior; similarly from the exterior.
-In summary, $P(h)$ is continuous for $h = S_\rho$ for every positive value of $\rho$ except $\rho_1, \rho_2, \ldots$.
+and letting $\epsilon$ tend to zero, one sees that $\PP_{X}(i) = \PP_{X}(S_{\rho'})$.
+Accordingly $\PP_{X}(h)$ is, for $h = S_{\rho'}$, continuous from the interior; similarly from the exterior.
+In summary, $\PP_{X}(h)$ is continuous for $h = S_\rho$ for every positive value of $\rho$ except $\rho_1, \rho_2, \ldots$.
 
-One sees that $P(h)$ will be continuous when taking for $h$ a spheroid centered at $a_r$ with radius $\rho$, except perhaps for a countable sequence of numbers $\rho_1^{(r)}, \rho_2^{(r)}, \ldots$.
+One sees that $\PP_{X}(h)$ will be continuous when taking for $h$ a spheroid centered at $a_r$ with radius $\rho$, except perhaps for a countable sequence of numbers $\rho_1^{(r)}, \rho_2^{(r)}, \ldots$.
 The set $T$ of the $\rho_s^{(r)}$ is a countable set of numbers, which we can denote $\rho_1', \rho_2', \ldots$.
 Therefore, for every $q$, there is at least one number $\epsilon_q$ different from all the $\rho_k'$ and $< \frac{1}{q}$.
-And $P(h)$ will be continuous when taking for $h$ each of the spheroids $U_r^q$ centered at $a_r$ with radius $\epsilon_q$.
+And $\PP_{X}(h)$ will be continuous when taking for $h$ each of the spheroids $U_r^q$ centered at $a_r$ with radius $\epsilon_q$.
 With these preliminaries, we evidently have
 \begin{multline*}
     \Prob{\dist{X}{X_n} \leq 2\epsilon_q} \\
@@ -1638,19 +1644,19 @@ The sets $V_1^q, V_2^q, \ldots$ being disjoint (setting $T_k = \{X \in V_k^q\} \
     &= p_n(V_1^q, V_1^q) + \ldots + p_n(V_r^q, V_r^q).
 \end{align*}
 
-If we can show that $P(h)$ is continuous for $h$ equal to any one of the $V_r^q$, then by the hypothesis underlying the statement of the converse,
+If we can show that $\PP_{X}(h)$ is continuous for $h$ equal to any one of the $V_r^q$, then by the hypothesis underlying the statement of the converse,
 \begin{align*}
     \liminf_{n \to \infty} \Prob{\dist{X}{X_n} \leq 2\epsilon_q}
-    &\geq P(V_1^q) + \ldots + P(V_r^q) \\
-    &= P(V_1^q \cup  \cdots \cup  V_r^q) \\
-    &= P(U_1^q \cup  \cdots \cup  U_r^q).
+    &\geq \PP_{X}(V_1^q) + \cdots + \PP_{X}(V_r^q) \\
+    &= \PP_{X}(V_1^q \cup  \cdots \cup  V_r^q) \\
+    &= \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 The last term tends to $1$ as $r \to \infty$.
 For every element $x$ of $\frfont{D}$, being the limit of a sequence of the $a_k$, there is at least one $a_k$ such that $(x, a_k) \leq \epsilon_q$.
 Hence $x$ belongs to $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \cdots$.
 This last union is therefore none other than $\frfont{D}$; consequently, by virtue of~\eqref{eqn:limitunion},\footnote{Fréchet's original cites equation~(86); but it is the limit of an increasing sequence of events that is at issue here, which calls for equation~\eqref{eqn:limitunion}.}
 \[
-    \lim_{r \to \infty} P(U_1^q \cup  \cdots \cup  U_r^q) = P(\frfont{D}) = 1.
+    \lim_{r \to \infty} \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q) = \PP_{X}(\frfont{D}) = 1.
 \]
 Therefore
 \begin{align*}
@@ -1673,17 +1679,17 @@ Finally, for every $\omega > 0$,
 that is, $X_n \to X$ in probability.
 
 Let us now prove the property used along the way.
-Since $V_r^q$ can be obtained by successively forming $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, giving $V_r^q = W_r \setminus W_{r-1}$, it suffices to prove that if $P(h)$ is continuous for $h = U$ and $h = U_1$, it is continuous for $h = U \setminus U_1$.
-Now let $f$ and $f_1$ be the boundaries of $U$ and $U_1$; one must have $P(f) = P(f_1) = 0$.
+Since $V_r^q$ can be obtained by successively forming $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, giving $V_r^q = W_r \setminus W_{r-1}$, it suffices to prove that if $\PP_{X}(h)$ is continuous for $h = U$ and $h = U_1$, it is continuous for $h = U \setminus U_1$.
+Now let $f$ and $f_1$ be the boundaries of $U$ and $U_1$; one must have $\PP_{X}(f) = \PP_{X}(f_1) = 0$.
 But every point of the boundary $f_2$ of $U \setminus U_1$ belongs to $f$ or to $f_1$\footnote{One sees easily that for a point $x$ to belong to the boundary of a set $E$, it is necessary and sufficient that every spheroid centered at $x$ contain an element of $E$ and an element of $C(E)$. Therefore every element of $f_2$ is the center of a spheroid containing an element of $U - U_1$ and an element of $C(U - U_1)$, hence an element common to $U$ and $C(U_1)$ and an element belonging to $C(U)$ or to $U_1$, hence it has an element of $U$ and an element of $C(U)$, or an element of $C(U_1)$ and one of $U_1$, hence it belongs to $f$ or to $f_1$.}.
 Therefore
 \begin{multline*}
-    0 \leq P(f_2) \leq P(f \cup  f_1) = P\bigl(f \cup  [f_1 \setminus f]\bigr) \\
-    = P(f) + P(f_1 \setminus f) \leq P(f) + P(f_1) = 0.
+    0 \leq \PP_{X}(f_2) \leq \PP_{X}(f \cup  f_1) = \PP_{X}\bigl(f \cup  [f_1 \setminus f]\bigr) \\
+    = \PP_{X}(f) + \PP_{X}(f_1 \setminus f) \leq \PP_{X}(f) + \PP_{X}(f_1) = 0.
 \end{multline*}
-Thus $P(f_2) = 0$, and consequently $P(h)$ is continuous on $U - U_1$.
+Thus $\PP_{X}(f_2) = 0$, and consequently $\PP_{X}(h)$ is continuous on $U - U_1$.
 
-In summary, if $X$ and $X_n$ are chosen at random in a \emph{separable metric} space, the \emph{necessary and sufficient condition} for $X_n \to X$ in \emph{probability} is that, for every set $E$ for which $P(h)$ is continuous, $P(E) = \lim_{n \to \infty} p_n(E, E)$, that is,
+In summary, if $X$ and $X_n$ are chosen at random in a \emph{separable metric} space, the \emph{necessary and sufficient condition} for $X_n \to X$ in \emph{probability} is that, for every set $E$ for which $\PP_{X}(h)$ is continuous, $\PP_{X}(E) = \lim_{n \to \infty} p_n(E, E)$, that is,
 \begin{equation*}
     \Prob{X \in E} = \lim_{n \to \infty} \Prob{\{X \in E\} \cap \{X_n \in E\}}. \tag{86\,\textit{bis}}\label{eqn:probconvlegalbis}
 \end{equation*}
@@ -1698,14 +1704,14 @@ We have first
     &\geq \Prob{X_n \in i} + \Prob{\dist{X_n}{X_m} < \epsilon} \\
     &\phantom{{}\geq{}} + \Prob{\epsilon < \epsilon_{X_n}} - 2.
 \end{align*}
-Now if $X_n$ converges in probability towards $X$ and if $P(h)$ is continuous for $h = E$, the first member and the first three terms of the last tend respectively to $P(E)$, $P(E)$, $1$, $1$, as $\frac{1}{n} + \frac{1}{m} \to 0$.
+Now if $X_n$ converges in probability towards $X$ and if $\PP_{X}(h)$ is continuous for $h = E$, the first member and the first three terms of the last tend respectively to $\PP_{X}(E)$, $\PP_{X}(E)$, $1$, $1$, as $\frac{1}{n} + \frac{1}{m} \to 0$.
 
 Therefore
 \[
     \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E} = \Prob{X \in E}.
 \]
 
-Since $X$ is unknown, $P(E)$ is unknown, but one sees that if $X_n$ converges in probability, then: 1° the certain function $\Prob{X_n \in E, X_m \in E}$ must, as $\frac{1}{n} + \frac{1}{m} \to 0$, tend towards a limit $\Pi(E)$ when $E$ does not belong to a certain exceptional family $\Phi$; 2° this limit $\Pi(E)$ must be a distribution function, hence a function always $\geq 0$, additive in the complete sense, and such that $\Pi(\frfont{D}) = 1$; 3° the family $\Phi$, if it exists, belongs to the family of sets $E$ for which $\Pi(h)$ is undefined or discontinuous, if any exist.
+Since $X$ is unknown, $\PP_{X}(E)$ is unknown, but one sees that if $X_n$ converges in probability, then: 1° the certain function $\Prob{X_n \in E, X_m \in E}$ must, as $\frac{1}{n} + \frac{1}{m} \to 0$, tend towards a limit $\Pi(E)$ when $E$ does not belong to a certain exceptional family $\Phi$; 2° this limit $\Pi(E)$ must be a distribution function, hence a function always $\geq 0$, additive in the complete sense, and such that $\Pi(\frfont{D}) = 1$; 3° the family $\Phi$, if it exists, belongs to the family of sets $E$ for which $\Pi(h)$ is undefined or discontinuous, if any exist.
 
 We also note that if there exists a random element $Y$ whose distribution function is $\Pi(E)$, it does not follow that $Y$ is the limit in probability of $X_n$.
 It is already known, in the case where $X_n$ is a random number, that infinitely many random elements have the same distribution function.
@@ -1719,7 +1725,7 @@ We have, with the preceding notation (setting $S_k = \{X_n \in V_k^q\} \cap \{X_
     &= \Prob{S_1} + \cdots + \Prob{S_r}. \tag{87}\label{eqn:cauchylegal}
 \end{align*}
 
-We assume that each of the last terms tends to $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectively, the $V_r^q$ being defined as before from the $U_r^q$, but the $U_r^q$ being defined not from $P(E)$, but from the function $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (for non-exceptional $E$).
+We assume that each of the last terms tends to $\Pi(V_1^q)$, \ldots, $\Pi(V_r^q)$ respectively, the $V_r^q$ being defined as before from the $U_r^q$, but the $U_r^q$ being defined not from $\PP_{X}(E)$, but from the function $\Pi(E) = \lim_{\frac{1}{n} + \frac{1}{m} \to 0} \Prob{X_n \in E, X_m \in E}$ (for non-exceptional $E$).
 Therefore, for every $r$,
 \begin{align*}
     1 &\geq \limsup_{\frac{1}{n} + \frac{1}{m} \to 0} \ldots \\
@@ -1740,8 +1746,8 @@ Slutsky's condition being satisfied, it follows that $X_n$ converges in probabil
 
 Thus we have shown that: if a random element $X_n$ is chosen at random in a separable, metrically complete metric space $\frfont{D}$, and if each trial simultaneously determines $X_1, X_2, \ldots$, the \emph{necessary and sufficient} condition for $X_n$ to converge \emph{in probability} is that there exist a set function $\Pi(E)$, defined for sets $E$ of elements of $\frfont{D}$, which is $\geq 0$, additive in the complete sense, satisfies $\Pi(\frfont{D}) = 1$, and is such that $\Prob{\{X_n \in E\} \cap \{X_m \in E\}}$ converges towards $\Pi(E)$ as $\frac{1}{n} + \frac{1}{m} \to 0$, provided $\Pi(h)$ is continuous for $h = E$\footnote{It is assumed that $\Pi(E)$ is defined on a family (additive in the complete sense) of sets probabilizable for all the $X_n$ and containing the spheroids.}.
 
-It is then known, by the direct proposition, that $\Prob{X_n \in E, X_m \in E}$ tends towards the distribution function $P(E)$ of $X$ (the limit in probability of $X_n$), when $P(h)$ is continuous for $h = E$.
-It follows that $P(E) = \Pi(E)$ for every set $E$ such that $P(h)$ and $\Pi(h)$ are both continuous for $h = E$, and also that one may take $P(E)$ for $\Pi(E)$.
+It is then known, by the direct proposition, that $\Prob{X_n \in E, X_m \in E}$ tends towards the distribution function $\PP_{X}(E)$ of $X$ (the limit in probability of $X_n$), when $\PP_{X}(h)$ is continuous for $h = E$.
+It follows that $\PP_{X}(E) = \Pi(E)$ for every set $E$ such that $\PP_{X}(h)$ and $\Pi(h)$ are both continuous for $h = E$, and also that one may take $\PP_{X}(E)$ for $\Pi(E)$.
 }%
 
 \frchunk{%
@@ -2038,12 +2044,12 @@ One will observe that, contrary to condition~\eqref{eqn:kolmogorovcondconv}, thi
 
 En désignant encore par $i$ l'intérieur de $E$ et par $\epsilon_x$ le rayon d'un sphéroïde $S_x$ ayant pour centre l'élément $x$ de $i$ et appartenant à $E$ et prenant $\epsilon_x = 1$ quand $x$ n'appartient pas à $i$, on a
 \begin{align*}
-    P_n(E) = \Prob{X_n \in E} &\geq \Phi_{n,n+r}(E) \\
+    \PP_{X_n}(E) = \Prob{X_n \in E} &\geq \Phi_{n,n+r}(E) \\
     &\geq \Prob{X \in i, X_n \in S_X, \ldots, X_{n+r} \in S_X},
 \end{align*}
 d'où
 \begin{multline*}
-    P_n(E) \geq \Prob{X \in i} \\
+    \PP_{X_n}(E) \geq \Prob{X \in i} \\
     + \Prob{\dist{X_n}{X} < \epsilon_X, \ldots, \dist{X_{n+r}}{X} < \epsilon_X} - 1. \tag{94}\label{eqn:fr:phidefbound}
 \end{multline*}
 Or comme on l'a vu plus haut page~\pageref{sub:prob_implies_legal}, étant donné $\eta > 0$, il existe un nombre certain $\epsilon > 0$, tel que
@@ -2057,31 +2063,31 @@ D'autre part, en appelant $A$ l'avant-dernier terme de~\eqref{eqn:fr:phidefbound
 \end{align*}
 et par suite
 \begin{equation*}
-    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\epsilon) - 1 - \eta \tag{95}\label{eqn:fr:phidefbound2}
+    \PP_{X_n}(E) \geq \Phi_{n,n+r}(E) \geq \PP_{X}(i) + \Gamma_{n,n+r}(\epsilon) - 1 - \eta \tag{95}\label{eqn:fr:phidefbound2}
 \end{equation*}
 où $\Gamma_{n,n+r}(\epsilon)$ a la signification donnée page~\pageref{sub:intervention_limite}.
 A cet endroit on a montré que $\Gamma_{n,n+r}(\epsilon) \geq \Gamma_n(\epsilon)$ et que si $X_n \to X$ presque certainement, $\Gamma_n(\epsilon) \to 1$, de sorte que pour $n$ assez grand et indépendant de $r$, ($n > N$), on a
 \begin{align*}
     &\Gamma_{n,n+r}(\epsilon) \geq \Gamma_n(\epsilon) \geq 1 - \eta. \\
-    &P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) - 2\eta \quad \text{pour } n > N.
+    &\PP_{X_n}(E) \geq \Phi_{n,n+r}(E) \geq \PP_{X}(i) - 2\eta \quad \text{pour } n > N.
 \end{align*}
 
-Si $P(h)$ est continu pour $h = E$, $P_n(E) \to P(E) = P(i)$ et puisque $\eta$ est arbitraire ($> 0$), on en conclut
+Si $\PP_{X}(h)$ est continu pour $h = E$, $\PP_{X_n}(E) \to \PP_{X}(E) = \PP_{X}(i)$ et puisque $\eta$ est arbitraire ($> 0$), on en conclut
 \begin{equation*}
-    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{96}\label{eqn:fr:philimit}
+    \lim_{n \to \infty} \Phi_{n,n+r}(E) = \PP_{X}(E), \tag{96}\label{eqn:fr:philimit}
 \end{equation*}
 $r$, dans cette relation, étant fixe ou variable avec $n$.
 D'ailleurs, par sa définition même, $\Phi_{n,n+r}(E)$ ne peut croître quand $r$ croît et reste $\geq 0$, donc $\Phi_{n,n+r}(E)$ a une limite quand, $n$ restant fixe, $r \to \infty$.
 On peut donc aussi écrire
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:fr:philimitdouble}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = \PP_{X}(E), \tag{97}\label{eqn:fr:philimitdouble}
 \end{equation*}
 c'est-à-dire
 \begin{multline*}
     \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \\
     \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{98}\label{eqn:fr:philimitexplicit}
 \end{multline*}
-pourvu que $P(h)$ soit continu pour $h = E$.
+pourvu que $\PP_{X}(h)$ soit continu pour $h = E$.
 Pour la réciproque il sera plus commode de mettre la condition nécessaire sous une forme un peu différente, qui nécessite un petit changement dans la démonstration.
 Soit
 \[
@@ -2089,12 +2095,12 @@ Soit
 \]
 On a
 \[
-    P(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
+    \PP_{X}(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
 \]
-et, d'après ce qui précède, le dernier terme est $> P(i) - 2\eta$ pour $n > N$.
-Dès lors, on voit comme plus haut que, si $P(h)$ est continu pour $h = E$, on a
+et, d'après ce qui précède, le dernier terme est $> \PP_{X}(i) - 2\eta$ pour $n > N$.
+Dès lors, on voit comme plus haut que, si $\PP_{X}(h)$ est continu pour $h = E$, on a
 \begin{equation*}
-    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:fr:psilimit}
+    \PP_{X}(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:fr:psilimit}
 \end{equation*}
 ou
 \begin{multline*}
@@ -2121,21 +2127,21 @@ et puisque $S_1, \ldots, S_\alpha$ sont incompatibles,
 \[
     \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \cdots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Le texte original de Fréchet porte $\Gamma_{n,n+r}(\epsilon_q)$; d'après la ligne précédente, l'argument devrait être $2\epsilon_q$.}
 \]
-Mais $P(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
+Mais $\PP_{X}(h)$ est, comme on l'a vu, continu pour $h = V_k^q$ et si la condition~\eqref{eqn:fr:psilimit} est vérifiée
 \[
-    P(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \ldots
+    \PP_{X}(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \ldots
 \]
 
 Pour $\omega > 0$ donné, il existe donc $N_k$ tel que pour $n > N_k$
 \[
-    \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
+    \Psi_{n,n+r}(V_k^q) > \PP_{X}(V_k^q) - \frac{\omega}{\alpha},
 \]
 d'où, pour $n > N' = N_1 + \cdots + N_\alpha$,
 \begin{align*}
-    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \cdots + P(V_\alpha^q) - \omega \\
-    &= P(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = P(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
+    \Gamma_{n,n+r}(\epsilon_q) &\geq \PP_{X}(V_1^q) + \cdots + \PP_{X}(V_\alpha^q) - \omega \\
+    &= \PP_{X}(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = \PP_{X}(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
 \end{align*}
-$\alpha$ étant arbitraire, prenons-le de sorte que $P(U_1^q \cup  \cdots \cup  U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
+$\alpha$ étant arbitraire, prenons-le de sorte que $\PP_{X}(U_1^q \cup  \cdots \cup  U_\alpha^q) > \PP_{X}(\frfont{D}) - \omega = 1 - \omega$.
 On voit qu'on a pour $r$ quelconque et $n > N$
 \[
     1 \geq \Gamma_{n,n+r}(2\epsilon_q) \geq 1 - 2\omega.
@@ -2151,7 +2157,7 @@ Et si $\epsilon$ est un nombre positif arbitraire, en prenant $2\epsilon_q < \ep
 
 Dès lors, comme on l'a vu plus haut, $X_n \to X$ presque certainement.
 
-Ainsi, quand $X$ et $X_n$ sont choisis au hasard dans un espace distancié \emph{séparable}, la condition \emph{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est que l'égalité~\eqref{eqn:fr:psilimit} [explicitée par~\eqref{eqn:fr:psilimitexplicit}] soit vérifiée \emph{pour tout} ensemble $E$ tel que $P(h)$ soit continu pour $h = E$.
+Ainsi, quand $X$ et $X_n$ sont choisis au hasard dans un espace distancié \emph{séparable}, la condition \emph{nécessaire et suffisante} pour que $X_n \to X$ presque certainement est que l'égalité~\eqref{eqn:fr:psilimit} [explicitée par~\eqref{eqn:fr:psilimitexplicit}] soit vérifiée \emph{pour tout} ensemble $E$ tel que $\PP_{X}(h)$ soit continu pour $h = E$.
 
 \topic{Condition de convergence presque certaine}\label{sub:condition_as_convergence}
 On a vu que si $X_n$ converge presque certainement: 1° $\Phi_{n,n+r}(E)$ a une limite quand, $n$ croissant indéfiniment, $E$ n'appartient pas à une certaine famille exceptionnelle $\frfont{G}$; 2° la limite est une fonction $\bar{\omega}(E)$ additive au sens complet, $\geq 0$ et telle que $\bar{\omega}(\frfont{D}) = 1$; 3° on peut prendre pour $\frfont{G}$ la famille des ensembles $E$ tels que $\bar{\omega}(h)$ ne soit ni défini ni continu pour $h = E$\footnote{On suppose que les ensembles de points de $\frfont{D}$ ne faisant pas partie de $\frfont{G}$ forment une famille additive au sens complet et comprenant tout sphéroïde de $\frfont{D}$.}.
@@ -2164,11 +2170,11 @@ On a
 \end{align*}
 ou avec les notations précédentes,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:fr:psiboundchain}
+    \PP_{X_n}(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:fr:psiboundchain}
 \end{equation*}
 
 On a supposé que $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ si $\bar{\omega}(h)$ est continu pour $h = E$, quand $n \to \infty$, de quelque façon que varie $r$ entier $\geq 0$.
-Pour $r = 0$, $\Phi_{n,n+r}(E)$ se réduit à $P_n(E)$.
+Pour $r = 0$, $\Phi_{n,n+r}(E)$ se réduit à $\PP_{X_n}(E)$.
 Donc dans~\eqref{eqn:fr:psiboundchain} les termes extrêmes tendent vers $\bar{\omega}(E)$ et par suite aussi $p_{n,n+r}(E)$.
 Dès lors on en conclut que $X_n$ converge au moins en probabilité vers un élément aléatoire $X$.
 Mais on peut aller plus loin et montrer directement que $X_n$ converge presque certainement.
@@ -2186,7 +2192,7 @@ La notion de convergence en probabilité (par exemple) d'une suite de nombres al
 Pourrait-on la définir dans des cas plus généraux?
 La réponse est donnée par le théorème de la page~\pageref{sub:condition_prob_conv_xn}.
 Ce théorème pourrait fournir une définition de la convergence en probabilité par la formule~\eqref{eqn:fr:probconvlegalbis} qui ne fait pas intervenir explicitement la distance.
-Celle-ci paraît être implicitement utilisée dans la condition de continuité de $P(h)$, quand on impose la condition que $P(f) = 0$, $f$ étant la frontière de $E$.
+Celle-ci paraît être implicitement utilisée dans la condition de continuité de $\PP_{X}(h)$, quand on impose la condition que $\PP_{X}(f) = 0$, $f$ étant la frontière de $E$.
 Mais la frontière d'un ensemble peut se définir sans intervention de la distance quand l'ensemble appartient à un espace \emph{topologique}.
 De même pour la condition de séparabilité qui, avec les notations de la page~\pageref{sub:separable}, pourrait s'exprimer en disant que $\frfont{D} = \overline{N}$ où $\overline{N}$ est la fermeture de $N$.
 Ainsi une extension est possible.
@@ -2202,12 +2208,12 @@ Let us establish a condition for almost sure convergence of $X_n$ towards $X$, e
 
 Designating again by $i$ the interior of $E$ and by $\epsilon_x$ the radius of a spheroid $S_x$ centered at the element $x$ of $i$ and belonging to $E$, and taking $\epsilon_x = 1$ when $x$ does not belong to $i$, we have
 \begin{align*}
-    P_n(E) = \Prob{X_n \in E} &\geq \Phi_{n,n+r}(E) \\
+    \PP_{X_n}(E) = \Prob{X_n \in E} &\geq \Phi_{n,n+r}(E) \\
     &\geq \Prob{X \in i, X_n \in S_X, \ldots, X_{n+r} \in S_X},
 \end{align*}
 whence
 \begin{multline*}
-    P_n(E) \geq \Prob{X \in i} \\
+    \PP_{X_n}(E) \geq \Prob{X \in i} \\
     + \Prob{\dist{X_n}{X} < \epsilon_X, \ldots, \dist{X_{n+r}}{X} < \epsilon_X} - 1. \tag{94}\label{eqn:phidefbound}
 \end{multline*}
 Now as we have seen above on page~\pageref{sub:prob_implies_legal_en}, given $\eta > 0$, there exists a certain number $\epsilon > 0$ such that
@@ -2221,31 +2227,31 @@ On the other hand, denoting by $A$ the penultimate term of~\eqref{eqn:phidefboun
 \end{align*}
 and consequently
 \begin{equation*}
-    P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) + \Gamma_{n,n+r}(\epsilon) - 1 - \eta \tag{95}\label{eqn:phidefbound2}
+    \PP_{X_n}(E) \geq \Phi_{n,n+r}(E) \geq \PP_{X}(i) + \Gamma_{n,n+r}(\epsilon) - 1 - \eta \tag{95}\label{eqn:phidefbound2}
 \end{equation*}
 where $\Gamma_{n,n+r}(\epsilon)$ has the meaning given on page~\pageref{sub:intervention_limite_en}.
 At that point it was shown that $\Gamma_{n,n+r}(\epsilon) \geq \Gamma_n(\epsilon)$ and that if $X_n \to X$ almost surely, $\Gamma_n(\epsilon) \to 1$, so that for $n$ large enough and independent of $r$, ($n > N$), we have
 \begin{align*}
     &\Gamma_{n,n+r}(\epsilon) \geq \Gamma_n(\epsilon) \geq 1 - \eta. \\
-    &P_n(E) \geq \Phi_{n,n+r}(E) \geq P(i) - 2\eta \quad \text{for } n > N.
+    &\PP_{X_n}(E) \geq \Phi_{n,n+r}(E) \geq \PP_{X}(i) - 2\eta \quad \text{for } n > N.
 \end{align*}
 
-If $P(h)$ is continuous for $h = E$, $P_n(E) \to P(E) = P(i)$ and since $\eta$ is arbitrary ($> 0$), one concludes
+If $\PP_{X}(h)$ is continuous for $h = E$, $\PP_{X_n}(E) \to \PP_{X}(E) = \PP_{X}(i)$ and since $\eta$ is arbitrary ($> 0$), one concludes
 \begin{equation*}
-    \lim_{n \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{96}\label{eqn:philimit}
+    \lim_{n \to \infty} \Phi_{n,n+r}(E) = \PP_{X}(E), \tag{96}\label{eqn:philimit}
 \end{equation*}
 $r$ in this relation being fixed or varying with $n$.
 Moreover, by its very definition, $\Phi_{n,n+r}(E)$ cannot increase as $r$ increases and remains $\geq 0$, so $\Phi_{n,n+r}(E)$ has a limit as $r \to \infty$ with $n$ fixed.
 One can therefore also write
 \begin{equation*}
-    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = P(E), \tag{97}\label{eqn:philimitdouble}
+    \lim_{n \to \infty} \lim_{r \to \infty} \Phi_{n,n+r}(E) = \PP_{X}(E), \tag{97}\label{eqn:philimitdouble}
 \end{equation*}
 that is,
 \begin{multline*}
     \Prob{X \in E} = \lim_{n \to \infty} \lim_{r \to \infty} \\
     \Prob{X_n \in E, X_{n+1} \in E, \ldots, X_{n+r} \in E}, \tag{98}\label{eqn:philimitexplicit}
 \end{multline*}
-provided $P(h)$ is continuous for $h = E$.
+provided $\PP_{X}(h)$ is continuous for $h = E$.
 To prove the converse, it will be more convenient to put the necessary condition in a slightly different form, which requires a small change in the proof.
 Let
 \[
@@ -2253,12 +2259,12 @@ Let
 \]
 We have
 \[
-    P(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
+    \PP_{X}(E) \geq \Psi_{n,n+r}(E) \geq \Prob{X \in i, X_n \in E, \ldots, X_{n+r} \in E}
 \]
-and, by what precedes, the last term is $> P(i) - 2\eta$ for $n > N$.
-Accordingly, one sees as above that, if $P(h)$ is continuous for $h = E$,
+and, by what precedes, the last term is $> \PP_{X}(i) - 2\eta$ for $n > N$.
+Accordingly, one sees as above that, if $\PP_{X}(h)$ is continuous for $h = E$,
 \begin{equation*}
-    P(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:psilimit}
+    \PP_{X}(E) = \lim_{n \to \infty} \Psi_{n,n+r}(E) = \lim_{n \to \infty} \lim_{r \to \infty} \Psi_{n,n+r}(E) \tag{99}\label{eqn:psilimit}
 \end{equation*}
 or
 \begin{multline*}
@@ -2285,21 +2291,21 @@ and since $S_1, \ldots, S_\alpha$ are mutually exclusive,
 \[
     \Gamma_{n,n+r}(2\epsilon_q) \geq \Prob{S_1} + \cdots + \Prob{S_\alpha} = \sum_{k=1}^{\alpha} \Psi_{n,n+r}(V_k^q).\footnote{Fréchet's original writes $\Gamma_{n,n+r}(\epsilon_q)$; according to the preceding line, the argument should be $2\epsilon_q$.}
 \]
-But $P(h)$ is, as we have seen, continuous for $h = V_k^q$ and if condition~\eqref{eqn:psilimit} is satisfied,
+But $\PP_{X}(h)$ is, as we have seen, continuous for $h = V_k^q$ and if condition~\eqref{eqn:psilimit} is satisfied,
 \[
-    P(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \ldots
+    \PP_{X}(V_k^q) = \lim_{n \to \infty} \Psi_{n,n+r}(V_k^q), \ldots
 \]
 
 For given $\omega > 0$, there therefore exists $N_k$ such that for $n > N_k$,
 \[
-    \Psi_{n,n+r}(V_k^q) > P(V_k^q) - \frac{\omega}{\alpha},
+    \Psi_{n,n+r}(V_k^q) > \PP_{X}(V_k^q) - \frac{\omega}{\alpha},
 \]
 whence, for $n > N' = N_1 + \cdots + N_\alpha$,
 \begin{align*}
-    \Gamma_{n,n+r}(\epsilon_q) &\geq P(V_1^q) + \cdots + P(V_\alpha^q) - \omega \\
-    &= P(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = P(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
+    \Gamma_{n,n+r}(\epsilon_q) &\geq \PP_{X}(V_1^q) + \cdots + \PP_{X}(V_\alpha^q) - \omega \\
+    &= \PP_{X}(V_1^q \cup  \cdots \cup  V_\alpha^q) - \omega = \PP_{X}(U_1^q \cup  \cdots \cup  U_\alpha^q) - \omega.
 \end{align*}
-$\alpha$ being arbitrary, let us choose it so that $P(U_1^q \cup  \cdots \cup  U_\alpha^q) > P(\frfont{D}) - \omega = 1 - \omega$.
+$\alpha$ being arbitrary, let us choose it so that $\PP_{X}(U_1^q \cup  \cdots \cup  U_\alpha^q) > \PP_{X}(\frfont{D}) - \omega = 1 - \omega$.
 One sees that for arbitrary $r$ and $n > N$,
 \[
     1 \geq \Gamma_{n,n+r}(2\epsilon_q) \geq 1 - 2\omega.
@@ -2315,7 +2321,7 @@ And if $\epsilon$ is an arbitrary positive number, taking $2\epsilon_q < \epsilo
 
 Therefore, as we have seen above, $X_n \to X$ almost surely.
 
-Thus, when $X$ and $X_n$ are chosen at random in a \emph{separable} metric space, the \emph{necessary and sufficient condition} for $X_n \to X$ almost surely is that equality~\eqref{eqn:psilimit} [made explicit in~\eqref{eqn:psilimitexplicit}] is satisfied for \emph{every} set $E$ such that $P(h)$ is continuous for $h = E$.
+Thus, when $X$ and $X_n$ are chosen at random in a \emph{separable} metric space, the \emph{necessary and sufficient condition} for $X_n \to X$ almost surely is that equality~\eqref{eqn:psilimit} [made explicit in~\eqref{eqn:psilimitexplicit}] is satisfied for \emph{every} set $E$ such that $\PP_{X}(h)$ is continuous for $h = E$.
 
 \topic{Condition for almost sure convergence}\label{sub:condition_as_convergence_en}
 We have seen that if $X_n$ converges almost surely: 1° $\Phi_{n,n+r}(E)$ has a limit as $n$ increases indefinitely, provided $E$ does not belong to a certain exceptional family $\frfont{G}$; 2° the limit is a function $\bar{\omega}(E)$ additive in the complete sense, $\geq 0$, and such that $\bar{\omega}(\frfont{D}) = 1$; 3° one can take for $\frfont{G}$ the family of sets $E$ such that $\bar{\omega}(h)$ is neither defined nor continuous for $h = E$\footnote{It is assumed that the sets of points of $\frfont{D}$ not belonging to $\frfont{G}$ form a family additive in the complete sense and containing every spheroid of $\frfont{D}$.}.
@@ -2328,11 +2334,11 @@ We have
 \end{align*}
 or, with the preceding notation,
 \begin{equation*}
-    P_n(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:psiboundchain}
+    \PP_{X_n}(E) \geq p_{n,n+r}(E) \geq \Psi_{n,n+r}(E). \tag{99\,\textit{ter}}\label{eqn:psiboundchain}
 \end{equation*}
 
 We have assumed that $\Phi_{n,n+r}(E) \to \bar{\omega}(E)$ if $\bar{\omega}(h)$ is continuous for $h = E$, as $n \to \infty$, however $r$ varies as a nonneg\-ative integer.
-For $r = 0$, $\Phi_{n,n+r}(E)$ reduces to $P_n(E)$.
+For $r = 0$, $\Phi_{n,n+r}(E)$ reduces to $\PP_{X_n}(E)$.
 Therefore in~\eqref{eqn:psiboundchain} the extreme terms tend towards $\bar{\omega}(E)$, and consequently also $p_{n,n+r}(E)$.
 One then concludes that $X_n$ converges at least in probability towards a random element $X$.
 But one can go further and show directly that $X_n$ converges almost surely.
@@ -2350,7 +2356,7 @@ The notion of convergence in probability (for example) of a sequence of random n
 Could it be defined in more general cases?
 The answer is given by the theorem on page~\pageref{sub:condition_prob_conv_xn_en}.
 This theorem could provide a definition of convergence in probability via formula~\eqref{eqn:probconvlegalbis}, which does not explicitly involve distance.
-Distance appears to be implicitly used in the continuity condition on $P(h)$, when one imposes the condition $P(f) = 0$, $f$ being the boundary of $E$.
+Distance appears to be implicitly used in the continuity condition on $\PP_{X}(h)$, when one imposes the condition $\PP_{X}(f) = 0$, $f$ being the boundary of $E$.
 But the boundary of a set can be defined without introducing distance when the set belongs to a \emph{topological} space.
 Similarly for the separability condition, which, with the notation of page~\pageref{sub:separable_en}, could be expressed by saying that $\frfont{D} = \overline{N}$ where $\overline{N}$ is the closure of $N$.
 Thus an extension is possible.
