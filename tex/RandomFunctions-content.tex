@@ -125,7 +125,7 @@ C'est ce que nous allons faire.
 Il sera toujours facile d'y arriver quand le mode de convergence stochastique correspondant au mode de continuité stochastique considéré peut se traduire par une distance dans un espace $\Delta$ d'éléments aléatoires globaux.
 Dans $\Delta$, à tout couple d'éléments aléatoires globaux $\glob{X}$, $\glob{Y}$ est associée une distance $\dist{\glob{X}}{\glob{Y}}$ et la convergence stochastique considérée de $X(t)$ vers $X$ quand $t \to t_0$ s'y traduit par la condition que
 \[
-    \lim_{t \to t_0} (\glob{X(t_0)},\,\glob{X}) = 0\,;
+    \lim_{t \to t_0} \dist{\glob{X(t_0)}}{\glob{X}} = 0\,;
 \]
 la continuité stochastique correspondante se traduira par
 \[
@@ -133,7 +133,7 @@ la continuité stochastique correspondante se traduira par
 \]
 où l'on a posé
 \begin{equation}
-    \gamma(t, t_0) = (\glob{X(t)},\,\glob{X(t_0)}). \tag{101}\label{eqn:fr:chIII:gamma_delta}
+    \gamma(t, t_0) = \dist{\glob{X(t)}}{\glob{X(t_0)}}. \tag{101}\label{eqn:fr:chIII:gamma_delta}
 \end{equation}
 
 Or $\gamma(t, t_0)$ est une fonction certaine de $t$ et de $t_0$ qui est bien déterminée par la loi de probabilité du couple aléatoire $X(t)$, $X(t_0)$.
@@ -156,7 +156,7 @@ That is what we shall now do.
 This will always be easy to achieve when the mode of stochastic convergence corresponding to the mode of stochastic continuity under consideration can be expressed as a distance in a space $\Delta$ of global random elements.
 In $\Delta$, to every pair of global random elements $\glob{X}$, $\glob{Y}$ there is associated a distance $\dist{\glob{X}}{\glob{Y}}$, and the stochastic convergence of $X(t)$ towards $X$ as $t \to t_0$ translates there into the condition
 \[
-    \lim_{t \to t_0} (\glob{X(t_0)},\,\glob{X}) = 0\,;
+    \lim_{t \to t_0} \dist{\glob{X(t_0)}}{\glob{X}} = 0\,;
 \]
 the corresponding stochastic continuity will be expressed by
 \[
@@ -164,7 +164,7 @@ the corresponding stochastic continuity will be expressed by
 \]
 where we have set
 \begin{equation}
-    \gamma(t, t_0) = (\glob{X(t)},\,\glob{X(t_0)}). \tag{101}\label{eqn:chIII:gamma_delta}
+    \gamma(t, t_0) = \dist{\glob{X(t)}}{\glob{X(t_0)}}. \tag{101}\label{eqn:chIII:gamma_delta}
 \end{equation}
 
 Now $\gamma(t, t_0)$ is a certain function of $t$ and $t_0$ that is fully determined by the probability law of the random pair $X(t)$, $X(t_0)$.
@@ -261,13 +261,13 @@ Enfin observons aussi que:
 Dans une épreuve, la continuité d'une fonction aléatoire $X(t)$ (dont les déterminations appartiennent à un espace distancié $\frfont{D}$) définie sur un segment fini $S$, entraîne dans cette épreuve la continuité uniforme.
 Car, dans le cas contraire, il existerait $\epsilon_0 > 0$, tel que pour tout entier $n$, il existe $t_n$ et $t'_n$ pour lesquels
 \[
-    \bigl(X(t_n),\, X(t'_n)\bigr) > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
+    \dist{X(t_n)}{X(t'_n)} > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
 \]
 On pourrait extraire de la suite des $t_n$ une suite $t_{n_p}$ convergente, vers un point $t_0$.
 Alors
 \begin{align*}
-    0 < \epsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
-    &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
+    0 < \epsilon_0 &< \dist{X(t_{n_p})}{X(t'_{n_p})} \\
+    &\leq \dist{X(t_{n_p})}{X(t_0)} + \dist{X(t_0)}{X(t'_{n_p})}.
 \end{align*}
 Le second membre tendra vers zéro avec $\frac{1}{p}$, d'où la contradiction.
 \dcond\label{deg:chIII:stoch_not_uniform}
@@ -306,13 +306,13 @@ Finally let us also observe that:
 In a trial, the continuity of a random function $X(t)$ (whose values belong to a metric space $\frfont{D}$) defined on a finite segment $S$ implies, in that trial, uniform continuity.
 For otherwise there would exist $\epsilon_0 > 0$ such that for every integer $n$ there exist $t_n$ and $t'_n$ for which
 \[
-    \bigl(X(t_n),\, X(t'_n)\bigr) > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
+    \dist{X(t_n)}{X(t'_n)} > \epsilon_0, \quad |t_n - t'_n| < \frac{1}{n}.
 \]
 From the sequence $t_n$ one could extract a convergent subsequence $t_{n_p}$ converging to some point $t_0$.
 Then
 \begin{align*}
-    0 < \epsilon_0 &< \bigl(X(t_{n_p}),\, X(t'_{n_p})\bigr) \\
-    &\leq \bigl(X(t_{n_p}),\, X(t_0)\bigr) + \bigl(X(t_0),\, X(t'_{n_p})\bigr).
+    0 < \epsilon_0 &< \dist{X(t_{n_p})}{X(t'_{n_p})} \\
+    &\leq \dist{X(t_{n_p})}{X(t_0)} + \dist{X(t_0)}{X(t'_{n_p})}.
 \end{align*}
 The right-hand side tends to zero with $\frac{1}{p}$, giving the contradiction.
 \dcond\label{deg:chIII:stoch_not_uniform_en}
@@ -326,7 +326,7 @@ However, one can retain something of classical uniform continuity, in the form t
 Considérons une fonction aléatoire $Z(t)$, telle que pour chaque $t$ l'élément aléatoire global $\glob{X(t)}$ (c'est-à-dire considéré dans l'ensemble des épreuves) appartienne à un espace distancié $\Delta$.
 Nous dirons que la continuité stochastique de $X(t)$ correspondant à la définition de la distance $\dist{\glob{X}}{\glob{Y}}$ dans $\Delta$ est uniforme sur un segment $S$, fini ou infini, de valeurs de $t$ si à tout $\omega > 0$ correspond $\epsilon > 0$, tel que sur $S$
 \[
-    |t - t'| < \epsilon \implies(\glob{X(t)},\,\glob{X(t')}) < \omega.
+    |t - t'| < \epsilon \implies \dist{\glob{X(t)}}{\glob{X(t')}} < \omega.
 \]
 
 Une fonction aléatoire $X(t)$ continue uniformément en ce sens sur $S$ est évidemment continue (au sens correspondant à $\Delta$) en chaque point $t$ de $S$.
@@ -334,19 +334,19 @@ La réciproque, qui n'a pas lieu quand $S$ est infini, est vraie quand il est fi
 
 En effet, s'il n'y avait pas continuité uniforme sur $S$ ($\alpha \leq t \leq \beta$), il existerait $\omega_0 > 0$ tel que pour tout entier $n$, il existe deux points $t_n$, $t'_n$ de $S$ pour lesquels
 \[
-    |t_n - t'_n| < \frac{1}{n}, \quad (\glob{X(t_n)},\,\glob{X(t'_n)}) > \omega_0.
+    |t_n - t'_n| < \frac{1}{n}, \quad \dist{\glob{X(t_n)}}{\glob{X(t'_n)}} > \omega_0.
 \]
 Or, en vertu du théorème de Weierstrass-Bolzano, on pourrait extraire de la suite des $t_n$, une suite convergente $t_{n_1}, t_{n_2}, \ldots$.
 Soit $u$ sa limite; c'est aussi celle de $t'_{n_1}, t'_{n_2}, \ldots$, et l'on aurait
 \begin{align*}
-    0 < \omega_0 &< (\glob{X(t_{n_r})},\,\glob{X(t'_{n_r})}) \\
-    &\leq (\glob{X(t_{n_r})},\,\glob{X(u)}) + (\glob{X(u)},\,\glob{X(t'_{n_r})}).
+    0 < \omega_0 &< \dist{\glob{X(t_{n_r})}}{\glob{X(t'_{n_r})}} \\
+    &\leq \dist{\glob{X(t_{n_r})}}{\glob{X(u)}} + \dist{\glob{X(u)}}{\glob{X(t'_{n_r})}}.
 \end{align*}
 Par hypothèse, les deux termes du second membre tendent vers zéro avec $\frac{1}{r}$, d'où la contradiction.
 
 Ceci s'applique à la continuité en m.\,o.\,$k$ en posant
 \[
-    (\glob{X(t)},\,\glob{X(t')}) = \sqrt[k]{\E{\dist{X(t)}{X(t')}^k}}.
+    \dist{\glob{X(t)}}{\glob{X(t')}} = \sqrt[k]{\E{\dist{X(t)}{X(t')}^k}}.
 \]
 
 Ceci peut s'appliquer aussi à la continuité en probabilité en prenant pour distance une des expressions considérées page~\pageref{sub:conv_prob_distance}.
@@ -366,7 +366,7 @@ Ainsi, quand $X(t)$ est continu en probabilité en chaque point $t$ de $S$, à t
 Consider a random function $Z(t)$ such that for each $t$ the global random element $\glob{X(t)}$ (that is, considered over the set of all trials) belongs to a metric space $\Delta$.
 We shall say that the stochastic continuity of $X(t)$ corresponding to the definition of the distance $\dist{\glob{X}}{\glob{Y}}$ in $\Delta$ is uniform on a segment $S$, finite or infinite, of values of $t$, if to every $\omega > 0$ there corresponds $\epsilon > 0$ such that on $S$
 \[
-    |t - t'| < \epsilon \implies (\glob{X(t)},\,\glob{X(t')}) < \omega.
+    |t - t'| < \epsilon \implies \dist{\glob{X(t)}}{\glob{X(t')}} < \omega.
 \]
 
 A random function $X(t)$ that is uniformly continuous in this sense on $S$ is obviously continuous (in the sense corresponding to $\Delta$) at each point $t$ of $S$.
@@ -374,19 +374,19 @@ The converse, which fails when $S$ is infinite, holds when $S$ is finite.
 
 Indeed, if there were no uniform continuity on $S$ ($\alpha \leq t \leq \beta$), there would exist $\omega_0 > 0$ such that for every integer $n$ there exist two points $t_n$, $t'_n$ of $S$ for which
 \[
-    |t_n - t'_n| < \frac{1}{n}, \quad (\glob{X(t_n)},\,\glob{X(t'_n)}) > \omega_0.
+    |t_n - t'_n| < \frac{1}{n}, \quad \dist{\glob{X(t_n)}}{\glob{X(t'_n)}} > \omega_0.
 \]
 By the Weierstrass-Bolzano theorem, one could extract from the sequence $t_n$ a convergent subsequence $t_{n_1}, t_{n_2}, \ldots$.
 Let $u$ be its limit; it is also the limit of $t'_{n_1}, t'_{n_2}, \ldots$, and one would have
 \begin{align*}
-    0 < \omega_0 &< (\glob{X(t_{n_r})},\,\glob{X(t'_{n_r})}) \\
-    &\leq (\glob{X(t_{n_r})},\,\glob{X(u)}) + (\glob{X(u)},\,\glob{X(t'_{n_r})}).
+    0 < \omega_0 &< \dist{\glob{X(t_{n_r})}}{\glob{X(t'_{n_r})}} \\
+    &\leq \dist{\glob{X(t_{n_r})}}{\glob{X(u)}} + \dist{\glob{X(u)}}{\glob{X(t'_{n_r})}}.
 \end{align*}
 By hypothesis, the two terms of the right-hand side tend to zero with $\frac{1}{r}$, giving the contradiction.
 
 This applies to continuity in m.\,o.\,$k$ by setting
 \[
-    (\glob{X(t)},\,\glob{X(t')}) = \sqrt[k]{\E{\dist{X(t)}{X(t')}^k}}.
+    \dist{\glob{X(t)}}{\glob{X(t')}} = \sqrt[k]{\E{\dist{X(t)}{X(t')}^k}}.
 \]
 
 This can also be applied to continuity in probability by taking for the distance one of the expressions considered on page~\pageref{sub:conv_prob_distance}.
@@ -408,12 +408,12 @@ Thus, when $X(t)$ is continuous in probability at each point $t$ of $S$, to ever
 Soit $X^{(1)}(t), \ldots, X^{(n)}(t), \ldots$ une suite de fonctions aléatoires définie dans chaque épreuve en même temps que $X(t)$ dans le même espace distancié $\Delta$ d'éléments aléatoires globaux.
 Quand $X^{(n)}(t)$ converge stochastiquement vers $X(t)$ au sens de la convergence stochastique dans l'espace $\Delta$, pour chaque valeur de $t$, que devient
 \[
-    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)?
+    \gamma^{(n)}(t, t_0) = \dist{\glob{X^{(n)}}}{\glob{X_0^{(n)}}}?
 \]
 
 On déduit de l'inégalité triangulaire
 \[
-    \left|\gamma^{(n)}(t, t_0) - \gamma(t, t_0)\right| \leq \bigl(\glob{X^{(n)}},\,\glob{X}\bigr) + \bigl(\glob{X_0^{(n)}},\,\glob{X_0}\bigr).
+    \left|\gamma^{(n)}(t, t_0) - \gamma(t, t_0)\right| \leq \dist{\glob{X^{(n)}}}{\glob{X}} + \dist{\glob{X_0^{(n)}}}{\glob{X_0}}.
 \]
 Donc
 \[
@@ -452,12 +452,12 @@ Donc si $X(t)$ est borné en m.\,o.\,$k$ pour toute valeur de $t$ et si $X^{(n)}
 Let $X^{(1)}(t), \ldots, X^{(n)}(t), \ldots$ be a sequence of random functions defined in each trial simultaneously with $X(t)$, in the same metric space $\Delta$ of global random elements.
 When $X^{(n)}(t)$ converges stochastically towards $X(t)$ in the sense of stochastic convergence in the space $\Delta$, for each value of $t$, what becomes of
 \[
-    \gamma^{(n)}(t, t_0) = \bigl(\glob{X^{(n)}},\,\glob{X_0^{(n)}}\bigr)?
+    \gamma^{(n)}(t, t_0) = \dist{\glob{X^{(n)}}}{\glob{X_0^{(n)}}}?
 \]
 
 From the triangular inequality one deduces
 \[
-    \left|\gamma^{(n)}(t, t_0) - \gamma(t, t_0)\right| \leq \bigl(\glob{X^{(n)}},\,\glob{X}\bigr) + \bigl(\glob{X_0^{(n)}},\,\glob{X_0}\bigr).
+    \left|\gamma^{(n)}(t, t_0) - \gamma(t, t_0)\right| \leq \dist{\glob{X^{(n)}}}{\glob{X}} + \dist{\glob{X_0^{(n)}}}{\glob{X_0}}.
 \]
 Therefore
 \[
