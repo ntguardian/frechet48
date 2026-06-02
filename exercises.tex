@@ -95,7 +95,168 @@ Following the memoir:
 Equation numbers in parentheses, e.g.\ ``(9)'', refer to the displayed equations
 of the translation.
 
-\bigskip
+\medskip
+
+%===============================================================================
+\section*{Background and terminology}
+%===============================================================================
+Several terms used below may be unfamiliar; they are collected here so the
+exercises can be read without outside references.
+
+\begin{description}[style=nextline, leftmargin=1.5em, itemsep=1pt, topsep=2pt,
+                    font=\normalfont\bfseries]
+\item[Geodesic metric space.]
+Any two points $a$, $b$ are joined by a shortest path whose length equals
+$\dist{a}{b}$ --- a ``straight segment.''
+Euclidean spaces, spheres, and convex sets are geodesic; a finite or discrete
+set is not.
+
+\item[$1$-Lipschitz map.]
+A map $f$ with $|f(a)-f(b)|\le\dist{a}{b}$ for all $a$, $b$: it never increases
+distances, and is therefore (uniformly) continuous.
+
+\item[Bolzano--Weierstrass theorem.]
+Every bounded sequence of real numbers --- more generally, every sequence in a
+compact set --- has a convergent subsequence.
+It is the standard tool for ``extracting a limit'' from a sequence.
+
+\item[Cauchy principal value.]
+The symmetric limit $\lim_{\lambda\to\infty}\int_{-\lambda}^{\lambda}$ of an
+integral that need not converge absolutely; it lets a divergent-looking
+$\int x\,dF(x)$ make sense when the two tails cancel.
+
+\item[Riesz-style proof.]
+F.~Riesz's elementary derivation of the H\"older and Minkowski inequalities from
+the single pointwise inequality $x^{\alpha}\le\alpha x+(1-\alpha)$
+($0<\alpha<1$); Fr\'echet reuses it for random elements.
+
+\item[$\Delta$-stochastic continuity.]
+Continuity of $t\mapsto X(t)$ measured in the metric $\Delta$ on \emph{global}
+random elements --- i.e.\ continuity for a chosen mode of stochastic convergence
+(in probability, in mean of order $k$, \dots), \emph{not} continuity of the
+individual sample paths.
+
+\item[Riemannian refinement (Karcher mean).]
+When the metric space is a smooth curved manifold, the Fr\'echet mean is called
+the \emph{Karcher mean}; the curvature then governs its existence and uniqueness
+(e.g.\ nonpositive curvature forces a unique mean).
+
+\item[Semi-open prismatoid.]
+A ``box'' $\{x_1\le X_1<y_1,\ \dots,\ x_n\le X_n<y_n\}$ in coordinate space --- a
+product of half-open intervals (closed on the left, open on the right).
+These are the building blocks from which the full distribution is assembled.
+
+\item[Daniell--Kolmogorov extension theorem.]
+If one prescribes a \emph{consistent} family of finite-dimensional distributions
+(the laws of $(X_1,\dots,X_n)$ for every $n$, agreeing under marginalization),
+there is a unique probability law on the whole sequence having them as marginals.
+It turns ``all the $F_n$'' into a single measure.
+
+\item[Isometric embedding ($\hookrightarrow$).]
+The hooked arrow $A\hookrightarrow B$ denotes an \emph{embedding} of $A$ into
+$B$: a one-to-one map placing a faithful copy of $A$ inside $B$.
+Here it is \emph{isometric} --- distances are preserved exactly,
+$\dist{f(a)}{f(a')}=\dist{a}{a'}$ --- so $\frfont{D}$ sits inside $C[0,1]$ as a
+distance-identical replica.
+
+\item[Urysohn--Banach universal space.]
+Every separable metric space embeds \emph{isometrically} into $C[0,1]$
+(continuous functions on $[0,1]$ with the sup-distance): one fixed space contains
+a faithful copy of every separable metric space.
+
+\item[Portmanteau theorem.]
+The package of equivalent characterizations of weak convergence of probability
+measures (convergence of expectations of bounded continuous functions; of the
+probabilities of ``continuity sets''; etc.).
+
+\item[Polish space.]
+A separable, completely metrizable space (e.g.\ $\mathbb R^n$, $C[0,1]$) --- the
+natural setting for the extension and isomorphism theorems.
+
+\item[Modification.]
+Two processes $X(t)$, $\tilde X(t)$ are \emph{modifications} of one another if
+$\Prob{X(t)=\tilde X(t)}=1$ for each fixed $t$.
+A process continuous in probability may have wild sample paths yet still admit a
+modification with continuous paths (Kolmogorov--Chentsov).
+\end{description}
+
+\medskip
+
+%===============================================================================
+\section{Warm-ups}
+%===============================================================================
+These require only undergraduate analysis and the definitions above.
+
+\begin{exercise}
+On $\mathbb R$ let $\dist{a}{b}=|a-b|$.
+\begin{enumerate}[label=(\alph*)]
+  \item Verify the three metric axioms (positivity with $\dist{a}{b}=0\iff a=b$,
+        symmetry, and the triangle inequality).
+  \item Show the \emph{discrete} distance ($\dist{a}{b}=1$ if $a\ne b$, and $0$
+        otherwise) is also a metric.
+  \item Show $\dist{a}{b}=(a-b)^2$ is \emph{not} a metric by exhibiting a
+        triangle-inequality violation.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+For the sample $y=(1,2,2,5,10)$, compute by hand:
+\begin{enumerate}[label=(\alph*)]
+  \item the value of $a$ minimizing the mean absolute deviation
+        $\frac1n\sum_i|y_i-a|$ (a \emph{median});
+  \item the value minimizing the root-mean-square deviation
+        $\sqrt{\frac1n\sum_i(y_i-a)^2}$ (the \emph{mean}).
+\end{enumerate}
+These are the order-$1$ and order-$2$ typical positions of the empirical
+distribution (Introduction, \S\emph{Typical elements}).
+\end{exercise}
+
+\begin{exercise}
+Let $X$ be a real random variable with $\E{X^2}<\infty$.
+Show $a\mapsto\E{(X-a)^2}$ is minimized at the unique point $a=\E{X}$, with
+minimum value $\Var{X}$.
+This is the order-$2$ typical position when $\frfont{D}=\mathbb R$.
+\end{exercise}
+
+\begin{exercise}
+On $\mathbb R$, let $X=0$ with probability $p$ and $X=L$ with probability
+$q=1-p$ (with $L>0$).
+Compute the Fr\'echet function $F_2(a)=\E{(X-a)^2}$, find the mean position
+$\typpos{X}$, and show the order-$2$ dispersion is $\sigma=L\sqrt{pq}$.
+\hint{$F_2$ is a quadratic in $a$; minimize it.}
+\end{exercise}
+
+\begin{exercise}
+Let $X$, $Y$, $Z$ be random elements of a metric space $\frfont{D}$ with finite
+mean deviations.
+Deduce from the triangle inequality in $\frfont{D}$ that
+\[
+  \E{\dist{X}{Y}}\le\E{\dist{X}{Z}}+\E{\dist{Z}{Y}}
+\]
+(eq.\ (7)), so the mean deviation behaves like a distance between global elements.
+\end{exercise}
+
+\begin{exercise}
+Let $W\ge0$ be a random variable and $\epsilon>0$.
+\begin{enumerate}[label=(\alph*)]
+  \item Prove Markov's inequality $\Prob{W>\epsilon}\le\E{W}/\epsilon$ directly
+        from $W\ge\epsilon\,\indic{\{W>\epsilon\}}$.
+  \item Apply it to $W=\dist{Y_n}{Y}^k$ to obtain
+        $\Prob{\dist{Y_n}{Y}>\epsilon}\le\E{\dist{Y_n}{Y}^{k}}/\epsilon^{k}$, the
+        inequality behind ``mean of order $k$ $\Rightarrow$ in probability.''
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+Let $X$ be uniform on the closed unit disc in $\mathbb R^2$ (Euclidean distance).
+\begin{enumerate}[label=(\alph*)]
+  \item Using symmetry, show the mean position (the point of mean coordinates) is
+        the origin.
+  \item Compute the order-$2$ dispersion $\sigma^2=\E{\dist{X}{0}^2}$.
+\end{enumerate}
+\hint{In polar coordinates,
+$\E{\dist{X}{0}^2}=\frac1\pi\int_0^{2\pi}\!\int_0^1 r^2\cdot r\,dr\,d\theta$.}
+\end{exercise}
 
 %===============================================================================
 \section{Deviation, distance, and moments}
@@ -236,9 +397,9 @@ show that convergence in mean of order $k$ and almost-sure convergence are
 incomparable.
 \end{exercise}
 
-\begin{exercise}[$\star$]
+\begin{exercise}[$\star$]\label{ex:kyfan}
 Show that Fr\'echet's $\inf_{\epsilon>0}\{\epsilon+\Prob{\dist{X}{Y}>\epsilon}\}$
-and Ky Fan's $\inf\{\epsilon>0:\Prob{\dist{X}{Y}>\epsilon}\le\epsilon\}$ are
+and Ky Fan's $\inf_{\epsilon>0}\{\Prob{\dist{X}{Y}>\epsilon}\le\epsilon\}$ are
 equivalent metrics, each inducing convergence in probability, and prove the space
 of $\frfont{D}$-valued random elements is \emph{complete} under them iff
 $\frfont{D}$ is complete.
@@ -255,7 +416,7 @@ continuity sets $E$ of the limit law --- is exactly weak convergence of the laws
 i.e.\ one direction of the portmanteau theorem.
 On a separable metric $\frfont{D}$, name a metric inducing it
 (the L\'evy--Prokhorov metric, \cite{prokhorov1956}) and compare its topology
-with the Ky Fan metric of C2:
+with the Ky Fan metric of Exercise~\ref{ex:kyfan}:
 which convergence is strictly stronger, and on what does the gap depend?
 \end{exercise}
 
@@ -281,7 +442,7 @@ Bolzano--Weierstrass argument, and state the conclusion: continuity in
 probability on a compact interval is automatically uniform.
 \end{exercise}
 
-\begin{exercise}[$\star$]
+\begin{exercise}[$\star$]\label{ex:bump}
     Let $x_0\sim\mathrm{Unif}(0,1)$ and $X(t)=\indic{\{t=x_0\}}(t)$.
 Show $X$ is continuous in probability (indeed pointwise almost surely continuous)
 at every $t$, yet
@@ -299,7 +460,7 @@ but not the modification concept.}
 With $X(t)=(t-t_0)\,U$, where $U\ge0$ is almost surely finite but
 $\E{U^{k}}=\infty$, show $X$ has continuous sample paths in every trial yet is
 nowhere continuous in mean of order $k$ (around eq.\ (104)).
-Reconcile this with D2: which implications among \{path-continuous, continuous in
+Reconcile this with Exercise~\ref{ex:bump}: which implications among \{path-continuous, continuous in
 probability, continuous in mean of order $k$\} hold, and which fail in both
 directions?
 \end{exercise}
