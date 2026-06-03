@@ -1,0 +1,15 @@
+The generalization of an important proposition of Slutsky provides an example of the care with which the present generalizations must be carried out.
+All those made so far applied to an arbitrary metric space.
+Now it will be necessary to introduce and use the notion of a complete space.
+Another generalization, later, will require that of a separable space, and so on.
+The risk of error arises from the fact that Euclidean space, being at once complete, separable, and so on, our habit of reasoning in Euclidean space may cause us to overlook the necessity of one of these conditions.
+
+In a metric space D, one sees by the triangular inequality that if a sequence of elements x-one, x-two, and so on, x-n, and so on, is convergent, then the distance from x-n to x-m tends to zero as the smaller of n and m tends to infinity; we shall express this by saying that every convergent sequence in D satisfies the Cauchy criterion.
+But the converse is not true.
+A metric space is said to be metrically complete when it is.
+
+This being so, by generalizing the proof given for the case where the metric space is that of numbers, which is complete, one can generalize a proposition of Slutsky and state:
+
+For a sequence of random elements in a metrically complete metric space D to converge in probability, it is necessary and sufficient that, for every epsilon greater than zero, the probability that the distance from X-m to X-n is less than epsilon tends to unity as the smaller of n and m tends to infinity.
+
+One can express this proposition in a different form, and prove it indirectly, by introducing a metric space capital Delta of global random elements.
