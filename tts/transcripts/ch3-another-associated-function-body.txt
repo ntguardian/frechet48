@@ -1,0 +1,24 @@
+In the case where X of t is a numerical function, it is useful, when studying differentiation in mean square, to have the mean product of X of t, X of t-zero play the role of gamma of t, t-zero.
+This substitution is not only unnecessary but a source of complication as regards continuity in mean square.
+
+However, not only does one have the right to make this substitution, but one can even extend it to the case of random elements of arbitrary nature by replacing the mean product with the mean scalar product introduced earlier: capital Gamma of t, t-zero equals the mean scalar product of zai-X and zai-X-zero, which equals one half times the mean value of the distance from zai to X, squared, plus the mean value of the distance from zai to X-zero, squared, minus the mean value of the distance from X to X-zero, squared; where zai is a certain element of D chosen arbitrarily, but once and for all.
+
+Although there is at present no advantage in replacing gamma of t, t-zero by capital Gamma of t, t-zero, let us show that one may do so, in order to be able to use one and the same certain function for continuity in mean square as for differentiation in mean square.
+But we shall need to assume X of t-zero bounded in mean square.
+Now we have seen that if X of t is continuous in mean square at t equal to t-zero, then X of t is also bounded in mean square for t near t-zero.
+
+Suppose therefore that X of t is bounded in mean square for t near t-zero.
+Then for every certain element zai of D, the mean scalar product capital Gamma of t-zero, t, which equals capital Gamma of t, t-zero, equals the mean scalar product of zai-X-of-t-zero and zai-X-of-t, which equals one half times the mean value of the distance from zai to X of t, squared, plus the mean value of the distance from zai to X of t-zero, squared, minus the mean value of the distance from X of t to X of t-zero, squared; will have a finite value for t near t-zero.
+One has capital Gamma of t-zero, t-zero equals the mean value of the distance from zai to X of t-zero, squared; whence the mean value of the distance from X of t to X of t-zero, squared, equals capital Gamma of t, t, plus capital Gamma of t-zero, t-zero, minus two capital Gamma of t, t-zero.
+From this formula, if capital Gamma of t, t prime is a function of t, t prime continuous at t equal to t-zero equal to t prime, or, less strictly, if capital Gamma of t, t-zero and capital Gamma of t, t are two continuous functions of t at t equal to t-zero, then X of t will be continuous in mean square at t equal to t-zero.
+
+Conversely, if X of t is continuous in mean square at t equal to t-zero, then writing for brevity X, X-zero for X of t, X of t-zero, set the distance from X to zai equals the distance from X-zero to zai, plus capital Theta times the distance from X to X-zero.
+By virtue of the triangular inequality, one may assume the absolute value of capital Theta is less than or equal to one.
+Then two capital Gamma of t, t-zero, minus two capital Gamma of t-zero, t-zero, equals the mean value of two capital Theta times the distance from X-zero to zai, times the distance from X to X-zero, plus the mean value of capital Theta squared times the distance from X to X-zero, squared, minus the mean value of the distance from X to X-zero, squared.
+Hence, by svarts's inequality, two times the absolute value of capital Gamma of t, t-zero, minus capital Gamma of t-zero, t-zero, is less than or equal to two times the square root of the mean value of the distance from X-zero to zai, squared, times the mean value of the distance from X to X-zero, squared, plus the mean value of the distance from X to X-zero, squared.
+As t tends to t-zero, the mean value of the distance from X to X-zero, squared, tends to zero, and consequently capital Gamma of t, t-zero tends to capital Gamma of t-zero, t-zero, if X of t-zero is bounded in mean square.
+Likewise, two times the absolute value of capital Gamma of t, t, minus capital Gamma of t-zero, t-zero, equals the absolute value of the mean value of two capital Theta times the distance from X-zero to zai, times the distance from X to X-zero, plus the mean value of capital Theta squared times the distance from X to X-zero, squared; which is less than or equal to two times the square root of the mean value of the distance from X-zero to zai, squared, times the mean value of the distance from X to X-zero, squared, plus two times the mean value of the distance from X to X-zero, squared; and as t tends to t-zero, capital Gamma of t, t tends to capital Gamma of t-zero, t-zero.
+
+Thus, when X of t-zero is bounded in mean square, the necessary and sufficient condition for X of t to be continuous in mean square at t equal to t-zero is that capital Gamma of t, t-zero and capital Gamma of t, t be continuous in the ordinary sense at t equal to t-zero.
+
+We shall likewise show that convergence in mean square implies convergence of the associated function.
