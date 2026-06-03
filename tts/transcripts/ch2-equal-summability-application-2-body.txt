@@ -1,0 +1,8 @@
+When X-n converges towards X in probability, what becomes of the mean positions and equiprobable positions of X-n, if they exist?
+And what are their relations to the mean position of X and the equiprobable position of X, if the latter exist?
+
+One can give examples already in the simplest case, where X-n and X are random numbers, where X-n converges towards X in probability, where X-n and X have means, the mean position of X-n and the mean position of X, and where the mean position of X-n has a limit that is not equal to the mean position of X, as in the 1928 work by fresh-A.
+
+But suppose that X and the X-n are equally bounded, or more generally that they are equally summable in mean of order r, with r equal to one or two.
+In the first case, r equals one: we have seen earlier that if the equiprobable positions of X-n exist, and if one can extract from them a convergent subsequence sigma, then the equiprobable position of X also exists, and sigma tends to an equiprobable position of X.
+In the case r equals two: since X and the X-n are also equally summable of order one, not only does the preceding result extend to mean positions, but it also continues to hold for equiprobable positions.
