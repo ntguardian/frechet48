@@ -31,3 +31,7 @@ __pycache__/
 
 # Claude saved sessions
 claude_sessions
+
+# Generated TTS audio clips (regenerable; the final assembled file in tts/ is tracked)
+tts/audio/*.wav
+tts/audio/*.mp3
