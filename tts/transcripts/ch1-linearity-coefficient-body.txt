@@ -1,0 +1,1 @@
+One may call the following ratio: rho equals the scalar product of Y Z and Y T, over the global distance between Y and Z, times the global distance between Y and T; the alignment, or linearity, coefficient of Y, Z, T in the space of global random elements.

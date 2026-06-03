@@ -1,0 +1,20 @@
+We have just shown that if one considers the random elements of B-k, one can define a distance on them naturally by the formula just given.
+But we will see later that it is sometimes useful to define other distances.
+These will be defined by still assuming that the random elements considered are drawn at random, in each trial, from a fixed metric space D.
+
+But this last point is not essential.
+Suppose then that one considers a collection of random elements Y, Z, and so on, all simultaneously determined at each trial of a particular category C of trials, and functions Y equals g of R, Z equals h of R, and so on, of the outcome R of this trial; function being taken here in the general sense of transformation: R, Y, Z, and so on need not be numbers.
+We can view Y, Z, and so on as belonging to two kinds of spaces.
+One is a space E, where the corresponding values of Y, Z, and so on are drawn at random at each trial.
+The other, capital Delta, is a space whose elements are in fact certain functions g, h, and so on, but which can also be called the space of global random elements Y, Z, and so on, each taken across all trials.
+
+For example, one draws an individual R at random from a given population; Y, Z, T, U, V, and so on will be his weight, height, age, the shape of his nose, the idea he has in mind at the moment of selection, and so on.
+The first three are elements drawn at each trial from the space of real numbers.
+But one can also consider the space capital Delta, whose elements are the random weight of R, the random height, the random age, and so on.
+Given this, it may be possible to define a distance between two elements of capital Delta, in a way that accords with our intuition of distance.
+For example, if the functions g, h, and so on are numerical, one could take as the distance between two elements Y equals g of R and Z equals h of R, the maximum of the absolute value of g of R minus h of R, as R varies over E, without it being necessary that R be a number.
+
+When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
+This is, for instance, the case in B-k: if the distance from X to Y takes only two values, alpha and beta, with probabilities p and q, one has the global distance between X and Y equals the k-th root of p alpha to the power k, plus q beta to the power k; and when q is small the result depends mainly on alpha and little on beta.
+
+It is the general hypothesis, of which this example is a special case, that we will adopt in what follows.

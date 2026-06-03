@@ -1,0 +1,19 @@
+The inequality established earlier can, among other motivations, lead to the idea of treating random elements as points of a new metric space.
+
+When each trial, of a certain category C of trials, determines through its outcome R certain elements Y, Z, and so on, one can view these as functions of R: Y equals g of R, Z equals h of R, and so on.
+These functions can in turn be viewed as points of a certain functional space, and hence Y, Z, and so on as elements of a certain space capital Delta.
+
+In the particular case where Y, Z, and so on are random elements that, in every trial, are drawn at random from a metric space D, one can distinguish among the elements of capital Delta those that are bounded in mean of order k; they belong to a subspace B-k of capital Delta.
+The inequality established earlier leads one to regard B-k in turn as a metric space, by adopting as distance between two elements Y and Z, considered globally across all trials, the expression: the global distance between Y and Z equals the k-th root of the mean value of the distance from Y to Z, to the power k.
+
+This quantity is finite since, taking one of the functions g of R, h of R, and so on to be constant, that is, a certain element a, one has, for k greater than or equal to one: the k-th root of the mean value of the distance from Y to Z, to the power k, is less than or equal to the k-th root of the mean value of the distance from Y to a, to the power k, plus the k-th root of the mean value of the distance from Z to a, to the power k; and in B-k the right-hand side is finite by hypothesis.
+
+Note the distinction between the distance from Y to Z, which is the distance between the values taken in D by Y and Z in one trial, and the global distance between Y and Z, which is the distance between two functions, Y equals g of R and Z equals h of R; that is, between two random elements considered globally across all trials.
+We write Y and Z in brackets to represent the global random elements.
+The former is a distance in D, the latter in B-k.
+
+One sees that, for this global distance: the global distance between Y and Z equals the global distance between Z and Y, which is greater than or equal to zero; the global distance between Y and Y equals zero; and the global distance between Y and Z is less than or equal to the global distance between Y and T, plus the global distance between T and Z.
+
+As for the converse, if the global distance between Y and Z is zero, then the mean value of the distance from Y to Z, to the power k, equals zero, which requires only that Y be identical to Z almost surely.
+It is therefore only by regarding as equivalent two elements of B-k that coincide in every trial, except possibly in a set of probability zero, that one can regard the k-th root of the mean value of the distance from X to Y, to the power k, as a distance, and B-k as a metric space.
+But this is a common restriction in analysis, where, for example, the space of square-integrable functions can be made metric by treating as equivalent two functions equal only outside a set of measure zero.
