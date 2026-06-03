@@ -1,0 +1,16 @@
+Let X-one of t, and so on, X-n of t, and so on, be a sequence of random functions defined in each trial simultaneously with X of t, in the same metric space capital Delta of global random elements.
+When X-n of t converges stokastically towards X of t in the sense of stokastic convergence in the space capital Delta, for each value of t, what becomes of gamma-n of t, t-zero, equal to the global distance between X-n and X-zero-n?
+
+From the triangular inequality one deduces the absolute value of gamma-n of t, t-zero, minus gamma of t, t-zero, is less than or equal to the global distance between X-n and X, plus the global distance between X-zero-n and X-zero.
+Therefore gamma-n of t, t-zero, tends to gamma of t, t-zero.
+
+For example, if X-n of t converges in probability towards X of t for each value of t, then gamma-n of t, t-zero, tends to gamma of t, t-zero, when gamma is defined by the probability formula and gamma-n by an analogous formula.
+
+Likewise, if X-n of t converges in mean of order k towards X of t for each value of t, the certain function associated with X-n of t, namely gamma-n of t, t-zero, equal to the k-th root of the mean value of the distance from X-n of t to X-n of t-zero, to the power k, converges towards the certain function gamma of t, t-zero, associated with X of t by the mean-of-order-k formula.
+
+But one could not without restriction replace here the mean deviations of order k by their k-th powers.
+One may do so, however, if X of t is bounded in mean of order k for each value of t.
+For then, if zai is a certain element of D, gamma of t, t-zero, is less than or equal to the k-th root of the mean value of the distance from X of t to zai, to the power k, plus the k-th root of the mean value of the distance from X of t-zero to zai, to the power k; so gamma of t, t-zero, is finite.
+Now for any omega greater than zero there exists capital N such that the absolute value of gamma-n of t, t-zero, minus gamma of t, t-zero, is less than omega, for n greater than capital N; so, for t fixed, there exists a number capital B such that gamma of t, t-zero, is less than capital B, and gamma-n of t, t-zero, is less than capital B independently of n, for n greater than capital N.
+Hence the mean value of the distance from X-n of t to X-n of t-zero, to the power k, minus the mean value of the distance from X of t to X of t-zero, to the power k, is less than or equal to the absolute value of gamma-n of t, t-zero, minus gamma of t, t-zero, times k, times capital B to the power k minus one.
+Therefore if X of t is bounded in mean of order k for all values of t and if X-n of t converges towards X of t in mean of order k, then the mean value of the distance from X-n of t to X-n of t-zero, to the power k, tends to the mean value of the distance from X of t to X of t-zero, to the power k.

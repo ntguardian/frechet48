@@ -1,0 +1,1 @@
+Stokastic convergence of a sequence of random functions.
