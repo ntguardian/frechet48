@@ -221,3 +221,8 @@ ch3-almost-sure-continuity-body.txt
 
 ch3-generalization-parameter-head.txt
 ch3-generalization-parameter-body.txt
+
+note-head.txt
+
+note-coordinates-head.txt
+note-coordinates-body.txt
