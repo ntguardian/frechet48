@@ -1,0 +1,14 @@
+However, we can always characterize the dispersion of X by means of these lower bounds.
+
+We will call the mean deviation of X the lower bound mu of the mean value of the distance from X to a, as a varies over D; and the mean square deviation of X the lower bound sigma of the square root of the mean value of the distance from X to a, squared, as a varies over D.
+From svarts's inequality, we have: mu squared is less than or equal to the square of the mean value of the distance from X to a, which is less than or equal to the mean value of the distance from X to a, squared; and consequently, mu squared is less than or equal to sigma squared, and mu is less than or equal to sigma.
+
+We have just recalled definitions already given in our aforementioned memoir.
+The extensions that follow, to the case of an arbitrary order k, and especially to the case of infinite dispersion, are original.
+
+Remark.
+Observe that we have: the distance from X to a is less than or equal to the distance from X to b, plus the distance from b to a.
+So if there exists an element b of D such that the mean value of the distance from X to b is finite, then the mean value of the distance from X to a is also finite for any a, though it is not necessarily bounded as a varies.
+Thus, the mean value of the distance from X to a is finite for all a, or infinite for all a.
+The inequality: the distance from X to a, squared, is less than or equal to two times the distance from X to b, squared, plus two times the distance from a to b, squared; deduced from the previous inequality, similarly shows that the mean value of the distance from X to a, squared, is finite for all a, or infinite for all a.
+Moreover, svarts's inequality shows that if the mean value of the distance from X to a, squared, is finite, the same holds for the mean value of the distance from X to a, though the converse is not true.

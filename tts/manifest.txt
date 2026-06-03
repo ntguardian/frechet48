@@ -1,0 +1,47 @@
+# Reading order for the Preface + Introduction audio.
+# One transcript filename per line, in order. Lines starting with # are ignored.
+# The generator infers speed + silence from the -head / -body token:
+#   -head -> 0.7 speed, followed by 1 s of silence
+#   -body -> 0.8 speed
+# Adding a section later = insert a line here; no files get renamed.
+
+preface-head.txt
+preface-body.txt
+
+intro-head.txt
+
+intro-new-random-elements-head.txt
+intro-new-random-elements-body.txt
+
+intro-simultaneous-study-head.txt
+intro-simultaneous-study-body.txt
+
+intro-abstract-elements-head.txt
+intro-abstract-elements-body.txt
+
+intro-probability-law-head.txt
+intro-probability-law-body.txt
+
+intro-statistical-determination-head.txt
+intro-statistical-determination-body.txt
+
+intro-return-to-theory-averages-head.txt
+intro-return-to-theory-averages-body.txt
+
+intro-typical-elements-head.txt
+intro-typical-elements-body.txt
+
+intro-deviation-abstract-space-head.txt
+intro-deviation-abstract-space-body.txt
+
+intro-metric-spaces-head.txt
+intro-metric-spaces-body.txt
+
+intro-dispersion-head.txt
+intro-dispersion-body.txt
+
+intro-order-head.txt
+intro-order-body.txt
+
+intro-useful-inequality-head.txt
+intro-useful-inequality-body.txt

@@ -1,0 +1,19 @@
+In an initial attempt, in the 1944 paper by fresh-A, to generalize the notion of the average of a random number, we first defined the average of a random element belonging to a metric abstract vector space.
+This latter space was simultaneously obtained in 1920 by weener and bahnak, by combining the notion of an abstract vector space, defined earlier by grahss-man, and the notion of a metric abstract space, which we introduced much later, in 1904, and whose definition will be recalled later.
+
+By imposing a few simple intuitive conditions on the notion of average, we have shown that if X remains, in every trial, within the same weener-bahnak space, the average of X can be expressed using a suitable generalization of the notion of an integral.
+We refer to this matter in our cited memoir.
+
+This extension was well-suited to the case where the random element X is a random numerical function of a certain number, a case where these functions can be considered as belonging to a metric vector space.
+Indeed, the distance can be defined in various ways, as will be explained later, and, moreover, functions possess several properties of vectors; for example, it is known what the sum of two functions, and the product of a function by a number, consist of.
+
+However, there are cases where, even if such an analogy with vectors can be established, it is not currently clear how to realize it in a way consistent with our intuition of the notions of sum, product, and so on.
+See, however, the last paragraph of the Additional Note.
+
+This is why, in the same memoir, on page 512, we briefly indicated another extension of the notion of average, this time applicable to a metric space that is not assumed to be vectorial.
+However, when applying our definition to the specific case where the random element X is a number, our definition only covered the case where the dispersion of X is finite.
+Although this is the only case that arises in numerical statistics, it is not the same in theoretical statistics, and it remained to extend our definition to the case of an abstract element X so that it would still cover, when X is a number, the case where the classical integral, namely, the mean value of X equals the integral, from minus infinity to plus infinity, of x, with respect to the measure F, is absolutely convergent, whether the dispersion of X is finite or not.
+This is what we will do later, after recalling the definition suitable for the case of finite dispersion.
+
+Since, by the same process, the notion of equiprobable value can also be generalized, we will begin with this, as it leads to simpler expressions, and then extend the obtained definitions to more general typical values.
+Let us first outline the idea underlying these extensions.

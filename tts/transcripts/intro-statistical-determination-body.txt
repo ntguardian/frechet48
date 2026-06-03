@@ -1,0 +1,29 @@
+Since the study of random elements of new natures is still in its early stages, it is of paramount importance not to wait for the theory to advance before undertaking experimental study.
+For the theory will need to consider, initially, simple probability laws, and it would be illusory to start with those whose mathematical expression is the simplest if they do not arise in the simplest concrete cases.
+This is why we have already begun, alongside the theoretical study of random elements, an experimental study of a few specific examples.
+These currently include: the random shape of a thread thrown onto a table, and the random shape of a horizontal cross-section, taken at a specific anatomical level, of a randomly chosen human skull.
+
+For this second example, our choice focused on two collections of contours obtained using the conformateur: on the one hand, from living but anonymous individuals, with contours graciously provided by the renowned Parisian hat-making company Sools; and on the other hand, from an ethnographic collection of skulls of deceased individuals, kindly made available to us by Mister Lester, Director of the Laboratory of Ethnography.
+
+At the same time, one of our attendees from Cairo, Mister ree-faht, has undertaken, under the direction of Doctor see-ma-ee-ka, the statistical study of a collection of prehistoric cranial contours lent to him by Professor Morand of London.
+
+For each of these four collections, the representative functions are currently being expanded into Fourier series, and a statistical analysis of these series will be carried out.
+
+In particular, the frequency laws of the first coefficients taken individually will be determined, and their correlation will be studied using various correlation indices, especially the diagonal index that we recently defined in the 1947 paper by fresh-A, which, unlike the correlation coefficient r, is not limited to identifying linear correlations.
+
+These are lengthy and difficult operations, to which two well-known physicists, who have successfully studied periodic phenomena, have kindly agreed to contribute, each on their own side, in collaboration with the Computing Laboratory of the Henri powankaray Institute: Mister la-broost and Mister doo-fee-uh, assisted by their aides, operating respectively on two harmonic analyzers.
+
+For the threads, approximately 120 coefficients for each thread shape seemed necessary to represent them adequately, and we have 100 such shapes, corresponding to 100 throws.
+For the cranial contours, whose shapes are infinitely less varied, we settled on 12 harmonics, or 25 coefficients per skull.
+
+The calculations are ongoing, but without yet being able to draw definitive conclusions, we have already raised the following problem.
+Suppose we represent the Fourier series expansion of the equation, in polar coordinates rho and omega, of a cranial contour, by: rho equals a-zero, plus a-one cosine omega, plus b-one sine omega, plus, and so on, plus a-n cosine n omega, plus b-n sine n omega, plus, and so on.
+Then one might naturally be led to assume, as a first simple case, that each coefficient a-k or b-k follows the la-plahss law, and that the coefficients a-zero, a-one, b-one, a-two, b-two, and so on, are independent.
+
+The initial calculations seem to reveal that the coefficients, if not independent, at least exhibit a fairly loose dependence, and that they follow, albeit roughly, the la-plahss law.
+
+While awaiting the completion of this statistical study of cranial contours, Miss doo-a-mel has kindly undertaken, at our request, a statistical analysis based on the tables of Fourier coefficients graciously provided by Mister oh-zeel.
+Guided by motives entirely different from our study of random elements of arbitrary nature, Mister oh-zeel, as early as 1938, proposed the idea that harmonic analysis of human profiles could aid in the classification of races, and has since carried out this analysis and its discussion, thanks to the research and publication resources made available to him by Mister ka-nak, Director of the Center for Scientific, Industrial, and Maritime Research in Marseille.
+Mister oh-zeel's tables, corresponding to rather complex shapes, include only 9 harmonics and represent only the expressive half of the profile, that is, a non-periodic function.
+This is why we consider their statistical study only as providing preliminary indications that may guide us in continuing the study of the three categories of random curves mentioned above, and those that may be undertaken later.
+It will likely be possible to soon begin the statistical study of random surfaces, and later, that of random elements of more complex natures.

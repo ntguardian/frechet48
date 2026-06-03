@@ -1,0 +1,7 @@
+Now that we have acknowledged that the study of various types of random elements must inevitably be undertaken at some point, and noting, as above, that this study has already begun, a question arises.
+Should we treat random elements by studying each of their categories separately and successively: vectors, then functions, then curves, then surfaces, and so on?
+Certainly, there will be differences in the methods to be used and in the results obtained.
+But should we follow the same path as when forces, velocities, accelerations, rotations, vortices, and so on, were studied successively, only to realize quite late that, alongside the different results obtained, there were a great number of common notions and properties that were eventually unified into a single theory, Vector Analysis, instead of being repeated multiple times under different names?
+
+This experience has led us to ask whether it would be possible to extend certain notions and results concerning random numbers to random elements of a more general nature.
+As we will see, this is indeed possible, not only for a specific list of random elements of diverse but specified natures, but even for abstract random elements.

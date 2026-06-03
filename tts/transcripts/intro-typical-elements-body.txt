@@ -1,0 +1,17 @@
+Statistics constantly needs to provide an idea of what the elements of a complex collection, difficult to grasp as a whole, are roughly like, by assimilating them to a single element chosen to resemble as closely as possible all the elements of the collection, and which, for this reason, is called a typical element of the collection.
+If this collection consists of numbers in a table, a typical element, to resemble them, must first also be a number; it must, moreover, differ from them as little as possible.
+Suppose that by some means, one can define a deviation between an arbitrary number a and the set y-one, and so on, up to y-n of the table, that is, a number that satisfactorily measures the order of magnitude of the set of absolute differences between a and the y's.
+Then any value of a for which this deviation is minimized can naturally be considered a typical number of the table.
+
+The most natural, and at the same time the simplest from the point of view of numerical calculations, is to take for this deviation between a and the y's, the arithmetic mean of the deviations of a from the y's, that is, the quantity: the absolute value of y-one minus a, plus, and so on, plus the absolute value of y-n minus a, all over n.
+It is known that this deviation reaches its minimum when a coincides with a median of the y's.
+
+A much less natural definition, leading to less simple numerical calculations, but which has considerable mathematical advantages, for the deviation of a from the y's, consists of taking for this deviation: the square root of the following quantity: y-one minus a, squared, plus, and so on, plus y-n minus a, squared, all over n.
+
+It is known that this deviation reaches its minimum when a is equal to the arithmetic mean of the y's.
+
+In correspondence with these statistical definitions, when moving to probability calculations, any certain value, the equiprobable position of X, such that the mean deviation, that is, the mean value of the absolute value of X minus a, of a random number X with a certain number a, reaches its minimum, as a varies, for a equal to the equiprobable position of X, is an equiprobable value of X.
+Similarly, any certain value, the mean position of X, such that the mean square deviation, that is, the square root of the mean value of X minus a squared, of the random number X with the certain number a, reaches its minimum, as a varies, for a equal to the mean position of X, is a mean value of X.
+
+It is observed that the mean value of the absolute value of X minus a is the average of the random deviation of X from a.
+One is therefore naturally led, when accustomed to the idea of an abstract space where a deviation is defined, to generalize the definition of the equiprobable value in the following manner.

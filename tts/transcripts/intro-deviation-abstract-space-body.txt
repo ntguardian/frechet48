@@ -1,0 +1,14 @@
+Suppose that X and a are elements, one random, the other certain, taken from a set E of elements of arbitrary nature where a deviation is defined.
+That is, suppose that to every pair of elements a, b of E is associated a number, the deviation between a and b, which equals the deviation between b and a, and is greater than or equal to zero; such that the deviation between a and b is zero only if a and b are not distinct, and conversely.
+Then the mean value of the deviation between X and a is a kind of mean deviation of X and a.
+If the mean value of the deviation between X and a is finite for at least one certain element a, then it has a finite lower bound m, greater than or equal to zero, as a varies over E.
+If, moreover, there exists an element c of E for which the mean deviation, that is, the mean value of the deviation between X and a, reaches its minimum, this element c can be considered a typical position of X.
+
+By analogy with the case where X is a number, one could also substitute, in the above, the mean square deviation, sigma sub a, equal to the square root of the mean value of the deviation between X and a, squared, for the mean deviation of X and a, as it also constitutes a kind of index of dissimilarity between a and X.
+
+If the minimum of sigma sub a, as a varies, is attained for a position d of a, then d can also be considered a typical position of X.
+
+But observe that if the deviation between a and b is a deviation, then the deviation between a and b, squared, is also one, being symmetric, greater than or equal to zero, and zero only if b equals a.
+If we apply the first definition by replacing the deviation between a and b with the deviation between a and b, squared, and the deviation between X and a with the deviation between X and a, squared, we will have to seek the minimum of the mean value of the deviation between X and a, squared, under the first definition.
+However, it does not differ from the minimum of the mean value of the deviation between X and a, squared, that appears in the second definition.
+Since the deviation between X and a, squared, like the deviation between X and a, plays the role of the absolute value of X minus a, it is not clear why the first definition would lead, as one might initially think, to a generalization of the equiprobable value, and the second to an extension of the notion of mean value.
