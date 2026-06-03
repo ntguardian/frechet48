@@ -20,7 +20,7 @@ OUT="$HERE/frechet48-preface-introduction.wav"
 
 MODEL="$HOME/Development/kokoro-model-files/kokoro-v1.0.onnx"
 VOICES="$HOME/Development/kokoro-model-files/voices-v1.0.bin"
-VOICE="am_santa"
+VOICE="bm_lewis"
 LANG="en-us"
 
 HEAD_SPEED="0.7"

@@ -1,4 +1,4 @@
-Among the first notions to be generalized are those of probability law, typical values such as the mean and the equiprobable value, dispersion, and stochastic convergence, which we will now examine.
+Among the first notions to be generalized are those of probability law, typical values such as the mean and the equiprobable value, dispersion, and stokastic convergence, which we will now examine.
 
 Regarding the probability law, while there may be practical difficulties, there are no difficulties in principle.
 Let X be a random element chosen from a set E of elements.
