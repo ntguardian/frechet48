@@ -57,7 +57,7 @@ The following represent defaults for working with `kokoro-tts` on this computer:
 | Parameter   | Default Value                                           |
 | ----------- | ------------------------------------------------------- |
 | --model     | "$HOME/Development/kokoro-model-files/kokoro-v1.0.onnx" |
-| --voices    | "$HOME/Development/kokoro-model-files/voices-1.0.bin"   |
+| --voices    | "$HOME/Development/kokoro-model-files/voices-v1.0.bin"  |
 | --lang      | "en-us"                                                 |
 | --voice     | "pm_santa"                                              |
 
