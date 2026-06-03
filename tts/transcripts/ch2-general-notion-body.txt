@@ -1,0 +1,7 @@
+The notion of distance between random elements of arbitrary nature immediately allows us to extend to these elements the definitions of the various convergences known as stokastic.
+
+Suppose that each trial of a certain category C simultaneously determines a sequence of random elements Y, Y-one, Y-two, and so on, Y-n, and so on, belonging to a metric space D.
+We shall call stokastic convergence of Y-n towards Y, over the set of trials of C, any mode of convergence that is the less strict on a particular set e of trials, the smaller the probability that a trial belongs to e.
+Under this intuitive and still vague designation, one groups a number of modes of convergence with very precise definitions that have already been deeply studied in the case of random numbers: legal convergence, convergence in probability, convergence in mean of order k, in particular for k equal to two, convergence in mean square, and almost sure convergence.
+The notion of distance between two global random elements, introduced earlier, allows us to consider even more varied stokastic convergences.
+In a metric space capital Delta of global random elements, we can indeed say that Y-n converges stokastically towards Y in capital Delta, that is, in the sense corresponding to the definition adopted for the distance in capital Delta, if the global distance between Y-n and Y tends to zero at an equivalent rate to one over n.

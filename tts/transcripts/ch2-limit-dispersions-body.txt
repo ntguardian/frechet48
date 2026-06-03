@@ -1,0 +1,15 @@
+Suppose that the global distance between X and X-n tends to zero at an equivalent rate to one over n, and let D and D-n be the dispersions of X and X-n respectively.
+By hypothesis, there exist two certain elements a-n, b-n such that D is less than or equal to the global distance between X and a-n, which is less than D plus one over n; and D-n is less than or equal to the global distance between X-n and b-n, which is less than D-n plus one over n.
+
+Hence D is less than or equal to the global distance between X and b-n, which is less than or equal to the global distance between X and X-n, plus the global distance between X-n and b-n, which is less than the global distance between X and X-n, plus D-n, plus one over n; and likewise D-n is less than or equal to the global distance between X-n and a-n, which is less than or equal to the global distance between X-n and X, plus the global distance between X and a-n, which is less than the global distance between X and X-n, plus D, plus one over n.
+
+Therefore the absolute value of D minus D-n is less than or equal to the global distance between X and X-n, plus one over n; which shows that if X-n converges stokastically towards X, the dispersion of X-n tends to that of X, provided that the dispersions and this stokastic convergence are both defined relative to the same notion of distance between two global elements.
+For example, if X-n converges in mean square towards X, the mean square deviation of X-n tends to that of X, whether the latter is finite or not.
+
+Now suppose that for each X-n there exists at least one typical position, X-n-hat.
+Then D is less than or equal to the global distance between X and X-n-hat, which is less than or equal to the global distance between X and X-n, plus the global distance between X-n and X-n-hat; or, zero is less than or equal to the global distance between X and X-n-hat, minus D, which is less than or equal to the global distance between X and X-n, plus the quantity D-n minus D, which tends to zero.
+Therefore D equals the limit, as n tends to infinity, of the global distance between X and X-n-hat.
+
+Suppose further that the typical positions X-n-hat tend to a certain element alpha, or, more generally, that one can extract from the sequence X-n-hat a convergent subsequence, and let alpha be its limit.
+One then has the absolute value of the global distance between X and alpha, minus the global distance between X-n-hat and X, is less than or equal to the global distance between alpha and X-n-hat.
+As n grows, taking suitable values if necessary, the last term tends to zero, and it follows that the global distance between X and alpha equals D; that is, X has at least one typical position, and the limit alpha of the typical positions X-n-hat of the X-n is a typical position X-hat, equal to alpha, of X.

@@ -1,0 +1,28 @@
+One can show that it is possible to attach to every pair of random elements X, Y in a metric space D a global distance between X and Y, chosen so that the necessary and sufficient condition for Y-n to converge towards Y in probability is that the global distance between Y-n and Y tends to zero.
+This can even be done in infinitely many ways.
+
+One may first generalize a definition we gave in 1930 for the case of random numbers.
+We take the global distance between X and Y to be the infimum, as the positive certain number epsilon varies, of the sum epsilon plus the probability that the distance from X to Y is greater than or equal to epsilon.
+
+We had observed that while this definition achieves the principal aim, establishing the possibility of defining convergence in probability by means of a distance, it involves the sum of two quantities of different dimensions, and that it would be at least more aesthetically pleasing to avoid this.
+Ky Fan showed that this can be done by using a quotient rather than a sum, for which this dimensional disparity does not present the same drawbacks.
+Extending his definition from random numbers to random elements, the global distance between X and Y is defined as the infimum of the values of epsilon, greater than zero, such that the probability that the distance from X to Y exceeds epsilon, over epsilon, is less than one.
+
+For each of these two definitions, one can show, exactly as in the case of random numbers: first, that it yields a distance; second, that the necessary and sufficient condition for the distance so defined between Y-n and Y to tend to zero is that Y-n converge towards Y in probability.
+
+Finally, one can also extend to random elements a family of definitions, corresponding to different functions f employed, that we had given for random numbers.
+We call the f-deviation of Z and Y the quantity lambda, greater than or equal to zero, satisfying f of lambda equals the mean value of f of the distance from Z to Y; where f of x is a function greater than or equal to zero, continuous, increasing, defined for x greater than or equal to zero, with f of zero equal to zero.
+
+When f of x is identical to x, lambda is the mean deviation of Z and Y; when f of x is identical to x squared, lambda is their mean square deviation.
+But it may happen that these quantities are infinite.
+There are, on the contrary, two important cases where lambda is necessarily finite: first, the case where in every trial the distance from Z to Y is finite, which holds in particular when there exists at least one certain point c such that the deviations, the distance from c to Z and the distance from c to Y, are bounded over the category of trials under consideration.
+In that case lambda is finite for every function f.
+The second case is that where f of x is bounded as x varies.
+
+In this case, by the generalized Bienaymé inequality, the probability that f of the distance from Y-n to Y is greater than or equal to f of epsilon is less than or equal to f of lambda-n over f of epsilon; or, the probability that the distance from Y-n to Y is greater than or equal to epsilon is less than or equal to f of lambda-n over f of epsilon; where lambda-n is the f-deviation of Y-n and Y.
+
+One sees then that if lambda-n tends to zero, then Y-n converges towards Y in probability.
+Conversely, if Y-n converges towards Y in probability, letting capital M be the upper bound of f of x, one sees that for n large enough, f of lambda-n equals the mean value of f of the distance from Y-n to Y, which is less than f of epsilon plus epsilon; that is, f of lambda-n, and hence lambda-n, tend to zero at an equivalent rate to one over n.
+Thus the necessary and sufficient condition for the f-deviation of Y-n and Y to tend to zero at an equivalent rate to one over n is a condition independent of the form of the function f of lambda, provided it possesses the properties assumed above, and this condition is that Y-n converge towards Y in probability.
+Just as we showed in the case of random numbers, the same property can be stated for an f-distance if one abandons the otherwise quite natural condition that, for two random elements Y, Z whose distance from Y to Z remains constant and equal to alpha, the f-distance equals alpha.
+It suffices for this purpose to take f to be a function such that f of lambda plus mu is less than or equal to f of lambda plus f of mu, and to take as the f-distance of Y, Z not the number lambda given by the defining relation, but the quantity f of lambda itself.
