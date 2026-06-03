@@ -1,0 +1,10 @@
+We shall say that Y-n converges legally towards Y when the probability law of Y-n converges towards that of Y; or, more precisely, when the distribution function p-n of e, of Y-n, converges towards the distribution function p of e, of Y.
+
+We have already observed that, in the case of random numbers, the utility of this legal convergence is to provide, when p of e is known, an asymptotic expression for p-n of e; but that, for a given trial, it yields no information about Y-n knowing Y.
+
+It is in this sense that one of the first problems to be solved concerning the other modes of stokastic convergence of Y-n towards Y consists in asking whether such convergence implies legal convergence.
+
+Remark.
+It will be useful, for what follows, to recall two formulas.
+We observe first that if events E-n are such that E-one is a subset of E-two, is a subset of, and so on, E-n, and so on, that is, E-one implies E-two, and so on, then the probability of the union of E-one, E-two, and so on, E-n, and so on, equals the limit, as n tends to infinity, of the probability of E-n.
+And if F-one contains F-two, contains, and so on, F-n-minus-one, contains F-n, and so on, then the probability of the intersection of F-one, F-two, and so on, F-n, and so on, equals the limit, as n tends to infinity, of the probability of F-n.
