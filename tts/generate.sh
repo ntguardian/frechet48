@@ -16,7 +16,7 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TRANSCRIPTS="$HERE/transcripts"
 AUDIO="$HERE/audio"
 MANIFEST="$HERE/manifest.txt"
-OUT="$HERE/frechet48-complete-reading.wav"
+OUT="$HERE/frechet48.wav"
 
 MODEL="$HOME/Development/kokoro-model-files/kokoro-v1.0.onnx"
 VOICES="$HOME/Development/kokoro-model-files/voices-v1.0.bin"
