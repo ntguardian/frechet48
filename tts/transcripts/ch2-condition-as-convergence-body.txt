@@ -1,0 +1,28 @@
+We have seen that if X-n converges almost surely: first, capital Phi-n-comma-n-plus-r of E has a limit as n increases indefinitely, provided E does not belong to a certain exceptional family G; second, the limit is a function omega-bar of E, additive in the complete sense, greater than or equal to zero, and such that omega-bar of D equals one; third, one can take for G the family of sets E such that omega-bar of h is neither defined nor continuous for h equal to E.
+
+Let us show that if D is separable and complete, the converse holds.
+We have the probability that X-n belongs to E is greater than or equal to the probability that X-n belongs to E and X-n-plus-r belongs to E, which is greater than or equal to the probability that X-n belongs to E, X-n-plus-one belongs to E, and so on, X-n-plus-r belongs to E; or, with the preceding notation, P-X-n of E is greater than or equal to p-n-comma-n-plus-r of E, which is greater than or equal to capital Psi-n-comma-n-plus-r of E.
+
+We have assumed that capital Phi-n-comma-n-plus-r of E tends to omega-bar of E if omega-bar of h is continuous for h equal to E, as n tends to infinity, however r varies as a nonnegative integer.
+For r equal to zero, capital Phi-n-comma-n-plus-r of E reduces to P-X-n of E.
+Therefore in the preceding chain the extreme terms tend towards omega-bar of E, and consequently also p-n-comma-n-plus-r of E.
+One then concludes that X-n converges at least in probability towards a random element X.
+But one can go further and show directly that X-n converges almost surely.
+It suffices to proceed as earlier, but replacing capital Psi-n-comma-n-plus-r by capital Phi-n-comma-n-plus-r, and capital Gamma-n-comma-n-plus-r of epsilon by C-n-comma-n-plus-r of epsilon.
+
+Remark one.
+One could also take as a necessary and sufficient condition the explicit equality given earlier, whose right-hand side, not containing X, is therefore slightly simpler.
+But for the argument to remain valid, one would need to use the form of the Kolmogorov condition not involving the limit X, in place of the one involving it, and consequently to assume that the space D is not only a metric and separable space but also, as before, metrically complete.
+
+Remark two.
+We have seen how the simple introduction of the notion of distance between two random elements, replacing the absolute value of the difference of two random numbers, allows an enormous generalization of the theory of the various stokastic convergences of random numbers.
+One might ask whether it is possible to go further.
+The notion of convergence in probability, for example, of a sequence of random numbers has been extended, earlier, to the case of a sequence of random elements in a way that makes essential use of the idea of distance between these elements.
+Could it be defined in more general cases?
+The answer is given by the theorem on the condition for probability convergence of X-n.
+This theorem could provide a definition of convergence in probability via the formula established there, which does not explicitly involve distance.
+Distance appears to be implicitly used in the continuity condition on P-X of h, when one imposes the condition P-X of f equals zero, f being the boundary of E.
+But the boundary of a set can be defined without introducing distance when the set belongs to a topological space.
+Similarly for the separability condition, which could be expressed by saying that D equals N-bar, where N-bar is the closure of N.
+Thus an extension is possible.
+We content ourselves with noting this here, since for the most important applications it suffices to restrict to the case where the random elements under consideration remain in a metric space.
