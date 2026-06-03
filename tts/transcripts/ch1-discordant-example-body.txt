@@ -1,0 +1,43 @@
+Consider the case where X of t, drawn at random from this family F, can take only the values x-one of t, x-two of t, with respective probabilities p and q.
+Then, if a of t is a certain continuous function on alpha to beta, one has: phi of a equals the mean value of the distance from X to a, squared, equals p times the distance from x-one to a, squared, plus q times the distance from x-two to a, squared.
+
+Set x-two of t minus x-one of t equal to x of t; then, setting b of t equal to a of t minus x-one of t, phi of a equals p times the square of the maximum of the absolute value of b of t, plus q times the square of the maximum of the absolute value of x of t minus b of t; which equals p times the maximum of b squared of t, plus q times the maximum of x of t minus b of t, squared.
+
+Let us determine whether phi of a attains its lower bound.
+Let m and capital M denote the minimum and maximum of the absolute value of x of t, and mu the maximum of the absolute value of b of t.
+Then the maximum of the absolute value of x of t minus b of t is greater than or equal to the maximum of the absolute value of x of t minus the absolute value of b of t, which is greater than or equal to capital M minus mu, for mu less than or equal to capital M.
+
+When mu is less than or equal to m, which is less than or equal to capital M, we therefore have: phi of a is greater than or equal to p mu squared, plus q times capital M minus mu, squared; which equals mu squared, minus two mu q capital M, plus q capital M squared; which equals mu minus q capital M, squared, plus p q capital M squared.
+Hence phi of a is greater than or equal to p q capital M squared.
+When mu is greater than or equal to m, one can write phi of a greater than or equal to p mu squared, which is greater than or equal to p m squared; and for this to be greater than or equal to p q capital M squared, it suffices that q be less than or equal to m squared over capital M squared, which we now assume.
+Under this condition one always has phi of a greater than or equal to p q capital M squared.
+
+If one supposes x of t greater than or equal to zero, equality holds for the choice b of t equal to q capital M, that is, a equal to x-one plus q capital M, since x of t minus b of t equals x of t minus q capital M, which is greater than or equal to m minus q capital M, equal to m times one minus m over capital M, which is greater than or equal to zero; so the absolute value of x minus b equals x of t minus b of t, with maximum p capital M, giving phi of x-one plus q capital M equal to p q squared capital M squared, plus q p squared capital M squared, which equals p q capital M squared.
+
+Thus a mean position of X exists, namely the mean position of X of t equals x-one of t plus q capital M.
+
+On the other hand, X-bar of t equals p x-one of t plus q x-two of t, which equals x-one of t plus q x of t.
+
+One then sees that x-one of t is less than or equal to X-bar of t, which is less than or equal to the mean position of X of t, which is less than or equal to x-two of t; since, subtracting x-one of t throughout, this reduces to: zero less than or equal to q x of t, less than or equal to q capital M, less than or equal to m, less than or equal to x of t.
+
+Moreover, if x-one of t is not identical to x-two of t, the mean position of X of t minus X-bar of t equals q times capital M minus x of t, which is greater than or equal to zero; so the mean position of X of t is identical to X-bar of t only when x of t is a constant.
+
+The dispersion will be, in the new sense, the square root of sigma squared, equal to the mean value of the distance from X to x-one plus q capital M, squared, equal to phi of x-one plus q capital M, equal to p q capital M squared; that is, sigma equals capital M times the square root of p q.
+The dispersion of X of t for a given t will be sigma of t, where sigma squared of t equals the mean value of X of t minus X-bar of t, squared; which equals p q squared times x-one minus x-two, squared, plus q p squared times x-two minus x-one, squared; which equals p q times x squared of t.
+So sigma of t is less than sigma, except at the values of t where x of t equals capital M.
+Here again, sigma of t is identical to sigma only when x of t is itself constant.
+
+By contrast, with this same definition of distance, the equiprobable position of X of t is identical, in the present example, to the function X-bar of t, whose value at each t is the equiprobable value of X of t.
+For q less than one half, for instance, this latter function is x-one of t.
+To find the equiprobable position of X of t, form sigh of a equals the mean value of the distance from X to a, equals p times the maximum of the absolute value of x-one minus a, plus q times the maximum of the absolute value of x-two minus a; which equals p times the maximum of the absolute value of b of t, plus q times the maximum of the absolute value of x of t minus b of t.
+
+One has x of t minus b of t greater than or equal to m minus mu.
+If mu is less than or equal to m, then the maximum of the absolute value of x of t minus b of t equals capital M minus mu, and sigh of a is greater than or equal to p mu, plus q times capital M minus mu, equal to p minus q, times mu, plus q capital M, which is greater than or equal to q capital M.
+
+If mu is greater than m, sigh of a is greater than or equal to p mu, which is greater than p m, which is greater than or equal to q capital M, provided q is less than or equal to m over m plus capital M.
+For q sufficiently small, sigh of a is greater than or equal to q capital M for all a.
+For a of t identical to x-one of t, one has sigh of a equals q times the maximum of the absolute value of x-two minus x-one, equal to q capital M.
+
+Hence sigh of a attains its minimum for a identical to x-one.
+It does not attain it for any other function a.
+For if mu is greater than m, sigh of a is greater than q capital M; and if mu is less than or equal to m and sigh of a equals q capital M, then the earlier inequality gives q capital M greater than or equal to p minus q, times mu, plus q capital M, which is greater than or equal to q capital M; hence zero equals mu, equals the maximum of the absolute value of a of t minus x-one of t; that is, a of t equals x-one of t.

@@ -1,0 +1,20 @@
+The best way to extend the first definition to the case where X is not bounded in mean of order k would no doubt be to define a new mean deviation of two random elements X and Y, such that it remains finite not only when the mean deviation of order k is finite, but also in certain more general cases, and to apply the first definition to this deviation.
+If one takes for Y a certain element a of the space D, the new deviation of X and a would be a function h of a, and a typical position of X would be a certain element gamma such that h of gamma is the minimum of h of a.
+For h of a to properly have the character of a deviation, it would need to reduce to the distance from c to a in the special case where X reduces to a certain element c of the space D.
+To generalize the first definition, one would need to choose this deviation such that, when X is bounded in mean of order k, the two definitions coincide.
+It would be interesting to find such a deviation, or simply to determine whether one exists.
+
+As a first attempt in this direction, one can define such a function, neglecting the condition stated above for the case X equals c, by giving another form to the second definition.
+
+Consider the difference: h-n-b of a equals the mean value of the distance from the truncation X-n-b to a, to the power k, minus m-n-k-b to the power k.
+This function is obviously greater than or equal to zero.
+We will call h-b of a the smallest limit of h-n-b of a as n tends to infinity.
+For every a in the space D, h-b of a will be finite or infinite, but greater than or equal to zero.
+
+If there exists a certain element gamma-k of the space D, independent of b, such that h-b of gamma-k equals zero, we will call it a typical position of order k of X.
+It is clear that this element realizes the minimum of a function h-b of a which, without being exactly the nature of a deviation between X and a, reflects quite well, if not in its absolute value, at least in its variations with a, the intuitive idea one can form of such a deviation.
+Moreover, it is clear that this definition is entirely equivalent to the second definition.
+
+Remark.
+One might have thought it more natural to use, in both forms of the second definition, the mean deviation of order k, that is, the k-th root of the mean value of the distance from the truncation X-n-b to a, to the power k, rather than the mean value of the distance from the truncation X-n-b to a, to the power k.
+We will see later that such a substitution cannot be accepted.

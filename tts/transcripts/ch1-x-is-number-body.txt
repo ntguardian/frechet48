@@ -1,0 +1,1 @@
+For the preceding considerations to have a solid foundation, they must connect satisfactorily to the classical theory of random numbers in the case where X is a random number, taking of course the distance from X to Y equal to the absolute value of X minus Y in this case.

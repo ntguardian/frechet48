@@ -1,0 +1,6 @@
+From the perspective set out earlier, we may call a typical position of order k of a random element X bounded in mean of order k, any certain element c of the space D, if one exists, such that the mean deviation of order k, that is, the k-th root of the mean value of the distance from X to a, to the power k, of X with a certain element a, attains for a equal to c its minimum, as a varies over the space D.
+
+An equiprobable position and a mean position are nothing other than typical positions of respective orders one and two.
+
+It is now a matter of defining typical positions of order k of X in such a way that the definition makes sense even when X is not bounded in mean of order k.
+Moreover, it must reduce to the previous definition when X is bounded in mean of order k, and, in the case where X is a number, it must agree with the classical definitions whenever those apply.

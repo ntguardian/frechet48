@@ -1,0 +1,22 @@
+We will call a typical position of order k of X any certain element delta of the space D, independent of b and n, such that the lower limit, as n tends to infinity, of the mean value of the distance from the truncation X-n-b to delta, to the power k, minus m-n-b-k to the power k, equals zero.
+
+One may ask about the relationship between this second definition and the first.
+We will show that the first is a special case of the second.
+The comparison can only be made when the first definition has meaning, that is, when X is bounded in mean of order k.
+Note first that in this case phi-n-b of a converges uniformly to phi of a, equal to the k-th root of the mean value of the distance from X to a, to the power k, as a varies over the space D.
+Indeed, we have: the absolute value of phi of a minus phi-n-b of a equals the absolute value of the k-th root of the mean value of the distance from X to a, to the power k, minus the k-th root of the mean value of the distance from the truncation X-n-b to a, to the power k; which is less than or equal to the k-th root of the mean value of the distance from X to the truncation X-n-b, to the power k; by virtue of the root-mean inequality established earlier.
+
+Now if g of x is the cumulative distribution function of the random variable the distance from X to b, to the power k, then since the distance from X to the truncation X-n-b is zero if the distance from X to b, to the power k, is less than n to the power k, and the distance from X to the truncation X-n-b, to the power k, equals the distance from X to b, to the power k, in the contrary case, we have: the mean value of the distance from X to the truncation X-n-b, to the power k, equals the integral, from n to the power k to infinity, of x, with respect to the measure g; and the right-hand side tends to zero at an equivalent rate to one over n, since in the present case we assume that the integral, from zero to infinity, of x with respect to the measure g, equal to the mean value of the distance from X to b, to the power k, is finite.
+
+Since moreover the right-hand side is independent of a, we see that the convergence of phi-n-b of a to phi of a is uniform.
+It follows that m-n-b-k tends to the lower bound m-k of phi of a.
+This is a well-known consequence of uniform convergence.
+Recall its proof: we have just shown that the absolute value of phi of a minus phi-n-b of a is less than or equal to epsilon-n-b, where epsilon-n-b, independent of a, tends to zero at an equivalent rate to one over n.
+We therefore have m-k less than or equal to phi of a, which is less than or equal to phi-n-b of a plus epsilon-n-b; whence m-k is less than or equal to m-n-b-k plus epsilon-n-b; likewise m-n-b-k is less than or equal to m-k plus epsilon-n-b; whence m-k equals the limit, as n tends to infinity, of m-n-b-k.
+
+From the foregoing, for any certain element gamma of the space D, the limit, as n tends to infinity, of the absolute value of phi-n-b of gamma, to the power k, minus m-n-b-k to the power k, equals the absolute value of phi of gamma, to the power k, minus m-k to the power k.
+Therefore, if gamma is a typical position of order k of X: first, in the sense of the first definition, the left-hand limit is zero, so the right-hand side is also zero, and gamma is also a typical position of order k in the sense of the second; second, in the sense of the second definition, the left-hand limit is zero, the right-hand side is also zero, and gamma is also a typical position of order k in the sense of the first.
+
+In summary, when X is bounded in mean of order k, the two sets of its typical positions of order k, in the respective senses of the first and second definitions, are identical.
+In particular, they are empty at the same time.
+The first definition is exactly equivalent, when applicable, to the second, of which it is a special case.

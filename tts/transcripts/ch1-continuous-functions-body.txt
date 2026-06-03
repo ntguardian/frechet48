@@ -1,0 +1,1 @@
+If the family F consists of the continuous functions on a fixed segment alpha to beta, the natural definition of the distance, with obvious notation, is: the distance from x to y equals the maximum, over t in the interval alpha to beta, of the absolute value of x of t minus y of t.

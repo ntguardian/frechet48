@@ -1,0 +1,4 @@
+We have shown elsewhere, in the 1946 paper by fresh-A, that if X is a random number, its equiprobable value or equiprobable segment, in the sense of both forms of the second definition for typical values of order one, is also such in the classical sense, and vice versa; that is, the two definitions are equivalent in this case.
+They are equivalent to the auxiliary definition, by contrast, only when there is a unique equiprobable value.
+In the case where, moreover, the mean deviation of X is finite, that is, X bounded in mean, the classical definition of an equiprobable value has long been known to be equivalent to the first definition.
+In this last case, therefore, the four definitions are equivalent.
