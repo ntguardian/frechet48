@@ -3,11 +3,12 @@
 # Generate the Preface + Introduction audio reading with Kokoro TTS + ffmpeg.
 #
 #   - Each transcript listed in manifest.txt is rendered to its own clip.
-#   - "-head" files (titles)  -> 0.7 speed, followed by 1 s of silence.
+#   - "-head" files (titles)  -> 0.7 speed, with 1 s of silence before AND after.
 #   - "-body" files (prose)   -> 0.8 speed.
-#   - All clips are concatenated in manifest order into one .wav in tts/.
+#   - All clips are concatenated in manifest order into one .wav (and .mp3) in tts/.
 #
-# Re-run safe: existing clips in audio/ are overwritten. Usage: bash generate.sh
+# Re-run safe: a clip is re-rendered only if missing or older than its
+# transcript, so changing only the assembly is fast. Usage: bash generate.sh
 
 set -euo pipefail
 
@@ -48,18 +49,33 @@ while IFS= read -r line; do
         *)          speed="$BODY_SPEED" ;;
     esac
 
-    echo ">> rendering $line  (speed $speed)"
-    kokoro-tts "$src" "$clip" --model "$MODEL" --voices "$VOICES" \
-        --voice "$VOICE" --lang "$LANG" --speed "$speed"
+    if [ -f "$clip" ] && [ "$clip" -nt "$src" ]; then
+        echo ">> skipping $line (clip up to date)"
+    else
+        echo ">> rendering $line  (speed $speed)"
+        kokoro-tts "$src" "$clip" --model "$MODEL" --voices "$VOICES" \
+            --voice "$VOICE" --lang "$LANG" --speed "$speed"
+    fi
 
-    echo "file '$clip'" >> "$CONCAT_LIST"
-    # a header is followed by a beat of silence before its body
+    # a section title gets a beat of silence both before and after it
     case "$line" in
-        *-head.txt) echo "file '$SILENCE'" >> "$CONCAT_LIST" ;;
+        *-head.txt)
+            echo "file '$SILENCE'" >> "$CONCAT_LIST"
+            echo "file '$clip'"    >> "$CONCAT_LIST"
+            echo "file '$SILENCE'" >> "$CONCAT_LIST"
+            ;;
+        *)
+            echo "file '$clip'"    >> "$CONCAT_LIST"
+            ;;
     esac
 done < "$MANIFEST"
 
 echo ">> concatenating to $OUT"
 ffmpeg -y -f concat -safe 0 -i "$CONCAT_LIST" -c:a pcm_s16le "$OUT" >/dev/null 2>&1
 
+OUT_MP3="${OUT%.wav}.mp3"
+echo ">> encoding $OUT_MP3"
+ffmpeg -y -i "$OUT" -c:a libmp3lame -b:a 96k "$OUT_MP3" >/dev/null 2>&1
+
 echo ">> done: $OUT"
+echo ">> done: $OUT_MP3"
