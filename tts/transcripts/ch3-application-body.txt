@@ -1,0 +1,12 @@
+One sees at once that to each mode of stokastic convergence there corresponds a definition of the stokastic continuity of X of t.
+
+There will likewise correspond a definition of stokastic differentiation or stokastic integration, whenever these are possible in the metric space D in which X of t moves.
+We shall show elsewhere that this is possible in certain metric spaces that may be called vector metric spaces, because one can define in them the addition of two elements and the multiplication of an element by a real number.
+
+We shall now study these applications of stokastic convergence to the theory of random functions of arbitrary nature.
+
+Remark.
+Convergence in mean of order k has a mathematical meaning just as clear, but an intuitive meaning far less transparent, than convergence in probability, which it moreover implies.
+The same will hold for the corresponding definitions of continuity, differentiation, and integration.
+Yet it is the definitions of these operations corresponding to convergence in mean of order k that are most generally studied.
+But one should bear in mind that it is by reason of the greater ease of mathematical arguments concerning continuity, and so on, in mean of order k, especially in mean of order two, that the corresponding definitions are adopted by preference, and not for reasons of principle.

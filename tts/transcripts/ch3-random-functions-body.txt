@@ -1,0 +1,7 @@
+The idea naturally arises of extending these definitions to the case where the certain parameter on which the element depends is no longer an integer n, but an arbitrary real number t.
+The sequence so obtained will then be the collection of values, in a single trial, of a random element X of t depending on a certain variable t.
+In sum, each trial will determine a random function X of t, but a function that need not be numerical.
+
+For example, X of t is the sequence of shapes successively assumed at the various instants t by a wave chosen at random; it is likewise the sequence of states of health, at the various instants t, of an individual chosen at random from a given population.
+
+One may say that Y equals X of t is a random transformation of a certain number t into a random element of arbitrary nature.
