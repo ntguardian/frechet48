@@ -1,0 +1,8 @@
+If X-n converges almost surely, the probability of C equals one; whence one equals the limit, as epsilon tends to zero, of the probability of C of epsilon, where the probability of C of epsilon cannot increase as epsilon decreases.
+Consequently, one is less than or equal to the probability of C of epsilon, which is less than or equal to one.
+Therefore, for all epsilon, the probability of C of epsilon must equal one.
+Accordingly, one must simply have the limit, as n tends to infinity, of the limit, as m tends to infinity, of the probability of H-n-comma-m of epsilon, equals one, for each positive value of epsilon.
+
+Conversely, if this equality holds for at least one positive value of epsilon, one has the probability of C of two epsilon equals one; whence the probability of C equals the limit, as epsilon tends to zero, of the probability of C of two epsilon, equals one.
+
+Thus when the X-n belong to a metrically complete metric space, the necessary and sufficient condition for almost sure convergence of X-n is, as Kozakiewicz observed in the case where the X-n are numbers, that for at least one value epsilon greater than zero, the preceding equation holds; that is, the limit, as n tends to infinity, of the limit, as m tends to infinity, of the probability that the distance from X-n to X-n-plus-one is less than epsilon, the distance from X-n to X-n-plus-two is less than epsilon, and so on, the distance from X-n to X-n-plus-m is less than epsilon, equals one.
