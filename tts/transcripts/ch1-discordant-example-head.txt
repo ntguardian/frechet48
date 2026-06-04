@@ -1,0 +1,1 @@
+Particular example where the two notations are not equivalent.

@@ -1,0 +1,29 @@
+If X of t is stokastically continuous at t equal to t-zero, one cannot assert that it is continuous in the ordinary sense in each trial.
+Conversely, suppose that it is continuous in the ordinary sense in each trial at t equal to t-zero; it is then, a fortiori, almost surely continuous, and hence also continuous in probability at t equal to t-zero.
+But an additional condition will be needed to assert that it is continuous in mean of order k.
+Suppose for example that, taking D to be the set of real numbers, X of t is a numerical function equal to t minus t-zero, times U, where U is a finite random number, greater than or equal to zero in each trial, but whose mean of order k is infinite.
+Then the k-th root of the mean value of the distance from X of t to X of t-zero, to the power k, equals the absolute value of t minus t-zero, times the k-th root of the mean value of U to the power k, which is infinite for every t not equal to t-zero; so that X of t is not continuous in mean of order k, even though X of t is obviously continuous at t equal to t-zero in every trial.
+And yet in this example X of t is bounded in mean of order k at t equal to t-zero.
+On the other hand, if the random elements X of t corresponding to values of t near t-zero are not only bounded in mean of order k but also equally summable of order k, and if moreover X of t is continuous at t equal to t-zero in every trial and X of t is continuous in probability at t equal to t-zero, then it follows from the preceding that X of t will also be continuous in mean of order k at t equal to t-zero.
+
+Another kind of difficulty arises when one considers the set S of values of t for which X of t is defined: generally S will be a segment or the entire real line.
+If X of t is almost surely continuous for each value of t in S, can one say that X of t is almost surely continuous at every point of S?
+The answer is negative, as the following example shows.
+A point is chosen at random on the segment zero to one with uniform probability law.
+For each trial, X of t is defined as follows: when in that trial the point of abscissa x-zero has been chosen, one sets X of t equal to one if t equals x-zero, and zero otherwise.
+It is clear that for no trial is this function continuous for all values of t, from zero to one.
+That is, continuity in a trial for all values of t is an event whose probability is not only not equal to one, but is even zero.
+Yet for each value of t, X of t is almost surely continuous.
+Indeed, for those trials in which the chosen point does not lie in the segment t-zero minus epsilon to t-zero plus epsilon, X of t equals zero throughout that segment and is therefore continuous there.
+The probability of the event that X of t is continuous at t equal to t-zero is therefore greater than or equal to one minus two epsilon for every epsilon greater than zero; it is indeed equal to one.
+
+Finally let us also observe that:
+
+First: In a trial, the continuity of a random function X of t, whose values belong to a metric space D, defined on a finite segment S, implies, in that trial, uniform continuity.
+For otherwise there would exist epsilon-zero greater than zero such that for every integer n there exist t-n and t-n prime for which the distance from X of t-n to X of t-n prime is greater than epsilon-zero, and the absolute value of t-n minus t-n prime is less than one over n.
+From the sequence t-n one could extract a convergent subsequence t-n-p converging to some point t-zero.
+Then zero is less than epsilon-zero, which is less than the distance from X of t-n-p to X of t-n-p prime, which is less than or equal to the distance from X of t-n-p to X of t-zero, plus the distance from X of t-zero to X of t-n-p prime.
+The right-hand side tends to zero at an equivalent rate to one over p, giving the contradiction.
+
+Second: Stokastic continuity at each point does not imply uniform continuity in each trial, since it does not even imply, in each trial, continuity at each point.
+However, one can retain something of classical uniform continuity, in the form that follows.

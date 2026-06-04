@@ -1,0 +1,14 @@
+Each trial again simultaneously determining X-one, X-two, and so on, in a metric space D, let C be the event consisting in the convergence of this sequence.
+To compute the probability of C, let us call C of epsilon the event consisting in the existence of an integer n such that the distance from X-q to X-m is less than epsilon for q and m greater than n.
+
+If the metric space D in which the X-i move is metrically complete, C is the simultaneous occurrence of the events C of epsilon as epsilon takes all positive values.
+It is clear that if epsilon is greater than epsilon prime, then C of epsilon prime is a subset of C of epsilon; and then, by the earlier limit formula, the probability of C equals the limit, as epsilon tends to zero, of the probability of C of epsilon.
+
+But C of epsilon is the union of the events C-n of epsilon where C of epsilon occurs, n this time being given.
+Since C-n of epsilon is a subset of C-n-plus-one of epsilon, we have, by the earlier limit formula, the probability of C of epsilon equals the limit, as n tends to infinity, of the probability of C-n of epsilon.
+Similarly, C-n of epsilon is the simultaneous occurrence of C-n-comma-n-plus-one of epsilon, C-n-comma-n-plus-two of epsilon, and so on, up to C-n-comma-m of epsilon, and so on; where C-n-comma-m of epsilon is the event consisting in the occurrence of the inequalities, the distance from X-q to X-r is less than epsilon, where q and r independently take the values n, n-plus-one, and so on, up to m.
+Therefore the probability of C-n of epsilon equals the limit, as m tends to infinity, of the probability of C-n-comma-m of epsilon; and consequently the probability of C equals the limit, as epsilon tends to zero, of the limit, as n tends to infinity, of the limit, as m tends to infinity, of the probability of C-n-comma-m of epsilon.
+
+It is sometimes more convenient to use the events H-n-comma-m of epsilon, consisting in the simultaneous occurrence of the inequalities, the distance from X-n to X-r is less than epsilon, for r equal to n-plus-one, n-plus-two, and so on, up to m.
+Evidently C-n-comma-m of epsilon is a subset of H-n-comma-m of epsilon, which is a subset of C-n-comma-m of two epsilon.
+Therefore the probability of C-n-comma-m of epsilon is less than or equal to the probability of H-n-comma-m of epsilon, which is less than or equal to the probability of C-n-comma-m of two epsilon; and consequently the probability of C of epsilon is less than or equal to the limit, as n tends to infinity, of the limit, as m tends to infinity, of the probability of H-n-comma-m of epsilon, which is less than or equal to the probability of C of two epsilon; and the probability of C equals the limit, as epsilon tends to zero, of the limit, as n tends to infinity, of the limit, as m tends to infinity, of the probability of H-n-comma-m of epsilon; which, in the case of random numbers, is the form given to his formula by Kolmogorov.

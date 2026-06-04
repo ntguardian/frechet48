@@ -1,0 +1,1 @@
+Definition of deviation in an abstract space.

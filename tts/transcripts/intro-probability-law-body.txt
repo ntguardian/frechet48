@@ -1,0 +1,32 @@
+Among the first notions to be generalized are those of probability law, typical values such as the mean and the equiprobable value, dispersion, and stokastic convergence, which we will now examine.
+
+Regarding the probability law, while there may be practical difficulties, there are no difficulties in principle.
+Let X be a random element chosen from a set E of elements.
+Now, let e be any subset of elements from E.
+We will say that e is probabilizable relative to X if there is a determined probability that X belongs to e.
+This probability, determined by e, is a function of e, which we can represent as p of e, and call the distribution function of X.
+To know the probability law of X is to know its distribution function, that is, the correspondence between the probabilizable sets e relative to X and the probabilities p of e that X belongs to e.
+If, for example, X is a random number between 0 and 1 with a so-called uniform probability law, the probabilizable sets relative to X are the measurable sets of numbers between 0 and 1, and the distribution function p of e is the number, called the measure of e, which reduces to the length of the segment when e is a segment.
+
+It is clear that the function p of e cannot be arbitrary.
+First, we have: p of e lies between zero and one; and naturally p of E equals one.
+Moreover, if e-one, e-two, and so on, up to e-n are probabilizable subsets of E that are disjoint, that is, without common elements, we have, by virtue of the principle of total probabilities: p of e-one, plus p of e-two, plus, and so on, plus p of e-n, equals p of the union of e-one through e-n; provided that the union of e-one through e-n is also probabilizable.
+Here, the union of e-one through e-n denotes the union of the elements of e-one, e-two, and so on, up to e-n.
+
+To avoid difficulties in applying this equality, we will assume that the family of probabilizable sets is additive in the restricted sense, meaning that if e-one, e-two, and so on, up to e-n are disjoint probabilizable sets, then the union of e-one through e-n is also probabilizable.
+This is a precaution in principle, as in practice all events encountered have a determined probability.
+
+We see, moreover, that by virtue of the principle of total probabilities, every distribution function is additive in the restricted sense, meaning it satisfies that equality.
+
+In fact, to avoid other theoretical difficulties and without resulting in any practical restrictions, we will further assume that the family L of probabilizable sets and the distribution function of X are additive not only in the restricted sense described above but also in the complete sense, meaning that the validity of the previous definitions is extended to the case where, instead of a finite number of sets e-one, e-two, and so on, up to e-n, we have an infinite but countable sequence, that is, one that can be numbered by the infinite sequence of integers, e-one, e-two, and so on, e-n, e-n-plus-one, and so on.
+
+When attempting to compute p of e, one encounters difficulties, even in the simple case where X is a number.
+Therefore, to determine the probability law, it is generally sufficient in this case to provide the values of p of e for specific sets of numbers, namely those that are less than a given arbitrary number x.
+This introduces the cumulative distribution function of X: F of x equals the probability that X is less than x; which is none other than p of e-x, where e-x is the set of numbers X less than x.
+
+Similarly, in the theory of random numerical functions X of t, of a certain numerical variable t, the probability law is generally defined by the set of functions: F-n of x-one, x-two, and so on, up to x-n, given t-one, t-two, and so on, up to t-n, equals the probability that X of t-one is less than x-one, and so on, and X of t-n is less than x-n; where n, the t's, and the x's are variable.
+
+However, these are practical restrictions, and the probability law of a random element cannot be considered completely determined unless p of e is known for every probabilizable set e.
+Moreover, it is well known, for example in the case where X is a number, that the knowledge of its cumulative distribution function F of x implies the knowledge of its distribution function p of e.
+
+We will later indicate, in an Additional Note, a very general method for extending the notion of a cumulative distribution function to random elements of any nature.

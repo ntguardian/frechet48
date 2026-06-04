@@ -1,0 +1,42 @@
+We have shown elsewhere that, even in the simple case of random numbers, almost sure convergence cannot be expressed by means of a distance between two global random elements.
+Consequently, to express the almost sure continuity of X of t at t equal to t-zero, one cannot choose a global distance as the certain function associated with X.
+But, referring to earlier pages, one may employ functions analogous to distribution functions.
+
+We shall first give a formula analogous to Kolmogoroff's formula, passing from discontinuous sequences to continuous ones.
+
+Using the same arguments as earlier, one will easily see that:
+
+First: If capital Gamma denotes convergence, in a trial, of X of t towards the element zai of D as t tends to t-zero through arbitrary values, then the probability of capital Gamma equals the limit, as epsilon tends to zero, of the limit, as taw tends to zero, of the probability that, for all t with the absolute value of t minus t-zero less than taw, the distance from X of t to zai is less than epsilon.
+
+Second: If C denotes convergence, in a trial, of X of t as t tends to t-zero, then, when the space D is metrically complete, the probability of C equals the limit, as epsilon tends to zero, of the limit, as taw tends to zero, of the probability that, for all t and t prime with the absolute value of t minus t-zero at most taw and the absolute value of t prime minus t-zero at most taw, the distance from X of t to X of t prime is less than epsilon; where taw is greater than zero.
+
+It follows, by the same argument as earlier, that the necessary and sufficient condition:
+
+First: For X of t to converge almost surely towards zai in D as t tends to t-zero, is that the limit, as taw tends to zero, of the probability that, for all t with the absolute value of t minus t-zero at most taw, the distance from X of t to zai is less than epsilon, equals one.
+
+Second: For X of t to converge almost surely in a metrically complete space D, as t tends to t-zero through values distinct from t-zero, is that the limit, as taw tends to zero, of the limit, as taw prime tends to zero, of the probability that, for all t and t prime with taw prime at most the absolute value of t minus t-zero over the absolute value of t prime minus t-zero, which is at most taw, the distance from X of t to X of t prime is less than epsilon, equals one.
+
+From the first, one deduces:
+
+Condition one-bis: For X of t to be almost surely continuous at t equal to t-zero, it is necessary and sufficient that, for every epsilon greater than zero, the limit, as taw tends to zero, of the probability that, for all t with the absolute value of t minus t-zero less than taw, the distance from X of t to X of t-zero is less than epsilon, equals one.
+
+One can also express the first condition using distribution functions.
+
+Let, for omega greater than zero and setting X-zero identical to X of t-zero, p of E, omega equal the probability that, for all t with the absolute value of t minus t-zero less than omega, X of t belongs to E; and P-X-zero of E equal the probability that X-zero belongs to E.
+
+Let us study the behavior of p of E, omega when X of t is almost surely continuous at t equal to t-zero.
+One has P-X-zero of E is greater than or equal to p of E, omega, which is greater than or equal to the probability that, for all t with the absolute value of t minus t-zero less than omega, X-zero belongs to E and the distance from X of t to X-zero is less than epsilon-X-zero; which is greater than or equal to the probability that X-zero belongs to E and epsilon is less than epsilon-X-zero, plus the probability that, for all t with the absolute value of t minus t-zero less than omega, the distance from X of t to X-zero is less than epsilon, minus two.
+
+We have already seen that the second term of the last expression tends to one as epsilon tends to zero, and, by the condition one-bis, the last term, for fixed epsilon, tends to one as omega tends to zero.
+Therefore, if P-X-zero of h is continuous at h equal to E, one will have P-X-zero of E equals the limit, as omega tends to zero, of p of E, omega.
+This is a generalization of an earlier result.
+
+For the converse, we shall need to assume, as earlier, that the space D is separable.
+Then suppose that the preceding equality holds whenever P-X-zero of h is continuous at h equal to E.
+
+Giving epsilon-q, V-one-q, V-two-q, and so on the same meanings as earlier, for the case where P-X-zero of E equals the probability that X-zero belongs to E, one will have one is greater than or equal to the probability that, for all t with the absolute value of t minus t-zero less than omega, the distance from X of t to X-zero is at most two epsilon-q; which is greater than or equal to the probability of the union of: the event that, for all such t, X of t belongs to V-one-q; or, and so on; or, the event that, for all such t, X of t belongs to V-r-q; which is greater than or equal to the probability that, for all such t, X of t belongs to V-one-q, plus, and so on, plus the probability that, for all such t, X of t belongs to V-r-q; which equals p of V-one-q, omega, plus, and so on, plus p of V-r-q, omega.
+
+Assuming P-X-zero of h continuous at h equal to any of the V-i-q, the last expression therefore tends to P-X-zero of V-one-q, plus, and so on, plus P-X-zero of V-r-q, which equals P-X-zero of the union of U-one-q through U-r-q, as omega tends to zero.
+Since for r large enough this last term is as close to one as desired, one finally sees that the limit, as omega tends to zero, of the probability that, for all t with the absolute value of t minus t-zero less than omega, the distance from X of t to X of t-zero is at most two epsilon-q, equals one; and taking two epsilon-q less than epsilon, the limit, as omega tends to zero, of the probability that, for all such t, the distance from X of t to X of t-zero is at most epsilon, equals one; that is, by the condition one-bis, that X of t is almost surely continuous at t equal to t-zero.
+
+In summary, if X of t is, for each value of t, chosen at random in a separable metric space D, and if in each trial X of t is determined for all values of t belonging to a fixed neighborhood of t-zero, then for X of t to be almost surely continuous at t equal to t-zero, it is necessary and sufficient that the probability that X of t-zero belongs to E equals the limit, as omega tends to zero, of the probability that, for all t with the absolute value of t minus t-zero less than omega, X of t belongs to E; provided that the left-hand side is a set function P-X-zero of h continuous at h equal to E.

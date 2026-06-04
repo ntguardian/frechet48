@@ -1,0 +1,2 @@
+A random function X of t will naturally be said to be stokastically continuous, legally, and so on, at t equal to t-zero, when X of t converges stokastically, legally, and so on, towards X of t-zero as t tends to t-zero.
+It is clear that if it is continuous in mean of order k or almost surely, it is also continuous in probability.

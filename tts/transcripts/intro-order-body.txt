@@ -1,0 +1,8 @@
+More generally, the inequality: the distance from X to a, to the power k, is less than or equal to two to the power k minus one, times the quantity: the distance from X to b, to the power k, plus the distance from b to a, to the power k; for k greater than or equal to one; easily established from the inequality: one plus lambda, to the power k, is less than or equal to two to the power k minus one, times one plus lambda to the power k; for lambda greater than or equal to zero; allows us to conclude that if the mean value of the distance from X to a, to the power k, is, for k greater than or equal to one, finite for at least one position b of a in D, this quantity is finite for every certain element a of D.
+
+We will then say that X is bounded in mean of order k.
+
+In the case where X is a random number, we call the mean deviation of X from a the quantity, the mean value of the absolute value of X minus a; and the mean square deviation of X from a the quantity, the square root of the mean value of X minus a, squared.
+We can now more generally call the mean deviation of order k of a random element X chosen from a metric space D, with a certain element a of D, the quantity: the k-th root of the mean value of the distance from X to a, to the power k.
+
+We can call the dispersion of order k, or mean deviation of order k, of a random element X bounded in mean of order k, the lower bound, necessarily finite and greater than or equal to zero, of the mean deviation of order k of X with a certain element a, as a varies over D.

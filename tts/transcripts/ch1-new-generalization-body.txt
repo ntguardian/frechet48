@@ -1,0 +1,3 @@
+In a metric space capital Delta of global random elements, we will say that one of the random elements, say Y, has a typical position Y-hat, corresponding to the definition of distance adopted in capital Delta, if the global distance between Y and a certain element a of capital Delta attains its minimum when a becomes Y-hat.
+It is not certain either that such an element Y-hat exists, or that it is unique.
+Whether or not it exists, we will call the dispersion of Y, relative to the definition of distance adopted in capital Delta, the lower bound, greater than or equal to zero, which always exists, of the global distance between Y and a, as a varies in capital Delta.

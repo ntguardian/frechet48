@@ -1,0 +1,42 @@
+We showed long ago that every point of a separable metric space S can be characterized in the following way.
+Since S is separable, one can extract from it a countable sequence capital N of elements a-zero, a-one, a-two, and so on, such that every element of S either belongs to capital N or is an accumulation point of capital N.
+Let X be an element of S.
+One may call the coordinates of X relative to capital N the countable ordered sequence of numbers X-k equals the distance from X to a-k, minus the distance from a-zero to a-k, for k equals one, two, and so on.
+
+One can prove that the distance between X and Y, with coordinates Y-one, Y-two, and so on, equals the least upper bound of the numbers, the absolute value of X-k minus Y-k.
+
+When X is a random element chosen at random from S, its probability law will determine not only the probability law of each of its coordinates X-k, but also the probability law of every finite ordered sequence of those coordinates.
+
+It will often be more convenient to determine the probability law of such a sequence than the probability law of X itself.
+
+In particular, let us set F-n of x-one, x-two, and so on, up to x-n, equals the probability that X-one is less than x-one, and so on, and X-n is less than x-n; and F of x-one, x-two, and so on, up to x-n, x-n-plus-one, and so on, equals the probability that X-one is less than x-one, X-two is less than x-two, and so on, X-n is less than x-n, X-n-plus-one is less than x-n-plus-one, and so on.
+
+Knowledge of the sequence of functions F-n is equivalent to knowledge of the single function F alone.
+On the one hand, we have F-n of x-one through x-n equals F of x-one, x-two, and so on, up to x-n, plus infinity, plus infinity, and so on.
+And on the other hand, by virtue of the definitions of F-n and F, and of the earlier limit formula, we have F of x-one, x-two, and so on, up to x-p, x-p-plus-one, and so on, equals the limit, as n tends to infinity, of F-n of x-one, x-two, and so on, up to x-n.
+
+Lastly, knowing the F-n, we can deduce from them G of x-one, x-two, and so on, y-one, y-two, and so on, equals the probability that x-one is less than or equal to X-one, which is less than y-one; x-two is less than or equal to X-two, which is less than y-two; and so on; which equals the limit, as n tends to infinity, of the probability that x-one is less than or equal to X-one, less than y-one, and so on, x-n is less than or equal to X-n, less than y-n; which equals the limit, as n tends to infinity, of capital Delta-n of F-n of x-one through x-n; where capital Delta-n is the n-th difference of F-n of x-one through x-n when the increments y-k minus x-k are given to the x-k.
+
+Consequently, knowing the F-n, we will thereby know the distribution function p of e of X for all particularly simple sets e that are a kind of semi-open prismatoid: x-one less than or equal to X-one less than y-one, and so on, x-n less than or equal to X-n less than y-n, and so on.
+And we will be able to deduce from them, by means of the theorem of total probability, the value of p of e for those sets e that can be derived from this family of prismatoids by a countable sequence of additions or subtractions of sets.
+If, for example, the space S under consideration were to reduce to the straight line, and consequently F-n of x-one, x-two, and so on, up to x-n, to F of x-one, knowledge of F of x-one would suffice to determine p of e for all linear sets e measurable in the sense of Borel.
+
+Remark.
+We have reduced knowledge of a distribution function p of e, defined on an arbitrary separable metric space S, a space belonging thus to a family of spaces that includes, besides the n-dimensional Euclidean spaces and Hilbert space, all the spaces that practice has led us to consider, to knowledge of a sequence of functions of a finite, increasing number of variables.
+But the geometric meaning of the coordinates X-one, X-two, and so on, of an element X of S, introduced for this reduction, is not very clear.
+One can remedy this by using the form given by Urysohn, and then completed by bahnak, to a theorem that refines the theorem serving as our point of departure.
+The latter theorem can be expressed by saying that there exists a universal metric space D-omega, that is to say, independent of S, such that every separable metric space S is isometric to a subset S-one of D-omega, meaning that there exists a one-to-one point transformation, preserving distances, from S to S-one.
+Urysohn showed that D-omega could be replaced by a universal space that is not only a metric space, but itself separable.
+
+Finally, bahnak showed that one could take as this universal space the space C, each element of which is a numerical function f of x, continuous on the interval zero to one, and in which, by convention, the limit of a sequence of elements f-one, f-two, and so on, f-n, and so on, of C is defined as the uniform limit of f-n of x on zero to one.
+It then suffices to take as coordinates x-one, x-two, and so on, of X in S, the coordinates of the continuous function f of x corresponding to X.
+One can, for example, by calling r-one, r-two, and so on, the sequence of rational numbers on zero to one, set x-n equals f of r-n.
+It is clear that if Y corresponds to g of x and if y-n equals g of r-n, we will have the distance from X to Y equals the distance from f to g, equals the maximum over n of the absolute value of f of r-n minus g of r-n; hence the distance from X to Y equals the maximum over n of the absolute value of x-n minus y-n.
+We have the same equality as above, but this time we know that the x-n are the values of a continuous function at points with rational abscissa, and likewise for the y-n.
+
+The results recalled above could be used to attempt to resolve the difficulty raised earlier.
+We have just seen that one can always consider a separable metric space S as isometric to a subset S-one of a vector metric space.
+There will doubtless be cases where, returning from S-one to S, one can associate with the vectors of S-one new elements regarded as vectors of S, thereby making S a separable vector metric space, so that one can then apply in S our first definition of the mean, represented thereby as an integral.
+But it will not always be possible to extend S in this way.
+For example, it is obvious that S must be connected.
+Nevertheless, it would be worth investigating whether this is possible for the simplest spaces S for which the question arises.

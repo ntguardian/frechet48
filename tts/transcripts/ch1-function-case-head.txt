@@ -1,0 +1,1 @@
+Case where the random element is a function.

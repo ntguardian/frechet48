@@ -1,0 +1,20 @@
+Probability theory has, implicitly or explicitly, until recently, been the study of random numbers and random points in a one, two, or three dimensional space, that is, geometric probabilities.
+
+Recently, there has been a frequent effort to extend the obtained results to random series, random vectors, and random numerical functions of certain numerical variables.
+
+However, nature, science, and technology provide numerous examples of random elements that are neither numbers, series, vectors, nor functions.
+
+Such examples include the shape of a thread randomly tossed onto a table, or the shape of an egg randomly selected from a basket of eggs.
+
+Thus, we have a random curve and a random surface.
+One can also consider other mathematical random elements, such as random transformations from one curve to another.
+Additionally, one may encounter elements that have not yet been mathematically described.
+
+Random numbers have been studied by selecting a city at random within a given country and recording a numerical attribute related to that city, such as its population, the number of its houses, and so on.
+However, one can also consider elements associated with a randomly chosen city that cannot be described using standard mathematical notions such as numbers, functions, or curves.
+For example, the morality of its population, its political mindset, or the impression of beauty it conveys.
+This represents a new category of random elements.
+Without going that far, it appears certain that urban planning will lead to the study of random elements such as the shape of a randomly selected city, allowing, for example, a scientific verification of the hypothesis that cities tend to develop westward, and so on.
+
+We thus see that if probability theory and mathematical statistics have so far focused primarily on random numbers, it is not because the study of random elements of various natures is not equally necessary in applications.
+Rather, it is mainly because, as in all sciences, attention was first given to what was simpler or easier.

@@ -1,0 +1,9 @@
+The various stokastic convergences of X of t towards a random element X as t tends to plus infinity will be defined in the same way as the stokastic convergences of X-n as n tends to infinity.
+But a second idea also naturally presents itself: extending these definitions to the case where t tends to an arbitrary real number t-zero, finite or infinite.
+To this end, it will be appropriate to suppose that, for each value of t, X of t is chosen, as is its limit, in a metric space D independent of t.
+
+We shall then say that a random function X of t tends, as t tends to t-zero, towards a random element X: first, legally; second, in mean of order k; third, in probability; fourth, almost surely; according as:
+First: the distribution function P-X-of-t of E, of X of t, tends to that, P-X of E, of X as t tends to t-zero, provided that P-X of h is continuous at h equal to E.
+Second: the mean value of the distance from X of t to X, to the power k, tends to zero as t tends to t-zero.
+Third: the probability that the distance from X of t to X exceeds epsilon tends to zero for each value of epsilon greater than zero, as t tends to t-zero.
+Fourth: the probability that the distance from X of t to X tends to zero as t tends to t-zero is equal to unity.

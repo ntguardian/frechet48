@@ -1,0 +1,57 @@
+A random point X in r-dimensional Cartesian space is defined by its r coordinates, X-one, and so on, up to X-r.
+With obvious notation, the distance is defined by: the distance from X to Y equals the square root of the following sum: X-one minus Y-one, squared, plus, and so on, plus X-r minus Y-r, squared.
+
+Part one. Mean position.
+To define the mean position of X, we first consider the quantity: the mean value of the distance from X to a, squared, equals the mean value of X-one minus a-one, squared, plus, and so on, plus the mean value of X-r minus a-r, squared; where a-one, and so on, up to a-r are the coordinates of a certain point a, in the case where X is quadratically bounded in mean, that is, where the mean value of the distance from X to b, squared, is finite for every certain point b.
+Taking b to be the origin, this is the case where the mean values of X-one squared, and so on, up to X-r squared, are finite.
+In this case the mean values of X-one, and so on, up to X-r exist in the classical sense, and one has: the mean value of the distance from X to a, squared, equals a-one minus the mean value of X-one, squared, plus, and so on, plus a-r minus the mean value of X-r, squared, plus m; where m is independent of a.
+
+Hence the mean value of the distance from X to a, squared, attains its minimum for a identical to the mean position of X, where the mean position of X has coordinates a-one equal to the mean value of X-one, and so on, up to a-r equal to the mean value of X-r; and for this point alone: the mean point is the point of mean coordinates.
+
+Now consider the case where X is not quadratically bounded in mean.
+Using the notation already employed, the truncation X-n-b, where b is a certain point with coordinates b-one, and so on, up to b-r, is a random point for which the mean value of the distance from the truncation X-n-b to a, squared, is finite.
+This quantity therefore has, as a varies, a finite minimum, m-n-b squared.
+The question is to study a case where our general definition applies, that is, to determine whether there exists a certain point gamma, with coordinates gamma-one, and so on, up to gamma-r, independent of b and n, such that the mean value of the distance from the truncation X-n-b to gamma, squared, minus m-n-b squared, equals gamma-one minus the mean value of the first coordinate of the truncation X-n-b, squared, plus, and so on, plus gamma-r minus the mean value of the r-th coordinate of the truncation X-n-b, squared; and that this tends to zero at an equivalent rate to one over n.
+It is therefore required that the mean values of the coordinates of the truncation X-n-b tend to respective limits gamma-one, and so on, up to gamma-r, independent of b.
+
+If there is, in our sense, a mean position of X equal to gamma, with coordinates gamma-one, and so on, up to gamma-r, there is only one, and it is given by: gamma-one equals the limit, as n tends to infinity, of the mean value of the first coordinate of the truncation X-n-b, and so on, up to gamma-r equals the limit, as n tends to infinity, of the mean value of the r-th coordinate of the truncation X-n-b.
+
+Conversely, if these limits exist and are independent of b, there is a mean position of X in our sense, and there is only one, whose coordinates equal these limits.
+
+Note that here b is a point and not a number, so one cannot yet say that these limits are the mean values of X-one, and so on, up to X-r.
+
+The definition of the first coordinate of the truncation X-n-b, which involves the values of X-two, and so on, up to X-n through the consideration of the distance from b to X, is complex.
+To simplify, consider the random number Y-k-n-b, equal to X-k when the absolute value of X-k minus b-k is less than or equal to n, and to b-k in the contrary case.
+Then the absolute value of the k-th coordinate of the truncation X-n-b minus Y-k-n-b is nonzero only if either the absolute value of X-k minus b-k is less than or equal to n and the distance from b to X exceeds n; or n is less than the absolute value of X-k minus b-k, and the distance from b to X is less than or equal to n.
+The latter case cannot occur, since the absolute value of X-k minus b-k is less than or equal to the distance from b to X.
+One then sees that the absolute value of the k-th coordinate of the truncation X-n-b minus Y-k-n-b is less than or equal to Z-k, where Z-k is nonzero only if the distance from b to X exceeds n, in which case one can take it equal to the distance from b to X.
+
+Now suppose that X-one, and so on, up to X-r each have a mean, X-bar-one, and so on, up to X-bar-r, in the classical sense.
+Then the absolute values of X-one, and so on, up to X-r, or also the absolute values of X-one minus b-one, and so on, up to X-r minus b-r, will also have a finite mean, and consequently so will the quantity: the distance from b to X, which is less than or equal to the absolute value of X-one minus b-one, plus, and so on, plus the absolute value of X-r minus b-r.
+
+Let g of t equal the probability that the distance from b to X is less than t.
+One has: the absolute value of the mean value of the k-th coordinate of the truncation X-n-b, minus the mean value of Y-k-n-b, is less than or equal to the mean value of the absolute value of the k-th coordinate of the truncation X-n-b minus Y-k-n-b; which is less than or equal to the mean value of Z-k, equal to the integral, from n to infinity, of t, with respect to the measure g.
+Since the integral, from zero to infinity, of t with respect to the measure g, equal to the mean value of the distance from b to X, is finite, the right-hand side tends to zero at an equivalent rate to one over n.
+In the present case, if X-k has a mean value in our sense, the mean value of Y-k-n-b tends to X-bar-k.
+Hence the mean value of the k-th coordinate of the truncation X-n-b also tends to X-bar-k.
+
+In summary: when the coordinates X-one, and so on, up to X-r of the random point X have respective means X-bar-one, and so on, up to X-bar-r in the classical sense, the random point X has a unique mean position in our sense, and the coordinates of the mean position are the mean values, also in our sense, of the coordinates of X.
+
+Remark.
+It is obviously faster to posit, a priori and by definition, that the mean position of a random point is the point whose coordinates are the means of the coordinates of the random point.
+One may nonetheless find it worthwhile to justify this definition analytically by deriving it from a general principle applicable not only to random points but to elements of any nature.
+This is all the more valuable because these two approaches, when applied to elements of a significant nature, can yield discordant results, as will be shown later.
+
+Part two. Equiprobable positions.
+We will say only a few words about these, viewing them as special cases, with k equal to one, of mean positions of order k.
+
+We have already shown, by the example of the equiprobable value of a random number, that there can be more than one mean position of order k in a Cartesian space.
+Let us show that there is always at least one mean position of order k for a random point X in a Cartesian space, at least when this point is bounded in mean of order k, that is, when phi of a, equal to the k-th root of the mean value of the distance from X to a, to the power k, is finite for each certain point a.
+
+Indeed, note first that phi of a is continuous.
+This follows from the fact that, by the root-mean inequality established earlier, the absolute value of phi of a minus phi of b is less than or equal to the distance from a to b.
+
+But one also has: the absolute value of the distance from a to b, minus the k-th root of the mean value of the distance from X to a, to the power k, is less than or equal to the k-th root of the mean value of the distance from X to b, to the power k; and phi of a is greater than or equal to the distance from a to b, minus phi of b.
+If one takes a far enough that the distance from a to b is greater than or equal to two phi of b, then phi of a is greater than or equal to phi of b; meaning that if S is the sphere of center b and radius two phi of b, the lower bound of phi of a over all of space equals the lower bound over S alone.
+Now a function like phi of a, which is continuous on the sphere S, certainly attains its minimum in S, which is also its minimum over all space, at at least one point gamma-k.
+There is therefore at least one certain point, namely gamma-k, that is a mean position of order k of X.

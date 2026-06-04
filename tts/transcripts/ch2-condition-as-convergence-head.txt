@@ -1,0 +1,1 @@
+Condition for almost sure convergence.

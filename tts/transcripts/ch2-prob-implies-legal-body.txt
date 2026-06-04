@@ -1,0 +1,54 @@
+Let X-n converge in probability towards X.
+The probability law of X can be expressed by the probability that X belongs to a given set E, namely P-X of E; likewise let P-X-n of E equal the probability that X-n belongs to E.
+We shall compare P-X of E with the limits of P-X-n of E as n tends to infinity.
+Let i be the interior of E and j its exterior; that is, let i be the set of points x of E each of which is the center of a spheroid S-x of nonzero radius epsilon-x belonging to E, and let j be the interior of the complement of E.
+We have the probability that X-n belongs to E is greater than or equal to the probability that X belongs to i and X-n belongs to S-X.
+Hence, setting epsilon-x equal to one when x does not belong to i, P-X-n of E is greater than or equal to the probability that X belongs to i, plus the probability that X-n belongs to S-X, minus one.
+
+Now let epsilon be an arbitrary positive number.
+We have the probability that X-n belongs to S-X equals the probability that the distance from X to X-n is less than epsilon-X, which is greater than or equal to the probability that the distance from X to X-n is less than epsilon and epsilon-X is greater than epsilon, which is greater than or equal to the probability that the distance from X to X-n is less than epsilon, plus the probability that epsilon-X is greater than epsilon, minus one.
+It is clear that the probability that epsilon-X is greater than epsilon does not decrease as epsilon decreases and, by virtue of the earlier limit formula, converges towards the probability that epsilon-X is greater than zero, which is one.
+Therefore, for every given positive A-ta, there exists a value epsilon-zero of epsilon such that the probability that epsilon-X is greater than epsilon-zero is greater than one minus A-ta; whence the probability that X-n belongs to S-X is greater than the probability that the distance from X to X-n is less than epsilon-zero, minus A-ta.
+Finally, epsilon-zero and A-ta being fixed, one can choose p such that the probability that the distance from X to X-n is less than epsilon-zero is greater than one minus A-ta, for n greater than p.
+Hence P-X-n of E is greater than or equal to P-X of i, minus two A-ta, for n greater than p.
+
+But the same argument applies to the complement of E and to the interior j of that complement.
+Therefore one minus P-X-n of E is greater than or equal to P-X of j, minus two A-ta, for n greater than p prime; whence P-X of i, minus two A-ta, is less than or equal to P-X-n of E, which is less than or equal to one minus P-X of j, plus two A-ta; and consequently P-X of i is less than or equal to every limit, as n tends to infinity, of P-X-n of E, which is less than or equal to one minus P-X of j.
+
+In the case where X, X-n are random numbers with cumulative distribution functions F of x, F-n of x, and where one takes for E the set of points X with abscissa less than x, i coincides with E and j is the set of points with abscissa greater than x, so that F of x is less than or equal to every limit of F-n of x, which is less than or equal to F of x plus zero.
+
+One thus recovers the known proposition that F-n of x tends towards F of x at every point x where F of x is continuous.
+One sees moreover that in this case the continuity of P-X of h for h equal to E is a consequence of the condition P-X of i plus P-X of j equals one, or equivalently of P-X of f equals zero, where f denotes the boundary of E, that is, f equals D minus i minus j.
+Let us generalize this conclusion as a definition.
+In a metric space, where we still have P-X of i is less than or equal to P-X of E, which is less than or equal to one minus P-X of j, since i is a subset of E, which is a subset of the complement of j, the function P-X of h will be said to be continuous for h equal to E when P-X of i equals P-X of E equals P-X of the complement of j.
+
+We shall then have the following result.
+
+Theorem.
+In every metric space, if the random element X-n converges in probability towards X, the distribution function of X-n, namely P-X-n of h equals the probability that X-n belongs to h, converges towards the distribution function of X, namely P-X of h equals the probability that X belongs to h, for every set E for which P-X of h is continuous.
+
+It is known that even in the simple case where X and X-n are numbers, the converse is not true.
+
+Remark.
+This theorem generalizes a known theorem, concerning random numbers, by means of an appropriate generalization of the notion of a continuous function.
+But one may ask whether a different generalization of this notion could not extend the domain of validity of the theorem obtained.
+
+We shall see that this is not the case.
+Let E be a set in the metric space D, with boundary f assumed nonempty, and suppose that some other generalization of the notion of continuity leads us to declare continuous, for h equal to E, a distribution function P-X of h of a random element X such that p of f is not equal to zero.
+Call A the set common to E and f, and B equal to f minus A.
+We have P-X of A plus P-X of B equals P-X of f, which is greater than zero; so at least one of P-X of A, P-X of B is nonzero.
+Suppose P-X of B is greater than zero; take then X-n equal to X when X does not belong to B; when X belongs to B, since there is at least one point y of E at distance less than one over n from X, one can take X-n in the set of such points y.
+Thus, whether X belongs to B or not, the distance from X to X-n is less than one over n.
+Therefore the probability that the distance from X to X-n is less than one over n equals one, and X-n converges in probability towards X.
+Yet the probability that X-n belongs to E equals P-X of E plus P-X of B, so P-X-n of E minus P-X of E equals P-X of B, which is nonzero, and P-X-n of E does not converge towards P-X of E.
+
+When P-X of B equals zero, we have P-X of A equals P-X of f, which is greater than zero.
+Take then X-n equal to X when X does not belong to A; when X belongs to A, take X-n to be a point of the complement of E, at distance less than one over n from X.
+Then always the distance from X-n to X is less than one over n, so X-n converges in probability towards X.
+Moreover P-X-n of the complement of E equals P-X of A plus P-X of the complement of E; or, one minus P-X-n of E equals P-X of A plus one minus P-X of E; whence P-X of E minus P-X-n of E equals P-X of A, which is greater than zero.
+Thus P-X-n of E does not converge towards P-X of E either.
+So the theorem obtained above ceases to be true for any definition of continuity of P-X of E that does not imply the one we have adopted.
+
+It is always valuable to be able to translate a property involving probabilities, such as convergence in probability, into a property involving only certain elements, such as properties of the distribution functions P-X-n of E and P-X of E.
+That is why it will be useful, in order to make the condition sufficient, to modify the necessary condition just obtained.
+This will be achieved by extending to the case of a metric space a remark and propositions of Kozakiewicz concerning random numbers, but considerably modifying the proofs; in particular, we use distribution functions rather than cumulative distribution functions.

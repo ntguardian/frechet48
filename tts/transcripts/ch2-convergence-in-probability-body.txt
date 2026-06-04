@@ -1,0 +1,17 @@
+When Y-n and Y are chosen at random in a metric space D, we say that Y-n converges towards Y in probability when, for every number epsilon greater than zero, the limit, as n tends to infinity, of the probability that the distance from Y-n to Y exceeds epsilon, equals zero.
+
+This mode of convergence was introduced in the case where Y-n and Y are numbers, in order to generalize Bernoulli's theorem, which, by its means, can be stated more intuitively: the frequency f-n of an event with constant probability p, in the course of n trials, converges in probability towards p.
+
+Remark.
+This definition supposes that the event, the distance from Y-n to Y exceeds epsilon, has a determinate probability.
+In what follows, it will be understood that all events whose probabilities appear in the arguments are assumed to each have a determinate probability.
+We have already observed that in practice all events one encounters are probabilizable, so that this is a precaution of rigour without practical importance.
+
+Cartesian space.
+Let us find the condition for convergence in probability of the random point X-n, with coordinates the first coordinate of X-n, and so on, up to the r-th coordinate of X-n, towards the random point X with coordinates X-one, and so on, up to X-r.
+We have the absolute value of X-k minus the k-th coordinate of X-n is less than or equal to the distance from X to X-n; whence the probability that the absolute value of X-k minus the k-th coordinate of X-n is less than epsilon is greater than or equal to the probability that the distance from X to X-n is less than epsilon.
+Thus if X-n converges towards X in probability, then the k-th coordinate of X-n converges in probability towards X-k, for k equal to one up to r.
+
+On the other hand, if simultaneously the absolute value of X-one minus the first coordinate of X-n is less than epsilon, and so on, up to the absolute value of X-r minus the r-th coordinate of X-n is less than epsilon, then the distance from X to X-n is less than epsilon times the square root of r.
+Therefore, using Boole's formula, we have the probability that the distance from X to X-n is less than epsilon times the square root of r is greater than or equal to the probability that the absolute value of X-one minus the first coordinate of X-n is less than epsilon, plus, and so on, plus the probability that the absolute value of X-r minus the r-th coordinate of X-n is less than epsilon, minus r, plus one.
+Now if the first coordinate of X-n, and so on, up to the r-th coordinate of X-n tend in probability towards X-one, and so on, up to X-r respectively, the last member tends to one, hence so does the first, and consequently X-n converges in probability towards X; in summary: the necessary and sufficient condition for a random point X-n in Euclidean space to converge in probability towards a random point X is that each coordinate of X-n converge in probability towards the corresponding coordinate of X.

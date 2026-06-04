@@ -1,0 +1,9 @@
+One can give another condition for continuity in probability by using the convergence criterion given earlier, but consequently by assuming the space in which X of t is chosen at random, for each value of t, to be not only metric but separable.
+
+Let p of E, t be the distribution function of X of t.
+Set p of E, e, t, t-zero equals the probability that X of t belongs to E and X of t-zero belongs to e.
+
+For X of t to be continuous in probability at t equal to t-zero, it is necessary and sufficient that the limit, as t tends to t-zero, of p of E, E, t, t-zero, equals p of E, t-zero, for every set E such that p of h, t-zero is continuous in h at h equal to E.
+
+Moreover, it is clear that p of E, E, t-zero, t-zero equals p of E, t-zero.
+The condition is therefore expressed by the continuity of p of E, E, t, t-zero in t at t equal to t-zero, for every set E such that p of h, h, t-zero, t-zero is continuous in h at h equal to E.

@@ -1,0 +1,32 @@
+Consider the metric space capital Delta where each global element, the global element X, is a random element whose positions belong to a complete metric space D, and where the distance is defined, as above, by: the global distance between X and Y equals the infimum, as positive epsilon varies, of epsilon plus the probability that the distance from X to Y exceeds epsilon.
+
+This space capital Delta is metrically complete.
+Indeed, let the global element X-n be a sequence of global random elements of capital Delta satisfying the generalized Cauchy criterion, and let the sum over p of epsilon-p be a convergent series of positive numbers.
+There exists a number N-p such that the global distance between X-n and X-m is less than or equal to epsilon-p, for n greater than or equal to N-p and m greater than or equal to N-p.
+
+And consequently one sees easily that, for these values of n and m, the probability that the distance from X-n to X-m is less than or equal to epsilon-p is greater than or equal to one minus epsilon-p.
+
+By virtue of the generalized Boole inequality, the probability that H-one and H-two, and so on, and H-r, and so on, all occur is greater than or equal to one minus the quantity: the probability of the complement of H-one, plus, and so on, plus the probability of the complement of H-r, plus, and so on; where the complement of H-r is the event complementary to H-r; we have here the probability of e-p is greater than or equal to one minus the quantity epsilon-p plus epsilon-p-plus-one plus, and so on; denoting by e-p the simultaneous occurrence of the events: the distance from X-N-p to X-N-p-plus-one is less than or equal to epsilon-p; the distance from X-N-p-plus-one to X-N-p-plus-two is less than or equal to epsilon-p-plus-one; and so on; which entails that the distance from X-N-p-plus-r to X-N-p-plus-q is less than omega-p-plus-h, for all r and q greater than h, setting omega-p equal to epsilon-p plus epsilon-p-plus-one plus, and so on.
+
+Accordingly, when e-p occurs, the elements X-N-p satisfy the Cauchy criterion in D and, since D is complete, form a convergent sequence.
+The convergence of Y-r equals X-N-r occurs at least when the event e-p, of probability greater than one minus omega-p, occurs; its probability is therefore equal to one.
+Thus, one sees first that one can extract from the sequence X-n a subsequence Y-one, Y-two, and so on, that converges almost surely, that is, except for a case of probability zero.
+Let Y be a random element identical to the limit of the Y-p when the Y-p converge, and taking an arbitrarily chosen position otherwise.
+When e-p occurs, the distance from X-N-p to Y is less than or equal to the distance from X-N-p to X-N-p-plus-q, plus the distance from X-N-p-plus-q to Y, which is less than omega-p plus the distance from X-N-p-plus-q to Y; whence, as q tends to infinity, the distance from X-N-p to Y is less than or equal to omega-p.
+
+Now we have seen that the probability of e-p is greater than or equal to one minus omega-p; thus the global distance between X-N-p and Y is less than or equal to omega-p plus the probability that the distance from X-N-p to Y exceeds omega-p, which is less than or equal to two omega-p.
+And consequently, for n greater than N-p, by the two preceding relations, the global distance between X-n and Y is less than or equal to the global distance between X-n and X-N-p, plus the global distance between X-N-p and Y, which is less than or equal to three omega-p.
+Therefore the global distance between X-n and Y tends to zero at an equivalent rate to one over n, and X-n converges in probability towards Y.
+Thus the metric space capital Delta is complete.
+
+On the other hand, the preceding proof yields an interesting result.
+We have seen above that if a sequence of elements in a metric space D converges in probability, it satisfies the Cauchy criterion in capital Delta.
+We have just seen also that if, in this space capital Delta, we take the sequence X-n, assumed to converge in probability towards Z, one can extract from it a subsequence S that converges almost surely towards an element Y, and Y is also the limit in probability of the X-n.
+
+Therefore, since the global distance between Z and Y is less than or equal to the global distance between Z and X-n, plus the global distance between X-n and Y, the global distance between Z and Y is zero; that is, Y equals Z almost surely, and consequently the subsequence S also converges almost surely towards Z.
+In summary: from any sequence of random elements X-n, whose positions belong to a complete metric space D, that converges in probability towards the random element Z, one can extract a subsequence that converges almost surely towards Z.
+
+Remark.
+Slutsky's condition is obviously necessary for convergence in probability.
+It is sufficient, for if it holds, one can find, for given epsilon-p, a number N-p such that the earlier condition is satisfied when n is greater than N-p and m is greater than N-p.
+Now we have just shown that X-n then converges in probability.

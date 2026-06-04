@@ -1,0 +1,3 @@
+In the foregoing, the random function X of t depended on a variable t that was a certain number.
+The essential point was to suppose t certain; without this supposition, everything would have to be profoundly modified.
+On the other hand, the preceding statements and results may be retained, with only some evident formal modifications, by supposing merely that t is a certain element belonging to a metric space, in general distinct from that in which X of t moves.

@@ -1,0 +1,24 @@
+As we have noted above, it is always advantageous to reduce a problem of probability calculus to a problem of analysis, and in particular to express the condition for a random function X of t to be stokastically continuous by a condition on certain functions associated with X of t.
+That is what we shall now do.
+
+This will always be easy to achieve when the mode of stokastic convergence corresponding to the mode of stokastic continuity under consideration can be expressed as a distance in a space capital Delta of global random elements.
+In capital Delta, to every pair of global random elements X and Y there is associated a global distance between X and Y, and the stokastic convergence of X of t towards X as t tends to t-zero translates there into the condition: the limit, as t tends to t-zero, of the global distance between X of t-zero and X, equals zero.
+The corresponding stokastic continuity will be expressed by: the limit, as t tends to t-zero, of gamma of t, t-zero, equals zero; where we have set gamma of t, t-zero equals the global distance between X of t and X of t-zero.
+
+Now gamma of t, t-zero is a certain function of t and t-zero that is fully determined by the probability law of the random pair X of t, X of t-zero.
+And it is obviously zero for t equal to t-zero.
+It is this function that may be associated with X of t.
+
+Therefore: in the space capital Delta, the necessary and sufficient condition for stokastic continuity, corresponding to capital Delta, of X of t at t equal to t-zero is that the certain function gamma of t, t-zero, associated with X of t, be continuous at t equal to t-zero.
+
+For example, one may take, in correspondence with continuity in probability, f of gamma of t, t-zero, equals the mean value of f of the distance from X of t to X of t-zero; when, for each trial and for each value of t, X of t belongs to a metric space D, f being a function greater than or equal to zero, continuous, nondecreasing, with f of zero equal to zero.
+
+Similarly, continuity in mean of order k of X of t at t equal to t-zero will be expressed by the continuity of gamma of t, t-zero equals the k-th root of the mean value of the distance from X to X-zero, to the power k, at t equal to t-zero, writing for brevity X equals X of t, X-zero equals X of t-zero.
+
+This condition does not require that X of t-zero, nor X of t, be bounded in mean of order k.
+If, however, X of t-zero is bounded in mean of order k, then X of t can be continuous in mean of order k at t equal to t-zero only if X of t is also bounded in mean of order k for each value of t sufficiently close to t-zero.
+This follows from the triangular inequality: the k-th root of the mean value of the distance from X of t to zai, to the power k, is less than or equal to the k-th root of the mean value of the distance from X of t-zero to zai, to the power k, plus the k-th root of the mean value of the distance from X of t to X of t-zero, to the power k; deduced from the root-mean inequality established earlier, where zai is a certain element chosen arbitrarily in D.
+
+Let us note that the bound may be taken uniformly in the following sense.
+Choose omega such that for the absolute value of t minus t-zero less than omega, the last term of the triangular inequality is less than a given number epsilon greater than zero.
+One then has, for the absolute value of t minus t-zero less than omega, the k-th root of the mean value of the distance from X of t to zai, to the power k, is less than or equal to the k-th root of the mean value of the distance from X of t-zero to zai, to the power k, plus epsilon, equal to capital A; so that the left-hand side is not only finite but less than a fixed number independent of t, for t sufficiently close to t-zero.

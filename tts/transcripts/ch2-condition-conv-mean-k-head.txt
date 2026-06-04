@@ -1,0 +1,1 @@
+Condition for convergence in mean of order k.

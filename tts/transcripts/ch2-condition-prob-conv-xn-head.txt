@@ -1,0 +1,1 @@
+Condition for probability convergence of X-n.

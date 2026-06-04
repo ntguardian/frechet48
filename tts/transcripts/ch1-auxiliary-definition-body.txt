@@ -1,0 +1,17 @@
+An interpretation of our intuitive exposition earlier, that might have appeared more natural than the one leading to the second definition, is the one leading to what we will call an auxiliary definition of a typical position of order k of X: it is a certain element gamma-k of the space D, independent of b, that is the limit, as n tends to infinity, of a typical position of order k, gamma-n-k, of the truncation X-n-b.
+
+This definition is in fact the one we adopted as preferable in a memoir devoted to translating the current results to the case where X is a number.
+For in that case, the truncation X-n-b, which is bounded across all trials, always has at least one typical value of order k.
+But when X moves in a space D known only to be metric, the existence of the elements gamma-n-k is not guaranteed, as we saw earlier.
+Therefore, not only can one not say that the auxiliary definition is equivalent to the second definition, but one cannot even say that it is strictly a generalization of the first definition.
+
+However, if X is bounded in mean of order k and there exists a typical position of order k, gamma-k, of X in the sense of the auxiliary definition, then there will also exist at least one in the sense of the first definition, namely gamma-k itself.
+
+Indeed, from the root-mean inequality established earlier, the absolute value of the k-th root of the mean value of the distance from the truncation X-n-b to gamma-k, to the power k, minus m-n-k-b, equals the absolute value of the k-th root of the mean value of the distance from the truncation X-n-b to gamma-k, to the power k, minus the k-th root of the mean value of the distance from the truncation X-n-b to gamma-n-k, to the power k; which is less than or equal to the distance from gamma-k to gamma-n-k, which tends to zero.
+
+The limit of the left-hand side is therefore zero; and from the second definition, this is also the k-th root of the mean value of the distance from X to gamma-k, to the power k, minus m-k.
+
+Hence gamma-k does indeed realize the minimum, m-k to the power k, of the mean value of the distance from X to a, to the power k, as a varies over the space D.
+
+The converse is not true: first, because we do not know whether the elements gamma-n-k exist, and then, when they do, whether they converge.
+Even if X has at least one typical position in the sense of the auxiliary definition and is bounded in mean of order k, one can only say that the set of typical positions of order k of X in the auxiliary sense is contained in the set of those in the sense of the first definition.

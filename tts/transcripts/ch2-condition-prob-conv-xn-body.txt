@@ -1,0 +1,26 @@
+The preceding arguments adapt easily to the case where one considers only the sequence X-n without involving their eventual limit X.
+
+We have first the probability that X-n belongs to E is greater than or equal to the probability that X-n belongs to E and X-m belongs to E, which is greater than or equal to the probability that X-n belongs to i and X-m belongs to E, which is greater than or equal to the probability that X-n belongs to i and the distance from X-n to X-m is less than epsilon-X-n, which is greater than or equal to the probability that X-n belongs to i, plus the probability that the distance from X-n to X-m is less than epsilon, plus the probability that epsilon is less than epsilon-X-n, minus two.
+Now if X-n converges in probability towards X and if P-X of h is continuous for h equal to E, the first member and the first three terms of the last tend respectively to P-X of E, P-X of E, one, and one, as one over n plus one over m tends to zero.
+
+Therefore the limit, as one over n plus one over m tends to zero, of the probability that X-n belongs to E and X-m belongs to E, equals the probability that X belongs to E.
+
+Since X is unknown, P-X of E is unknown, but one sees that if X-n converges in probability, then: first, the certain function, the probability that X-n belongs to E and X-m belongs to E, must, as one over n plus one over m tends to zero, tend towards a limit capital Pi of E, when E does not belong to a certain exceptional family capital Phi; second, this limit capital Pi of E must be a distribution function, hence a function always greater than or equal to zero, additive in the complete sense, and such that capital Pi of D equals one; third, the family capital Phi, if it exists, belongs to the family of sets E for which capital Pi of h is undefined or discontinuous, if any exist.
+
+We also note that if there exists a random element Y whose distribution function is capital Pi of E, it does not follow that Y is the limit in probability of X-n.
+It is already known, in the case where X-n is a random number, that infinitely many random elements have the same distribution function.
+
+For our proof of the converse, we shall need to assume D to be both separable and complete.
+
+We have, with the preceding notation, setting S-k equal to the event X-n belongs to V-k-q and X-m belongs to V-k-q, the probability that the distance from X-n to X-m is less than or equal to two epsilon-q is greater than or equal to the probability of S-one or, and so on, or S-r, which equals the probability of S-one plus, and so on, plus the probability of S-r.
+
+We assume that each of the last terms tends to capital Pi of V-one-q, and so on, up to capital Pi of V-r-q respectively, the V-r-q being defined as before from the U-r-q, but the U-r-q being defined not from P-X of E, but from the function capital Pi of E equals the limit, as one over n plus one over m tends to zero, of the probability that X-n belongs to E and X-m belongs to E, for non-exceptional E.
+Therefore, for every r, one is greater than or equal to the upper limit, as one over n plus one over m tends to zero, of the same expression, which is greater than or equal to the lower limit, as one over n plus one over m tends to zero, of the probability that the distance from X-n to X-m is less than or equal to two epsilon-q, which is greater than or equal to capital Pi of the union of U-one-q through U-r-q.
+And since the last term tends to capital Pi of D, which equals one, as r tends to infinity, one sees that the limit, as one over n plus one over m tends to zero, of the probability that the distance from X-n to X-m is less than or equal to two epsilon-q equals one for every value of q; and consequently the limit, as one over n plus one over m tends to zero, of the probability that the distance from X-n to X-m is less than omega equals one for every omega greater than zero.
+
+Slutsky's condition being satisfied, it follows that X-n converges in probability towards a random element X.
+
+Thus we have shown that: if a random element X-n is chosen at random in a separable, metrically complete metric space D, and if each trial simultaneously determines X-one, X-two, and so on, the necessary and sufficient condition for X-n to converge in probability is that there exist a set function capital Pi of E, defined for sets E of elements of D, which is greater than or equal to zero, additive in the complete sense, satisfies capital Pi of D equals one, and is such that the probability that X-n belongs to E and X-m belongs to E converges towards capital Pi of E as one over n plus one over m tends to zero, provided capital Pi of h is continuous for h equal to E.
+
+It is then known, by the direct proposition, that the probability that X-n belongs to E and X-m belongs to E tends towards the distribution function P-X of E of X, the limit in probability of X-n, when P-X of h is continuous for h equal to E.
+It follows that P-X of E equals capital Pi of E for every set E such that P-X of h and capital Pi of h are both continuous for h equal to E, and also that one may take P-X of E for capital Pi of E.

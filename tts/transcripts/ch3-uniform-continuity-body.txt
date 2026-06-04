@@ -1,0 +1,17 @@
+Consider a random function Z of t such that for each t the global random element X of t, that is, considered over the set of all trials, belongs to a metric space capital Delta.
+We shall say that the stokastic continuity of X of t, corresponding to the definition of the distance, the global distance between X and Y, in capital Delta, is uniform on a segment S, finite or infinite, of values of t, if to every omega greater than zero there corresponds epsilon greater than zero such that on S, the absolute value of t minus t prime less than epsilon implies the global distance between X of t and X of t prime is less than omega.
+
+A random function X of t that is uniformly continuous in this sense on S is obviously continuous, in the sense corresponding to capital Delta, at each point t of S.
+The converse, which fails when S is infinite, holds when S is finite.
+
+Indeed, if there were no uniform continuity on S, with alpha less than or equal to t less than or equal to beta, there would exist omega-zero greater than zero such that for every integer n there exist two points t-n, t-n prime of S for which the absolute value of t-n minus t-n prime is less than one over n, and the global distance between X of t-n and X of t-n prime is greater than omega-zero.
+By the Weierstrass-Bolzano theorem, one could extract from the sequence t-n a convergent subsequence t-n-one, t-n-two, and so on.
+Let u be its limit; it is also the limit of t-n-one prime, t-n-two prime, and so on; and one would have zero is less than omega-zero, which is less than the global distance between X of t-n-r and X of t-n-r prime, which is less than or equal to the global distance between X of t-n-r and X of u, plus the global distance between X of u and X of t-n-r prime.
+By hypothesis, the two terms of the right-hand side tend to zero at an equivalent rate to one over r, giving the contradiction.
+
+This applies to continuity in mean of order k by setting the global distance between X of t and X of t prime equal to the k-th root of the mean value of the distance from X of t to X of t prime, to the power k.
+
+This can also be applied to continuity in probability by taking for the distance one of the expressions considered earlier.
+Taking in particular the first, there will be a value theta greater than zero such that theta plus the probability that the distance from X of t to X of t prime exceeds theta is less than omega; whence the probability that the distance from X of t to X of t prime exceeds omega is less than or equal to omega, for the absolute value of t minus t prime less than epsilon.
+
+Thus, when X of t is continuous in probability at each point t of S, to every omega greater than zero there corresponds epsilon greater than zero, independent of t and t prime, for which the preceding inequality holds, the probability being computed for given t and t prime.

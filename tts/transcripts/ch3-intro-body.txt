@@ -1,0 +1,1 @@
+In the preceding chapters, we have studied various forms of stokastic convergence of a sequence of random elements X-n of arbitrary nature, depending on an integer parameter n, the entire sequence being determined by each trial.

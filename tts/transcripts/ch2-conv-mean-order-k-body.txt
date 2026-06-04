@@ -1,0 +1,15 @@
+When random elements Y-n, Y are chosen at random in a metric space D, we say that Y-n converges towards Y in mean of order k when the mean value of the distance from Y-n to Y, to the power k, tends to zero at an equivalent rate to one over n.
+This is equivalent to saying that the k-th root of the mean value of the distance from Y-n to Y, to the power k, tends to zero.
+We have seen that, for k greater than or equal to one, this root can be regarded as a distance, the global distance between Y-n and Y equals the k-th root of the mean value of the distance from Y-n to Y, to the power k, in a space B-k of random elements bounded in mean of order k.
+
+Application.
+Suppose we take the global distance between Z and Y equal to the k-th root of the mean value of the distance from Z to Y, to the power k.
+If Y and the Y-n are each bounded in mean of order k, and if Y-n has a typical position gamma-n of order k, then by the foregoing, when Y-n converges towards Y in mean of order k, and if there exists a subsequence sigma extracted from the gamma-n that converges: first, Y will also have at least one typical position of order k; second, the limit of sigma will be a typical position of order k of Y.
+The interest of this application naturally concerns above all the cases k equal to one or two.
+
+Cartesian space.
+Let Z, Y be two points of Cartesian space of r dimensions, with coordinates Z-one, and so on, up to Z-r, and Y-one, and so on, up to Y-r, respectively.
+Setting U-j equal to Y-j minus Z-j, squared, we have the distance from Z to Y, to the power k, equals the sum over j of U-j, to the power k over two, which is greater than or equal to U-j to the power k over two; whence the k-th root of the mean value of the distance from Y-j to Z-j, to the power k, equals the k-over-two root of the mean value of U-j to the power k over two, which is less than or equal to the k-th root of the mean value of the distance from Z to Y, to the power k; this equals the square root of the k-over-two root of the mean value of the quantity sum of U-j, to the power k over two; which is less than or equal to the square root of the sum of the k-over-two roots of the mean value of U-j to the power k over two; which is less than or equal to the square root of the sum of the squares of the k-th root of the mean value of the distance from Y-j to Z-j, to the power k.
+Therefore the necessary and sufficient condition for Z to converge in mean of order k towards Y is that each coordinate of Z converge in mean of order k towards the corresponding coordinate of Y.
+However, the second-to-last inequality, being a consequence of the root-mean inequality established earlier, is established only for k over two greater than or equal to one.
+The above conclusion is therefore proved only for k greater than or equal to two.

@@ -1,0 +1,52 @@
+For computational convenience, and not because the distance definition we now study is intrinsically better, we take as distance between two functions X of t and Y of t, defined on alpha to beta, the expression: the distance from X to Y equals the square root of one over beta minus alpha, times the integral, from alpha to beta, of X of t minus Y of t, squared, with respect to t.
+If we restricted to continuous functions on alpha to beta, this distance would yield a space that is not metrically complete.
+We therefore suppose only that the functions X of t and Y of t are square-integrable on alpha to beta, with two functions equal almost everywhere on alpha to beta considered equivalent.
+
+Given this, let us find the mean position of X of t.
+If X of t is quadratically bounded, this mean position, gamma of t, is a square-integrable function such that the mean value of the distance from X to a, squared, is minimized when the certain function a of t equals gamma of t.
+
+Now the mean value of the distance from X to a, squared, equals one over beta minus alpha, times the mean value of the integral, from alpha to beta, of X of t minus a of t, squared, with respect to t; whence the mean value of the distance from X to a, squared, equals one over beta minus alpha, times the following three terms: the integral, from alpha to beta, of a squared of t, with respect to t; minus two times the mean value of the integral, from alpha to beta, of X of t times a of t, with respect to t; plus the mean value of the integral, from alpha to beta, of X squared of t, with respect to t; all three terms being finite.
+To avoid interrupting the argument, let us temporarily admit: first, that for each value of t on alpha to beta, the random number X of t has a finite mean value, X-bar of t, except possibly on a set of measure zero; second, that the function X-bar of t is square-integrable on alpha to beta; third, that one has the mean value of the integral, from alpha to beta, of X of t times a of t with respect to t, equal to the integral, from alpha to beta, of the mean value of X of t times a of t, with respect to t.
+
+Then the mean value of the distance from X to a, squared, equals one over beta minus alpha, times the integral, from alpha to beta, of a of t minus X-bar of t, squared, with respect to t, plus m; where m is independent of a of t.
+The minimum of the mean value of the distance from X to a, squared, occurs for a of t equal to X-bar of t.
+Thus X-bar of t is the mean position of the function X of t, and, since two functions equal almost everywhere are considered equivalent, it is the unique mean position.
+If one denotes the mean position of the function X of t by the global mean position of X of t, to emphasize that each trial consists of choosing the entire function X of t at random rather than successively its values, the global mean position of X of t and X-bar of t have different origins and meanings.
+Here, and essentially because we took the foregoing definition of distance, these two notions coincide, and one has the global mean position of X of t equals X-bar of t, meaning these two functions are equal almost everywhere.
+
+Let us return to the points left pending.
+The first point is a consequence of the second.
+
+For the second hypothesis: since, by svarts's inequality, the square of the mean value of X is less than or equal to the mean value of X squared, it suffices to show that the mean value of X squared of t is integrable.
+Now, as we saw earlier, the mean value of the distance from X to zero, squared, equal to one over beta minus alpha, times the mean value of the integral, from alpha to beta, of X squared of t with respect to t, is finite.
+If we can show that the mean value can be permuted with the sign of integration, not only will the second point be proved, but also the third.
+In both cases, we must prove property P:
+
+Property P. If the integral, from alpha to beta, of Y of t with respect to t, where Y of t is a random function, is a finite random number U possessing a determined mean, the mean value of U, then Y of t has a finite integral: the integral, from alpha to beta, of the mean value of Y of t with respect to t, equals the mean value of the integral, from alpha to beta, of Y of t with respect to t.
+
+There is a simple case where this property obviously holds: when Y of t can take only finitely many values, y-one of t, and so on, up to y-r of t, each integrable on alpha to beta, with respective probabilities p-one, and so on, up to p-r.
+Then capital W, equal to the integral, from alpha to beta, of Y of t with respect to t, is a finite random number, with mean value equal to the sum over k of p-k times the integral, from alpha to beta, of y-k with respect to t; and the sum, from k equals one to r, of p-k times the integral, from alpha to beta, of y-k of t with respect to t, equals the integral, from alpha to beta, of the sum, from k equals one to r, of p-k times y-k of t, with respect to t; so the mean value of Y of t is integrable and the property holds.
+
+For the second and third points, property P must be verified for Y equal to X squared of t, and for Y equal to X of t times a of t.
+If X of t has only finitely many values, x-one of t, and so on, up to x-s of t, each square-integrable, then the mean value of X of t equals the sum of p-k times x-k of t, and X satisfies the first point.
+Moreover, X squared of t and X of t times a of t are random functions with finitely many square-integrable values, and verify property P.
+Thus the first, second, and third points hold, at least when X of t belongs to the class m of random functions having only finitely many values, each square-integrable.
+
+We give another case where conditions one, two, and three are easily verified.
+
+To verify the first and second points, it obviously suffices to assume that X of t is drawn at random from a field F of equally bounded continuous functions; that is, there exists a certain number capital K, independent of t, for all functions of F, such that the absolute value of x of t is less than capital K.
+To verify the third point as well, it suffices further to assume that the functions x of t of F are equally continuous; that is, for every omega greater than zero there exists epsilon greater than zero, independent of x of t, such that the absolute value of x of t minus x of t prime is less than omega, when the absolute value of t minus t prime is less than epsilon.
+
+Indeed, divide alpha to beta into subintervals of length less than epsilon, by points alpha-one equal to alpha, less than, and so on, less than alpha-r, less than, and so on, less than alpha-s equal to beta.
+
+One has: the square of the integral, from alpha to beta, of X of t times a of t with respect to t, is less than or equal to the integral, from alpha to beta, of X squared with respect to t, times the integral, from alpha to beta, of a squared of t with respect to t; which is less than or equal to capital K squared, times beta minus alpha, times the integral, from alpha to beta, of a squared of t with respect to t.
+
+So the integral, from alpha to beta, of X of t times a of t with respect to t, exists and is a bounded random number with a determined mean.
+Moreover, the absolute value of the difference between the mean value of the integral, from alpha to beta, of X of t times a of t with respect to t, and the integral, from alpha to beta, of the mean value of Z of t, times a of t, with respect to t, is less than omega capital M; where Z of t equals X of alpha-r on the interval alpha-r to alpha-r-plus-one, and capital M is independent of X, by the same svarts estimate.
+And since the absolute value of X of t is less than capital K, X of t has a bounded mean, X-bar of t, giving: the absolute value of the difference between the integral, from alpha to beta, of the mean value of X of t, times a of t, with respect to t, and the sum over r of the integral, from alpha-r to alpha-r-plus-one, of the mean value of X of alpha-r, times a of t, with respect to t; equals the absolute value of the integral, from alpha to beta, of the mean value of X of t minus Z of t, times a of t, with respect to t; which is less than or equal to omega capital M.
+Combining the two preceding inequalities, the absolute value of the difference between the mean value of the integral, from alpha to beta, of X of t times a of t with respect to t, and the integral, from alpha to beta, of the mean value of X of t, times a of t, with respect to t, is less than or equal to two omega capital M.
+Since this holds for all omega greater than zero, the third condition is established.
+
+Having established the relation, the global mean position of X of t equals X-bar of t, for every family F of square-integrable random functions satisfying the first, second, and third conditions, we see that elementary arguments suffice to show that F can be taken to be either of the two important particular families just considered.
+Since our aim here is only to give an example of application of our general theory, we will not seek to determine the most general F satisfying the three conditions, a question that would require more delicate arguments.
+We note only that one would reach it by using an indication of Kolmogoroff, given in an analogous case, consisting in extending to the present case the theorems of Fubini and Tonelli, cited in numbers five and six, on page 262 of the work Théorie de l'intégrale, by Saks.

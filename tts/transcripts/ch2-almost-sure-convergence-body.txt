@@ -1,0 +1,17 @@
+If X-n and X are two random elements simultaneously defined on each trial of a determined category, we define almost sure convergence of X-n towards X by the condition that the probability of the event C, consisting in the convergence of X-n towards X, equals one.
+
+This definition, contrary to that of convergence in probability, therefore assumes that, when C occurs, a meaning has been given to the expression: X-n converges towards X.
+To satisfy this condition, we need not confine ourselves to the case where X-n and X are numbers, and can consider the case where they are chosen at random, at each trial, in a metric space D.
+
+We shall express in several ways, involving only certain functions, a necessary and sufficient condition for almost sure convergence.
+
+But first, let us prove this fact, which intuitively is obvious: if X-n converges to X almost surely, it also converges towards X in probability.
+
+For let epsilon greater than zero be arbitrary, and E-n the event consisting in the simultaneous occurrence of: the distance from X to X-n is less than epsilon, the distance from X to X-n-plus-one is less than epsilon, and so on.
+It is clear that E-one is a subset of E-two, is a subset of E-three, and so on.
+Hence, by the earlier limit formula, the probability that X-n converges to X is less than or equal to the probability of the union of E-one, E-two, and so on, which equals the limit, as n tends to infinity, of the probability of E-n, which is less than or equal to one.
+
+If X-n converges to X almost surely, then the limit, as n tends to infinity, of the probability of E-n equals one; and since the probability of E-n is less than or equal to the probability that the distance from X-n to X is less than epsilon, which is less than or equal to one, we have, for each epsilon greater than zero, the limit, as n tends to infinity, of the probability that the distance from X-n to X is less than epsilon, equals one.
+
+Moreover, it is well known that convergence in probability does not imply almost sure convergence.
+And one can even cite cases where X-n converges to X in probability while X-n does not converge towards X in any trial.

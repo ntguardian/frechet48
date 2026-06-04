@@ -1,0 +1,7 @@
+When the random elements are taken from a family F of numerical functions x of t, of a numerical variable t, with alpha less than or equal to t less than or equal to beta, two kinds of notation must be distinguished.
+One may denote by X-bar of t the mean value of the random number X of t for a given t; and by the global mean position of X of t the mean position of the global random element X of t, defined by the correspondence between the set of values of t and the set of values of X of t.
+We will often suppress the brackets for brevity.
+
+In the current literature, it is taken as evident that the definition of the mean position of X of t must be the following: it is the function equal, for each value of t, to the mean value, X-bar of t, of the number X of t.
+But there is no reason why this must necessarily be so.
+We will give an example.

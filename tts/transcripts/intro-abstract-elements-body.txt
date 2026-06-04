@@ -1,0 +1,5 @@
+By the term abstract element, we do not mean a metaphysical entity, but simply an element whose nature is unknown to us or, even more simply, an element of a known nature that is not being considered.
+Far from being a new concept in principle, this is already the prevailing idea in the most elementary arithmetic, where the addition of the numbers 2 and 3, representing elements of two collections, retains the same meaning whether we are adding 2 and 3 apples or 2 and 3 poetic stanzas.
+
+The theory of abstract spaces provides the means to approach this theory of abstract random elements.
+However, we will not assume prior knowledge of it and will provide the necessary definitions as we proceed.
