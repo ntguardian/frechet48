@@ -453,9 +453,9 @@ Et, par suite, on voit facilement qu'on a pour ces valeurs de $n$, $m$,
 En vertu de l'inégalité de Boole généralisée
 \begin{multline*}
     \Prob{H_1 \cap H_2 \ldots \cap H_r \ldots} \\
-    \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
+    \geq 1 - \left[\Prob{\scomp{H_1}} + \cdots + \Prob{\scomp{H_r}} + \ldots\right]
 \end{multline*}
-où $C(H_r)$ est l'évènement contraire à $H_r$, on aura ici
+où $\scomp{H_r}$ est l'évènement contraire à $H_r$, on aura ici
 \[
     \Prob{e_p} \geq 1 - (\epsilon_p + \epsilon_{p+1} + \ldots)
 \]
@@ -526,9 +526,9 @@ And consequently one sees easily that for these values of $n$, $m$,
 By virtue of the generalized Boole inequality
 \begin{multline*}
     \Prob{H_1 \cap H_2 \ldots \cap H_r \ldots} \\
-    \geq 1 - \left[\Prob{C(H_1)} + \ldots + \Prob{C(H_r)} + \ldots\right]
+    \geq 1 - \left[\Prob{\scomp{H_1}} + \cdots + \Prob{\scomp{H_r}} + \ldots\right]
 \end{multline*}
-where $C(H_r)$ is the event complementary to $H_r$, we have here
+where $\scomp{H_r}$ is the event complementary to $H_r$, we have here
 \[
     \Prob{e_p} \geq 1 - (\epsilon_p + \epsilon_{p+1} + \ldots)
 \]
@@ -1195,7 +1195,7 @@ Dans le cas où $X$, $X_n$ sont des nombres aléatoires dont les fonctions de r�
 On retrouve ainsi cette proposition connue que $F_n(x)$ tend vers $F(x)$ en tout point $x$ où $F(x)$ est continu.
 On voit, en outre, que, dans ce cas, la continuité de $\PP_{X}(h)$ pour $h = E$ est une conséquence de la condition $\PP_{X}(i) + \PP_{X}(j) = 1$ ou encore de $\PP_{X}(f) = 0$ en appelant $f$ la \emph{frontière} de $E$, c'est-à-dire $f = \frfont{D} - i - j$.
 Généralisons cette conclusion comme une définition.
-Dans un espace distancié [où l'on a encore $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, puisque $i \subset E \subset$ (complémentaire de $j$) $\equiv C(j)$], la fonction $\PP_{X}(h)$ sera dite \emph{continue pour $h = E$} quand $\PP_{X}(i) = \PP_{X}(E) = \\PP ^{X}\bigl(C(j)\bigr)$\footnote{On peut dire que si $\PP_{X}(i) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'intérieur pour $h = E$ et que si $\PP_{X}\bigl(C(j)\bigr) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'extérieur pour $h = E$, expressions correspondant dans l'exemple traité ci-dessus aux continuités à gauche et à droite de $F(x)$.}.
+Dans un espace distancié [où l'on a encore $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, puisque $i \subset E \subset$ (complémentaire de $j$) $\equiv \scomp{j}$], la fonction $\PP_{X}(h)$ sera dite \emph{continue pour $h = E$} quand $\PP_{X}(i) = \PP_{X}(E) = \\PP ^{X}\bigl(\scomp{j}\bigr)$\footnote{On peut dire que si $\PP_{X}(i) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'intérieur pour $h = E$ et que si $\PP_{X}\bigl(\scomp{j}\bigr) = \PP_{X}(E)$, $\PP_{X}(h)$ est continue par l'extérieur pour $h = E$, expressions correspondant dans l'exemple traité ci-dessus aux continuités à gauche et à droite de $F(x)$.}.
 Nous aurons alors le résultat suivant:
 
 \begin{frtheoreme}Dans tout espace distancié, si l'élément aléatoire $X_n$ converge en probabilité vers $X$, la fonction de distribution de $X_n$ soit $\PP_{X_n}(h) = \Prob{X_n \in h}$, converge vers la fonction de distribution de $X$, soit $\PP_{X}(h) = \Prob{X \in h}$, pour tout ensemble $E$ pour lequel $\PP_{X}(h)$ est continu\footnote{On pourra dire que la convergence en probabilité de $X_n$ vers $X$ entraîne sa convergence légale si l'on élargit la définition de la convergence légale en n'imposant la convergence de $\PP_{X_n}(E)$ vers $\PP_{X}(E)$ que pour $E$ tel que $\PP_{X}(h)$ soit continu pour $h = E$.}.\end{frtheoreme}
@@ -1220,11 +1220,11 @@ Donc $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ et $X_n$ converge en probabilité 
 Or la probabilité pour que $X_n$ appartienne à $E$ est égale à $\PP_{X}(E) + \PP_{X}(B)$, donc $\PP_{X_n}(E) - \PP_{X}(E) = \PP_{X}(B) \neq 0$, de sorte que $\PP_{X_n}(E)$ ne converge pas vers $\PP_{X}(E)$.
 
 Lorsque $\PP_{X}(B) = 0$, on a $\PP_{X}(A) = \PP_{X}(f) > 0$.
-Prenons alors $X_n = X$ quand $X$ n'appartient pas à $A$; quand $X$ appartient à $A$, on peut prendre et l'on prend pour $X_n$ un point de l'ensemble $C(E)$ complémentaire de $E$, à distance de $X$ inférieure à $\frac{1}{n}$.
+Prenons alors $X_n = X$ quand $X$ n'appartient pas à $A$; quand $X$ appartient à $A$, on peut prendre et l'on prend pour $X_n$ un point de l'ensemble $\scomp{E}$ complémentaire de $E$, à distance de $X$ inférieure à $\frac{1}{n}$.
 Alors on a toujours $\dist{X_n}{X} < \frac{1}{n}$, donc $X_n$ converge en probabilité vers $X$.
 D'autre part
 \[
-\PP_{X_n}\bigl(C(E)\bigr) = \PP_{X}(A) + \PP_{X}\bigl(C(E)\bigr)\]
+\PP_{X_n}\bigl(\scomp{E}\bigr) = \PP_{X}(A) + \PP_{X}\bigl(\scomp{E}\bigr)\]
 ou\[
     1 - \PP_{X_n}(E) = \PP_{X}(A) + 1 - \PP_{X}(E),
 \]
@@ -1332,7 +1332,7 @@ In the case where $X$, $X_n$ are random numbers with cumulative distribution fun
 One thus recovers the known proposition that $F_n(x)$ tends towards $F(x)$ at every point $x$ where $F(x)$ is continuous.
 One sees moreover that in this case the continuity of $\PP_{X}(h)$ for $h = E$ is a consequence of the condition $\PP_{X}(i) + \PP_{X}(j) = 1$, or equivalently of $\PP_{X}(f) = 0$, where $f$ denotes the \emph{boundary} of $E$, that is $f = \frfont{D} - i - j$.
 Let us generalize this conclusion as a definition.
-In a metric space [where we still have $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, since $i \subset E \subset$ (complement of $j$) $\equiv C(j)$], the function $\PP_{X}(h)$ will be said to be \emph{continuous for $h = E$} when $\PP_{X}(i) = \PP_{X}(E) = \PP_{X}\bigl(C(j)\bigr)$\footnote{One can say that if $\PP_{X}(i) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the interior for $h = E$, and that if $\PP_{X}\bigl(C(j)\bigr) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the exterior for $h = E$; these expressions correspond, in the example treated above, to left- and right-continuity of $F(x)$.}.
+In a metric space [where we still have $\PP_{X}(i) \leq \PP_{X}(E) \leq 1 - \PP_{X}(j)$, since $i \subset E \subset$ (complement of $j$) $\equiv \scomp{j}$], the function $\PP_{X}(h)$ will be said to be \emph{continuous for $h = E$} when $\PP_{X}(i) = \PP_{X}(E) = \PP_{X}\bigl(\scomp{j}\bigr)$\footnote{One can say that if $\PP_{X}(i) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the interior for $h = E$, and that if $\PP_{X}\bigl(\scomp{j}\bigr) = \PP_{X}(E)$, then $\PP_{X}(h)$ is continuous from the exterior for $h = E$; these expressions correspond, in the example treated above, to left- and right-continuity of $F(x)$.}.
 We shall then have the following result:
 
 \begin{entheorem}In every metric space, if the random element $X_n$ converges in probability towards $X$, the distribution function of $X_n$, namely $\PP_{X_n}(h) = \Prob{X_n \in h}$, converges towards the distribution function of $X$, namely $\PP_{X}(h) = \Prob{X \in h}$, for every set $E$ for which $\PP_{X}(h)$ is continuous\footnote{One may say that convergence in probability of $X_n$ towards $X$ implies its legal convergence, if one broadens the definition of legal convergence by requiring convergence of $\PP_{X_n}(E)$ towards $\PP_{X}(E)$ only for $E$ such that $\PP_{X}(h)$ is continuous for $h = E$.}.\end{entheorem}
@@ -1357,11 +1357,11 @@ Therefore $\Prob{\dist{X}{X_n} < \frac{1}{n}} = 1$ and $X_n$ converges in probab
 Yet the probability that $X_n$ belongs to $E$ equals $\PP_{X}(E) + \PP_{X}(B)$, so $\PP_{X_n}(E) - \PP_{X}(E) = \PP_{X}(B) \neq 0$, and $\PP_{X_n}(E)$ does not converge towards $\PP_{X}(E)$.
 
 When $\PP_{X}(B) = 0$, we have $\PP_{X}(A) = \PP_{X}(f) > 0$.
-Take then $X_n = X$ when $X$ does not belong to $A$; when $X$ belongs to $A$, take $X_n$ to be a point of the complement $C(E)$ of $E$, at distance less than $\frac{1}{n}$ from $X$.
+Take then $X_n = X$ when $X$ does not belong to $A$; when $X$ belongs to $A$, take $X_n$ to be a point of the complement $\scomp{E}$ of $E$, at distance less than $\frac{1}{n}$ from $X$.
 Then always $\dist{X_n}{X} < \frac{1}{n}$, so $X_n$ converges in probability towards $X$.
 Moreover
 \[
-    \PP_{X_n}\bigl(C(E)\bigr) = \PP_{X}(A) + \PP_{X}\bigl(C(E)\bigr)
+    \PP_{X_n}\bigl(\scomp{E}\bigr) = \PP_{X}(A) + \PP_{X}\bigl(\scomp{E}\bigr)
 \]
 or
 \[
@@ -1471,7 +1471,7 @@ Si nous pouvons démontrer que $\PP_{X}(h)$ est continu pour $h =$ l'un quelconq
     &= \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 Le dernier terme tend vers 1 quand $r \to \infty$.
-Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $(x, a_k) \leq \epsilon_q$.
+Car tout élément $x$ de $\frfont{D}$ étant limite d'une suite des $a_k$, il y a au moins un $a_k$ tel que $\dist{x}{a_k} \leq \epsilon_q$.
 Par suite, $x$ appartient à $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \cdots$.
 Cette dernière suite n'est donc autre que $\frfont{D}$; par conséquent, en vertu de~\eqref{eqn:fr:limitunion},\footnote{Le texte original de Fréchet cite l'équation~(86); or c'est la limite d'une suite croissante d'événements qui est en jeu, ce qui appelle l'équation~\eqref{eqn:fr:limitunion}.}
 
@@ -1501,7 +1501,7 @@ c'est-à-dire que $X_n \to X$ en probabilité.
 Démontrons maintenant la propriété admise chemin faisant.
 Comme $V_r^q$ peut s'obtenir en formant successivement $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, d'où $V_r^q = W_r \setminus W_{r-1}$, il suffit de prouver que si $\PP_{X}(h)$ est continu pour $h = U$ et $h = U_1$, il est continu pour $h = U \setminus U_1$.
 Or, soient $f$ et $f_1$ les frontières de $U$ et $U_1$; on doit avoir $\PP_{X}(f) = \PP_{X}(f_1) = 0$.
-Mais tout point de la frontière $f_2$ de $U \setminus U_1$ appartient à $f$ ou à $f_1$\footnote{On voit facilement que pour qu'un point $x$ appartienne à la frontière d'un ensemble $E$, il faut et il suffit que tout sphéroïde de centre $x$ contienne un élément de $E$ et un élément de $C(E)$. Dès lors, tout élément de $f_2$ est centre d'un sphéroïde contenant un élément de $U \setminus U_1$ et un élément de $C(U \setminus U_1)$, donc un élément commun à $U$ et $C(U_1)$ et un élément appartenant à $C(U)$ ou à $U_1$, donc il possède un élément de $U$ et un élément de $C(U)$ ou un élément de $C(U_1)$ et de $U_1$, donc il appartient à $f$ ou à $f_1$.}.
+Mais tout point de la frontière $f_2$ de $U \setminus U_1$ appartient à $f$ ou à $f_1$\footnote{On voit facilement que pour qu'un point $x$ appartienne à la frontière d'un ensemble $E$, il faut et il suffit que tout sphéroïde de centre $x$ contienne un élément de $E$ et un élément de $\scomp{E}$. Dès lors, tout élément de $f_2$ est centre d'un sphéroïde contenant un élément de $U \setminus U_1$ et un élément de $\scomp{U \setminus U_1}$, donc un élément commun à $U$ et $\scomp{U_1}$ et un élément appartenant à $\scomp{U}$ ou à $U_1$, donc il possède un élément de $U$ et un élément de $\scomp{U}$ ou un élément de $\scomp{U_1}$ et de $U_1$, donc il appartient à $f$ ou à $f_1$.}.
 On a donc
 \begin{multline*}
     0 \leq \PP_{X}(f_2) \leq \PP_{X}(f \cup  f_1) = \PP_{X}\bigl(f \cup  [f_1 \setminus f]\bigr) \\
@@ -1660,7 +1660,7 @@ If we can show that $\PP_{X}(h)$ is continuous for $h$ equal to any one of the $
     &= \PP_{X}(U_1^q \cup  \cdots \cup  U_r^q).
 \end{align*}
 The last term tends to $1$ as $r \to \infty$.
-For every element $x$ of $\frfont{D}$, being the limit of a sequence of the $a_k$, there is at least one $a_k$ such that $(x, a_k) \leq \epsilon_q$.
+For every element $x$ of $\frfont{D}$, being the limit of a sequence of the $a_k$, there is at least one $a_k$ such that $\dist{x}{a_k} \leq \epsilon_q$.
 Hence $x$ belongs to $U_1^q \cup  \cdots \cup  U_k^q \cup  U_{k+1}^q + \cdots$.
 This last union is therefore none other than $\frfont{D}$; consequently, by virtue of~\eqref{eqn:limitunion},\footnote{Fréchet's original cites equation~(86); but it is the limit of an increasing sequence of events that is at issue here, which calls for equation~\eqref{eqn:limitunion}.}
 \[
@@ -1689,7 +1689,7 @@ that is, $X_n \to X$ in probability.
 Let us now prove the property used along the way.
 Since $V_r^q$ can be obtained by successively forming $W_1 = U_1^q$, $W_2 = W_1 \cup  U_2^q$, $W_3 = W_2 \cup  U_3^q$, \ldots, giving $V_r^q = W_r \setminus W_{r-1}$, it suffices to prove that if $\PP_{X}(h)$ is continuous for $h = U$ and $h = U_1$, it is continuous for $h = U \setminus U_1$.
 Now let $f$ and $f_1$ be the boundaries of $U$ and $U_1$; one must have $\PP_{X}(f) = \PP_{X}(f_1) = 0$.
-But every point of the boundary $f_2$ of $U \setminus U_1$ belongs to $f$ or to $f_1$\footnote{One sees easily that for a point $x$ to belong to the boundary of a set $E$, it is necessary and sufficient that every spheroid centered at $x$ contain an element of $E$ and an element of $C(E)$. Therefore every element of $f_2$ is the center of a spheroid containing an element of $U \setminus U_1$ and an element of $C(U \setminus U_1)$, hence an element common to $U$ and $C(U_1)$ and an element belonging to $C(U)$ or to $U_1$, hence it has an element of $U$ and an element of $C(U)$, or an element of $C(U_1)$ and one of $U_1$, hence it belongs to $f$ or to $f_1$.}.
+But every point of the boundary $f_2$ of $U \setminus U_1$ belongs to $f$ or to $f_1$\footnote{One sees easily that for a point $x$ to belong to the boundary of a set $E$, it is necessary and sufficient that every spheroid centered at $x$ contain an element of $E$ and an element of $\scomp{E}$. Therefore every element of $f_2$ is the center of a spheroid containing an element of $U \setminus U_1$ and an element of $\scomp{U \setminus U_1}$, hence an element common to $U$ and $\scomp{U_1}$ and an element belonging to $\scomp{U}$ or to $U_1$, hence it has an element of $U$ and an element of $\scomp{U}$, or an element of $\scomp{U_1}$ and one of $U_1$, hence it belongs to $f$ or to $f_1$.}.
 Therefore
 \begin{multline*}
     0 \leq \PP_{X}(f_2) \leq \PP_{X}(f \cup  f_1) = \PP_{X}\bigl(f \cup  [f_1 \setminus f]\bigr) \\
@@ -1795,7 +1795,7 @@ Et même, on peut citer des cas où $X_n \to X$ en probabilité alors que $X_n$ 
 
 \topic{Cas de l'espace cartésien}\label{sub:cartesian_case}
 Quand l'espace distancié est un espace cartésien à un nombre entier $r$ de dimensions, $X^{(n)}$ a $r$ coordonnées $X_1^{(n)}, \ldots, X_r^{(n)}$.
-Si l'on prend, comme plus haut, avec des notations évidentes $\dist{X}{X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \cdots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \emph{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
+Si l'on prend, comme plus haut, avec des notations évidentes $\dist{X}{X^{(n)}} = \sqrt{(X_1 - X_1^{(n)})^2 + \cdots + (X_r - X_r^{(n)})^2}$, la condition nécessaire et suffisante pour que \emph{dans une épreuve} $X^{(n)} \to X$, est évidemment que chacune des coordonnées $X^{(n)}$ converge vers la coordonnée correspondante de $X$.
 
 Dès lors, la condition nécessaire et suffisante pour que $X^{(n)} \to X$ presque certainement est que \emph{chacune des coordonnées} de $X^{(n)}$ converge presque certainement vers la coordonnée correspondante de $X$.
 
@@ -1878,7 +1878,7 @@ Appelons $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,m}(\epsi
 \]
 Alors
 \begin{gather*}
-    \Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon), \Gamma(\epsilon) = \lim_{n \to \infty} \Gamma_n(\epsilon); \\
+    \Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon), \quad \Gamma(\epsilon) = \lim_{n \to \infty} \Gamma_n(\epsilon); \\
     \Gamma_n(\epsilon) = \lim_{m \to \infty} \Gamma_{n,m}(\epsilon),
 \end{gather*}
 d'où
@@ -1937,7 +1937,7 @@ And one can even cite cases where $X_n \to X$ in probability while $X_n$ does no
 
 \topic{The Cartesian case}\label{sub:cartesian_case_as_en}
 When the metric space is a Cartesian space of $r$ integer dimensions, $X^{(n)}$ has $r$ coordinates $X_1^{(n)}, \ldots, X_r^{(n)}$.
-If one takes, as above, with obvious notation $\dist{X}{X^{(n)}} = \sqrt{[X_1 - X_1^{(n)}]^2 + \cdots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \emph{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
+If one takes, as above, with obvious notation $\dist{X}{X^{(n)}} = \sqrt{(X_1 - X_1^{(n)})^2 + \cdots + (X_r - X_r^{(n)})^2}$, the necessary and sufficient condition for \emph{in a given trial} $X^{(n)} \to X$ is evidently that each of the coordinates of $X^{(n)}$ converge towards the corresponding coordinate of $X$.
 
 Therefore, the necessary and sufficient condition for $X^{(n)} \to X$ almost surely is that \emph{each of the coordinates} of $X^{(n)}$ converges almost surely towards the corresponding coordinate of $X$.
 
@@ -2020,7 +2020,7 @@ Let us denote by $\Gamma$, $\Gamma(\epsilon)$, $\Gamma_n(\epsilon)$, $\Gamma_{n,
 \]
 Then
 \begin{gather*}
-    \Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon), \Gamma(\epsilon) = \lim_{n \to \infty} \Gamma_n(\epsilon); \\
+    \Gamma = \lim_{\epsilon \to 0} \Gamma(\epsilon),\quad \Gamma(\epsilon) = \lim_{n \to \infty} \Gamma_n(\epsilon); \\
     \Gamma_n(\epsilon) = \lim_{m \to \infty} \Gamma_{n,m}(\epsilon),
 \end{gather*}
 whence
