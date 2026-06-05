@@ -140,6 +140,8 @@
 % \operatorname (not \text) so "Prob" stays upright even inside italic context
 % (e.g. a theorem statement) and carries proper operator spacing.
 \renewcommand{\Prob}[1]{\operatorname{Prob}\left\{#1\right\}}
+% Display of the complement of a set
+\newcommand{\scomp}[1]{C(#1)}
 
 % Variant of \Prob for multline displays: uses \bigl\{ ... \bigr\} delimiters
 % (which can be broken across multline rows, unlike \left\{ ... \right\}).
