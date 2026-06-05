@@ -111,6 +111,19 @@ $\dist{a}{b}$ --- a ``straight segment.''
 Euclidean spaces, spheres, and convex sets are geodesic; a finite or discrete
 set is not.
 
+\item[CAT(0) space (nonpositive curvature).]
+A geodesic space whose triangles are ``no fatter'' than Euclidean ones: given a
+triangle with vertices $p,q,r$, build the comparison triangle $\bar p,\bar q,\bar
+r$ in the plane $\mathbb R^{2}$ with the \emph{same} side lengths; then for any
+two points $x,y$ on the sides and their comparison points $\bar x,\bar y$,
+$\dist{x}{y}\le|\bar x-\bar y|$.
+Equivalently, $a\mapsto\dist{a}{b}^{2}$ is convex along geodesics.
+Hilbert spaces, metric trees, and complete simply connected manifolds of
+nonpositive curvature (Cartan--Hadamard) are CAT(0); the sphere is not.
+The relevance here: a probability measure on a CAT(0) space has a \emph{unique}
+order-$2$ Fr\'echet mean (barycenter), and the parallel-axis identity of the
+Hilbert case weakens to an inequality.
+
 \item[$1$-Lipschitz map.]
 A map $f$ with $|f(a)-f(b)|\le\dist{a}{b}$ for all $a$, $b$: it never increases
 distances, and is therefore (uniformly) continuous.
@@ -120,10 +133,30 @@ Every bounded sequence of real numbers --- more generally, every sequence in a
 compact set --- has a convergent subsequence.
 It is the standard tool for ``extracting a limit'' from a sequence.
 
-\item[Cauchy principal value.]
-The symmetric limit $\lim_{\lambda\to\infty}\int_{-\lambda}^{\lambda}$ of an
-integral that need not converge absolutely; it lets a divergent-looking
-$\int x\,dF(x)$ make sense when the two tails cancel.
+\item[Coercive function.]
+A function $f$ on a metric space with $f(a)\to\infty$ as $a$ leaves every bounded
+set (``$f(a)\to\infty$ as $\dist{a}{a_0}\to\infty$'').
+On a proper space a lower-semicontinuous coercive function attains its minimum:
+the sublevel sets $\{f\le c\}$ are bounded and closed, hence compact.
+This is the abstract reason a Fr\'echet mean exists.
+
+\item[Barycenter.]
+A synonym for the order-$2$ Fr\'echet mean --- the point minimizing the
+mean-square distance $\E{\dist{X}{a}^2}$.
+In a vector space it \emph{is} the ordinary average (center of mass), whence the
+name; on a manifold or CAT(0) space ``Riemannian barycenter'' is the standard
+term for the same minimizer.
+
+\item[Cauchy principal value; superprincipal value.]
+The \emph{Cauchy principal value} of a possibly non-absolutely-convergent
+$\int x\,dF(x)$ is the symmetric limit
+$\lim_{\lambda\to\infty}\int_{-\lambda}^{\lambda}x\,dF(x)$, centered at $0$; it
+makes the integral meaningful when the two tails cancel.
+Fr\'echet's stricter \emph{superprincipal value} requires the symmetric limit
+$\lim_{\lambda\to\infty}\int_{b-\lambda}^{b+\lambda}x\,dF(x)$ to exist \emph{and
+agree for every center $b$}, not merely $b=0$.
+Absolute convergence $\Rightarrow$ superprincipal value $\Rightarrow$ Cauchy
+principal value, and both inclusions are strict (Exercise~\ref{ex:superpv}).
 
 \item[Riesz-style proof.]
 F.~Riesz's elementary derivation of the H\"older and Minkowski inequalities from
@@ -258,6 +291,21 @@ Let $X$ be uniform on the closed unit disc in $\mathbb R^2$ (Euclidean distance)
 $\E{\dist{X}{0}^2}=\frac1\pi\int_0^{2\pi}\!\int_0^1 r^2\cdot r\,dr\,d\theta$.}
 \end{exercise}
 
+\begin{exercise}
+Three point masses sit at $P_1=(0,0)$, $P_2=(4,0)$, $P_3=(0,3)$ in $\mathbb R^{2}$
+(Euclidean distance), with probabilities $p_1,p_2,p_3$.
+\begin{enumerate}[label=(\alph*)]
+  \item Show the order-$2$ Fr\'echet mean --- the \emph{barycenter} --- is the
+        weighted average $\sum_i p_iP_i$, and compute it for
+        $p=(\tfrac12,\tfrac14,\tfrac14)$.
+  \item Show the order-$1$ Fr\'echet mean (the geometric median / Fermat point) is
+        generally \emph{not} the weighted average, and explain why minimizing
+        $\sum_i p_i\dist{a}{P_i}$ has no closed form.
+\end{enumerate}
+This is the order-$2$ versus order-$1$ contrast --- barycenter versus median ---
+in the plane, the simplest case of Fr\'echet's two ``typical positions''.
+\end{exercise}
+
 %===============================================================================
 \section{Deviation, distance, and moments}
 %===============================================================================
@@ -304,7 +352,7 @@ corresponding space of random elements for \emph{all} $k>0$.
 \section{Fr\'echet means and dispersion}
 %===============================================================================
 
-\begin{exercise}
+\begin{exercise}\label{ex:exists}
 Call $\frfont{D}$ \emph{proper} if closed balls are compact, and assume $F_k$ is
 finite and not identically $+\infty$.
 \begin{enumerate}[label=(\alph*)]
@@ -330,7 +378,7 @@ attendant statistical theory, \textcite{ziezold1977} and
 \textcite{bhattacharya2003}.}
 \end{exercise}
 
-\begin{exercise}[$\star$]
+\begin{exercise}[$\star$]\label{ex:superpv}
 For a real random variable $X$, show the order-$2$ typical position in Fr\'echet's
 \emph{second} definition equals
 $\displaystyle\lim_{n\to\infty}\int_{b-n}^{b+n}x\,dF(x)$ when this limit exists
@@ -369,7 +417,7 @@ give mean position $\equiv\tfrac25$ but pointwise mean $\tfrac15(1+t)$, with
 dispersion $\sigma=M\sqrt{pq}=0.8$.}
 \end{exercise}
 
-\begin{exercise}
+\begin{exercise}\label{ex:scalprod}
 On $\frfont{B}_2$, define the generalized scalar product $\scalprod{YZ}{YT}$ by the
 law of cosines (52).
 Prove the Cauchy--Schwarz-type bound (53),
@@ -504,6 +552,179 @@ coordinates $X_k$ ``the values of a continuous function at rational points''?
 \modern{Every Polish space is Borel-isomorphic to a Borel subset of $[0,1]$
 \parencite[see][\S15]{kechris1995}; uncountable non-separable metric spaces break
 the construction.}
+\end{exercise}
+
+%===============================================================================
+\section{Beyond the memoir: research directions}
+%===============================================================================
+The problems below take Fr\'echet's constructions past the 1948 text, along lines
+the memoir invites but does not pursue.
+They are deliberately open-ended.
+
+\begin{exercise}[$\star\star$]\label{ex:schoenberg}
+\emph{Is a metric space with an inner product secretly Euclidean?}
+Fix an origin $o\in\frfont{D}$ and, extending the scalar product of
+Exercise~\ref{ex:scalprod}, define for $a,b\in\frfont{D}$
+\[
+  \scalprod{oa}{ob}=\tfrac12\bigl(\dist{o}{a}^{2}+\dist{o}{b}^{2}-\dist{a}{b}^{2}\bigr).
+\]
+\begin{enumerate}[label=(\alph*)]
+  \item Show $\scalprod{oa}{oa}=\dist{o}{a}^{2}$, that the form is symmetric, and
+        that $\scalprod{oo}{ob}=0$ --- every inner-product identity \emph{not}
+        requiring a linear structure. Note these hold for \emph{any} metric space:
+        the bracket always exists.
+  \item (Schoenberg.) Prove $\frfont{D}$ embeds isometrically into a Hilbert space,
+        with $o\mapsto 0$, \emph{iff} for every finite $\{a_1,\dots,a_n\}$ the Gram
+        matrix $G_{ij}=\scalprod{oa_i}{oa_j}$ is positive semidefinite ---
+        equivalently iff $\dist{\cdot}{\cdot}^{2}$ is of \emph{negative type},
+        $\sum_{i,j}c_ic_j\dist{a_i}{a_j}^{2}\le 0$ whenever $\sum_i c_i=0$.
+        The least embedding dimension is $\operatorname{rank}G$.
+  \item Conclude the answer to the title question: \emph{no}.
+        The inner-product properties of (a) come for free and do \emph{not} force
+        linearity; the exact extra hypothesis is positive semidefiniteness in (b).
+        Exhibit a finite non-Euclidean metric space --- e.g.\ the claw $K_{1,3}$
+        (a center joined to three leaves, every edge length $1$, path metric) ---
+        whose Gram matrix has a negative eigenvalue.
+\end{enumerate}
+\modern{This positive-semidefinite test is exactly classical (metric)
+\emph{multidimensional scaling}: \textcite{schoenberg1938} and
+\textcite{younghouseholder1938}. So the recollection that the MDS literature
+decides Euclidean-ness is right, and the precise gate is positive
+semidefiniteness of the (double-centered) squared-distance matrix.}
+\end{exercise}
+
+\begin{exercise}[$\star$]
+\emph{Why the natural origin is the mean, and the norm a distance.}
+Keep the bracket $\scalprod{oa}{ob}$ of Exercise~\ref{ex:schoenberg}.
+\begin{enumerate}[label=(\alph*)]
+  \item Let $\frfont{D}$ be a real inner-product space and $o=0$.
+        Show $\scalprod{oa}{ob}=\langle a,b\rangle$ (polarization) and
+        $\dist{0}{a}=\lVert a\rVert$: Fr\'echet's bracket is the honest inner
+        product and the norm is \emph{literally} the distance from the origin.
+  \item (Parallel axis.) In a Hilbert space, for any $o$,
+        $\E{\dist{o}{X}^{2}}=\E{\dist{m}{X}^{2}}+\dist{o}{m}^{2}$ where
+        $m=\E{X}$ is the order-$2$ Fr\'echet mean.
+        Deduce that $o\mapsto\E{\dist{o}{X}^{2}}$ is minimized at $o=m$: the
+        variance-minimizing origin is the mean.
+  \item Show that in a nonpositively curved (CAT(0)) space the equality of (b)
+        weakens to the inequality
+        $\E{\dist{o}{X}^{2}}\ge\E{\dist{m}{X}^{2}}+\dist{o}{m}^{2}$, and that on a
+        positively curved space (e.g.\ the circle) it can fail and the mean need
+        not be unique.
+        This isolates how much of ``origin $=$ mean, norm $=$ distance from
+        origin'' survives without linear structure.
+\end{enumerate}
+\modern{The CAT(0) variance inequality is \textcite{sturm2003}; (b)--(c) say
+precisely when an origin-of-interest can be taken to be the barycenter.}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]
+\emph{From random functions to random fields.}
+Fr\'echet's associated functions
+$\gamma(t,t_0)=\dist{\glob{X(t)}}{\glob{X(t_0)}}$ and $\Gamma(t,t_0)$ use a real
+index $t$.
+Replace $\mathbb R$ by a directed set $(T,\preceq)$ and let $X\colon T\to\frfont{D}$
+be a $\frfont{D}$-valued random field.
+\begin{enumerate}[label=(\alph*)]
+  \item Define $\Delta$-stochastic continuity along \emph{nets}: $X(t)\to X(t_0)$
+        in $\Delta$ for every net $t\to t_0$.
+        Show the characterization ``stochastic continuity $\iff$ continuity of
+        $\gamma$'' (eq.\ (101)) survives verbatim --- its proof uses only the
+        metric $\Delta$, never the order or countability of the index.
+  \item Locate the one step where Fr\'echet's compactness argument (105) ---
+        Bolzano--Weierstrass, hence sequential --- must be upgraded to
+        subnets when $T$ is merely directed and not first-countable.
+  \item Sketch ``a random surface of random objects'': $T$ a partially ordered
+        product index, $X$ a $\frfont{D}$-valued field, and $\Gamma$ a generalized
+        covariance kernel on $T\times T$.
+\end{enumerate}
+\modern{Nets and subnets are \textcite{kelley1955}; this is the passage from
+stochastic processes to random fields/sheets, the setting needed for
+$\frfont{D}$-valued random surfaces.}
+\end{exercise}
+
+\begin{exercise}[$\star\star$]
+\emph{The statistics the memoir stops short of: estimating the mean.}
+Let $X_1,\dots,X_n$ be i.i.d.\ copies of $X$ in $\frfont{D}$, put
+$F_n(a)=\frac1n\sum_{i=1}^{n}\dist{a}{X_i}^{2}$, and let
+$\widehat m_n\in\arg\min_a F_n(a)$ be the order-$2$ empirical Fr\'echet mean
+(the \emph{sample barycenter}).
+\begin{enumerate}[label=(\alph*)]
+  \item Show $\widehat m_n$ is exactly the order-$2$ mean position of the empirical
+        law $\frac1n\sum_i\delta_{X_i}$; on $\frfont{D}=\mathbb R^{r}$ it is the
+        ordinary sample mean.
+  \item Assume $\frfont{D}$ proper, $F(a)=\E{\dist{a}{X}^{2}}$ finite with a
+        \emph{unique} minimizer $m$.
+        Combining the pointwise SLLN ($F_n(a)\to F(a)$ a.s.) with the
+        coercivity/$1$-Lipschitz control of Exercise~\ref{ex:exists}, prove
+        $\widehat m_n\to m$ almost surely, and pinpoint where uniqueness of $m$ is
+        used.
+  \item Explain why this is the missing statistical step: Fr\'echet builds the
+        convergence machinery of Ch.~II but never turns it on the empirical
+        minimizer to get an estimator's consistency.
+\end{enumerate}
+\modern{Consistency of the sample Fr\'echet mean is \textcite{ziezold1977} and
+\textcite{bhattacharya2003}; \textcite{petersenmuller2019} push it to regression,
+reading $\Econd{Y}{X=x}$ as a conditional Fr\'echet mean (``Fr\'echet
+regression'').}
+\end{exercise}
+
+\begin{exercise}[$\star$]
+\emph{The price of ``a metric and nothing else'': the median string.}
+Let $\frfont{A}^{*}$ be the finite strings over a finite alphabet, with the
+Levenshtein (edit) distance $d_E$.
+\begin{enumerate}[label=(\alph*)]
+  \item Verify $d_E$ is a metric.
+  \item Show the order-$1$ Fr\'echet mean of a sample of strings is the
+        \emph{generalized median (consensus) string}, and that even restricting
+        candidates to length $\le$ the longest sample string leaves exponentially
+        many.
+  \item The median-string problem is NP-hard, so no metric-mean algorithm is
+        efficient in general; contrast with $\mathbb R^{r}$, where the mean is a
+        closed-form average.
+        Draw the moral: in spaces with only a metric, Fr\'echet's existence
+        theorems come with no tractable computation --- the central obstacle for
+        metric statistics on strings, tapes, and other edit-distance models.
+\end{enumerate}
+\modern{NP-hardness of the median string is \textcite{delahiguera2000}; random
+strings, random tapes, and edit distances are exactly where the existence/feasibility
+gap bites hardest.}
+\end{exercise}
+
+\begin{exercise}[$\star$]
+\emph{Fr\'echet's own applications.}
+The memoir motivates the theory with concrete random elements --- a tossed string
+(a random curve) and the measured dimensions of a human head.
+For each:
+\begin{enumerate}[label=(\alph*)]
+  \item name a metric space $\frfont{D}$ in which the object lives and a natural
+        distance --- e.g.\ for the string, a curve space under the Hausdorff or
+        Fr\'echet-curve distance; for head dimensions, $\mathbb R^{r}$ under a
+        chosen (possibly non-Euclidean) distance;
+  \item say what the order-$2$ Fr\'echet mean represents --- a ``mean shape'' or
+        ``mean form'' --- and why it need not be any observed specimen;
+  \item connect back to Exercise~\ref{ex:schoenberg} and the median string: for the
+        curve space, is the mean computable, and what structure \emph{beyond} the
+        metric would you add to make it so?
+\end{enumerate}
+Note how quickly even these examples collapse to multivariate or functional data
+analysis once coordinates are chosen --- the difficulty of exhibiting a problem
+that is \emph{genuinely} metric-only, with no richer structure to exploit.
+\end{exercise}
+
+\begin{exercise}
+\emph{Statements versus proofs (an exercise in reading).}
+Fr\'echet states results and proofs as continuous prose, so isolating his main
+theorems is itself work.
+Recast his development into modern theorem--proof form: for each of
+(i) existence of the order-$k$ mean position (Ch.~I),
+(ii) the metrization of convergence in probability with the completeness/Slutsky
+package (Ch.~II), and
+(iii) coordinatization and extension (Additional Note),
+write a self-contained \textbf{Theorem} (hypotheses, conclusion) separated from
+its proof, and name the single lemma each proof turns on.
+Compare your reconstruction with the modern sources cited above, noting where
+Fr\'echet's hypotheses are stronger or weaker than necessary.
 \end{exercise}
 
 \printbibliography

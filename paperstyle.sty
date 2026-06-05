@@ -104,6 +104,11 @@
 % argument's delimiters: \E{(X, a)}, \E{|X-a|}, \E{X^2}, etc.
 \renewcommand{\E}[1]{\frfont{M}#1}
 
+% Override probmath's \Econd to match: the same mean operator \frfont{M} applied
+% to a parenthesized expression carrying the conditioning bar (probmath uses
+% \mathbbm{E}[#1\mid#2]). \Econd{Y}{X=x} -> M(Y | X=x), a conditional mean position.
+\renewcommand{\Econd}[2]{\frfont{M}\left(#1 \,\middle|\, #2\right)}
+
 \newcommand{\dist}[2]{(#1, #2)}            % distance / deviation
 \newcommand{\binomf}[2]{C_{#1}^{#2}}       % Fréchet binomial coefficient
 \newcommand{\typpos}[1]{\overline{#1}}      % mean position (order 2): single overline
