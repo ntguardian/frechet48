@@ -102,3 +102,41 @@ Once you mark these up — and confirm the `bm_lewis` voice on the re-rendered
 Preface + Introduction — I'll transcribe the four sections chapter by chapter,
 extend the manifest, and render the full paper (expect a multi-hour background
 build).
+
+---
+
+## 5. Pronunciation respelling — round 2 (from listening to the full render)
+
+Problems heard in the rendered audio and their fixes. These are applied across
+**all** transcripts.
+
+### Ordinals ("k-th", "r-th", …) — Kokoro spells them "kay-tee-aitch"
+
+| spoken construct        | written as              | note                                                            |
+|-------------------------|-------------------------|-----------------------------------------------------------------|
+| k-th (root/coordinate/power) | **kayth**          | user-tested. e.g. "the kayth root", "the kayth coordinate"      |
+| r-th (root/coordinate)  | **arth**                | user-tested. standalone `r-th` only                             |
+| h-th root               | **root with index h**   | no tested phonetic for "h"; use the index phrasing              |
+| n-th difference         | **difference of order n** | rephrase to avoid an untested ordinal                         |
+
+### Compound / "weird" radical indices → "root with index …"
+
+Fréchet's nested radicals with composite indices read badly as "two-arth", etc.
+Use the **"root with index …"** phrasing (user's rule for `k/2`-style indices):
+
+| original spoken             | written as                          |
+|-----------------------------|-------------------------------------|
+| the two-r-th root           | the root with index two r           |
+| the four-r-th root          | the root with index four r          |
+| the two-s-th root           | the root with index two s           |
+| the four-r-minus-two-s-th root | the root with index four r minus two s |
+
+(The simple `k`/`r` roots keep the tested phonetics **kayth** / **arth**.)
+
+### The symbol "a" — Kokoro reads it as the article "a" ("uh")
+
+The certain element `a` (as in `d(X,a)`) must be written **eigh** wherever `a`
+is the *math symbol*, including subscripted forms (`a_1 → eigh-one`,
+`a_k → eigh-k`, `a_r → eigh-r`). **Do not** touch the English article "a"
+(e.g. "a random element" stays as-is) — this is a context-by-context edit, not a
+blanket find/replace.

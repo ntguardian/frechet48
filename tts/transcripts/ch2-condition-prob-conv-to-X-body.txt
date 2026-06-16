@@ -10,7 +10,7 @@ When P-X of h is continuous for h equal to E, one concludes that the limit, as n
 Second.
 To prove the converse, we begin with two observations that would be unnecessary if we were concerned only with random numbers.
 
-We shall restrict to the case where the metric space D is separable, that is, where there exists a countable sequence capital N of elements a-one, a-two, and so on, a-r, and so on, of D, such that every element x of D is the limit of a sequence a-n-one, a-n-two, and so on, of elements, distinct or not, suitably extracted from capital N.
+We shall restrict to the case where the metric space D is separable, that is, where there exists a countable sequence capital N of elements eigh-one, eigh-two, and so on, eigh-r, and so on, of D, such that every element x of D is the limit of a sequence eigh-n-one, eigh-n-two, and so on, of elements, distinct or not, suitably extracted from capital N.
 Most important metric spaces, but not all, are separable, and in particular the space of real numbers.
 
 On the other hand, consider a fixed element b of D and the spheroid S-rho centered at b with radius rho.
@@ -23,10 +23,10 @@ Therefore P-X of S-rho-prime-minus-epsilon is less than or equal to P-X of i, wh
 Accordingly P-X of h is, for h equal to S-rho-prime, continuous from the interior; similarly from the exterior.
 In summary, P-X of h is continuous for h equal to S-rho for every positive value of rho except rho-one, rho-two, and so on.
 
-One sees that P-X of h will be continuous when taking for h a spheroid centered at a-r with radius rho, except perhaps for a countable sequence of numbers rho-one-r, rho-two-r, and so on.
+One sees that P-X of h will be continuous when taking for h a spheroid centered at eigh-r with radius rho, except perhaps for a countable sequence of numbers rho-one-r, rho-two-r, and so on.
 The set capital T of the rho-s-r is a countable set of numbers, which we can denote rho-one prime, rho-two prime, and so on.
 Therefore, for every q, there is at least one number epsilon-q different from all the rho-k prime and less than one over q.
-And P-X of h will be continuous when taking for h each of the spheroids U-r-q centered at a-r with radius epsilon-q.
+And P-X of h will be continuous when taking for h each of the spheroids U-r-q centered at eigh-r with radius epsilon-q.
 With these preliminaries, we evidently have the probability that the distance from X to X-n is less than or equal to two epsilon-q is greater than or equal to the probability of the union of the events: X belongs to U-one-q and X-n belongs to U-one-q; or, and so on; or, X belongs to U-r-q and X-n belongs to U-r-q.
 
 Set V-one-q equal to U-one-q, and, for r greater than one, V-r-q equal to U-r-q minus the union of U-one-q through U-r-minus-one-q, where minus denotes set difference.
@@ -34,7 +34,7 @@ The sets V-one-q, V-two-q, and so on, being disjoint, setting T-k equal to the e
 
 If we can show that P-X of h is continuous for h equal to any one of the V-r-q, then by the hypothesis underlying the statement of the converse, the lower limit, as n tends to infinity, of the probability that the distance from X to X-n is less than or equal to two epsilon-q is greater than or equal to P-X of V-one-q plus, and so on, plus P-X of V-r-q, which equals P-X of the union of V-one-q through V-r-q, which equals P-X of the union of U-one-q through U-r-q.
 The last term tends to one as r tends to infinity.
-For every element x of D, being the limit of a sequence of the a-k, there is at least one a-k such that the distance from x to a-k is less than or equal to epsilon-q.
+For every element x of D, being the limit of a sequence of the eigh-k, there is at least one eigh-k such that the distance from x to eigh-k is less than or equal to epsilon-q.
 Hence x belongs to the union of U-one-q through U-k-q, U-k-plus-one-q, and so on.
 This last union is therefore none other than D; consequently, by virtue of the earlier limit formula, the limit, as r tends to infinity, of P-X of the union of U-one-q through U-r-q equals P-X of D, which equals one.
 Therefore one is greater than or equal to the upper limit, as n tends to infinity, of the probability that the distance from X to X-n is less than or equal to two epsilon-q, which is greater than or equal to the lower limit, as n tends to infinity, of the same probability, which is greater than or equal to one.

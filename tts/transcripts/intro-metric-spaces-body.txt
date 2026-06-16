@@ -1,20 +1,20 @@
-This is no longer the case if the notation, the distance from a to b, denotes not only a deviation but a distance, that is, if this deviation satisfies, for any a, b, c in E, the triangular inequality: the distance from a to b is less than or equal to the distance from a to c, plus the distance from c to b.
-Then, there is no reason why we would necessarily also have: the distance from a to b, squared, is less than or equal to the distance from a to c, squared, plus the distance from c to b, squared, for any a, b, c in E; so that the square of a distance generally cannot itself be considered a distance.
+This is no longer the case if the notation, the distance from eigh to b, denotes not only a deviation but a distance, that is, if this deviation satisfies, for any eigh, b, c in E, the triangular inequality: the distance from eigh to b is less than or equal to the distance from eigh to c, plus the distance from c to b.
+Then, there is no reason why we would necessarily also have: the distance from eigh to b, squared, is less than or equal to the distance from eigh to c, squared, plus the distance from c to b, squared, for any eigh, b, c in E; so that the square of a distance generally cannot itself be considered a distance.
 
-When a distance, understood in the preceding sense, can be associated with every pair of elements a, b of a set E, we will say that these elements belong to a metric space D.
+When a distance, understood in the preceding sense, can be associated with every pair of elements eigh, b of a set E, we will say that these elements belong to a metric space D.
 
 In what follows, we will always assume that the random elements X, Y, and so on, determined simultaneously by the same trial, are defined on the same category of trials, and that these elements can be considered as abstract points belonging to the same metric space D.
 
-Henceforth, if we can continue to say, when the distance from a to b is a deviation, that if the mean value of the distance from X to a reaches its minimum at a certain element a equal to c of E, then c is a typical position of X; it is only when the notation, the distance from a to b, represents a distance in a metric space D, that we will say:
+Henceforth, if we can continue to say, when the distance from eigh to b is a deviation, that if the mean value of the distance from X to eigh reaches its minimum at a certain element eigh equal to c of E, then c is a typical position of X; it is only when the notation, the distance from eigh to b, represents a distance in a metric space D, that we will say:
 
-First: If there exists a certain element, the equiprobable position of X, in D, such that the mean value of the distance from X to a reaches a finite minimum for a equal to the equiprobable position of X, then it is an equiprobable position of X.
+First: If there exists a certain element, the equiprobable position of X, in D, such that the mean value of the distance from X to eigh reaches a finite minimum for eigh equal to the equiprobable position of X, then it is an equiprobable position of X.
 
-Second: If there exists a certain element, the mean position of X, in D, such that the mean value of the distance from X to a, squared, reaches a finite minimum for a equal to the mean position of X, then it is a mean position of X.
+Second: If there exists a certain element, the mean position of X, in D, such that the mean value of the distance from X to eigh, squared, reaches a finite minimum for eigh equal to the mean position of X, then it is a mean position of X.
 
 Nothing in these definitions indicates that if a mean position exists, there is only one, although this is the case when X is a random number.
 This should not surprise us since, even in this simple case, the analogous definition of an equiprobable value can, as is known, give us an infinite number of equiprobable values taken arbitrarily within a probable interval.
 
-On the other hand, if the mean value of the distance from X to a, and the mean value of the distance from X to a, squared, are finite, each for at least one position of the certain element a in D, their lower bounds are finite but are not necessarily attained.
-This can be seen by taking, for example, X as an element belonging to the metric space D consisting of the real numbers between minus one and plus one, excluding zero, taking the absolute value of a minus b as the distance from a to b, and assuming a uniform probability law.
-Then: the mean value of the distance from X to a, squared, equals one half times the integral, from minus one to one, of x minus a, squared, with respect to x; which equals a squared, plus one half times the integral, from minus one to one, of x squared, with respect to x.
-This has a finite lower bound, one half times the integral, from minus one to one, of x squared, with respect to x; but this bound is not attained, since a does not reach the value zero in the space D.
+On the other hand, if the mean value of the distance from X to eigh, and the mean value of the distance from X to eigh, squared, are finite, each for at least one position of the certain element eigh in D, their lower bounds are finite but are not necessarily attained.
+This can be seen by taking, for example, X as an element belonging to the metric space D consisting of the real numbers between minus one and plus one, excluding zero, taking the absolute value of eigh minus b as the distance from eigh to b, and assuming a uniform probability law.
+Then: the mean value of the distance from X to eigh, squared, equals one half times the integral, from minus one to one, of x minus eigh, squared, with respect to x; which equals eigh squared, plus one half times the integral, from minus one to one, of x squared, with respect to x.
+This has a finite lower bound, one half times the integral, from minus one to one, of x squared, with respect to x; but this bound is not attained, since eigh does not reach the value zero in the space D.
