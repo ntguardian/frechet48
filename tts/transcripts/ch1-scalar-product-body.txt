@@ -1,10 +1,10 @@
 One can establish an inequality that will be useful later.
 
 Let Y, Z, T be three points of a metric space capital Delta of global random elements.
-Setting a equal to the global distance between Y and Z, b equal to the global distance between Y and T, and c equal to the global distance between Z and T, one may regard a, b, c as the sides of a triangle.
-In this triangle, a b cosine fie equals a squared plus b squared minus c squared, all over two; where fie is the angle between sides a and b.
-The expression a b cosine fie is the scalar product of sides a and b.
+Setting eigh equal to the global distance between Y and Z, b equal to the global distance between Y and T, and c equal to the global distance between Z and T, one may regard eigh, b, c as the sides of a triangle.
+In this triangle, eigh b cosine fie equals eigh squared plus b squared minus c squared, all over two; where fie is the angle between sides eigh and b.
+The expression eigh b cosine fie is the scalar product of sides eigh and b.
 We may therefore call the following quantity, the global distance between Y and Z, squared, plus the global distance between Y and T, squared, minus the global distance between Z and T, squared, all over two, the generalized scalar product of Y Z and Y T; where the right-hand side has a meaning and value independent of the preceding geometric interpretation.
 
-From the scalar-product law, the absolute value of a squared plus b squared minus c squared, over two a b, is less than or equal to one; with equality only if c equals the absolute value of a plus or minus b, that is, if the triangle is degenerate, the three vertices being collinear.
+From the scalar-product law, the absolute value of eigh squared plus b squared minus c squared, over two eigh b, is less than or equal to one; with equality only if c equals the absolute value of eigh plus or minus b, that is, if the triangle is degenerate, the three vertices being collinear.
 Hence the inequality we wished to establish: the absolute value of the scalar product of Y Z and Z T is less than or equal to the global distance between Y and Z, times the global distance between Y and T.

@@ -9,7 +9,7 @@ By the Weierstrass-Bolzano theorem, one could extract from the sequence t-n a co
 Let u be its limit; it is also the limit of t-n-one prime, t-n-two prime, and so on; and one would have zero is less than omega-zero, which is less than the global distance between X of t-n-r and X of t-n-r prime, which is less than or equal to the global distance between X of t-n-r and X of u, plus the global distance between X of u and X of t-n-r prime.
 By hypothesis, the two terms of the right-hand side tend to zero at an equivalent rate to one over r, giving the contradiction.
 
-This applies to continuity in mean of order k by setting the global distance between X of t and X of t prime equal to the k-th root of the mean value of the distance from X of t to X of t prime, to the power k.
+This applies to continuity in mean of order k by setting the global distance between X of t and X of t prime equal to the kayth root of the mean value of the distance from X of t to X of t prime, to the power k.
 
 This can also be applied to continuity in probability by taking for the distance one of the expressions considered earlier.
 Taking in particular the first, there will be a value theta greater than zero such that theta plus the probability that the distance from X of t to X of t prime exceeds theta is less than omega; whence the probability that the distance from X of t to X of t prime exceeds omega is less than or equal to omega, for the absolute value of t minus t prime less than epsilon.

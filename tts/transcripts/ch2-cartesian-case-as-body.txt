@@ -1,4 +1,4 @@
-When the metric space is a Cartesian space of r integer dimensions, X-n has r coordinates, the first coordinate of X-n, and so on, up to the r-th coordinate of X-n.
-If one takes, as above, with obvious notation, the distance from X to X-n equal to the square root of X-one minus the first coordinate of X-n, squared, plus, and so on, plus X-r minus the r-th coordinate of X-n, squared, the necessary and sufficient condition for, in a given trial, X-n to converge to X is evidently that each of the coordinates of X-n converge towards the corresponding coordinate of X.
+When the metric space is a Cartesian space of r integer dimensions, X-n has r coordinates, the first coordinate of X-n, and so on, up to the arth coordinate of X-n.
+If one takes, as above, with obvious notation, the distance from X to X-n equal to the square root of X-one minus the first coordinate of X-n, squared, plus, and so on, plus X-r minus the arth coordinate of X-n, squared, the necessary and sufficient condition for, in a given trial, X-n to converge to X is evidently that each of the coordinates of X-n converge towards the corresponding coordinate of X.
 
 Therefore, the necessary and sufficient condition for X-n to converge to X almost surely is that each of the coordinates of X-n converges almost surely towards the corresponding coordinate of X.

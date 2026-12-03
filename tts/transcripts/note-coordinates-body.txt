@@ -1,7 +1,7 @@
 We showed long ago that every point of a separable metric space S can be characterized in the following way.
-Since S is separable, one can extract from it a countable sequence capital N of elements a-zero, a-one, a-two, and so on, such that every element of S either belongs to capital N or is an accumulation point of capital N.
+Since S is separable, one can extract from it a countable sequence capital N of elements eigh-zero, eigh-one, eigh-two, and so on, such that every element of S either belongs to capital N or is an accumulation point of capital N.
 Let X be an element of S.
-One may call the coordinates of X relative to capital N the countable ordered sequence of numbers X-k equals the distance from X to a-k, minus the distance from a-zero to a-k, for k equals one, two, and so on.
+One may call the coordinates of X relative to capital N the countable ordered sequence of numbers X-k equals the distance from X to eigh-k, minus the distance from eigh-zero to eigh-k, for k equals one, two, and so on.
 
 One can prove that the distance between X and Y, with coordinates Y-one, Y-two, and so on, equals the least upper bound of the numbers, the absolute value of X-k minus Y-k.
 
@@ -15,7 +15,7 @@ Knowledge of the sequence of functions F-n is equivalent to knowledge of the sin
 On the one hand, we have F-n of x-one through x-n equals F of x-one, x-two, and so on, up to x-n, plus infinity, plus infinity, and so on.
 And on the other hand, by virtue of the definitions of F-n and F, and of the earlier limit formula, we have F of x-one, x-two, and so on, up to x-p, x-p-plus-one, and so on, equals the limit, as n tends to infinity, of F-n of x-one, x-two, and so on, up to x-n.
 
-Lastly, knowing the F-n, we can deduce from them G of x-one, x-two, and so on, y-one, y-two, and so on, equals the probability that x-one is less than or equal to X-one, which is less than y-one; x-two is less than or equal to X-two, which is less than y-two; and so on; which equals the limit, as n tends to infinity, of the probability that x-one is less than or equal to X-one, less than y-one, and so on, x-n is less than or equal to X-n, less than y-n; which equals the limit, as n tends to infinity, of capital Delta-n of F-n of x-one through x-n; where capital Delta-n is the n-th difference of F-n of x-one through x-n when the increments y-k minus x-k are given to the x-k.
+Lastly, knowing the F-n, we can deduce from them G of x-one, x-two, and so on, y-one, y-two, and so on, equals the probability that x-one is less than or equal to X-one, which is less than y-one; x-two is less than or equal to X-two, which is less than y-two; and so on; which equals the limit, as n tends to infinity, of the probability that x-one is less than or equal to X-one, less than y-one, and so on, x-n is less than or equal to X-n, less than y-n; which equals the limit, as n tends to infinity, of capital Delta-n of F-n of x-one through x-n; where capital Delta-n is the difference of order n of F-n of x-one through x-n when the increments y-k minus x-k are given to the x-k.
 
 Consequently, knowing the F-n, we will thereby know the distribution function p of e of X for all particularly simple sets e that are a kind of semi-open prismatoid: x-one less than or equal to X-one less than y-one, and so on, x-n less than or equal to X-n less than y-n, and so on.
 And we will be able to deduce from them, by means of the theorem of total probability, the value of p of e for those sets e that can be derived from this family of prismatoids by a countable sequence of additions or subtractions of sets.

@@ -17,8 +17,8 @@ For the threads, approximately 120 coefficients for each thread shape seemed nec
 For the cranial contours, whose shapes are infinitely less varied, we settled on 12 harmonics, or 25 coefficients per skull.
 
 The calculations are ongoing, but without yet being able to draw definitive conclusions, we have already raised the following problem.
-Suppose we represent the Fourier series expansion of the equation, in polar coordinates rho and omega, of a cranial contour, by: rho equals a-zero, plus a-one cosine omega, plus b-one sine omega, plus, and so on, plus a-n cosine n omega, plus b-n sine n omega, plus, and so on.
-Then one might naturally be led to assume, as a first simple case, that each coefficient a-k or b-k follows the la-plahss law, and that the coefficients a-zero, a-one, b-one, a-two, b-two, and so on, are independent.
+Suppose we represent the Fourier series expansion of the equation, in polar coordinates rho and omega, of a cranial contour, by: rho equals eigh-zero, plus eigh-one cosine omega, plus b-one sine omega, plus, and so on, plus eigh-n cosine n omega, plus b-n sine n omega, plus, and so on.
+Then one might naturally be led to assume, as a first simple case, that each coefficient eigh-k or b-k follows the la-plahss law, and that the coefficients eigh-zero, eigh-one, b-one, eigh-two, b-two, and so on, are independent.
 
 The initial calculations seem to reveal that the coefficients, if not independent, at least exhibit a fairly loose dependence, and that they follow, albeit roughly, the la-plahss law.
 

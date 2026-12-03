@@ -15,6 +15,6 @@ Given this, it may be possible to define a distance between two elements of capi
 For example, if the functions g, h, and so on are numerical, one could take as the distance between two elements Y equals g of R and Z equals h of R, the maximum of the absolute value of g of R minus h of R, as R varies over E, without it being necessary that R be a number.
 
 When dealing with random elements, it is generally preferable to define the distance in a way that involves chance and gives less weight to sets of trials with smaller probability.
-This is, for instance, the case in B-k: if the distance from X to Y takes only two values, alpha and beta, with probabilities p and q, one has the global distance between X and Y equals the k-th root of p alpha to the power k, plus q beta to the power k; and when q is small the result depends mainly on alpha and little on beta.
+This is, for instance, the case in B-k: if the distance from X to Y takes only two values, alpha and beta, with probabilities p and q, one has the global distance between X and Y equals the kayth root of p alpha to the power k, plus q beta to the power k; and when q is small the result depends mainly on alpha and little on beta.
 
 It is the general hypothesis, of which this example is a special case, that we will adopt in what follows.

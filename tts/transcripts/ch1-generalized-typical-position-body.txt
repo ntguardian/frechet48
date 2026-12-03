@@ -3,10 +3,10 @@ This idea can be applied in various ways.
 We will adopt the following.
 To state it, we introduce an arbitrary element b of the space D, whose presence appears to complicate matters, but is due to the fact that in an arbitrary metric space no privileged element plays the role of zero.
 
-Let a, b be two certain elements of the space D, one, a, to vary, the other, b, fixed.
+Let eigh, b be two certain elements of the space D, one, eigh, to vary, the other, b, fixed.
 Let the truncation X-n-b be an element identical to X when the distance from b to X is less than or equal to n, and equal to b in the contrary case.
-We have: the distance from the truncation X-n-b to a equals the distance from X to a, when the distance from b to X is less than or equal to n; and equals the distance from a to b, when the distance from b to X exceeds n.
-Moreover, in the first case, the distance from X to a is less than or equal to the distance from X to b plus the distance from a to b, which is less than or equal to n plus the distance from a to b.
-Hence in every trial, the distance from the truncation X-n-b to a is less than or equal to n plus the distance from a to b; whence the k-th root of the mean value of the distance from the truncation X-n-b to a, to the power k, is less than or equal to n plus the distance from a to b.
+We have: the distance from the truncation X-n-b to eigh equals the distance from X to eigh, when the distance from b to X is less than or equal to n; and equals the distance from eigh to b, when the distance from b to X exceeds n.
+Moreover, in the first case, the distance from X to eigh is less than or equal to the distance from X to b plus the distance from eigh to b, which is less than or equal to n plus the distance from eigh to b.
+Hence in every trial, the distance from the truncation X-n-b to eigh is less than or equal to n plus the distance from eigh to b; whence the kayth root of the mean value of the distance from the truncation X-n-b to eigh, to the power k, is less than or equal to n plus the distance from eigh to b.
 
-Thus the mean deviation of order k of the truncation X-n-b with a, which we write phi-n-b of a, equal to the k-th root of the mean value of the distance from the truncation X-n-b to a, to the power k, is a finite function of a for any a and b; it therefore has a finite lower bound m-n-b-k, greater than or equal to zero, as a varies over the space D.
+Thus the mean deviation of order k of the truncation X-n-b with eigh, which we write phi-n-b of eigh, equal to the kayth root of the mean value of the distance from the truncation X-n-b to eigh, to the power k, is a finite function of a for any eigh and b; it therefore has a finite lower bound m-n-b-k, greater than or equal to zero, as eigh varies over the space D.
