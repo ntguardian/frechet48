@@ -15,7 +15,7 @@ latexmk -pdf frechet48.tex   # build (uses biber for bibliography)
 latexmk -C                   # clean all generated files
 ```
 
-The `frechet48.pdf` output is gitignored; `frechet48_original.pdf` (the input) is tracked.
+The `frechet48.pdf` output is gitignored; `frechet48_original.pdf` (the input, a NUMDAM scan) is also gitignored — it is kept locally but not redistributed.
 
 ## File layout
 

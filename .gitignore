@@ -13,9 +13,12 @@
 *.run.xml
 *.synctex.gz
 
-# Compiled output (the original PDF is the source material and is tracked)
+# Compiled output
 frechet48.pdf
 exercises.pdf
+
+# Source scan of Fréchet's 1948 paper (NUMDAM) — kept locally, not redistributed
+frechet48_original.pdf
 
 # Python (QC tooling)
 __pycache__/
